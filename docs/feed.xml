@@ -7,7 +7,363 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 11:54:06 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 19:49:46 +0000</lastBuildDate>
+    <item>
+      <title>Anthropic, OpenAI confirm flaws in cryptography securing the internet</title>
+      <link>https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/</link>
+      <description>Anthropi
+c and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet.
+The companies also confirmed that their discoveries were those referenced in a warning issued Wednesday by the U.S. National Security Agency (NSA), urging operators of national security systems to accelerate their migration to post-quantum cryptography.
+In a joint statement published Saturday, Anthropic and OpenAI explained that the discoveries were made in recent months using unreleased models and reported their findings to the U.S. government.
+The companies say the weaknesses are part of the underlying mathematics of the affected cryptographic alogorithms rather than newly introduced flaws.
+Since reporting the discoveries, both companies have been working closely with the U.S. government, including consulting with officials on what information should be publicly disclosed and when.
+While the companies did not identify the affected cryptographic algorithms, they say the discoveries do not pose an immediate threat to the public and do not affect the post-quantum cryptography standards developed by the National Institute of Standards and Technology (NIST).
+However, Anthropic and OpenAI are significantly accelerating their own migrations to post-quantum cryptography, bringing forward timelines originally spanning several years to the first half of 2027, with critical systems transitioning even sooner.
+The companies said they are withholding technical details about their discoveries and introducing additional safeguards to prevent their AI models from being used to develop attacks against widely used cryptography.
+"We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines," reads the joint statement.
+However, as other countries continue to develop their own advanced AI models, there is a risk that similar cryptographic weaknesses could be independently discovered and potentially exploited in attacks.
+The fact that Anthropic and OpenAI independently discovered cryptographic weaknesses while testing their respective AI models demonstrates this risk.
+While it is not confirmed what algorithms are impacted, Google announced this week that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys starting March 15, 2027.
+P-256 is a widely used form of elliptic curve cryptography (ECC) that helps secure communications and authenticate digital signatures.
+If attackers were able to break the cryptography protecting a certificate authority's private key, they could potentially generate fraudulent digital certificates to impersonate legitimate websites.
+On Friday, prominent cryptographer Bruce Schneier revealed in an update to a blog post that a reliable source had informed him that ECC P-256 had been broken.
+However, Schneier cautioned that cryptographers have a different definition of what constitutes a broken cryptographic algorithm and that he does not know the technical details of the discovery.
+It remains unclear whether Google's decision to distrust ECDSA P-256 CA keys is related to the discoveries disclosed by Anthropic and OpenAI.
+The companies also confirmed that these discoveries are unrelated to Anthropic's research into lattice cryptography published Monday.
+That disclosure drew widespread criticism after days of speculation that an unreleased AI model had cracked RSA-2048 encryption, only for Anthropic to publish four theoretical research papers with no immediate implications for existing cryptographic standards.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr.</description>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/</guid>
+      <category>ft:ok</category>
+      <pubDate>Sat, 05 Dec 2026 19:29:11 +0000</pubDate>
+      <source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
+    </item>
+    <item>
+      <title>OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing</title>
+      <link>https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html</link>
+      <description>Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on.
+"The weaknesses are in the underlying mathematics and have always existed," the companies said. According to the statement, the findings leave NIST's post-quantum standards untouched and pose no immediate threat to the public. Those standards are the quantum-resistant replacements the U.S. government is urging organizations to adopt.
+Both companies are moving their systems to post-quantum cryptography in the first half of 2027, years earlier than planned, with critical systems completing the transition first.
+They are withholding their methods and exact discovery timelines, restricting access to the findings, and adding safeguards to keep their models from helping build new attacks on widely used cryptography.
+Until today, the discoverers had not been officially named. In the joint statement, the companies said the U.S. government was referring to their discoveries when it issued its migration warning on Wednesday.
+That warning came from the U.S. National Security Agency, which told the owners, operators and vendors of National Security Systems to immediately speed up their move to post-quantum cryptography.
+"Frontier SI companies have engaged with the U.S. government to responsibly disclose recent discoveries" that affect some cryptographic systems in use, the agency said in its press release, naming no company and no affected algorithm. SI, short for super intelligence, is the government's term for advanced AI.
+The agency, together with the Office of the National Cyber Director and CISA, said the same day that the advances "do not present an immediate and widespread threat" to that cryptography. The two labs also signed an industry pledge that day alongside Amazon, Apple, Google, Microsoft and other major technology companies, backing a faster move to the NIST standards.
+The Financial Times reported this week that the two companies were behind the disclosures. Neither confirmed it until today.
+The weaknesses are unrelated to Anthropic's lattice cryptography research, the statement said. Those papers, released on Monday, describe a theoretical quantum attack on the math behind two of the new standards.
+The Cryptography Incident Review Group, a panel of independent cryptographers, concluded in its initial assessment that the attack requires far more computing power than is available with known methods, which are already out of practical reach.
+Browsers and infrastructure companies moved on Thursday, a day after the warning. Google Chrome will stop trusting certificate authority keys that use the ECDSA P-256 algorithm on March 15, 2027. Sites whose certificate chains include one will need new certificates before the March deadline, or visitors will see a full-page warning.
+Mozilla said in its transition plans that it understands there has been a substantial advance in classical cryptanalysis against at least one widely used public-key system, though the discovery has not been shared with it.
+Cloudflare moved its full post-quantum target forward from 2029 to 2027 under Project Quantum Leap, and Let's Encrypt's certificate plans aim to offer quantum-resistant certificates starting in early February 2027.
+None of those announcements says what the labs actually found. Chrome's does not mention the discoveries at all.
+The companies backed the government's call rather than offering their own advice.</description>
+      <guid isPermaLink="false">https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Sat, 05 Dec 2026 18:12:30 +0000</pubDate>
+      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+    </item>
+    <item>
+      <title>FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure</title>
+      <link>https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html</link>
+      <description>Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today.
+The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.
+Much of the warning concerns ARTEX, an open-source AI penetration testing tool that attackers adopted within weeks of its July release.
+"ARTEX is one example of a broader shift toward SI-driven, largely automated cyberattacks," the bureau said, using its own label for the technology, Super Intelligence (SI).
+The advisory names no victims and gives no incident count. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has gone further: earlier this week, the agency said it had responded to incidents involving these frameworks at federal agencies, state and local governments, and critical infrastructure organizations.
+An agentic framework is attack software with a planner. The operator sets a goal, and the system splits it into steps, runs the tools, reads the results, and picks the next move, against many targets in parallel. In the campaigns documented so far, humans still chose the targets and oversaw the runs.
+ARTEX itself was pulled from GitHub on October 8 after reports of abuse. Copies kept spreading: a count of publicly exposed ARTEX consoles in crawl data from June 1 to November 24 found 8,427, of which 7,596 first appeared after the repository came down. Not every console is an attacker, since researchers and red teams run them too.
+The bureau first flagged ARTEX on November 13, in a FLASH alert that traced malicious use of the tool to at least August, across sectors that already included government.
+Today's public service announcement broadens the focus from one tool to the whole class, adds law enforcement to the list of targeted sectors, and updates the indicators and hardening advice that accompany it.
+CISA calls the tools agentic offensive frameworks (AOFs) and names five of them: ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI. "As of November 2026, CISA has observed and responded to numerous incidents involving AOFs in the United States," the agency said in the official alert it circulated earlier this week, listing federal civilian agencies, state, local, tribal, and territorial governments, and critical infrastructure organizations among those affected.
+Numerous is as precise as the agency gets. The alert provides no count and does not distinguish attempts from actual break-ins. What it does say is that the frameworks change tempo, not technique: the same tactics, aimed at the same vulnerabilities, just faster and against more organizations at once.
+Microsoft said on October 21 that a China state-aligned group it tracks as Storm-0940 used ARTEX in the ConnectWise supply chain compromise. The group's AI agents attempted to sign in to more than 2,250 cloud tenants and took over ConnectWise application identities to access customer environments. In several of the attacks, the group went from first targeting an organization to privileged cloud access in under three hours.
+CrowdStrike, meanwhile, tied an October campaign by the China-based group Vapor Panda to the same tool. More than 200 organizations were targeted, including foreign ministries on several continents, and at nine of them the attackers got far enough to plant malware.
+The pattern is not only American. Late last week, Switzerland's National Cyber Security Center reported five confirmed attacks involving AI agents: break-ins in four, two targeting critical infrastructure operators, with no major disruption reported.
+Attackers running ARTEX also broke into European Commission systems that handle staff records, medical reimbursements, and translations.</description>
+      <guid isPermaLink="false">https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Sat, 05 Dec 2026 17:28:53 +0000</pubDate>
+      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+    </item>
+    <item>
+      <title>F-16 Pilot Rescued By Drone Boat After Jet Crashes In Strait Of Hormuz (Updated)</title>
+      <link>https://www.twz.com/air/f-16-pilot-rescued-by-drone-boat-after-jet-crashes-in-strait-of-hormuz</link>
+      <description>A U.S. Air Force F-16 Fighting Falcon pilot is safe after his aircraft crashed in the Strait of Hormuz on Friday, President Donald Trump confirmed. The pilot was rescued by a drone boat, according to published reports.
+
+The cause of the mishap is not immediately known, though Trump suggested the jet might have been hit by Iranian air defense fire.
+
+“The pilot’s fine,” Trump said in response to a reporter’s question.
+
+Asked what caused the crash, Trump said, “I mean we don’t know exactly yet. Could have been hit or it could have been some kind of a problem with the plane itself, but maybe he was hit, you know, if you shoot enough every once in a while you hit something, but he’s in good shape – great shape actually.”
+
+President Trump on F-16 jet down over Strait of Hormuz: "The pilot's fine…We don't know exactly yet, could have been hit or could have been some kind of problem with the plane itself." pic.twitter.com/GaQN5Q6DQ7
+
+— CSPAN (@cspan) December 5, 2026
+
+According to The Washington Post, the Pentagon “is treating the incident, involving an F-16, as a likely shoot-down by Iranian forces using a surface-to-air missile.”
+
+Drone Boat Carries Out Another Rescue
+
+The Wall Street Journal, which was the first to report the crash, said “a Saronic Corsair drone boat was involved in the rescue.”
+
+This marks the second known time a Corsair safely recovered down U.S. aviators.
+
+Prototype to production in under 12 months. The @Saronic OTA proves how we’ll build a hybrid manned–unmanned Fleet: open competition, real contracts, real hardware for Sailors and Marines not slides. This is now the standard. pic.twitter.com/cC9DG7jTiW
+
+— Archive: Secretary of the Navy John C. Phelan (@SecNavPhelan) December 8, 2025
+
+In June, the crew of an AH-64 Apache shot down by Iran near the Strait of Hormuz was rescued by a Corsair. That was the first rescue by an uncrewed surface vessel in history.
+
+Drone boats, also known as uncrewed surface vessels (USVs), have also been used as strike weapons by U.S. Central Command (CENTCOM). In July, several took part in an attack on Iranian targets, the first time the U.S. ever used USVs to carry out an attack.
+
+The drone boats “successfully struck a submarine and ship maintenance facility in Iran,” the command stated on X at the time. “Three Corsair unmanned surface vessels hit the port at Bandar Abbas Naval Base, marking the first time American forces have employed sea drones in combat operations. Last night’s strikes degraded Iran’s ability to continue attacking commercial shipping.”
+
+Yesterday, using multiple one-way attack surface drones, CENTCOM forces successfully struck a submarine and ship maintenance facility in Iran. Three Corsair unmanned surface vessels hit the port at Bandar Abbas Naval Base, marking the first time American forces have employed sea… pic.twitter.com/bOM2kmgRxz
+
+— U.S. Central Command (@CENTCOM) July 13, 2026
+
+The Corsair, which the manufacturer also calls an autonomous surface vessel (ASV), is a 24-foot-long drone boat with a speedboat-like design that was first unveiled in 2024. The manufacturer says it has a maximum range of 1,000 nautical miles, a top speed of 35 knots, and a 1,000-pound payload capacity.
+
+As we previously reported, the drone boats are operated by the U.S. Navy Fifth Fleet’s Task Force 59. Established in 2021, the task force has been charged with helping expand the service’s operational use of uncrewed platforms, as well as artificial intelligence (AI) and machine learning-driven capabilities, across the Middle East. It has operated an array of different types of USVs, as well as uncrewed aerial systems, over the years.</description>
+      <guid isPermaLink="false">https://www.twz.com/air/f-16-pilot-rescued-by-drone-boat-after-jet-crashes-in-strait-of-hormuz</guid>
+      <category>ft:ok</category>
+      <pubDate>Sat, 05 Dec 2026 17:20:04 +0000</pubDate>
+      <source url="https://www.twz.com/feed">TWZ</source>
+    </item>
+    <item>
+      <title>Russian Drone Hits Christmas Tree On Ukrainian Square, Injures Kids</title>
+      <link>https://www.rferl.org/a/33913991.html</link>
+      <description>A Russian drone has exploded meters from a Christmas tree on a square in Zaporizhzhya, southeastern Ukraine, injuring children who were nearby.
+Video of the incident posted by Ukrainian President Volodymyr Zelenskyy showed a group of people posing for a photo by the tree with a Ukrainian flag, before the drone impacts in a ball of flame.
+Zelenskyy said two children, a two-year-old girl and her baby brother, had been taken to a hospital.
+"While some people call Russians 'friends,' they are aiming their weapons at children," he said in a social media post, apparently referring to recent comments by US President Donald Trump describing Russian President Vladimir Putin as his “friend.”
+Deadly Attacks
+The attack came on a day when two people were killed in Zaporizhzhya as houses were hit in the city, which has become home to many people displaced from Russian-occupied parts of Ukraine.
+The acting head of the regional military administration, Mykhailo Semikin, said two other people were trapped beneath rubble after the attack on the residential area.
+"As a result of enemy strikes, two two-story houses were partially destroyed, private homes and cars were damaged,” he said.
+Two other people were killed when an underground shelter was hit in Balabyne, a village in Zaporizhzhya district.
+Six people were killed in attacks which began overnight in other parts of Ukraine, including the capital, Kyiv, officials said.
+A Devastating Week
+The latest attacks came after a devastating week in which Russia launched three unusual daytime mass drone and missile strikes on Kyiv. Five were killed when a shopping mall was hit on December 3. At least nine were killed the previous day.
+The strikes in Kyiv damaged the National Opera, the German Embassy, the residence of the British ambassador, a pediatric hospital, and apartment buildings.
+Russian attacks on December 2 and 3 killed at least five people in Zaporizhzhya.
+Zelenskyy described the Christmas tree attack as “vile, brutal, utterly cynical.” He called for an international response.
+Despite what appeared to be accelerated US-led negotiations in recent months to broker an end to the conflict, Kyiv says Moscow is taking no steps toward de-escalation and offering no signs of compromise.
+On December 4, Western nations called on Russia to “engage meaningfully” and “without further delay” in negotiations to end the war, in a statement signed by national security advisers of Britain, France, Germany, Italy, and Poland.
+As cold weather sets in, Russian forces have intensified attacks on civilian and energy infrastructure across Ukraine in an apparent bid to pressure Kyiv into accepting its hard-line demands, which include ceding Ukrainian-held territory in the Donbas and abandoning its NATO aspirations.</description>
+      <guid isPermaLink="false">https://www.rferl.org/a/33913991.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Sat, 05 Dec 2026 17:05:52 +0000</pubDate>
+      <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
+    </item>
+    <item>
+      <title>J-20A Stealth Fighter Flies at Zhuhai on Older Engines as China Shows Off a New One</title>
+      <link>https://sofrep.com/news/j-20a-stealth-fighter-flies-at-zhuhai-on-older-engines-as-china-shows-off-a-new-one/</link>
+      <description>AI-generated summary of this article. AI can make mistakes — read the full article.
+Two J‑20A fighters debuted at Airshow China’s rehearsal still using older WS‑10 engines, while China touts a new “Tianshan” engine that was not installed, highlighting ongoing challenges in fielding the advanced WS‑15 powerplant.
+Key points from this article:
+- J‑20A serials 61321 and 61622 flew in formation on Dec. 4 for the Airshow China rehearsal, showing WS‑10‑series nozzles rather than the newer WS‑15/Tianshan engine.
+- China’s state media announced the Tianshan high‑thrust turbofan would debut at the show, but it was displayed only as a static exhibit, not on the flying jets.
+- The WS‑15 is expected to enable supercruise and greater power for sensors, but uneven delivery means some J‑20A units still rely on WS‑10 engines, complicating logistics and performance.
+- J‑20A upgrades include a higher cockpit, deeper spine, revised nose/intakes, and a new 360° electro‑optical targeting sensor, adding weight and drag that stress the older engine’s thrust margin.
+- The engine gap mirrors U.S. challenges with its own next‑gen fighter propulsion, as the Air Force weighs funding for the F‑47’s new engine versus continued use of interim powerplants.
+Two upgraded J-20A stealth fighters flew their first Airshow China rehearsal at Zhuhai on Dec. 4 with what appear to be older WS-10-series engines, the same day China’s state broadcaster said a new high-thrust engine called Tianshan was already fitted to the country’s advanced fighters.
+Two upgraded J-20A stealth fighters, serials 61321 and 61622 of the People’s Liberation Army (PLA) Air Force’s 1st Air Brigade, took off in a two-ship formation on the morning of Dec. 4 for the full-scale rehearsal of Airshow China in Zhuhai. The flight was the jet’s first at the show, which runs Dec. 7 to 13. The nozzles on both jets match the older WS-10-series engine, according to The War Zone, not the WS-15 that China built for this fighter. Beijing has not said which engine its J-20As carry.
+Advertisement
+China’s state broadcaster said Tianshan, a “new-generation high-thrust military turbofan engine,” would debut at the show and “has already been integrated into China’s advanced fighter jets.” The engine that state media says is already flying in China’s advanced fighters will spend the week on a stand in the exhibition hall, while the two advanced fighters flying the display arrived without it.
+Why the Engine is Critical
+The WS-15 is supposed to let the jet cruise faster than sound without afterburner, and it could add electrical power and cooling for the jet’s sensors. For the pilot on the other side of the merge, how long a J-20A can stay supersonic on internal fuel sets the intercept geometry. Andreas Rupprecht, an analyst who tracks Chinese military aviation, estimated that about 500 J-20s had been delivered by mid-2026.
+By the same point, he assessed, four of the air force’s 14 frontline J-20 units had begun taking the J-20A. If the Tianshan is the WS-15 and is reaching units unevenly, crews support two engine types on one airframe, each with its own spares and its own technician training.
+Advertisement
+What Changed on the J-20A
+Chengdu Aircraft Corporation began testing J-20A prototypes in December 2022. The cockpit sits slightly higher, with a deeper spine behind it. Chengdu reworked the nose and intakes and put a new 360-degree electro-optical targeting sensor under the nose.
+A deeper spine and taller canopy add internal volume that outside analysts tie to updated avionics, and China has not said what fills it. Added drag and weight consume engine thrust margin. On the WS-10, the larger airframe lacks the thrust the redesign was presumably drawn around.
+Advertisement
+The tests that would settle it are unrefueled radius with a full internal missile load, time to accelerate to supersonic speed at altitude, and whether a WS-10 jet can hold supersonic speed without afterburner at all.</description>
+      <guid isPermaLink="false">https://sofrep.com/news/j-20a-stealth-fighter-flies-at-zhuhai-on-older-engines-as-china-shows-off-a-new-one/</guid>
+      <category>ft:ok</category>
+      <pubDate>Sat, 05 Dec 2026 16:00:49 +0000</pubDate>
+      <source url="https://www.sofrep.com/feed/">SOFREP</source>
+    </item>
+    <item>
+      <title>How a Military Firing Squad Works as the Army Prepares to Execute Nidal Hasan</title>
+      <link>https://sofrep.com/news/how-a-military-firing-squad-works-as-the-army-prepares-to-execute-nidal-hasan/</link>
+      <description>As of Dec. 5, 2026, the Army plans to execute former Maj. Nidal Hasan by firing squad at 1 p.m. Central at Fort Hood, Texas, and the execution had not been carried out when this story was filed. The Army has not said how many soldiers will fire, what weapons they will use or from what distance, and Reuters reported that it has released few details about its planning.
+The current Army rule book does not fill the gap. Army Regulation 190-55, last revised Oct. 30, 2023, leaves the method of execution to the Secretary of the Army and contains no instruction on rifles, a squad or a target. The most detailed written Army drills for shooting a prisoner are older: a 1944 War Department pamphlet and a 1959 Army regulation. Reuters noted that the 1944 pamphlet is not legally binding in Hasan’s case, and the Army has not said which procedure, if either, it will use.
+The Supreme Court declined Dec. 4 to stop the execution in a brief, unsigned order, and a federal judge and an appeals court denied Hasan’s last petition on Dec. 5. It would be the Army’s first execution of a soldier in 65 years, and the military’s first by firing squad since 1945.
+Secretary of War Pete Hegseth said in October that the Army would “do it at 1 o’clock, which is when he did it,” and that “it’s going to be soldiers with rifles.” The older documents spell out what those soldiers would be told to do.
+What the 1959 Army Regulation Orders
+Army Regulation 633-15, dated April 7, 1959, and titled Procedure for Military Executions, calls for an execution party of eight men and one sergeant. The officer charged with carrying out the execution has eight rifles loaded in his presence. At least one but no more than three carry blank ammunition, and he places the rifles at random in a rack. The unarmed squad collects them and halts 15 paces from the prisoner’s post, with the sergeant carrying a pistol.
+The prisoner arrives with a chaplain and gets “a brief time” for a last statement. He is then strapped to the post at the waist and ankles and hooded in black. A medical officer places a 4-inch round target over his heart, white or black depending on the color of his clothing.
+The officer gives three spoken commands: READY, AIM and FIRE, and the squad fires together. The officer then joins the medical officer, who examines the prisoner and, if necessary, directs the coup de grâce. The sergeant administers it with a hand weapon, holding the muzzle just above the ear and one foot from the head. The medical officer pronounces death, and the squad returns the rifles to the rack at random.
+Why Some Rifles Fire Blanks
+The blank exists to blur one question: who fired the fatal round. The Army’s 1944 procedures were designed to obscure which rifleman delivered the fatal shot, and the 1959 text keeps the random rack.
+War Department Pamphlet 27-4, dated June 12, 1944, called for twelve riflemen and a sergeant, with one to four blanks. It specified a white target and a band playing the “Dead March,” and had the officer read the charge, finding, sentence and orders aloud to the prisoner. By 1959, the squad was down to eight, the blanks were narrowed to one to three, and the band no longer appeared.
+Who Orders It and Who Carries It Out
+A court-martial convicted Hasan in 2013 of 13 counts of premeditated murder and sentenced him to death. Under Army Regulation 190-55, only the President can approve and order a military execution. President Donald Trump approved it Oct. 2, and Acting Army Secretary Adam Telle directed execution by firing squad at Fort Hood on Oct. 6, the Army announced.
+The regulation allows a date 60 to 150 days after approval, and SOFREP reported in October that the Army chose nearly the earliest one, Dec. 3. A federal judge in Kansas stayed that date Nov. 30. After an appeals court lifted the stay, the Army moved it to Dec. 5, citing court proceedings and survivor and family travel, according to a memo from Telle.
+Under the regulation, the commandant of the U.S.</description>
+      <guid isPermaLink="false">https://sofrep.com/news/how-a-military-firing-squad-works-as-the-army-prepares-to-execute-nidal-hasan/</guid>
+      <category>ft:ok</category>
+      <pubDate>Sat, 05 Dec 2026 15:20:55 +0000</pubDate>
+      <source url="https://www.sofrep.com/feed/">SOFREP</source>
+    </item>
+    <item>
+      <title>GL.iNet admits using reverse shells on routers during breach response</title>
+      <link>https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/</link>
+      <description>GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious.
+The disclosure raises questions about how the networking equipment manufacturer remotely accessed customer-owned devices, whether users authorized the activity, and whether the connections exposed devices to additional security risks.
+As BleepingComputer previously reported, hackers exploited a vulnerability in GL.iNet's GoodCloud remote management platform in November to infect customers' routers and KVM devices with custom malware.
+GoodCloud lets customers remotely manage supported devices, including computers and servers connected to GL.iNet's KVM products.
+Following the disclosure, customers and security researchers discovered malware infections on compromised routers, as well as reverse shells that connected to the IP address 170.39.226[.]219 with root privileges.
+Researchers at RemoteToHome Consulting also reported suspicious activity on 152 of 183 routers they examined, including 24 with root-level reverse shells, 47 with an older persistent backdoor, and 81 showing evidence of remote command execution.
+At the time, the reverse shells were believed to be associated with the attackers behind the GoodCloud compromise.
+GL.iNet behind the reverse shells
+However, in a December 4 incident update, GL.iNet acknowledged that connections to 170.39.226.219 between November 20 and November 21, including reverse shells, were part of its own investigation and remediation efforts.
+Reverse shells allow a remote computer to establish a command-line connection to another device, potentially giving the remote user full control over its operating system.
+"Some users reviewing their device logs may see outbound investigation connections, including reverse-shell connections," the company said.
+"We have confirmed that the activity matching these details was conducted as part of our investigation and remediation of this incident."
+The company said the connections occurred between November 20 at 19:13 UTC and November 21 at 12:57 UTC, using specific TCP ports. It also confirmed that port 5088 was used for device repair.
+GL.iNet acknowledged that these connections may have triggered security alerts and caused customers and researchers to mistakenly identify its remediation activity as malicious.
+"We apologize for the confusion and concern this may have caused.</description>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/</guid>
+      <category>ft:ok</category>
+      <pubDate>Sat, 05 Dec 2026 15:05:15 +0000</pubDate>
+      <source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
+    </item>
+    <item>
+      <title>Air Force Fighter Drones Fly Cross-Country to Their First Large-Force Exercise Without a Tanker</title>
+      <link>https://sofrep.com/news/air-force-fighter-drones-fly-cross-country-to-their-first-large-force-exercise-without-a-tanker/</link>
+      <description>The combat radius will decide how useful either drone is across Pacific distances in a fight with China, where crewed fighters alone cannot supply the mass the service wants. The Air Force has a 500-aircraft goal and no public combat radius. Without a tanker, every mile flown to the fight comes out of the drone’s time on station.
+Who Finds and Holds the Target
+An AMRAAM needs a target track. Anduril said its software received one for the July test but did not name the sensor that produced it. The track could come from a crewed fighter or an airborne radar aircraft. The network must carry it to the drone and hold custody long enough for an operator to approve the shot.
+Lt. Col. Lyndon Bartlett, director of operations for the Experimental Operations Unit at Nellis Air Force Base, Nevada, said Emerald Flag would conduct the first live, end-to-end CCA kill chain with crewed fighters. One question, he told The War Zone, is whether “the button I push to say ‘target’” works.
+The Air Force said Oct. 16 that an F-22 Raptor pilot had directed a single YFQ-44A in flight from Edwards on Oct. 8. Shield AI’s Hivemind software interpreted the pilot’s commands. Emerald Flag moves that work into a larger formation, where the pilot must manage the drone while flying the fighter and keeping enough attention on the threat to stay alive.
+After the First Shot
+An internal bay keeps the Vengeance cleaner in flight. Somebody still has to inspect the mechanism and load another missile after it lands. External pylons give the Fury’s crew easier access. The aircraft needs fuel and another approved load before it flies again.
+Bartlett has said the Experimental Operations Unit ran its Agile Combat Employment exercises at roughly one maintainer per aircraft, a small fraction of the crew required by a manned fighter. The Dec. 3 movement placed four drones at an airfield across the country with no demonstrated tanker support. A handful of maintainers could make that model useful, assuming the spares and loading equipment arrive with them.
+The data link carries the same weight as the wrench. Emerald Flag must show how the aircraft responds when that link weakens or drops while the drone holds a weapon and a target track. Human release authority settles who approves the shot. It leaves the operator needing clear indications of what the aircraft is doing when the network stops cooperating.
+The Special Operations Thread
+Air Force Secretary Troy Meink said Sept. 14 that by 2032 “our special operators will have the ability to employ thousands of autonomous one-way attack systems.” Those weapons are separate from the CCA program. They share a concrete requirement: a human holds release authority over a contested link from a dispersed position with little support.
+Congress Sets the Production Clock
+Meink also set a goal of at least 500 Collaborative Combat Aircraft in service by 2032. The fiscal 2027 request includes $996.5 million for the first production lot, which outside estimates place at roughly 30 to 40 aircraft. Another $150 million would fund advance procurement for fiscal 2028 aircraft.
+Congress has already trimmed those figures. Senate appropriators would reduce procurement to about $848 million and advance procurement to $120 million. House appropriators marked procurement at $977 million. The final lot will depend on which figure survives negotiations and how much production each company can deliver for it.
+The Continuing Appropriations and Extensions Act, 2027, signed Sept. 2, funds the government through Dec. 11 while barring new production starts and production-rate increases. Every month of stopgap pushes the production ramp to the right. If the lame-duck Congress passes another short stopgap, the first CCA production buy will move to the new Congress, where Democrats take the majority in January.
+The delay also treats the two vendors differently. General Atomics says it is building Vengeance aircraft with company money.</description>
+      <guid isPermaLink="false">https://sofrep.com/news/air-force-fighter-drones-fly-cross-country-to-their-first-large-force-exercise-without-a-tanker/</guid>
+      <category>ft:ok</category>
+      <pubDate>Sat, 05 Dec 2026 15:00:29 +0000</pubDate>
+      <source url="https://www.sofrep.com/feed/">SOFREP</source>
+    </item>
+    <item>
+      <title>Beaten, Starved, Isolated: Victims Recall Abuse In Moldova’s Russian-Backed Breakaway Region</title>
+      <link>https://www.rferl.org/a/33913928.html</link>
+      <description>CHISINAU -- Vadim Pogorletchi spent three years in a jail run by the Kremlin-backed authorities in Moldova’s breakaway Transdniester region, a period in which he says he was subjected to “physical and psychological” violence that he has still not fully recovered from a year after his release.
+Now living in the safety of Chisinau, the Moldovan capital, he told RFE/RL’s Moldovan Service that even his partial recovery was “a miracle” after an ordeal that began with his detention in 2022.
+"For about three years I was kept in solitary confinement,” Pogorletchi said. “I found myself with speech problems. The cell was not lit enough to see normally. As a result, I partially lost my sight.”
+Pogorletchi’s experience of detention and abuse in Transdniester is far from unique.
+Torture
+The latest UN Committee Against Torture report on Moldova, presented in Geneva on December 4, notes “arbitrary detention, torture, and ill-treatment” in the region, along with “lack of access for independent monitoring bodies.”
+Evidence submitted to the committee by Moldovan human rights groups details torture methods similar to those that have been documented in Russia. One practice is known as “the swallow,” in which a prisoner is hung from a bar with their hands and feet tied together behind their backs.
+Other reported practices include electric shocks and beatings to the soles of the feet.
+Pogorletchi, who was living and working in Transdniester as a journalist and human rights activist, was detained in August 2022 after taking a photo of a military unit.
+He told RFE/RL that after his detention, separatist forces beat him until he lost his front teeth. Psychologically, he was worn down by isolation and harsh conditions.
+“The temperature inside was the same as outside. The so-called shower was only made available to us a few times a month; sometimes it could not even be used," he said.
+Pogorletchi was released in November last year.
+Russian Forces
+The latest UN report acknowledges that the Moldovan government in Chisinau has few means to influence the behavior of the de facto authorities in Transdniester, which are backed by the presence of Russian troops.
+Their exact number is unclear. Estimates have ranged from several hundred to 2,500 soldiers. They first arrived after a brief war between separatist and Moldovan forces in 1992, following the chaotic collapse of the Soviet Union in 1991.
+Moldova has repeatedly called for Moscow to withdraw its forces.
+Despite the continuing dangers of arbitrary arrest and torture, Victor Plescanov, another human rights activist, chose to stay Tiraspol, the capital of the breakaway region, after his release in 2024.
+He was jailed in 2022 after criticizing Russia’s full-scale invasion of Ukraine and its military presence in Transdniester.
+During his time behind bars, Plescanov says he was beaten, starved, and deprived of medicine. He suspects he was also drugged – because he doesn't remember very well what happened in the first few days after he was arrested.
+"When you ask for pills or any medicine, they give you little packets made of a scrap of newspaper sealed with a staple with a pill inside for you to take, but they don't tell you what they contain or how you should administer them," he said.
+Although Plescanov has stayed in Tiraspol, he said his wife has repeatedly urged him to leave, fearing that something bad could happen to him at any time.
+“I have a lot of bitterness,” Plescanov said. “They stole two years of my life.”</description>
+      <guid isPermaLink="false">https://www.rferl.org/a/33913928.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Sat, 05 Dec 2026 14:29:15 +0000</pubDate>
+      <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
+    </item>
+    <item>
+      <title>CTM360: Fake Google Play and App Store pages push casino scams</title>
+      <link>https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/</link>
+      <description>CTM360’s FameBait report found that scam ads impersonating MrBeast, Jake Paul, and Post Malone led users to copycat app store pages promoting casino web apps.
+Team CTM360 has uncovered a global casino scam running on more than 36,000 fake web pages.
+The operation, which CTM360 calls FameBait, combines three tricks: ads that borrow famous faces, pages that copy the look of Google Play and the Apple App Store, and a web-based app known as a Progressive Web App (PWA).
+Famous faces sell the click
+The campaign runs sponsored social media ads with AI-generated images of celebrities such as MrBeast, Jake Paul and Post Malone.
+The ads claim the stars have “just launched” their own online casinos and promise $450 welcome bonuses. None of these celebrities has any connection to the casinos being promoted.
+Fake listings and impersonation ads can send customers to scams before your team hears about them.
+See how CTM360 helps teams detect brand impersonation and coordinate a response.
+Talk to CTM360
+Copycat Google Play and App Store pages
+Tapping an ad opens a page that looks like an official store listing, with copied logos, a fake verified tick, inflated star ratings and scripted reviews.
+CTM360 counted more than 35,000 fake Google Play pages and over 1,100 fake Apple App Store pages, and 96.6% of the casino scam pages use the same fake Google Play template.
+The “Install” button never touches a real app store.
+Why the PWA matters
+Earlier versions of the scam asked victims to download APK files, which trigger Android’s “unknown sources” warning and can be scanned by security tools.
+The operators have switched to PWAs: websites that install like apps, with a home-screen icon, a full-screen view and push notifications.
+There is no file to scan, only a normal browser prompt, and it works on any phone.
+Once a victim taps “Allow notifications”, the operators can send “bonus” and “jackpot” alerts at any time, even when the app is closed, and each alert can open any website they choose. The alerts keep arriving even after the original lure site is taken down.
+The PWA does not install malware or steal passwords; instead it steers victims to unlicensed offshore casinos, where withdrawals stay blocked until they deposit more.
+How to stay safe
+If you installed one by mistake, delete its icon from your home screen and turn off its notifications in your browser settings (Site settings › Notifications).
+Only install apps from the real Google Play or App Store app, never from a link in an ad, and treat any celebrity “casino launch” as a scam.
+Sponsored and written by CTM360.</description>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/</guid>
+      <category>ft:ok</category>
+      <pubDate>Sat, 05 Dec 2026 14:10:19 +0000</pubDate>
+      <source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
+    </item>
+    <item>
+      <title>From Bazaars To Browsers: Central Asian Traders Take On Chinese E-Commerce Giants</title>
+      <link>https://www.rferl.org/a/central-asia-bazaars-chinese-ecommerce/33913917.html</link>
+      <description>At Bishkek’s Dordoi Bazaar, one of Central Asia’s largest wholesale markets, Dinara’s small shop is no longer a traditional retail outlet. She uses it to receive bulk deliveries of clothing from China, which she checks and prepares for customers.
+Traders work with agents based in China, who visit factories, select clothing likely to sell in Kyrgyzstan, and check its quality before arranging bulk shipments to Dordoi. There, goods are stored and distributed to Dinara and thousands of other traders, who sell individual items through Instagram, WhatsApp, and targeted advertising.
+“Everybody is buying and selling online now,” Dinara says. “I’ve never sat in a shop, only online. This is my fourth year.”
+Local couriers deliver orders in Bishkek within hours or a day, while separate services cover other parts of Kyrgyzstan. Customers can check purchases on arrival to see if the size or color is wrong. If something is defective, Dinara says, she offers a return or replacement.
+This is how younger sellers compete with Chinese platforms such as Temu, Pinduoduo, Taobao, and AliExpress: fast delivery and prices close to those of the online giants.
+Dinara also uses Temu for items she cannot find at Dordoi, but she is unable to return goods or contact customer service. Local traders, by contrast, offer a more personal shopping experience and take responsibility if something goes wrong.
+Dinara says older sellers are struggling as more customers shop online or order directly from China, while younger traders are adapting to the shift.
+“Now the market is mostly young people; they are all learning,” she says.
+'Leave Things As They Were!'
+For decades, the trade in Chinese goods has been a pillar of Central Asia’s small-business sector and an important part of local economies.
+Traders imported merchandise for resale through bazaars and small shops, supporting families and sustaining a vast network of transporters, wholesalers, and retailers.
+Chinese platforms now challenge that system by allowing consumers to order directly from China, bypassing many of the intermediaries on which this trade depended.
+The impact has become particularly apparent in Kazakhstan, where the border town of Khorgos has grown into a major international distribution hub for Chinese goods.
+In late October 2026, Pinduoduo partnered with Kazakhstan’s national postal operator, QazPost, and China’s YTO Express to deliver orders directly to Kazakh consumers.
+On November 2, QazPost announced free delivery on selected goods with no minimum order value, although heavy and oversized items are excluded.
+Some Kazakh businesspeople have called for direct deliveries to be halted.
+“Entrepreneurs are being left without money and without a means of putting food on the table,” one Threads user who identified themselves as an entrepreneur wrote in an appeal to the Kazakh government and Pinduoduo. “We ask you to stop direct deliveries from Pinduoduo and leave things as they were! How many more entrepreneurs have to close their businesses before we are heard?”
+Kyrgyz entrepreneur and former deputy Economy Minister Eldar Abakirov warned that the changes could reshape retail across the region.
+“I think that within a year or two, this will fundamentally change retail trade as a whole if things remain as they are. Trade at the bazaars will decline severalfold,” he told RFE/RL.
+He called for taxes to be properly collected on Pinduoduo orders, so local businesses were not left carrying the tax burden alone. He also proposed studying the platform’s model and creating a similar marketplace for Central Asian goods.
+Pinduoduo is already registered as a taxpayer in Kazakhstan, where goods ordered through its direct delivery service are subject to a 16 percent value-added tax.
+Official figures show that 128,400 individual entrepreneurs in Kazakhstan’s retail sector deregistered in the first nine months of 2026, 72 percent more than in the same period the previous year.</description>
+      <guid isPermaLink="false">https://www.rferl.org/a/central-asia-bazaars-chinese-ecommerce/33913917.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Sat, 05 Dec 2026 13:58:25 +0000</pubDate>
+      <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
+    </item>
+    <item>
+      <title>The Bolduc Brief: The Dangerous Divide Between Soldiers and the Army’s Official Reports</title>
+      <link>https://sofrep.com/news/the-bolduc-brief-the-discrepancy-between-soldier-accounts-and-official-reports/</link>
+      <description>Military operations are inherently fraught with uncertainty, the unpredictability of combat complicating an already complex web of planning and execution. In these high-stakes environments, the notion of risk becomes a crucial component of operational strategy. Although commanders meticulously conduct risk assessments to evaluate potential dangers and employ mitigation strategies, the unpredictable nature of warfare, marked by unanticipated enemy actions, human error, and unknown variables, ensures that not every risk can be accounted for. It is in this context that accountability, particularly at the leadership level, becomes an essential element of military conduct.
+Commanders Own the Risk
+At the core of military operations is the principle that commanders at all levels must sign off on the risks they are willing to accept. Each mission entails inherent dangers, and while risk assessments aim to identify and mitigate those risks, they cannot eliminate them altogether. Commanders bear the responsibility for disclosing known risks and clearly communicating the strategy for managing them. This process of calibrated acceptance highlights the constructs of leadership: the ability to make decisions under pressure while considering the welfare of personnel and the mission’s overarching objectives.
+However, when missions do not unfold as anticipated, and tragedy strikes, manifesting in casualties among service members, an immediate and often intense scrutiny is directed toward the decisions made prior. In these moments, the instinctual response may be to assign blame, creating an adversarial dynamic that pits leaders against subordinates or the findings of an investigation against the intents of the command. This approach, however, is counterproductive. It risks undermining the very principles of trust, cohesion, and growth that define military effectiveness.
+Investigations Should Teach, Not Just Blame
+Investigations following operational failures must therefore be careful to avoid the pitfalls of an “us versus them” mentality. Rather, they should serve as an opportunity for growth, reflection, and understanding. Drawing on lessons from the past, such investigations should focus on three critical aspects: legality, morality, and safety. An examination of these elements allows for a thorough understanding of what went wrong and why, without merely cataloging failures to place blame. Illegal conduct or gross negligence must certainly be addressed, but we must not lose sight of the complexities and human fallibility that characterize military operations.
+When examining incidents that lead to casualties, either killed in action (KIA) or wounded in action (WIA), the central tenet remains that accountability lies with the commander. This does not imply that commanders are to be vilified for every outcome; rather, it acknowledges their role in guiding their teams through chaos with a blend of directive leadership and supportive mentorship.
+Soldier Accounts Versus Army Findings
+The integrity of military operations and the well-being of service members must be paramount in any armed force. However, the recent findings from U.S. soldiers that contradict the Army’s assertion of taking “every effort” to deter an Iranian strike spotlight a troubling trend: the protection of senior leadership at the expense of the very individuals they command. This essay aims to explore the implications of such discrepancies and the systemic issues within the Department of War that prioritize the careers of high-ranking officials over the experiences and testimonies of enlisted soldiers.
+What I Saw in Command
+As a retired general officer, my perspective is informed not only by my rank but also by the myriad of experiences I faced in leadership positions, from battalion to division levels.</description>
+      <guid isPermaLink="false">https://sofrep.com/news/the-bolduc-brief-the-discrepancy-between-soldier-accounts-and-official-reports/</guid>
+      <category>ft:ok</category>
+      <pubDate>Sat, 05 Dec 2026 13:00:10 +0000</pubDate>
+      <source url="https://www.sofrep.com/feed/">SOFREP</source>
+    </item>
     <item>
       <title>Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns</title>
       <link>https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html</link>
@@ -143,51 +499,6 @@ According to Uladz Labkovich, a Vyasna activist and former political prisoner, e
       <category>ft:ok</category>
       <pubDate>Sat, 05 Dec 2026 08:20:56 +0000</pubDate>
       <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
-    </item>
-    <item>
-      <title>F-16 Pilot Rescued By Drone Boat After Jet Crashes In Strait Of Hormuz</title>
-      <link>https://www.twz.com/air/f-16-pilot-rescued-by-drone-boat-after-jet-crashes-in-strait-of-hormuz</link>
-      <description>A U.S. Air Force F-16 Fighting Falcon pilot is safe after his aircraft crashed in the Strait of Hormuz on Friday, President Donald Trump confirmed. The pilot was rescued by a drone boat, according to published reports.
-
-The cause of the mishap is not immediately known, though Trump suggested the jet might have been hit by Iranian air defense fire.
-
-“The pilot’s fine,” Trump said in response to a reporter’s question.
-
-Asked what caused the crash, Trump said, “I mean we don’t know exactly yet. Could have been hit or it could have been some kind of a problem with the plane itself, but maybe he was hit, you know, if you shoot enough every once in a while you hit something, but he’s in good shape – great shape actually.”
-
-President Trump on F-16 jet down over Strait of Hormuz: "The pilot's fine…We don't know exactly yet, could have been hit or could have been some kind of problem with the plane itself." pic.twitter.com/GaQN5Q6DQ7
-
-— CSPAN (@cspan) December 5, 2026
-
-According to The Washington Post, the Pentagon “is treating the incident, involving an F-16, as a likely shoot-down by Iranian forces using a surface-to-air missile.”
-
-Drone Boat Carries Out Another Rescue
-
-The Wall Street Journal, which was the first to report the crash, said “a Saronic Corsair drone boat was involved in the rescue.”
-
-This marks the second known time a Corsair safely recovered down U.S. aviators.
-
-Prototype to production in under 12 months. The @Saronic OTA proves how we’ll build a hybrid manned–unmanned Fleet: open competition, real contracts, real hardware for Sailors and Marines not slides. This is now the standard. pic.twitter.com/cC9DG7jTiW
-
-— Archive: Secretary of the Navy John C. Phelan (@SecNavPhelan) December 8, 2025
-
-In June, the crew of an AH-64 Apache shot down by Iran near the Strait of Hormuz was rescued by a Corsair. That was the first rescue by an uncrewed surface vessel in history.
-
-Drone boats, also known as uncrewed surface vessels (USVs), have also been used as strike weapons by U.S. Central Command (CENTCOM). In July, several took part in an attack on Iranian targets, the first time the U.S. ever used USVs to carry out an attack.
-
-The drone boats “successfully struck a submarine and ship maintenance facility in Iran,” the command stated on X at the time. “Three Corsair unmanned surface vessels hit the port at Bandar Abbas Naval Base, marking the first time American forces have employed sea drones in combat operations. Last night’s strikes degraded Iran’s ability to continue attacking commercial shipping.”
-
-Yesterday, using multiple one-way attack surface drones, CENTCOM forces successfully struck a submarine and ship maintenance facility in Iran. Three Corsair unmanned surface vessels hit the port at Bandar Abbas Naval Base, marking the first time American forces have employed sea… pic.twitter.com/bOM2kmgRxz
-
-— U.S. Central Command (@CENTCOM) July 13, 2026
-
-The Corsair, which the manufacturer also calls an autonomous surface vessel (ASV), is a 24-foot-long drone boat with a speedboat-like design that was first unveiled in 2024. The manufacturer says it has a maximum range of 1,000 nautical miles, a top speed of 35 knots, and a 1,000-pound payload capacity.
-
-As we previously reported, the drone boats are operated by the U.S. Navy Fifth Fleet’s Task Force 59. Established in 2021, the task force has been charged with helping expand the service’s operational use of uncrewed platforms, as well as artificial intelligence (AI) and machine learning-driven capabilities, across the Middle East. It has operated an array of different types of USVs, as well as uncrewed aerial systems, over the years.</description>
-      <guid isPermaLink="false">https://www.twz.com/air/f-16-pilot-rescued-by-drone-boat-after-jet-crashes-in-strait-of-hormuz</guid>
-      <category>ft:ok</category>
-      <pubDate>Sat, 05 Dec 2026 07:20:10 +0000</pubDate>
-      <source url="https://www.twz.com/feed">TWZ</source>
     </item>
     <item>
       <title>Trump Warns Iran As US Pilot Rescued After F-16 Crashes Near Hormuz</title>
@@ -845,6 +1156,15 @@ At least 13 buildings are visible in the latest imagery. The southernmost struct
       <source url="https://www.defensenews.com/arc/outboundfeeds/rss/">Defense News</source>
     </item>
     <item>
+      <title>How Frontier Models Change Everything &amp; Nothing About Cybersecurity</title>
+      <link>https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity</link>
+      <description>Exploring the paradoxes of how artificial intelligence advancement will change the face of cybersecurity. Amid all the changes, the fundamentals still stay the same.</description>
+      <guid isPermaLink="false">https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity</guid>
+      <category>ft:fail</category>
+      <pubDate>Fri, 04 Dec 2026 18:59:17 +0000</pubDate>
+      <source url="https://www.darkreading.com/rss.xml">darkreading</source>
+    </item>
+    <item>
       <title>Evolving Australia’s industrial ambitions from sustainment to sovereign manufacturing</title>
       <link>https://breakingdefense.com/2026/12/evolving-australias-industrial-ambitions-from-sustainment-to-sovereign-manufacturing/</link>
       <description>Australia’s push to rebuild its sovereign defense industrial base is changing how the country acquires, manufactures, and sustains military capabilities. The goal is to reduce reliance on imported systems and overseas support by expanding domestic production, maintaining and upgrading advanced technologies locally, and scaling manufacturing to meet emerging threats.
@@ -903,6 +1223,15 @@ The limits of the Quad, particularly in how it has waxed and waned through succe
       <category>ft:ok</category>
       <pubDate>Fri, 04 Dec 2026 18:34:00 +0000</pubDate>
       <source url="https://thediplomat.com/feed/">The Diplomat</source>
+    </item>
+    <item>
+      <title>A Security Skeptic's Guide to Frontier Model Speculation</title>
+      <link>https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation</link>
+      <description>A balanced look at some of the biggest cyber claims about the latest artificial intelligence models: More issues will surface, but don't panic.</description>
+      <guid isPermaLink="false">https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation</guid>
+      <category>ft:fail</category>
+      <pubDate>Fri, 04 Dec 2026 18:15:04 +0000</pubDate>
+      <source url="https://www.darkreading.com/rss.xml">darkreading</source>
     </item>
     <item>
       <title>Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings</title>
@@ -1581,29 +1910,6 @@ A prompt copied from social media can be just as hard to assess as a script down
       <source url="https://www.atlanticcouncil.org/feed/">Atlantic Council</source>
     </item>
     <item>
-      <title>South Sudan: Humanitarian Access Snapshot (November 2026)</title>
-      <link>https://reliefweb.int/report/south-sudan/south-sudan-humanitarian-access-snapshot-november-2026</link>
-      <description>Country: South Sudan
-
-Source: UN Office for the Coordination of Humanitarian Affairs
-
-Please refer to the attached Infographic.
-
-In November 2026, humanitarian access remained constrained by insecurity, armed attacks against humanitarian personnel, assets and facilities, movement restrictions, and interference by local authorities and armed groups. A total of 88 access-related incidents were recorded, up from 79 in October. These included the abduction of 14 humanitarian staff, including nine contractors, the killing of three aid workers, bringing the total number of aid workers killed since January to 42, the detention of four humanitarian personnel, and the relocation of five staff members. Additionally, three incidents involving the looting of or damage to humanitarian facilities were reported. The impact was particularly significant in Upper Nile, Jonglei, Central Equatoria, and Unity states.
-
-The 25 November Republican Order reaffirmed unimpeded aid movement by road, river and air and directed authorities to end unauthorized checkpoints and fees. The 16 November ministerial order required NGO re-registration, which could delay services. Neither order’s impact on aid delivery had been verified by month-end. Violence and insecurity disrupted the delivery of critical humanitarian services. In Yei County, attacks against humanitarian personnel prompted an INGO to suspend essential healthcare services, depriving thousands of people, including communities at risk of Ebola Virus Disease (EVD) access to critical healthcare services. In Morobo County, armed groups damaged EVD screening facilities, disrupting preparedness activities, closing surveillance points and suspending support to the Infectious Disease Unit.
-
-In Jonglei, armed clashes in Canal/Pigi County disrupted nutrition supplies to three facilities in Koliet, affecting services for 334 children under five. In Unity State, an NGO-operated nutrition facility in Gandor, Leer County, was attacked and looted of nutrition supplies and furniture. Separately, 599 examination candidates in Panyijiar County could not relocate to a safe examination Center after local authorities denied permission for their movement.
-
-Humanitarian movements and supply deliveries were further impeded by administrative restrictions. Authorities in Ulang and Nyirol counties restricted United Nations Humanitarian Air Service (UNHAS) landings and humanitarian cargo deliveries to Barmach and Chuil, respectively, both hosting thousands of internally displaced persons (IDPs). In Luakpiny/Nasir County, authorities detained 900assorted humanitarian non-food items (NFIs) destined for 900 registered households in Kuereng, Torchek and Maker, while reiterating a directive requiring NGOs to relocate their operational offices to Nasir Town and threatening non-compliant organizations with expulsion.
-
-In Central Equatoria, multiple checkpoints, armed ambushes and robberies targeting humanitarian personnel and vehicles along routes in Yei, Morobo and Kajo-Keji prompted movement restrictions and the temporary suspension of field missions to health facilities, further undermining humanitarian operations and planned EVD preparedness activities.</description>
-      <guid isPermaLink="false">https://reliefweb.int/report/south-sudan/south-sudan-humanitarian-access-snapshot-november-2026</guid>
-      <category>ft:ok</category>
-      <pubDate>Fri, 04 Dec 2026 14:56:17 +0000</pubDate>
-      <source url="https://reliefweb.int/updates/rss.xml">ReliefWeb - Updates</source>
-    </item>
-    <item>
       <title>Inside the changing submarine hunt and the MH-60R’s expanding mission</title>
       <link>https://breakingdefense.com/2026/12/inside-the-changing-submarine-hunt-and-the-mh-60rs-expanding-mission/</link>
       <description>European navies face a widening range of maritime threats, from increasingly sophisticated submarines to unmanned underwater and surface systems. Those challenges are driving demand for anti-submarine and anti-surface warfare (ASUW) capabilities that can respond quickly, operate across different maritime environments, and share targeting information among allied forces.
@@ -1752,30 +2058,6 @@ Certainly, it is too early to conclude that this represents a substantive adjust
       <source url="https://thediplomat.com/feed/">The Diplomat</source>
     </item>
     <item>
-      <title>Tora Bora at 25: Lessons Written in the White Mountains</title>
-      <link>https://sofrep.com/news/tora-bora-at-25-the-lessons-written-in-the-white-mountains/</link>
-      <description>For about two weeks in December 2001, Osama bin Laden, the man responsible for September 11, was trapped in a cave complex in eastern Afghanistan. American firepower was overhead, and there were Americans close enough to hear his voice on the radio. Then he walked into Pakistan.
-The Battle of Tora Bora ran from December 3 to 17, 2001, in the Safed Koh, the White Mountains of Nangarhar Province near the Pakistan border (Britannica). Twenty-five years later, it’s still one of the most argued-over engagements of the war.
-A Small Force and Heavy Bombing
-The ground force was small. Fewer than 100 American special operators and Central Intelligence Agency (CIA) officers worked with Afghan militias recruited for the job, alongside operators from Britain’s Special Boat Service. Green Berets from Operational Detachment Alpha (ODA) 572 were on the mountain too. Around December 8, a Delta Force element arrived under a major better known by his pen name, Dalton Fury. They grew beards, wore local clothes and carried local weapons so they could move inside the militia lines.
-Above them came relentless bombing, as many as 100 air strikes a day, including a 15,000-pound bomb so large it had to be rolled out the back of a C-130 cargo plane. Operators listening to intercepted radio traffic heard bin Laden himself. According to Fury, on December 11 the team heard bin Laden tell his men that he had let them down and that it was all right to surrender.
-Why He Got Away
-A 2009 Senate Foreign Relations Committee report concluded that the command relied on airstrikes and untrained Afghan militias to attack, and on Pakistan’s loosely organized Frontier Corps to seal the escape routes. Requests for U.S. blocking forces were never met. The report says that on or around December 16, bin Laden and his bodyguards “walked unmolested out of Tora Bora.”
-The Afghan allies were a big part of the problem. On December 11, militia commander Haji Zaman asked for a 12-hour ceasefire so al-Qaeda fighters could supposedly surrender. U.S. Central Command suspected a ruse and refused to back it, though the special operations forces agreed to an overnight pause in the bombing. It was a ruse. The Senate report cites intelligence estimates that as many as 800 al-Qaeda fighters escaped that night.
-The Delta team had its own ideas. Fury proposed attacking bin Laden from behind, over the mountain from the Pakistan side, and dropping hundreds of mines along the passes into Pakistan to block his escape. Higher headquarters turned both down.
-Closing the 100 to 150 escape routes along the 25-mile stretch of border nearest Tora Bora would have taken perhaps 1,000 to 3,000 American troops, by the Senate report’s account. Gen. Tommy Franks maintained that intelligence on bin Laden’s presence was inconclusive. On December 13, 2001, he described the fighting to reporters as a pitched battle. In 2005, though, the Pentagon released a document saying it believed bin Laden had been there and escaped.
-The Cost of the Missed Chance
-No American was killed at Tora Bora. The bill came later. Bin Laden lived almost another ten years, until Navy SEALs reached his compound in Abbottabad in May 2011. Al-Qaeda rebuilt in the tribal areas. The war became longer and more expensive.
-The lessons belong to every planner, not only to special operations. Partner forces have their own interests, and those interests won’t always match ours. Airpower can destroy positions, but it can’t block a mountain pass by itself. When the objective is a single man, sealing his escape route matters more than how much you can bomb.
-Those lessons came back again in later fights against elusive enemies, from Iraq to Syria.
-Sign In
-Two ways to continue to read this article.</description>
-      <guid isPermaLink="false">https://sofrep.com/news/tora-bora-at-25-the-lessons-written-in-the-white-mountains/</guid>
-      <category>ft:ok</category>
-      <pubDate>Fri, 04 Dec 2026 14:00:24 +0000</pubDate>
-      <source url="https://www.sofrep.com/feed/">SOFREP</source>
-    </item>
-    <item>
       <title>Exoskeleton maker Edgerun close to sales to Ukraine and US, CEO says</title>
       <link>https://www.defensenews.com/industry/techwatch/2026/12/04/exoskeleton-maker-edgerun-close-to-sales-to-ukraine-and-us-ceo-says/</link>
       <description>PARIS — Edgerun Industries, a startup working on a hip-mounted exoskeleton for military use, expects to sell its first units to Ukrainian forces in a matter of weeks and is in talks with the United States military that may lead to a sales contract within months, CEO and founder David Venegas said.
@@ -1866,36 +2148,6 @@ Third, King and Gandhi both saw their struggle against racism and colonialism as
       <category>ft:ok</category>
       <pubDate>Fri, 04 Dec 2026 13:04:00 +0000</pubDate>
       <source url="https://thediplomat.com/feed/">The Diplomat</source>
-    </item>
-    <item>
-      <title>Watch: Combat Camera Marine Miles Lagoze on “Combat Obscura” and His Fight With the Marine Corps</title>
-      <link>https://sofrep.com/news/watch-combat-camera-marine-miles-lagoze-on-combat-obscura-and-his-fight-with-the-marine-corps/</link>
-      <description>AI-generated summary of this article. AI can make mistakes — read the full article.
-Miles Lagoze went to Afghanistan as a Marine combat cameraman and came home with the footage that became Combat Obscura, and on SOFREP Radio he tells how he shot it and why the Marine Corps eventually backed off.
-Read the full article for more on:
-- Important insights and detailed analysis
-- Expert commentary on current events
-- Breaking developments and updates
-Miles Lagoze went to Afghanistan as a Marine combat cameraman and came home with the footage that became Combat Obscura, and on SOFREP Radio he tells how he shot it and why the Marine Corps eventually backed off.
-Miles Lagoze grew up in the city and had never shot a gun. On his first morning in the Marine Corps, just off the bus at five or six in the morning, somebody handed him an M16. The message was plain: this is what you’re here for. A few years later he was in Afghanistan with a government-issued camera, filming the war the official story left out.
-Advertisement
-The footage became Combat Obscura, a documentary that premiered in 2018 and reached U.S. theaters and video on demand on March 15, 2019. It was built from video Lagoze shot as a combat cameraman in the northern Sangin and Kajaki districts of Afghanistan, and it drew raw, polarized reactions and plenty of heat from the Marine Corps. In this SOFREP Radio episode, posted to YouTube on Oct. 29, 2023, Lagoze sits down with host Aaron “Rad” Radl to talk about how the film came together, the legal fight that followed, and his debut book, Whistles from the Graveyard.
-A Crash Course in Propaganda
-Lagoze enlisted at 18 and was assigned to photography. He thought he had signed a two-year contract. He found out that doesn’t exist, and with an extra year tacked on for camera school he ended up with five. The training took place at Fort Meade, home of the National Security Agency (NSA), and he describes it bluntly as a “crash course in propaganda.”
-The job, during the troop surge, was to show the transition. Command wanted imagery of the Afghan National Army soldiers the Marines were working with, proof that those troops could take over once the Americans left. “We all saw how that didn’t go too well,” Lagoze says.
-Shaky Footage, Rare Access
-Lagoze doesn’t oversell his camera work. He shot on autofocus in Afghanistan because nobody wants to fiddle with settings under fire, and he admits the footage is shaky, the work of a 19-year-old. What he had was access a civilian journalist would never get, and an eye for the moment. In his words, “I knew what to film.”
-Advertisement
-He came home with two kinds of footage. One set went up the chain to support the message that the war was working. The other captured what he saw on the ground, including Marines smoking hashish and opium while taking fire. Those clips never went to his superiors.
-Oscilloscope Laboratories put the film into theaters in New York and Los Angeles, and onto video on demand, on March 15, 2019, after its 2018 festival premiere, IndieWire reported.
-When the Marine Corps came after him, the case didn’t hinge on secrets. None of the footage was classified. Lagoze says he was interrogated by the Naval Criminal Investigative Service (NCIS), and the questions kept circling back to one thing: which camera he used. If it was government equipment, the argument went, the footage belonged to the government.
-Finding a lawyer took a long time, because no one had made a film like this out of government footage before. The closest parallel he could point to was the My Lai massacre in Vietnam, photographed by a soldier whose job was to document the war. Military lawyers called it a gray area.
-Advertisement
-The break came while he was studying at Columbia University, when the Knight First Amendment Institute took his case pro bono.</description>
-      <guid isPermaLink="false">https://sofrep.com/news/watch-combat-camera-marine-miles-lagoze-on-combat-obscura-and-his-fight-with-the-marine-corps/</guid>
-      <category>ft:ok</category>
-      <pubDate>Fri, 04 Dec 2026 13:00:33 +0000</pubDate>
-      <source url="https://www.sofrep.com/feed/">SOFREP</source>
     </item>
     <item>
       <title>Fifth Poseidon submarine hunter lands in Germany, completing Berlin’s first batch</title>
@@ -2058,37 +2310,6 @@ Given its scale, the massive Chinese flotilla that included coast guard vessels 
       <source url="https://www.defensenews.com/arc/outboundfeeds/rss/">Defense News</source>
     </item>
     <item>
-      <title>ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway</title>
-      <link>https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html</link>
-      <description>On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was supposed to slow it down.
-The opposite happened. Researchers tracking the framework counted every publicly exposed ARTEX console in Validin crawl data from June 1 to November 24, 2026. They found 8,427 in total, and 7,596 of them first appeared after the repository was gone.
-That number matters beyond ARTEX itself. It shows how quickly AI hacking frameworks spread once they are public, why tool-specific defenses go stale, and where security teams should focus instead.
-What 8,427 consoles tell us
-ARTEX is easy to fingerprint. Operators must host the web console themselves, and every build ships the same favicon. That includes the English translation and renamed forks such as ScopeWeaver and ARTEX-Pro. About three-quarters of exposed consoles sat on the default port, 8787.
-Counting those consoles over time shows what the takedown actually did.
-- New consoles per week went from fewer than 10 in August to between 900 and 1,300 a week after the repository came down.
-- About 4,200 consoles were online in the final week of the data alone.
-- An English translation appeared on GitHub the same day the original was removed. By November 24 it had passed 6,900 forks and nearly 18,500 stars. On November 20 it picked up a new fork about every two minutes.
-- Interface language split 80% Chinese, 19% English and about 1% Korean among consoles with a readable title. This reflects the build that was deployed, which may differ from the operator's own language.
-- Lifespan varied widely. The median console stayed reachable for 8 days, and 1,458 stayed up for 30 days or more.
-ARTEX is also the most widely deployed framework of its kind by a wide margin, even though it is the newest. Using the same favicon method across the same period, the count looks like this.
-Two caveats apply. The count is by IP address, so a console that moves servers is counted twice, and many consoles belong to researchers and red teams. PentAGI and Cairn were also online before the data window began, so their totals run low. Even so, the direction is hard to miss.
-Why indicator lists fall a fork behind
-When a new framework makes headlines, most teams ask for the same thing. They want hashes, IPs and domains to load into the firewall and SIEM by the end of the week. With ARTEX, that list goes stale almost as fast as it is published.
-There is no ARTEX binary to find on a victim's machine, because the framework runs on the attacker's server. ReversingLabs analyzed 184 operator builds from 11 forks and found agents rotating user agents with each spray burst and replacing blocked IPs within minutes. And ARTEX has company. PentAGI, CyberStrikeAI, Cairn and HexStrike AI follow the same pattern, so a defense built around one name misses the others.
-Published indicators are still worth running against historical logs. They just make a weak foundation. The behavior is what carries over from one fork to the next. Sign-in attempts spaced at exact one-second intervals, an application granting itself new credentials, a webshell in a web directory or a remote access tool launched by a valid account all look the same whatever the framework is called this month.
-A more durable habit, as one SOC veteran recently argued, is to treat every new vendor report as a prompt for two checks.
-- Were we hit? Hunt for the behaviors the report describes, going back at least to August 2026, when the FBI dates the first malicious use of ARTEX.
-- Would we catch it today? Map those behaviors to MITRE ATT&amp;amp;CK, test them against your own detection rules and fix the gaps.
-If running those two checks takes a quarter, the next framework will arrive before the last gap is closed.
-Fast, cheap and very loud
-Under the hood, these frameworks do nothing exotic.</description>
-      <guid isPermaLink="false">https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html</guid>
-      <category>ft:ok</category>
-      <pubDate>Fri, 04 Dec 2026 11:01:47 +0000</pubDate>
-      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-    </item>
-    <item>
       <title>Hackers now exploiting critical Veeam flaws patched in August</title>
       <link>https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/</link>
       <description>Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security.
@@ -2168,29 +2389,6 @@ The resulting environment facilitates the sharing of unclassified data at the ta
       <source url="https://www.defensenews.com/arc/outboundfeeds/rss/">Defense News</source>
     </item>
     <item>
-      <title>Meta faces massive EU fine over Facebook, Instagram scam ads</title>
-      <link>https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/</link>
-      <description>The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions.
-The Commission's investigation also found that Meta failed to block these scam ads even after identifying them, and didn't try to detect and disable accounts (many of them automated) that flooded its networks and users with scam advertisements.
-Additionally, it didn't provide adequate reporting tools, exposing Facebook and Instagram users to the risk of severe financial losses.
-"Meta did not sufficiently assess specific tactics repeatedly used by scammers. These include advertisements that feature AI-generated or manipulated content impersonating public figures, with messaging that falsely suggests those individuals have profited from investment opportunities," the Commission said.
-"When users click on scammers' advertisements, they are typically redirected to a fraudulent webpage, where they may be encouraged to enter their payment details as part of a scam."
-The Commission said that Meta should take proportionate mitigation measures to address the risk posed by scam ads to its users, including processes to identify the people or organizations behind these advertisements, allow users to report large volumes of suspected scam ads easily, and exchange information about suspicious content with trusted third parties (including organizations in the banking sector) to fight them more effectively.
-It also added that the social media giant should provide human reviewers with adequate training and resources to identify and act on scam ads.
-While this is a preliminary Digital Services Act (DSA) ruling and Meta still has the right to defend its position, the Commission told the company to take measures to detect fraudulent content, identify advertisers, and help users report scams.
-DSA is a set of rules adopted in 2022 that requires online platforms to remove harmful content and protect users across the European Union.
-Meta rejected the Commission's findings, with Meta Communications VP Andy Stone saying that this "Doesn't fully account for all we do that people don't see, eg in '25 we took down 159 million+ scam ads, 92% before anyone reported."
-This follows a November 2025 Reuters report that found Meta "projected 10% of its 2024 revenue would come from ads for scams and banned goods" and estimated that its users were seeing "15 billion scam ads a day."
-through its opaque advertising database, its misleading 'blue checkmark' system for 'verified accounts,' and its blocking of researchers' access to public data.
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-Bring your questions and get candid insights!
-Register and ask your question</description>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/</guid>
-      <category>ft:ok</category>
-      <pubDate>Fri, 04 Dec 2026 09:44:22 +0000</pubDate>
-      <source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
-    </item>
-    <item>
       <title>It’s Time to Recognize Palestine</title>
       <link>https://www.foreignaffairs.com/palestinian-territories/its-time-recognize-palestine</link>
       <description>Shortly before leaving office, in January 2001, U.S. President Bill Clinton publicly called for a sovereign Palestinian state. In October of that year, his successor, George W. Bush, followed suit. They did so in the hope that the United States could help bring about a just and sustainable peace between Israelis and Palestinians, which would in turn advance Washington’s broader interest in a stable Middle East grounded in the self-determination of its peoples.
@@ -2221,29 +2419,6 @@ Moreover, Trump has shown little interest in competing for influence by courting
       <source url="https://www.foreignaffairs.com/rss.xml">FA RSS</source>
     </item>
     <item>
-      <title>Woolworths discloses data breach affecting up to 14 million Australians</title>
-      <link>https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/</link>
-      <description>Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians.
-Founded in 1924, Woolworths has over 190,000 employees and manages a network of nearly 1,900 stores that 24 million customers visit every week.
-In a statement published on Friday, the retail giant said the breach exposed customers' first name and surname, date of birth, address, email, phone number, and Everyday Rewards card number.
-"The relevant database contains approximately 14 million Australian member and customer records. The number of impacted members and customers is being assessed. We understand this event will be concerning for customers," Woolworths said.
-The company added that the breach has not impacted Woolworths' operations and that its stores and online shop are open to customers.
-"Credit card information, bank details and passwords are not affected. New Zealand customers are not affected. [..] Customers can continue to shop across stores and online as usual, and can continue to scan their card and earn points," it noted.
-It also said that customer credentials and financial information were not affected and that it has temporarily restricted access to its website and Everyday Rewards app to protect customers' data and rewards point balances.
-Woolworths has notified the Australian Cyber Security Centre and the Office of the Australian Information Commissioner of the incident and is now working with them and cybersecurity experts to investigate the breach's full impact and scope.
-"We've now contained the system and it remains offline until we've fully resolved the issue," the company added. "As always, we encourage customers to remain vigilant of any unusual messages Woolworths and Everyday Rewards will never ask you to share data such as your password or to click on links and share your data."
-However, Woolworths has not said when it discovered the breach or whether the attackers have made a ransom demand. A Woolworths spokesperson was not immediately available for comment when BleepingComputer reached out for more details.
-While Woolworths has had no other major publicly disclosed incidents before this, its MyDeal subsidiary (an Australian retail marketplace that connects online shoppers with local retailers) was hit by a data breach affecting 2.2 million customers four years ago.
-The Woolworths data breach comes after another cybersecurity incident at Coles, Australia's second-largest retailer. Coles is currently working to secure its network, but it is not yet known if these incidents are connected.
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-Bring your questions and get candid insights!
-Register and ask your question</description>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/</guid>
-      <category>ft:ok</category>
-      <pubDate>Fri, 04 Dec 2026 08:38:40 +0000</pubDate>
-      <source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
-    </item>
-    <item>
       <title>The Missing Evidence Behind Hegseth’s War College Reforms</title>
       <link>https://warontherocks.com/the-missing-evidence-behind-hegseths-war-college-reforms/</link>
       <description>Join War on the Rocks and gain access to content trusted by policymakers, military leaders, and strategic thinkers worldwide.
@@ -2257,52 +2432,6 @@ What has been released publicly is not the formal task force report outlining th
       <category>ft:ok</category>
       <pubDate>Fri, 04 Dec 2026 08:30:27 +0000</pubDate>
       <source url="https://warontherocks.com/feed/">War on the Rocks</source>
-    </item>
-    <item>
-      <title>Hackers exploit new Acronis Backup vulnerability in the wild</title>
-      <link>https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/</link>
-      <description>Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension.
-The Acronis Backup plugin connects cPanel, WHM, and Plesk web-hosting control panels to Acronis Cyber Protect Cloud for easy disaster recovery of websites, databases, mailboxes, and hosting accounts.
-Tracked as CVE-2026-87887, this high-severity flaw stems from an incorrect authorization weakness that lets unprivileged remote attackers access sensitive information.
-According to an advisory issued by Acronis on Thursday, threat actors are now abusing the security issue in attacks targeting the cPanel and WHM backup plugin.
-"Exploitation of this vulnerability has been detected in the wild in limited, targeted attacks against Acronis Backup plugin for cPanel &amp; WHM deployments," Acronis warned.
-The company urged users of the Acronis Backup extension for Plesk to upgrade their plugin to build 1.8.12-659 as soon as possible.
-However, while a hotfix is already available for Acronis Backup 1.9.3 for cPanel &amp; WHM, users of version 1.9.4 are advised to downgrade to the previous version and upgrade to Acronis Backup 1.9.3.1031 using the following command:
-rpm -Uvh --oldpackage 'https://dl.acronis.com/u/ci/cpanel/stable/rpm/acronis-backup-cpanel-1.9.3-1031.el7.x86_64.rpm'
-Acronis also advised customers to check for unexpected changes to protection plans and unknown pre/post commands configured in Backup Options as signs of potential compromise.
-The US Cybersecurity and Infrastructure Security Agency (CISA) has also added CVE-2026-87887 to its Known Exploited Vulnerabilities (KEV) Catalog and ordered Federal Civilian Executive Branch (FCEB) agencies to secure their systems within two weeks as mandated by Binding Operational Directive (BOD) 26-04.
-Although BOD 26-04 targets only federal agencies, CISA urged all security teams (including those in the private sector) to patch this vulnerability to defend their networks against ongoing attacks.
-"This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise," the cybersecurity agency said.
-Acronis patched another actively exploited Acronis Backup security flaw (CVE-2026-87886) in September, warning customers that the vulnerability was also being abused in "in limited, targeted attacks."
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-Bring your questions and get candid insights!
-Register and ask your question</description>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/</guid>
-      <category>ft:ok</category>
-      <pubDate>Fri, 04 Dec 2026 07:37:14 +0000</pubDate>
-      <source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
-    </item>
-    <item>
-      <title>New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets</title>
-      <link>https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html</link>
-      <description>An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday.
-The technique is one of nine vulnerabilities detailed in the report, five of which it lists as having no public fix.
-Zimbra released version 10.1.22 the same day, but the update covers five flaws in the bundled NGINX proxy and, according to the researchers, none of the outstanding findings. No attacks using them have been reported so far.
-The persistence trick abuses a mailbox right called loginAs, which allows one account to open another user's mailbox using its own credentials. Rapid7 found that a script running in a victim's webmail session can grant that right to an attacker-controlled local account.
-Because the grantee signs in with its own credentials, the access does not depend on the victim's session or password. "Password changes and session revocation alone do not end that access," the report says in its remediation guidance.
-The vendor blocked the main path for such grants in the 10.1.20 release on July 20, which its advisories describe as fixing an authorization issue in mailbox delegation. A second, legacy request path kept accepting the same right. That bypass, tracked as CVE-2026-137843, has no fix listed in its CVE record.
-The grant also stays out of sight: Classic's Delegates view did not display it in the researchers' testing.
-There are limits. Creating the grant takes an account that already has authority over the target mailbox, and the recipient must be a local account on the same server. An unrelated user cannot hand itself access to someone else's mail.
-The first foothold comes from four other findings: stored cross-site scripting (XSS) flaws in the Classic and Modern web clients, each rated 9.3. A crafted email or calendar message can run script when a signed-in user interacts with it, according to the researchers' technical analysis.
-That script runs within the victim's webmail origin, so it can read mailbox data and impersonate the user. The researchers demonstrated its use in creating the delegation grant above.
-Zimbra fixed three of the four in the 10.1.21 release on September 24. The fourth, CVE-2026-93648, affects the Classic Scheduler and has no fix listed. It fires when a recipient with Group Calendar enabled opens an invitation and selects Propose New Time.
-The three calendar flaws need no interaction at all, and no account. A forged iCalendar message is processed automatically upon delivery, allowing an outside sender to cancel or change a meeting in a recipient's calendar, fake another attendee's RSVP, or insert a meeting that appears to come from someone else. The report rates them medium severity (CVSS 5.3), and they reach calendars, not the mailbox itself.
-The fake-meeting trick works where automatic invitation insertion is turned on, and a sender needs details of an existing meeting to cancel or alter it.
-The fix picture is uneven across the last three releases.</description>
-      <guid isPermaLink="false">https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html</guid>
-      <category>ft:ok</category>
-      <pubDate>Fri, 04 Dec 2026 07:26:58 +0000</pubDate>
-      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
     </item>
     <item>
       <title>USS George Washington Heading Home After Combat Deployment To The Middle East</title>
@@ -2336,29 +2465,6 @@ While a third carrier did sail into the CENTCOM AOR, the overlap was short-lived
       <category>ft:ok</category>
       <pubDate>Fri, 04 Dec 2026 00:56:23 +0000</pubDate>
       <source url="https://www.twz.com/feed">TWZ</source>
-    </item>
-    <item>
-      <title>Russia Is Waging 'Covert War' Against the West, Top Estonian Lawmakers Tell RFE/RL</title>
-      <link>https://www.rferl.org/a/russia-covert-war-estonia-nato-europe/33913067.html</link>
-      <description>WASHINGTON – Two of Estonia’s top security and foreign policy lawmakers say Moscow is escalating its campaign of sabotage, intimidation, and military pressure against the West.
-This week, Tallinn closed its remaining open land crossings with Russia amid growing concerns about Kremlin-backed sabotage operations targeting critical infrastructure and defense-related industries across Europe.
-The move came as NATO allies debated how far they should go in responding to Russian military provocations, including incursions into allied airspace and attacks near NATO territory.
-Speaking to RFE/RL in Washington, Marko Mihkelson, chairman of Estonia’s Foreign Affairs Committee, and Peeter Tali, chairman of the National Defense Committee, said Russia was waging a multidimensional campaign against the West designed to weaken NATO, undermine support for Ukraine.
-The interview has been edited for clarity and length.
-RFE/RL: What is Russia seeking to achieve through suspected arson plots targeting Estonian factories, and why has Estonia responded by tightening its border with Russia?
-Marko Mihkelson: We have to understand that Russia is waging a covert and perhaps, in some ways, even an open war against the West. Its strategic aims are to destroy Ukraine's sovereignty, change borders by force, reinstate the Russian Empire, and, at the same time, dismantle the collective defense of the West.
-So Russia uses multi-domain attacks against us. I mean, not only against the Baltic states but also against countries across the Euro-Atlantic alliance. This is why the Estonian government's decision was rooted in activities we have been witnessing for a long time. We have also signaled to the Russian side that there will be consequences.
-RFE/RL: Moscow has warned that Estonia is bringing the two countries to the brink of “open war.” Chairman Tali, as a former military commander, do you believe Putin is bluffing? How seriously does Estonia take the possibility of a military confrontation?
-Peeter Tali: I would say that, yes, he is bluffing. Not Putin, but, let's say, the Russian General Staff. However, we have to be really vigilant and dedicated because, as of now, we see that the major Russian military bases behind our borders are empty. They are training only company-sized units and then deploying them to Ukraine. And the Ukrainians are sharing that information in a very proper and methodical way.
-However, Russia has already decided to increase its military presence along its western border, and it is preparing to do so. There are plans to turn divisions into army corps and brigades into divisions. They are still building those military bases. But, as of now, those bases are empty.
-And, of course, Russia continues to build main battle tanks and store them because, in Ukraine, in this war that the Ukrainians are waging, those tanks are not particularly efficient. However, under certain conditions, armored maneuver is still possible.
-But, if I may, to answer your previous question about what Putin is trying to do: From their perspective, the Russian General Staff believes they are at war. In Ukraine, this war is kinetic, while in NATO and European countries, it is kind of kinetic, or hybrid. It's like a euphemism; in fact, it is state-sponsored terrorism.
-The Russian aim is this: They see that they are unable to defeat the Ukrainians on land or penetrate the front lines. So they are trying to raise the temperature in Europe, the United States, and Canada. It's like the boiling frog: They want to raise the temperature while keeping it below the threshold of NATO Article 5 and even Article 4, which provides for consultations rather than collective defense.
-The goal is to create an atmosphere of fear and divide allies, as well as different groups within society -- the establishment, the public sector, and voters -- in order to change governments, cut assistance to Ukraine, and expand the Russian sphere of influence.</description>
-      <guid isPermaLink="false">https://www.rferl.org/a/russia-covert-war-estonia-nato-europe/33913067.html</guid>
-      <category>ft:ok</category>
-      <pubDate>Fri, 04 Dec 2026 00:48:08 +0000</pubDate>
-      <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
     </item>
     <item>
       <title>Half-Price JASSM Cruise Missile That Can Be Ground-Launched Unveiled</title>
@@ -2465,34 +2571,6 @@ Sen.</description>
       <category>ft:ok</category>
       <pubDate>Thu, 03 Dec 2026 22:06:00 +0000</pubDate>
       <source url="https://www.defenseone.com/rss/all/">Defense One - All Content</source>
-    </item>
-    <item>
-      <title>Fear and Loathing at the Supreme Court: Clips, Canisters and the Fate of 16 Million AR-15 Owners</title>
-      <link>https://sofrep.com/news/fear-and-loathing-at-the-supreme-court-clips-canisters-and-the-fate-of-16-million-ar-15-owners/</link>
-      <description>On Dec. 2, the Supreme Court heard more than two hours of argument in Khaya v. Cook County, consolidated with Grant v. Higgins, on whether Cook County, Illinois, and Connecticut may ban AR-15-style rifles.
-The administration said at least 16 million Americans own AR-15s and some 28 million are in circulation. Bans in about a dozen states and Washington, D.C., ride on the outcome. The marble temple summoned the rifle with enough loose terminology to make an armorer reach for an aspirin.
-The Court must place the AR-15 with protected semiautomatic handguns or heavily restricted machine guns. The legal system reached into an unlabeled parts drawer, prepared to criminalize its contents.
-What the Courtroom Called the Rifle’s Parts
-Elizabeth Prelogar, the former U.S. solicitor general arguing for Cook County and Connecticut, told the justices that a shooter could “fire essentially rapid, continuous shots with an AR-15” by “using the standard 30-round clip and then change out that magazine in a matter of seconds.” She said “clip” and “magazine” in the same breath. Does that sound like someone who knows the first thing about guns? To me, a clip is something I use to keep a bag of potato chips closed.
-There it was in the marble room, delivered by a former solicitor general with the rights of 16 million owners overhead: a word any range safety officer would correct in a first-time shooter. The hardware vocabulary shuffled into the magnificent theater wearing borrowed boots.
-Justice Samuel Alito, openly skeptical that an AR-15 is deadlier than a 9 mm handgun at close range, asked how long it takes to eject a “canister” from a semiautomatic weapon. The lectern and the bench both reached for the wrong word. The failure belongs to a system ready to rule on hardware it cannot describe.
-A magazine is not a clip. An AR-15 does not fire continuously. It fires one round each time the trigger is pressed. Gun owners know this. Squeeze, bang. Squeeze, bang…and so on.
-That distinction is the mechanical wall separating a civilian AR-15 from an M16 or M4 capable of automatic or burst fire.
-A pistol grip changes how the shooter holds the rifle. Legislatures often treat that piece of furniture as if it were a throttle bolted to the receiver. An adjustable stock changes fit while leaving velocity untouched.
-A flash suppressor reduces visible muzzle flash. It does not alter rate of fire. Detachable magazines shorten reloads, while capacity determines rounds available before reloading.
-Washington Argued Against the Bans
-Solicitor General D. John Sauer supported the challengers. The federal government’s brief rejected military origins, firepower and criminal misuse as reasons to remove these rifles from Second Amendment protection.
-Sauer told Justice Sonia Sotomayor that “the continuous fire is what distinguishes it,” referring to the machine gun. A shared silhouette does not create a shared fire-control system. This is prejudice combined with the worst kind of bureaucratic ignorance.
-Military lineage carries an inconvenient history. The Army’s civilian marksmanship office sold surplus M1 Garands to Americans by the truckload. Congress chartered the Civilian Marksmanship Program to continue that work.
-Military usefulness once gave Washington a reason to place service rifles in civilian hands. States defending these bans now cite military usefulness as evidence that civilian possession should be prohibited.
-That is bureaucratic taxidermy. Take a constitutional right, stuff it with enough frightening adjectives, put it behind glass and announce that it still exists.
-Their Case for the Bans
-Prelogar told the Court that AR-15-style rifles represent about 4 to 5 percent of firearms while appearing in nearly a quarter of mass shootings. She argued that they perform better at distance and endanger police officers.
-Connecticut expanded its prohibition after Sandy Hook, where a gunman with an AR-15-style rifle murdered 20 children and six staff members.</description>
-      <guid isPermaLink="false">https://sofrep.com/news/fear-and-loathing-at-the-supreme-court-clips-canisters-and-the-fate-of-16-million-ar-15-owners/</guid>
-      <category>ft:ok</category>
-      <pubDate>Thu, 03 Dec 2026 22:00:41 +0000</pubDate>
-      <source url="https://www.sofrep.com/feed/">SOFREP</source>
     </item>
     <item>
       <title>Beyond Nvidia, Democrats set their sights on preventing AI’s worst harms</title>
@@ -2604,71 +2682,6 @@ The APKWS II guidance section has a unit cost between $15,000 and $20,000, with 
       <source url="https://www.twz.com/feed">TWZ</source>
     </item>
     <item>
-      <title>Russia Pounds Kyiv For Third Straight Day, Killing At Least 5 In Shopping Mall Strike</title>
-      <link>https://www.rferl.org/a/ukraine-russia-war-deadly-attack-kyiv/33912852.html</link>
-      <description>KYIV -- A Russian attack on a shopping mall in Kyiv on December 3 killed at least five people and injured dozens more as Moscow pounded the Ukrainian capital for the third day in a row.
-According to Ukrainian authorities, the attack struck the roof of the shopping mall in the morning, severely damaging the facility.
-The strike set the building ablaze and shattered significant portions of its interior as most residents in the capital were preparing to start their day.
-"Russia is destroying us and our lives every day," Ukrainian President Volodymyr Zelenskyy wrote in a social media post. He added that at least eight other Ukrainian regions were also facing daily air attacks.
-Russian strikes have repeatedly hit civilian infrastructure in Kyiv since the start of Moscow's full-scale invasion in February 2022.
-But fear among the city's residents has intensified in recent weeks, according to RFE/RL's Ukrainian Service correspondent Maryan Kushnir, who has been covering the latest Russian attacks on the capital.
-Residents continue to "carry on with their lives," he said, despite the constant danger and uncertainty over where the next Russian drone might strike.
-In the past few days, Russian attacks on Kyiv have damaged the National Opera, the German Embassy, the residence of the British ambassador, a pediatric hospital, and apartment buildings.
-"People are afraid," Kushnir said, explaining that most of the locals he has spoken to said they believed this was a "precise goal" of the Kremlin -- "to scare people and keep them living in fear."
-Elsewhere in Ukraine, Russian attacks on December 2 and 3 killed at least five people in the southeastern city of Zaporizhzhya, which has become home to many people displaced from Russian-occupied parts of the Kherson, Donetsk, and Zaporizhzhya regions.
-Local resident Iryna said one of the attacks caught her "in pajamas."
-She said she immediately left the house after the strike, looking to help other people. After search operations were completed, emergency services informed one of her neighbors that her husband had died under the rubble.
-"This is a tragedy," Iryna said. According to her, the family of the slain man had moved to the neighborhood recently, after their previous home was destroyed in another part of Zaporizhzhya.
-Despite what appeared to be accelerated US-led negotiations in recent months to broker an end to the conflict, Kyiv says Moscow is taking no steps toward de-escalation and offering no signs of compromise.
-As cold weather sets in, Russian forces have intensified attacks on civilian and energy infrastructure across Ukraine in an apparent bid to pressure Kyiv into accepting its hard-line demands, which include ceding Ukrainian-held territory in the Donbas and abandoning its NATO aspirations.
-"It is important that we have partners who do not remain silent," Zelenskyy said, warning that Moscow was preparing further strikes.</description>
-      <guid isPermaLink="false">https://www.rferl.org/a/ukraine-russia-war-deadly-attack-kyiv/33912852.html</guid>
-      <category>ft:ok</category>
-      <pubDate>Thu, 03 Dec 2026 20:56:47 +0000</pubDate>
-      <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
-    </item>
-    <item>
-      <title>What We Missed: 1Password Breached Via GitHub Account</title>
-      <link>https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account</link>
-      <description>In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a series of high-profile breaches against US government networks.</description>
-      <guid isPermaLink="false">https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account</guid>
-      <category>ft:fail</category>
-      <pubDate>Thu, 03 Dec 2026 20:50:06 +0000</pubDate>
-      <source url="https://www.darkreading.com/rss.xml">darkreading</source>
-    </item>
-    <item>
-      <title>Long-Awaited Execution of Islamist Terrorist Nidal Hasan Will Be Carried Out on Dec. 5 at Fort Hood</title>
-      <link>https://sofrep.com/news/long-awaited-execution-of-islamist-terrorist-nidal-hasan-will-be-carried-out-on-dec-5-at-fort-hood/</link>
-      <description>AI-generated summary of this article. AI can make mistakes — read the full article.
-Acting Army Secretary Adam Telle announced that Nidal Hasan will be executed by firing squad on Dec. 5, 2026, after a series of appeals and a pending Supreme Court stay request.
-Key points from this article:
-- Hasan, a former Army major, was convicted of the 2009 Fort Hood mass shooting that killed 13 and wounded 32.
-- He represented himself at his 2013 court‑martial, was sentenced to death, and spent 13 years in the appeals process.
-- A 2024 ACLU‑filed stay was granted by a district judge, then overturned by the 10th Circuit, prompting an emergency Supreme Court petition.
-- Supreme Court Justice Neil Gorsuch is reviewing the stay request, but a reversal is unlikely given the appellate court’s ruling.
-- The execution is set for 1 p.m. CT on Dec. 5, 2026 at Fort Hood, fulfilling the families' long‑awaited verdict.
-Nidal Hasan, the Fort Hood gunman who murdered 13 people in 2009, will face a firing squad on Dec. 5 unless the Supreme Court steps in, and the families who have waited 17 years are close to seeing the sentence carried out.
-In a post on “X,” Acting Army Secretary Adam Telle announced, “Due to court proceedings and to allow for survivor and family witness travel, the execution of Nidal Hasan by firing squad will now take place at Fort Hood, Texas, on Saturday, December 5th, 2026, at 1 p.m. CT.”
-Advertisement
-Hasan is a psychiatrist and former US Army major convicted during his court-martial of murdering 13 people and wounding 32 others at a mass shooting at Fort Hood, Texas, on Nov. 5, 2009.
-The Fort Hood Massacre
-In the lead-up to the massacre, Hasan had received orders to deploy to Afghanistan. With that deployment just weeks away, Hasan entered the Soldier Readiness Processing Center at Fort Hood armed with an FN Five-seveN semi-automatic pistol and a .357 revolver. He asked a civilian employee he encountered to leave the building, shouted “Allahu Akbar,” and opened fire on soldiers waiting to get their medical clearances for deployment.
-For ten minutes Hasan continued to fire and reload his pistols, killing 13 service members and civilians and wounding 32 more. Among the dead was an expectant mother. Outside the building now and seeking more targets, Hasan was engaged by two base police officers who hit Hasan repeatedly. One of the hits left Hasan paralyzed from the chest down.
-Advertisement
-What the Sanity Board Found
-During the Army’s murder investigation, a sanity board found Hasan suffered from no apparent mental illness and was motivated by Jihadi-Salafism and opposition to US operations in Afghanistan. The investigation also uncovered that prior to his murder spree, Hasan had been in email communications with Yemeni cleric Anwar al-Awlaki, who was under US intelligence surveillance himself. Hasan himself boldly confessed that he had “switched sides” and saw himself as defending Taliban fighters and wanted to prevent further deployment of US troops to Afghanistan.
-In filing charges against Hasan, the Pentagon did not pursue terrorism charges, preferring the less complicated 13 counts of premeditated murder and 32 counts of attempted premeditated murder. Charging Hasan with terrorism would have national security implications, making the proceeding classified, restricting public disclosure of evidence and testimony.
-Advertisement
-Hasan Represented Himself
-Hasan fired his defense team and chose to represent himself during the court-martial held in August 2013. He freely admitted to his crimes, called no witnesses and waived a closing argument. As a legal strategy, Hasan seemed determined to be convicted and sentenced to death.
-The military jury rendered a unanimous verdict of guilty on all 45 counts against Hasan. He was discharged from the Army, stripped of his rank, pay and allowances and sent to the death row wing of the Disciplinary Barracks at Fort Leavenworth, Kansas.
-On Nov.</description>
-      <guid isPermaLink="false">https://sofrep.com/news/long-awaited-execution-of-islamist-terrorist-nidal-hasan-will-be-carried-out-on-dec-5-at-fort-hood/</guid>
-      <category>ft:ok</category>
-      <pubDate>Thu, 03 Dec 2026 20:00:31 +0000</pubDate>
-      <source url="https://www.sofrep.com/feed/">SOFREP</source>
-    </item>
-    <item>
       <title>China’s New Lightweight Stealth Fighter Aimed At The Export Market (Updated)</title>
       <link>https://www.twz.com/air/chinas-new-lightweight-stealth-fighter-aimed-at-export-market</link>
       <description>In a somewhat surprising development, China’s state-owned Aviation Industry Corporation of China (AVIC) is exploring a new lightweight fifth-generation-like fighter concept. A model spotted at its chalet ahead of Airshow China 2026 in Zhuhai shows both crewed and uncrewed configurations. The aircraft, referred to as the Lightweight Dual-Mode Fighter (LDMF), appears to be aimed primarily at the export market, potentially giving Beijing a lower-cost stealth fighter offering to complement its larger FC-31/J-35.
@@ -2749,33 +2762,6 @@ Prosecutors also said Tuesday that they had charged nine individuals related to 
       <category>ft:ok</category>
       <pubDate>Thu, 03 Dec 2026 18:38:52 +0000</pubDate>
       <source url="https://cyberscoop.com/feed/">CyberScoop</source>
-    </item>
-    <item>
-      <title>Over A Quarter Of Russia's Sabotage Recruits In Ukraine Are Minors, Kyiv Says. Here's How It Happens.</title>
-      <link>https://www.rferl.org/a/ukraine-sabotage-russia-intelligence-teenagers-/33912745.html</link>
-      <description>Last April, in a high school in the western Ukrainian town of Chop, on the border with Slovakia, a ninth-grade student pulled out a gun during a class before shooting and slightly wounding one of his classmates.
-Police said the boy was captured not long afterward.
-The incident stunned the school community, and alarmed local authorities.
-Despite the bloodshed of Russia's full-scale invasion, which began in February 2022, shootings outside the war zone are rare in Ukraine. Those that do occur are often linked to low-level crimes or domestic incidents.
-This case was different, police say.
-According to them, the boy was "recruited" by Russian intelligence via an online game to commit the shooting.
-The same thing happened in another incident around the same time in Zhytomyr, a region bordering Romania.
-A 15-year-old knife-wielding teenager was detained as he allegedly went to commit a stabbing at a local school. Police said he also intended to livestream it, and that he was persuaded to stage the attack by someone in an online gaming community.
-In both cases, authorities have released little evidence to back up their allegations of Russian involvement. But they insist it is a growing problem.
-In 2024, Schemes, the investigative unit of RFE/RL’s Ukrainian Service, reviewed dozens of Telegram channels and bots that were being used by Russian intelligence to recruit Ukrainians for small-scale arson attacks specifically targeting recruiting offices -- where men are identified for eligibility in the military.
-The goal, according to Ukraine's main domestic intelligence service, the SBU, was to create the impression that average Ukrainians were opposed to the country’s defense against the Russian invasion -- and to also disrupt the recruiting and mobilization process that maintains Ukraine’s manpower at the front.
-Ukrainian authorities have now documented the growing number of teenagers who have been involved in “subversive or terrorist activities” between 2024 and 2026: 365, according to data provided to RFE/RL’s Ukrainian Service, or 26 percent of all such crimes recorded by the SBU.
-Psychologists are trying to figure out how to keep teenagers from being lured, probably unwittingly, into committing arson or sabotage.
-“Teenagers who experience loneliness, family conflicts, bullying at school, social isolation, loss of loved ones, forced displacement, prolonged exposure to stress, and other life situations that can complicate adolescence or coincide with the process of growing up may also be especially vulnerable,” said Yana Vikhlyaeva, a psychologist with the Voices of Children charitable foundation.
-“There is no single psychological portrait of a teenager who can be recruited,” she added.
-Teenage Wasteland
-In September 2024, a court in the Black Sea port of Odesa sentenced a 19-year-old to five years in prison for torching a car. The young man later reached a plea deal with prosecutors, and received a suspended sentence.
-The incident was one of more than 150 that year alone, where military vehicles were set on fire, according to the SBU. Unlike this man, however, many others were under the age of 18.
-As part of the Schemes investigation, its journalists responded to job advertisements posted on some of these Telegram channels. Respondents proposed a range of small tasks; payments were made via cryptocurrency or bank cards.</description>
-      <guid isPermaLink="false">https://www.rferl.org/a/ukraine-sabotage-russia-intelligence-teenagers-/33912745.html</guid>
-      <category>ft:ok</category>
-      <pubDate>Thu, 03 Dec 2026 18:19:41 +0000</pubDate>
-      <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
     </item>
     <item>
       <title>Iran’s war within: Regime survival and the Iranian resistance</title>
@@ -3060,15 +3046,6 @@ Standard-setting bodies are not new to international relations. The Internationa
       <category>ft:ok</category>
       <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
       <source url="https://www.foreignaffairs.com/rss.xml">FA RSS</source>
-    </item>
-    <item>
-      <title>Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'</title>
-      <link>https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms</link>
-      <description>Vague official statements and unconfirmed reports plunged the African country into confusion amid widespread attacks on financial services firms.</description>
-      <guid isPermaLink="false">https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms</guid>
-      <category>ft:fail</category>
-      <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
-      <source url="https://www.darkreading.com/rss.xml">darkreading</source>
     </item>
     <item>
       <title>From EAGERBEE to PhantomNet 2026: tracing the links between backdoors and the HelloNet campaign in attacks on Russia</title>
@@ -3664,25 +3641,6 @@ Regardless of which mechanisms account for these patterns, the historical record
       <category>ft:ok</category>
       <pubDate>Wed, 02 Dec 2026 08:30:17 +0000</pubDate>
       <source url="https://warontherocks.com/feed/">War on the Rocks</source>
-    </item>
-    <item>
-      <title>How GoDaddy brings OpenAI Daybreak into everyday security work</title>
-      <link>https://openai.com/business/customer-stories/godaddy</link>
-      <description>GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.
-GoDaddy helps millions of entrepreneurs build and grow their businesses, from securing a domain and establishing a web presence to accepting payments. To protect those businesses, GoDaddy has built an AI-assisted penetration-testing platform powered by OpenAI Daybreak. The platform automates security testing for every new product or major enhancement, making testing part of product delivery.
-GoDaddy relies on Daybreak Blue and Red for different parts of its security workflow. Daybreak Blue assists developers with code review and vulnerability triage, identifying potential security issues and assessing which need attention. Daybreak Red enables security teams to test for weaknesses from an attacker’s perspective. Together, they give GoDaddy a fuller view of security risks, from weaknesses in its code to the ways attackers could exploit them.
-“OpenAI’s Daybreak Blue model is extremely powerful, and our developers rely on it for code reviews and triage, whereas Daybreak Red plays a critical role for red teaming.”
-GoDaddy engineers are producing code and releasing products at a pace that security teams cannot match through manual effort alone. In response, the company is using AI to assess security from the earliest stages of product development. Reviewing designs and potential threats as systems take shape allows engineering teams to address risks while they build. For GoDaddy, the goal is to sustain delivery speed without allowing security risks to grow alongside it.
-“AI has helped us sustain the pace of product development while ensuring we are not introducing new security risks.”
-GoDaddy puts this approach into practice through its penetration-testing platform, which automates security checks as its teams introduce new products and major enhancements. It sits within a broader AI-assisted security workflow that spans system design, threat modeling, and code review.
-GoDaddy’s teams determine where automation can act and which decisions require human judgment. Geethakumar says teams must weigh the consequences of an action, whether it can be reversed, and its potential impact on customers.
-GoDaddy is also working to extend its AI-assisted security capabilities to legacy systems. These older systems remain critical to the business, but unresolved vulnerabilities can build up over time. Identifying and addressing those weaknesses is essential to protecting the infrastructure GoDaddy and its customers rely on.
-“We are taking the same capabilities that we have built with Daybreak and are trying to apply them to our legacy systems, so we can address security issues before they can be weaponized.”
-For GoDaddy, this also means extending the work beyond code to the networks, systems, and products that make up the business. These systems depend on one another, so a compromise in one can affect others connected to it. Understanding those dependencies gives GoDaddy’s security teams a clearer view of how an attack could spread and which systems and customers could be affected.</description>
-      <guid isPermaLink="false">https://openai.com/business/customer-stories/godaddy</guid>
-      <category>ft:ok</category>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <source url="https://openai.com/blog/rss.xml">OpenAI News</source>
     </item>
     <item>
       <title>Pushing the Boundaries of PPL: EDR Tampering via PPLhost</title>
@@ -4770,6 +4728,33 @@ United Kingdom National Cyber Security Centre’s (NCSC-UK) Alert: Familiar weak
       <category>ft:ok</category>
       <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
       <source url="https://www.cisa.gov/cybersecurity-advisories/all.xml">All CISA Advisories</source>
+    </item>
+    <item>
+      <title>Putin’s New Hostage Bank</title>
+      <link>https://www.foreignaffairs.com/russia/putins-new-hostage-bank</link>
+      <description>For months, as the United States has pursued talks with Russia to end the war in Ukraine, Washington has made various concessions to Russian President Vladimir Putin and appeared to get nothing in return. Thus, in October, when U.S. President Donald Trump lifted sanctions on Russian diesel, he did not demand, and did not receive, anything from the Kremlin. Trump has also continued to pressure Ukraine to end long-range strikes on Russian energy infrastructure without asking for a reciprocal move by Russia. In November, when Russian officials met with U.S. and European counterparts, Moscow continued to stick to maximalist demands, and even added new ones, including a broader pullback of NATO forces from eastern Europe, before it would consider any peace deal.
+Yet on two different occasions since the summer, the Kremlin has offered a different kind of reward to the United States. In August, it released Robert Gilman, a 32-year-old former U.S. Marine who had been detained in Russia since 2022 on disputed charges; and in October, it handed over Stephen Hubbard, a 74-year-old retired teacher from Michigan who had also been detained in 2022 and later convicted by a Russian court of fighting for Ukraine as a mercenary. (Hubbard denied those charges.) Notably, Gilman was released just before U.S. peace negotiators arrived in Moscow, and Hubbard’s release coincided with the U.S. special envoy Steve Witkoff’s meeting with Putin in St. Petersburg.
+Prisoner exchanges between Moscow and Washington are hardly new. During the Cold War, the Soviet Union routinely used prisoners as bargaining chips and frequently engaged in prisoner trades with the United States. This practice has continued under Putin, notably in the 2024 hostage deal that Russia reached with the Biden administration and other Western countries—a deal that secured the release of the U.S. journalist Evan Gershkovich and other political prisoners in exchange for the return to Russia of a convicted assassin and others being held in the United States and Europe.
+But Russia’s release of the two Americans since August is different. In neither case did the United States release any Russian prisoners in return. Instead, the Kremlin is playing a different game, offering up the hostages in connection with talks over Ukraine. Russia is calculating that it can gain goodwill with Washington in war negotiations without making direct concessions on the war. This strategy builds on efforts that the Trump administration has pursued with Russia’s ally Belarus: in late 2025, the United States secured the release of 123 political prisoners in exchange for lifting U.S. sanctions on Belarus’s potash exports. In both cases, by moving beyond the prisoner-for-prisoner model of traditional hostage deals, negotiators have been able to use humans as currency to obtain other goals.
+For Russia, the new strategy could prove particularly potent. Since 2022, the Kremlin has begun to orient several of its security services around detaining and dealing with hostages. Moreover, Russia now holds roughly 20 other prisoners from the United States, as well as several western Europeans and a Japanese journalist, that it could potentially use as bargaining chips. By making their release essential parts of a broader conversation, Putin now has a more ambitious instrument with which to pursue goals such as the lifting of sanctions or obtaining further concessions from the United States in peace talks—or simply to maintain the appearance that Russia is committed to diplomacy. For the United States and its partners, Russia’s evolving approach to Western prisoners threatens to weaken the sanctions regime, and perhaps other forms of pressure, that has until now given Europe and the United States a way to confront Moscow in Ukraine.</description>
+      <guid isPermaLink="false">https://www.foreignaffairs.com/russia/putins-new-hostage-bank</guid>
+      <category>ft:ok</category>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 +0000</pubDate>
+      <source url="https://www.foreignaffairs.com/rss.xml">FA RSS</source>
+    </item>
+    <item>
+      <title>The Anatomy of a Near Miss in the AI Era: When and How Algorithms Will Go Wrong in National Security</title>
+      <link>https://warontherocks.com/the-anatomy-of-a-near-miss-in-the-ai-era-when-and-how-algorithms-will-go-wrong-in-national-security/</link>
+      <description>Join War on the Rocks and gain access to content trusted by policymakers, military leaders, and strategic thinkers worldwide.
+In spring 2026, during hostilities with Iran, an erroneous AI-assisted assessment brought U.S. forces close to boarding a Chinese ship in the Middle East. According to CNN‘s reporting, an analyst used a chatbot to combine open-source and classified intelligence, then used AI to format a report incorrectly identifying nuclear weapons program components aboard the ship. Aircraft were airborne and personnel preparing to board when officials examined the assessment more closely and caught the error.
+While only an initial case, it invites a larger question: What will near misses — systematic failures that trigger accidental escalation spirals — look like in the AI era? Drawing on foundational work on nuclear near misses from the Cold War, there will likely be three types of failure modes in the coming AI era: faulty interpretation, cascading action, and failed verification. In practice, an AI model can misread a situation while a defense organization — through standard operating procedures — can perpetuate and compound the error to skew operational decisions. Additionally, human reviewers can lack the evidence or time to challenge strange data points in a deluge of information.
+Hope is not lost. Leaders in the Pentagon and Congress can rise to the moment and make AI model verification a condition of adoption by preserving sources through analytical workflows, operator training, and testing safeguards. This work should build on existing efforts we are involved with at the Center for Strategic and International Studies Futures Lab.
+The concept of a near miss denotes an unplanned event that possesses the potential to trigger catastrophic damage or unintended escalation, yet terminates short of disaster due to chance or timely human intervention. The key insight is that accidents can emerge from the normal course of business. The 2014 Chatham House report Too Close for Comfort catalogued historical near misses that, unbeknownst to the general public, almost triggered nuclear war. On Nov. 9, 1979, staff misloaded a test attack scenario into an automated missile warning system in the North American Air Defense Command operations center, causing early warning aircraft to scramble and launch alerts being sent to Minuteman missile silos. In September 1983, Stanislav Petrov — a Soviet duty officer — prevented a major crisis after Oko satellite warning systems mischaracterized sunlight reflecting off high-altitude clouds as incoming American missiles. In 1995, Russian early warning radar operators mislabeled a Norwegian-American research rocket as a submarine-launched Trident missile. These cases show how technical and system malfunctions, misinterpretation — e.g., operator miscalculations, groupthink and protocol deviations under stress, and communication — e.g., misinterpreting military exercises, reconnaissance flights or research rockets as preludes to a first strike — problems can interact to amplify initial errors
+Scholars treat near misses as an emergent property of national security systems. Charles Perrow’s normal accident theory explains how complex systems experience unique failures linked to new situations and interdependence among their component parts. He argues that in tightly coupled and complex systems, unpredictable failures cascade faster than human intervention, creating catastrophes or what he calls “normal accidents.” Others used this concept as a way to critique deterrence literature during the Cold War. Scott Sagan’s work, particularly The Limits of Safety, extends this idea to nuclear command architectures to show how tight coupling and interactive complexity guarantee systemic failures that undermine political control.</description>
+      <guid isPermaLink="false">https://warontherocks.com/the-anatomy-of-a-near-miss-in-the-ai-era-when-and-how-algorithms-will-go-wrong-in-national-security/</guid>
+      <category>ft:ok</category>
+      <pubDate>Mon, 30 Nov 2026 08:30:13 +0000</pubDate>
+      <source url="https://warontherocks.com/feed/">War on the Rocks</source>
     </item>
   </channel>
 </rss>
