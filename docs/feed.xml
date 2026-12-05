@@ -7,7 +7,256 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 03:05:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 11:54:06 +0000</lastBuildDate>
+    <item>
+      <title>Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns</title>
+      <link>https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html</link>
+      <description>Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027.
+From that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA's key in the chain, not a website's own P-256 certificate key.
+The change comes a day after a U.S. government warning about cryptographic discoveries disclosed by artificial intelligence companies. The announcement itself does not mention that warning, and says only that the company is speeding up its post-quantum work because the urgency has grown.
+The plan is to "stop trusting Certification Authority (CA) keys using ECDSA P-256 (secp256r1)," as the announcement puts it.
+Affected sites need a replacement certificate whose chain contains no P-256 CA key before the deadline, ideally issued under a CA that follows the CNSA 1.0 algorithm suite, Chrome's announcement says. The company has contacted all CAs that use the affected keys, and it has not published a list of them. That leaves operators 101 days.
+Two further recommendations are separate tasks: moving a site's own server keys off P-256 and enabling hybrid key agreement with X25519MLKEM768 to protect the traffic itself. Neither one addresses the chain requirement.
+An issuance analysis published yesterday by ctlogs.dev, a French certificate transparency search service, counted 629.3 million new TLS certificates in November. Of those, 173.2 million, or 27.5%, were signed by the 64 issuing CAs whose keys use P-256.
+Those figures count certificates, not websites, and one month of new issuance rather than everything now in use. They also check only the CA that directly signed each certificate, so chains with a P-256 key higher up are missed, and the site calls its count a lower bound. P-256 is far more common as a site key, on 50.8% of the month's certificates, and a site key alone does not put a chain under the new rule.
+The largest issuers in the affected category include Google's own CA, Google Trust Services, as well as ZeroSSL, SSL.com and Sectigo, according to the analysis.
+A certificate survey published today by JP Caparas at the tech news site Sulat found eight of 39 well-known sites chaining through a P-256 CA key at the time of his checks, among them bitcoin.org, Coinbase, Signal, Visa and Intel.
+Six of the eight passed through Google Trust Services' WE1 intermediate, whose key is P-256 even though the root above it uses P-384, which is why the whole chain needs checking rather than the root or the site key alone. The other two ran through intermediates operated under SSL.com and Sectigo.
+The sample was small and not random, and chains can differ by client and change at renewal, the author notes. A spot check by The Hacker News today found the same P-256 WE1 intermediate serving npmjs.com.
+Google Trust Services has already moved. In an incident notice published yesterday, it said it highly discourages intermediates that chain up to its GTSR4 root and the GlobalSign ECC Root CA - R4, and it recommends moving to RSA certificates under GTS R1.
+Certificates chaining to GTS R1 are now its default issuance until further notice, and it aims to stop issuing from the discouraged chains by the end of next week.
+The policy's backdrop is the NSA warning issued earlier this week. The U.S. National Security Agency advised an immediate move to post-quantum cryptography for national security systems, citing private disclosures of discoveries that affect the security of some cryptographic systems in use.</description>
+      <guid isPermaLink="false">https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Sat, 05 Dec 2026 11:17:01 +0000</pubDate>
+      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+    </item>
+    <item>
+      <title>The State of Cybersecurity in the Age of AI</title>
+      <link>https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html</link>
+      <description>Insights and innovations from the companies shaping what comes next
+Featuring:
+Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to exploit identities, vulnerabilities, and gaps in visibility. At the same time, organizations are introducing AI agents capable of accessing data, interacting with systems, and taking action, creating new questions around security, accountability, and control.
+This report examines how the cybersecurity industry is responding to these changes. From formal verification and identity security to threat detection, security operations, cloud protection, and AI governance, it explores how organizations are strengthening trust, improving visibility, and adapting their defenses. Across these areas, the focus is on connecting security capabilities, making better use of intelligence and automation, and maintaining control as digital environments become more complex and autonomous.
+Read the full report here: https://report.papryon.com/thehackernews-report
+Formal Verification &amp; Assurance — CertiK
+CertiK is advancing security and assurance across blockchain, digital assets, and critical software through formal verification, audits, and continuous monitoring. Its work is increasingly extending into AI infrastructure, where mathematical proofs can help establish the correctness and reliability of the software underpinning AI systems.
+“Our mission is to build the trust infrastructure for the digital economy, and formal verification is how we prove it, not just promise it.”
+— Ronghui Gu, Co-Founder &amp; CEO, CertiK
+Website: certik.com
+Read the full section: https://report.papryon.com/thehackernews-report#page/4
+Security Operations — Strike48
+Strike48 provides an agentic orchestration platform that connects security and IT operations across an organization's existing technology stack. Its pre-built AI agents support alert triage, investigation, threat hunting, and detection engineering, while deterministic workflows and customizable controls help teams automate operations with greater consistency and oversight.
+“The organizations that win the next decade of security won't be the ones with the most AI. They'll be the ones that trust their AI enough to let it act.”
+— Tim Leehealey, Co-Founder and President, Strike48
+Website: strike48.com
+Read the full section: https://report.papryon.com/thehackernews-report#page/6
+Network &amp; Data Security — Red Access
+Red Access provides agentless security across browsers, desktop applications, and other working environments, focusing on the activity taking place within user sessions. Its platform connects visibility across different applications and protects sensitive information through controls covering data loss prevention, AI usage, phishing, and emerging risks such as employee-built applications.
+“Security teams are drowning in categories, and users are still pasting sensitive data into tools nobody can see. That gap is the problem we exist to close.”
+— Dor Zvi, Co-Founder and CEO, Red Access
+Website: redaccess.io
+Read the full section: https://report.papryon.com/thehackernews-report#page/8
+Identity &amp; Access Management — Agen.co
+Agen.co provides identity-native governance for AI agents, ensuring that every action is linked to an accountable human identity and evaluated as it happens. Its platform applies real-time access decisions across endpoints, browsers, model connections, and enterprise applications, helping organizations manage agent permissions and prevent unauthorized activity without slowing down operations.
+“Most competitors govern the agent.</description>
+      <guid isPermaLink="false">https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Sat, 05 Dec 2026 11:16:48 +0000</pubDate>
+      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+    </item>
+    <item>
+      <title>Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks</title>
+      <link>https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html</link>
+      <description>The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild.
+The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below -
+- CVE-2026-58072 (CVSS score: 9.0) - A vulnerability allowing arbitrary file write on the management server, which can lead to remote code execution.
+- CVE-2026-58073 (CVSS score: 9.5) - A vulnerability allowing an unauthenticated attacker to impersonate a managed agent and obtain that agent's credentials.
+"Open-source reporting indicates that CVE-2026-58072 and CVE-2026-58073 are being exploited in the wild," the Cyber Centre said.
+There are currently no details on how the two security flaws have been exploited, and if those attacks have been successful. It's worth noting that both the vulnerabilities were added to the E.U. Known Exploited Vulnerabilities (KEV) catalogue on November 23, 2026.
+8 OpenEMR Flaws Exploited
+Over the past month, threat actors have also been observed exploiting eight OpenEMR vulnerabilities, a day after more than 100 security flaws were publicly disclosed. According to VulnCheck, more than 1,000 OpenEMR-specific attacks have been recorded against its honeypot network starting November 9, 2026, from 12 IP addresses.
+The vulnerabilities are listed below -
+- CVE-2026-24849 (CVSS score: 9.9) - Arbitrary file read
+- CVE-2026-32238 (CVSS score: 9.1) - Command injection
+- CVE-2026-126443 (CVSS score: 6.5) - Patient Finder authentication bypass
+- CVE-2026-124446 (CVSS score: 8.7) - Arbitrary file read/write
+- CVE-2026-124450 (CVSS score: 9.3) - Arbitrary file read/write
+- CVE-2026-124469 (CVSS score: 9.4) - SQL injection
+- CVE-2026-124488 (CVSS score: 8.6) - Encounter form bypass
+- CVE-2026-124490 (CVSS score: 9.4) - Arbitrary file read/write
+"Attackers stole database credentials, deployed web shells, and executed a multi-architecture implant featuring multiple layers of persistence and an SSH backdoor," VulnCheck said.
+"They came equipped with private exploit tooling, multi-stage attack chains, and clear objectives: steal database credentials, plant web shells, and establish persistent access. One particularly interesting actor hosted their own payload delivery infrastructure, attempted to download shell scripts onto targets, and self-identified as an 'authorized lab' while attacking honeypots across five countries."
+In the web shell campaign, unknown threat actors progressed from database credential theft to web shell deployment to verification of the payload on disk, allowing the intruders to read and write arbitrary files from the server, in under four minutes.
+To defend against the threat, users are advised to update to version 8.5.0, released on October 26, 2026. If immediate patching is not an option, it's essential to restrict direct internet access to the affected systems. For vulnerable instances that are publicly accessible, users are recommended to check for web shells and SSH keys.</description>
+      <guid isPermaLink="false">https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Sat, 05 Dec 2026 11:04:59 +0000</pubDate>
+      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+    </item>
+    <item>
+      <title>K5-K: Why Ukraine Is Struggling To Counter Russia's Newest Jet-Powered Drone</title>
+      <link>https://www.rferl.org/a/k5-k-new-jet-drone-unjammable-navigation-russia-war-ukraine/33913466.html</link>
+      <description>Russia is fine-tuning a new aerial weapon that Kyiv is struggling to counter due to its speed and a navigation system capable of overcoming electronic jamming, analysts say.
+Recent daylight strikes that killed dozens of civilians resulted in several clear images of the hybrid missile drones being used to target Kyiv and other Ukrainian cities, including the newest variant, dubbed the Geran 5 K5-K.
+The jet-powered device features a trinity of characteristics that have made it grimly successful for the Kremlin.
+"Getting the munition onto the target matters as much as getting through air defenses," Tomas Nagy, a senior research fellow at GLOBSEC told RFE/RL. "It's usually either maneuver or speed, and Russia is trying to have both: a fast drone that can still maneuver, with guidance that is hard to interfere with, all at the low end of the cost scale."
+"That's why the K5-K exists," he added.
+While the precise cost of the K5-K remains unclear, the US Army's military equipment database puts the estimated unit cost of the previous iteration of the Geran-5 at between $100,000 and $150,000.
+To counter electronic jamming deployed by Ukrainian forces during drone barrages, the K5-K is equipped with a guidance system that uses cameras to compare real-time imagery with a preloaded database of terrain and target-area images.
+The process takes place entirely onboard the drone, using a Chinese-made microprocessor, which makes the system difficult to disrupt through electronic warfare alone.
+By contrast, Russian-made drones operating without optical terrain-matching navigation have frequently been seen circling aimlessly outside Ukrainian cities after losing signal amid Ukrainian jamming efforts.
+The K5-K was first identified in late September. Its detailed specifications were published by Ukraine's military intelligence service (HUR) in November, after a downed specimen was recovered nearly intact the previous month from a field in the country's southern Odesa region. An examination revealed that most of the weapon's electronic components had been sourced from the United States, despite sanctions.
+It remains unclear how much the K5-K relies on daylight and clear weather for target acquisition. Nagy said its daytime use "may make maneuvering easier, but it also fits Russia's operational objective: to hit population centers, terrorize people, and impose costs on the leadership."
+"The message is that there is no escape from Russian punishment, day or night, big city or small town, near or far from a military target," he added. "That is why we see higher-intensity use during the day."
+According to HUR, the K5-K travels at speeds of more than 450 kilometers per hour (kph) and is classified by the military agency as a small cruise missile. The weapon can reportedly fly at altitudes of up to 6 kilometers or descend to tree-skimming height.
+Those flight capabilities make it difficult to intercept, except with sophisticated air-defense missiles or fighter jets, both of which are in short supply for Ukraine.
+A video posted on social media in early December showed a K5-K flying at around 80 meters above rooftops in the southwestern outskirts of Kyiv before banking and slamming into a high-rise building.
+Previously, Russia's slower propellor-driven drones were frequently shot down by Ukrainian machine gun teams that benefited from a relatively long engagement envelope in which drones were visible and within range. Newer jet-powered variants, however, reduce that window to seconds at low altitude, and put them out of range entirely at high altitude.
+Widely publicized interceptor drones fielded by Ukraine are capable of outpacing some of Russia's jet-powered drones, with one apparently catching a K5-K.</description>
+      <guid isPermaLink="false">https://www.rferl.org/a/k5-k-new-jet-drone-unjammable-navigation-russia-war-ukraine/33913466.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Sat, 05 Dec 2026 10:01:30 +0000</pubDate>
+      <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
+    </item>
+    <item>
+      <title>Belarus Plans Amnesty To Bring Women Home To Families, But Not Political Prisoners</title>
+      <link>https://www.rferl.org/a/belarus-amnesty-women-political-prisoners-families/33913395.html</link>
+      <description>Belarus declared 2026 the "Year of the Belarusian Woman," and authorities have spent it promoting traditional family values and women's role in society.
+A proposed amnesty was presented in similar terms, with the presidential press service saying it was based on "humanism, respect for women and maternal feelings" and intended to help reunite families.
+But the measure excludes women convicted of "extremist" and other specified offenses, including charges frequently used in politically motivated cases.
+Parliament passed the bill in its first reading on December 4, and Interior Minister Ivan Kubrakou told lawmakers it would cover 796 people -- women in specified categories as well as men who committed crimes as minors.
+This includes pregnant women, mothers of three or more children, pensioners, women with disabilities or certain serious illnesses, women with minor children, and women convicted of offenses committed through negligence or recklessness.
+Depending on the category, eligible prisoners will either be released or have their sentences reduced by up to three years.
+As of early December, about 115 women recognized as political prisoners by human rights groups were behind bars in Belarus, some still awaiting trial.
+RFE/RL's Belarus Service has previously reported on harsh prison conditions, including overcrowding, intrusive searches, humiliating treatment by male guards, and poor food.
+Belarusian authorities deny the existence of political prisoners, many of whom have been convicted on extremism-related charges.
+Volha Chuprys, deputy head of the presidential administration, said the amnesty would exclude people convicted of "aggravated intentional murder," crimes against minors, failure to pay child support, and "extremist offenses."
+It would also not apply to prisoners who "maliciously violate" prison rules, she said.
+'Living On Hope'
+Belarusian authorities began arresting people en masse in 2020 in a violent crackdown on widespread protests sparked by a presidential election that cemented strongman Aleksandr Lukashenko's grip on power and was widely condemned as rigged.
+Since then, nearly 5,000 people have been recognized as political prisoners, according to human rights group Vyasna.
+Political prisoners have been largely excluded from the four general amnesties passed since 2020. Most large-scale releases of political prisoners in recent years, however, have come through individual pardons by Lukashenko.
+According to Uladz Labkovich, a Vyasna activist and former political prisoner, even those jailed on political grounds closely follow news of potential amnesties, hoping the next one will be different.
+"Prisoners in colonies live on hope," Labkovich told RFE/RL.</description>
+      <guid isPermaLink="false">https://www.rferl.org/a/belarus-amnesty-women-political-prisoners-families/33913395.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Sat, 05 Dec 2026 08:20:56 +0000</pubDate>
+      <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
+    </item>
+    <item>
+      <title>F-16 Pilot Rescued By Drone Boat After Jet Crashes In Strait Of Hormuz</title>
+      <link>https://www.twz.com/air/f-16-pilot-rescued-by-drone-boat-after-jet-crashes-in-strait-of-hormuz</link>
+      <description>A U.S. Air Force F-16 Fighting Falcon pilot is safe after his aircraft crashed in the Strait of Hormuz on Friday, President Donald Trump confirmed. The pilot was rescued by a drone boat, according to published reports.
+
+The cause of the mishap is not immediately known, though Trump suggested the jet might have been hit by Iranian air defense fire.
+
+“The pilot’s fine,” Trump said in response to a reporter’s question.
+
+Asked what caused the crash, Trump said, “I mean we don’t know exactly yet. Could have been hit or it could have been some kind of a problem with the plane itself, but maybe he was hit, you know, if you shoot enough every once in a while you hit something, but he’s in good shape – great shape actually.”
+
+President Trump on F-16 jet down over Strait of Hormuz: "The pilot's fine…We don't know exactly yet, could have been hit or could have been some kind of problem with the plane itself." pic.twitter.com/GaQN5Q6DQ7
+
+— CSPAN (@cspan) December 5, 2026
+
+According to The Washington Post, the Pentagon “is treating the incident, involving an F-16, as a likely shoot-down by Iranian forces using a surface-to-air missile.”
+
+Drone Boat Carries Out Another Rescue
+
+The Wall Street Journal, which was the first to report the crash, said “a Saronic Corsair drone boat was involved in the rescue.”
+
+This marks the second known time a Corsair safely recovered down U.S. aviators.
+
+Prototype to production in under 12 months. The @Saronic OTA proves how we’ll build a hybrid manned–unmanned Fleet: open competition, real contracts, real hardware for Sailors and Marines not slides. This is now the standard. pic.twitter.com/cC9DG7jTiW
+
+— Archive: Secretary of the Navy John C. Phelan (@SecNavPhelan) December 8, 2025
+
+In June, the crew of an AH-64 Apache shot down by Iran near the Strait of Hormuz was rescued by a Corsair. That was the first rescue by an uncrewed surface vessel in history.
+
+Drone boats, also known as uncrewed surface vessels (USVs), have also been used as strike weapons by U.S. Central Command (CENTCOM). In July, several took part in an attack on Iranian targets, the first time the U.S. ever used USVs to carry out an attack.
+
+The drone boats “successfully struck a submarine and ship maintenance facility in Iran,” the command stated on X at the time. “Three Corsair unmanned surface vessels hit the port at Bandar Abbas Naval Base, marking the first time American forces have employed sea drones in combat operations. Last night’s strikes degraded Iran’s ability to continue attacking commercial shipping.”
+
+Yesterday, using multiple one-way attack surface drones, CENTCOM forces successfully struck a submarine and ship maintenance facility in Iran. Three Corsair unmanned surface vessels hit the port at Bandar Abbas Naval Base, marking the first time American forces have employed sea… pic.twitter.com/bOM2kmgRxz
+
+— U.S. Central Command (@CENTCOM) July 13, 2026
+
+The Corsair, which the manufacturer also calls an autonomous surface vessel (ASV), is a 24-foot-long drone boat with a speedboat-like design that was first unveiled in 2024. The manufacturer says it has a maximum range of 1,000 nautical miles, a top speed of 35 knots, and a 1,000-pound payload capacity.
+
+As we previously reported, the drone boats are operated by the U.S. Navy Fifth Fleet’s Task Force 59. Established in 2021, the task force has been charged with helping expand the service’s operational use of uncrewed platforms, as well as artificial intelligence (AI) and machine learning-driven capabilities, across the Middle East. It has operated an array of different types of USVs, as well as uncrewed aerial systems, over the years.</description>
+      <guid isPermaLink="false">https://www.twz.com/air/f-16-pilot-rescued-by-drone-boat-after-jet-crashes-in-strait-of-hormuz</guid>
+      <category>ft:ok</category>
+      <pubDate>Sat, 05 Dec 2026 07:20:10 +0000</pubDate>
+      <source url="https://www.twz.com/feed">TWZ</source>
+    </item>
+    <item>
+      <title>Trump Warns Iran As US Pilot Rescued After F-16 Crashes Near Hormuz</title>
+      <link>https://www.rferl.org/a/us-f16-crash-hormuz-pilot-rescue-iran-trump/33913798.html</link>
+      <description>WASHINGTON -- A US fighter pilot was rescued by a drone boat after ejecting from an F-16 near the Strait of Hormuz on December 4, a US official told RFE/RL, as investigators examined whether the aircraft was brought down by Iranian fire.
+The crash came as President Donald Trump warned that Washington could resume strikes on Iran at any time unless a lasting agreement was reached.
+The pilot spent less than an hour in the water, according to US media reports citing American officials. An unmanned surface vessel, identified as a Saronic Corsair drone boat, made the initial pickup before the pilot was transferred to a US Air Force search-and-rescue team.
+Speaking to Fox News while in California, US President Donald Trump said the pilot was in "great shape" but acknowledged that the cause of the crash remained unknown.
+"We don't know exactly yet. Could have been hit or it could have been some kind of a problem with the plane itself, but maybe he was hit, you know. If you shoot enough, every once in a while you hit something," Trump said.
+Iran's military command said on December 5 that the jet lost was downed by friendly fire. A US Central Command (CENTCOM) statement said "the exact cause of the incident is under investigation."
+The Washington Post reported, citing a US official, that the Pentagon was treating the incident as a likely shootdown by Iranian forces using a surface-to-air missile. CBS News also reported that investigators believed a missile may have struck the aircraft.
+Another US official confirmed to RFE/RL that the pilot was rescued by a drone boat. He said it was not yet clear whether Iran was responsible.
+Retaliation Could Fuel Escalation
+Analysts say an Iranian shootdown would likely draw US retaliation, though the pilot's rescue could lessen the risk of a major escalation.
+"There has been a fairly consistent tit-for-tat pattern of activity in and around the [Strait of Hormuz] over the past month or two, so it seems likely the US will find some way to retaliate if indeed the F-16 was shot down by Iran," Jonathan Schroden, chief research officer at the Center for Naval Analyses, told RFE/RL.
+"The likelihood of US escalation, though, would be higher had the pilot not been safely recovered," he added, saying that the United States had already lost considerable numbers of air assets during the war, meaning another aircraft might not, by itself, trigger a major escalation.
+Trump struck a defiant tone on December 4 at the Reagan National Defense Forum in Simi Valley, California, claiming the US had defeated Iran economically and militarily and could resume attacks whenever it chose.
+"We can go in very quickly, very soon," he said. "We can wait a little while. We can finish them off whenever we want. But we're waiting for them. We're trying to be nice."
+In a separate interview with Fox News, Trump put the onus on Tehran to avert another escalation.
+"They want to make a deal, but we have to have a deal that's going to last," he said, adding that Washington would strike Iran again otherwise.
+Hormuz Security Remains Fragile
+The crash highlights the continuing dangers facing US forces and commercial shipping around the Strait of Hormuz, a vital energy corridor that Iran has severely disrupted since the conflict erupted in late February.
+A US official told RFE/RL that American forces were intercepting roughly a dozen Iranian missiles or drones daily.
+On December 5, CENTCOM also said American forces had destroyed another Iranian sea drone suspected of attempting to lay mines in the strait -- the second such drone destroyed in a week.
+CENTCOM has said more than 4,000 commercial vessels have transited the waterway under US military protection in recent months.</description>
+      <guid isPermaLink="false">https://www.rferl.org/a/us-f16-crash-hormuz-pilot-rescue-iran-trump/33913798.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Sat, 05 Dec 2026 06:16:05 +0000</pubDate>
+      <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
+    </item>
+    <item>
+      <title>Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months</title>
+      <link>https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html</link>
+      <description>A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno.
+The spyware, dubbed UltraMob, was available on the app marketplace under the name MySupport and targeted iPhone users in Italy. Statistics available on Sensor Tower show that the app was published by a developer named MKV Srls on March 31, 2026, and downloaded fewer than 5,000 times. It's no longer active on the App Store.
+What makes the framework stand out is not only its cross-platform nature, but also its use of an Apple shortcut as an activation mechanism for the infection. A shortcut, created and shared via the built-in Shortcuts app, refers to a custom automated workflow that chains multiple app actions together so they run with a single tap or voice command.
+"We attribute UltraMob to Robco SpA, with MKV Srls used as a disposable publisher identity on the App Store, and both companies tied to Makrovision Srl through their common administrator," Osservatorio Nessuno said.
+According to the App Store listing, the app claimed to help users "understand what's really happening to your network and calls when something isn't working as it should." It also included displaying nearby cell towers and accessing technical information to identify "issues related to coverage or signal quality."
+Infrastructure linked to the operation includes two parts: phishing portals and spyware domains. The phishing infrastructure includes multiple websites, each masquerading as Italian mobile operators, such as Very Mobile, TIM, Vodafone, WindTre, Lyca Mobile, and Kena Mobile.
+Every website is assessed to be a clone of the legitimate support page, incorporating two extra buttons that offer the ability to download or install a program named "Smart Scan." Regardless of the button clicked, both actions lead to the download of an APK file containing the Android version of the spyware. This indicates that Android users are lured into sideloading the app.
+In at least one case, the phishing pages come with instructions that guide the victim to turn off Google Play Protect, an always-on security system built into Android that scans the device for harmful apps, enables the option to install apps from unknown sources, and ultimately grants it accessibility permissions.
+Another phishing domain mimicking Lotto Italia, the Italian website for the Lotto game, features a link to an iOS Shortcut that, once executed, invokes the MySupport app ("com.mkv.MobAssistance") and extracts two values: a URL pointing to the spyware command-and-control (C2) backend and an encrypted device identifier ("deviceID").
+"However, by default the deviceID is empty, and a request to the C2 URL returns a boolean false, halting the Shortcut execution," Osservatorio Nessuno said.
+The app also supports a "Pro" version that can be activated by entering a code. From then on, every time the shortcut is launched, it switches to an alternate execution path that checks if the deviceID value is not empty and proceeds to establish a C2 connection over a WebSocket channel.
+Once the code is redeemed, the application also sends to the C2 server a unique Apple Push Notification service (APNs) device token, allowing the operators to send push notifications to the victim's phone.
+It's suspected that the redeem mechanism is a method used to avoid infecting every user who installs the app. The redeem code is likely shared with users deemed of interest to the operators via some other means, such as a phone call or an SMS. Exactly how the victim is directed to download and run the shortcut is not known.</description>
+      <guid isPermaLink="false">https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Sat, 05 Dec 2026 05:55:22 +0000</pubDate>
+      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+    </item>
+    <item>
+      <title>CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation</title>
+      <link>https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html</link>
+      <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them.
+The vulnerabilities are listed below -
+- CVE-2026-80325 (CVSS score: 9.3) - An incorrect permission assignment for a critical resource vulnerability in PingIDM that could allow an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server and gain unauthorized control over the application.
+- CVE-2026-80326 (CVSS score: 9.3) - An improper preservation of permissions vulnerability that could allow a lower privileged user to bypass field-level access controls through managed object copying and allow the user to obtain elevated privileges or gain unauthorized control over the application.
+- CVE-2026-139934 (CVSS score: 9.8) - An incorrect authorization vulnerability in Microsoft Azure API Management that could allow an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations
+Neither CISA nor Ping Identity has publicly released indicators of compromise (IoCs) associated with the exploitation activity, victim details, or threat actor attribution. Ethiack security researcher Bruno Mendes has been credited with discovering and reporting the flaws.
+As for CVE-2026-139934, its addition to KEV catalog comes a little over a week after Norway's National Security Authority (NSM) disclosed that the security flaw was being used to target energy companies in the country. The issue impacts only the APIM classic tier. APIM v2 and Consumption tiers are not affected.
+"An unauthorized attacker could send specially crafted requests over a network to an affected Azure API Management (APIM) instance," Microsoft said in an advisory released this week. "Successful exploitation could allow an actor to perform administrative operations, including secrets management, against Azure API Management services."
+The tech giant also confirmed that the platform issue was addressed on November 19, 2026, and noted that there is no downloadable security update available. However, it cautioned the remediation does not invalidate previously exposed credentials.
+"For exposed instances, rotate credentials and secrets stored in APIM, and rotate secrets stored in Azure Key Vault that are referenced by APIM," it added. "Investigate any unexpected activity on the systems and services these credentials and secrets grant access to."</description>
+      <guid isPermaLink="false">https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Sat, 05 Dec 2026 05:51:09 +0000</pubDate>
+      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+    </item>
     <item>
       <title>Trump uses Reagan forum speech to defend foreign policy record</title>
       <link>https://breakingdefense.com/2026/12/trump-uses-reagan-forum-speech-to-defend-foreign-policy-record/</link>
@@ -1919,29 +2168,6 @@ The resulting environment facilitates the sharing of unclassified data at the ta
       <source url="https://www.defensenews.com/arc/outboundfeeds/rss/">Defense News</source>
     </item>
     <item>
-      <title>Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns</title>
-      <link>https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html</link>
-      <description>Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027.
-From that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA's key in the chain, not a website's own P-256 certificate key.
-The change comes a day after a U.S. government warning about cryptographic discoveries disclosed by artificial intelligence companies. The announcement itself does not mention that warning, and says only that the company is speeding up its post-quantum work because the urgency has grown.
-The plan is to "stop trusting Certification Authority (CA) keys using ECDSA P-256 (secp256r1)," as the announcement puts it.
-Affected sites need a replacement certificate whose chain contains no P-256 CA key before the deadline, ideally issued under a CA that follows the CNSA 1.0 algorithm suite, Chrome's announcement says. The company has contacted all CAs that use the affected keys, and it has not published a list of them. That leaves operators 101 days.
-Two further recommendations are separate tasks: moving a site's own server keys off P-256 and enabling hybrid key agreement with X25519MLKEM768 to protect the traffic itself. Neither one addresses the chain requirement.
-An issuance analysis published yesterday by ctlogs.dev, a French certificate transparency search service, counted 629.3 million new TLS certificates in November. Of those, 173.2 million, or 27.5%, were signed by the 64 issuing CAs whose keys use P-256.
-Those figures count certificates, not websites, and one month of new issuance rather than everything now in use. They also check only the CA that directly signed each certificate, so chains with a P-256 key higher up are missed, and the site calls its count a lower bound. P-256 is far more common as a site key, on 50.8% of the month's certificates, and a site key alone does not put a chain under the new rule.
-The largest issuers in the affected category include Google's own CA, Google Trust Services, as well as ZeroSSL, SSL.com and Sectigo, according to the analysis.
-A certificate survey published today by JP Caparas at the tech news site Sulat found eight of 39 well-known sites chaining through a P-256 CA key at the time of his checks, among them bitcoin.org, Coinbase, Signal, Visa and Intel.
-Six of the eight passed through Google Trust Services' WE1 intermediate, whose key is P-256 even though the root above it uses P-384, which is why the whole chain needs checking rather than the root or the site key alone. The other two ran through intermediates operated under SSL.com and Sectigo.
-The sample was small and not random, and chains can differ by client and change at renewal, the author notes. A spot check by The Hacker News today found the same P-256 WE1 intermediate serving npmjs.com.
-Google Trust Services has already moved. In an incident notice published yesterday, it said it highly discourages intermediates that chain up to its GTSR4 root and the GlobalSign ECC Root CA - R4, and it recommends moving to RSA certificates under GTS R1.
-Certificates chaining to GTS R1 are now its default issuance until further notice, and it aims to stop issuing from the discouraged chains by the end of next week.
-The policy's backdrop is the NSA warning issued earlier this week. The U.S. National Security Agency advised an immediate move to post-quantum cryptography for national security systems, citing private disclosures of discoveries that affect the security of some cryptographic systems in use.</description>
-      <guid isPermaLink="false">https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html</guid>
-      <category>ft:ok</category>
-      <pubDate>Fri, 04 Dec 2026 09:56:39 +0000</pubDate>
-      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-    </item>
-    <item>
       <title>Meta faces massive EU fine over Facebook, Instagram scam ads</title>
       <link>https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/</link>
       <description>The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions.
@@ -2076,44 +2302,6 @@ The fix picture is uneven across the last three releases.</description>
       <guid isPermaLink="false">https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html</guid>
       <category>ft:ok</category>
       <pubDate>Fri, 04 Dec 2026 07:26:58 +0000</pubDate>
-      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-    </item>
-    <item>
-      <title>U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs</title>
-      <link>https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html</link>
-      <description>The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme.
-As part of the National Cyber Action Plan due to be announced later this month, hospitals, councils, and schools will be banned from paying ransoms following ransomware attacks. It will also require medium- and large-sized private-sector organizations to report attacks.
-These entities will be required to report a ransomware attack within 72 hours of discovery, and submit a detailed report after 28 days. Other organizations not covered by the ban should notify the government within 24 hours of making a ransom payment.
-"The targeted ban will undercut the lucrative business model that fuels the crime, making critical sectors a less attractive target and deterring criminals," the U.K. Cabinet Office said in a press statement. "The mandatory reporting requirement for medium and large businesses will ensure government, law enforcement, and intelligence agencies have the information they need to track and investigate criminals."
-Businesses that are not required to report will be encouraged to report the incidents voluntarily. More than 300 organizations are estimated to have reported such attacks over the past year through its Report Fraud initiative.
-In addition, the payment ban will be supported by £90 million ($116.5 million) of investment for small- and medium-sized businesses. The funding is expected to go toward ensuring organizations across the U.K. to access expert services from the National Cyber Security Centre (NCSC) to defend against cyber threats and respond effectively to incidents.
-Since 2024, the U.K. government said it has sanctioned 63 Russian-speaking ransomware criminals, who have caused millions of dollars of damage to UK organizations. Cyber attacks have cost U.K. organizations nearly £15 billion ($19.4 billion) each year.
-"Through our National Cyber Action Plan, we will take decisive action to put a stop to this extortion racket and significantly boost our country's cybersecurity," Security Minister Dan Jarvis said. "We are making the U.K. a much harder target, forcing cyber criminals to think twice before attacking our critical services."
-The development comes as ransomware continues to be a persistent threat, with more than 1,100 attacks recorded in November 2026, up from 1,040 logged in October. The vast majority of the attacks have targeted businesses, government entities, healthcare companies, and educational institutions.
-The most prolific ransomware groups during the time period were N0n (124), The Gentlemen (116), INC (82), Qilin (78), and PixelLeaks (43). The U.S. was the most attacked country with 543 ransomware intrusions, followed by Canada (60), Germany (49), the U.K. (35), and India (31).</description>
-      <guid isPermaLink="false">https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html</guid>
-      <category>ft:ok</category>
-      <pubDate>Fri, 04 Dec 2026 07:08:57 +0000</pubDate>
-      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-    </item>
-    <item>
-      <title>Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign</title>
-      <link>https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html</link>
-      <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.
-The vulnerability, CVE-2026-87887 (CVSS score: 7.5), has been described as a case of incorrect authorization leading to sensitive information disclosure.
-"Acronis Backup plugin for cPanel and WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure," CISA said.
-The issue impacts the following products -
-- Acronis Backup plugin for cPanel and WHM (Linux) before build 1.9.3.1031
-- Acronis Backup extension for Plesk (Linux) before build 1.8.12.659
-Customers who are on version 1.9.4 are advised to downgrade to version 1.9.3 to apply the hotfix, while a fixed build is being prepared. To downgrade to the previous version, Acronis has provided the command below that can be run with root privileges (for example, with sudo) -
-rpm -Uvh --oldpackage 'https://dl.acronis.com/u/ci/cpanel/stable/rpm/acronis-backup-cpanel-1.9.3-1031.el7.x86_64.rpm'
-"Exploitation of this vulnerability has been detected in the wild in limited, targeted attacks against Acronis Backup plugin for cPanel and WHM deployments," Acronis said in its advisory. But it did not disclose additional details related to the attacks.
-The company is also urging users to check for unexpected changes to protection plans and unknown pre/post commands configured in Backup Options.
-In light of active exploitation, Federal Civilian Executive Branch (FCEB) agencies are required to apply fixes for the flaw by December 17, 2026.
-CVE-2026-87887 is the second flaw impacting the same product after CVE-2026-87886 (CVSS score: 7.8) to be weaponized in real-world attacks. CVE-2026-87886 was added to CISA's KEV catalog on September 16, 2026.</description>
-      <guid isPermaLink="false">https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html</guid>
-      <category>ft:ok</category>
-      <pubDate>Fri, 04 Dec 2026 04:19:14 +0000</pubDate>
       <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
     </item>
     <item>
@@ -2524,59 +2712,6 @@ Crewed and uncrewed LDMF models with the main weapons bays open. via Chinese int
       <source url="https://www.twz.com/feed">TWZ</source>
     </item>
     <item>
-      <title>USAF ‘Fighter Drones’ Fly Cross-Country To Their First Large Scale Exercise</title>
-      <link>https://www.twz.com/air/usaf-fighter-drones-fly-cross-country-to-their-first-large-scale-exercise</link>
-      <description>U.S. Air Force YFQ-42 Vengeance and YFQ-44 Fury Collaborative Combat Aircraft (CCA) drones are off for their first appearance at a large-force employment (LFE) exercise. Sending the CCAs to the latest iteration of Exercise Emerald Flag will provide an important new opportunity to explore how they will work together with crewed fighters in the context of a larger operational scenario. The Air Force continues to lay the groundwork for fielding its first operational CCAs, but the service still has challenges to address.
-
-“CCA aircraft have departed Creech [Air Force Base in Nevada] for participation in their first Emerald Flag test event,” an Air Force spokesperson confirmed to TWZ this morning. “To protect operational security, additional details of their travel will not be provided.”
-
-C. Mark Brinkley, a spokesperson for the YFQ-42’s manufacturer, General Atomics, declined to comment when asked for more information. We also reached out to Anduril, which makes the YFQ-44, and were directed to the Air Force. The Air Force has ordered production batches of Vengeance and Fury drones under the first phase, or Increment 1, of its CCA program. The service is aiming to have a fleet of at least 500 CCAs by 2032, which could be further bolstered by future Increment 2 designs.
-
-A composite image showing the FQ-42 and FQ-44 designs together with their new official nicknames. USAF
-
-Online flight trackers had earlier spotted two YFQ-42s and two YFQ-44s heading out from Creech. Tracking data showed the quartet of drones subsequently touched down at Tyndall Air Force Base in Florida.
-
-WILD 01/02 along with CUJO 01/02 departed Creech AFB just after midnight local time this morning enroute to exercise Emerald Flag at Tyndall AFB working NELLIS CONTROL.
-
-First large-force CCA integration: Emerald Flag 2026 marks the first large-force employment exercise involving… pic.twitter.com/5lMwEuSZd8
-
-— Thenewarea51 (@thenewarea51) December 3, 2026
-
-New CCAs On the move to Tyndall
-
-4 of the US Air Force's in-test Collaborative Combat Aircraft (CCAs) are en-route to Tyndall from Creech this morning, the 4 believed to be:
-
-YFQ-44A "CUJO01" 25-1002 #AF9B5F (TBC)
-YFQ-44A "CUJO02" 25-1004 #AED49D (TBC)
-YFQ-42A "WILD01" 25-1003… pic.twitter.com/lNv5ubx6mQ
-
-— DefenceGeek (@DefenceGeek) December 3, 2026
-
-Joint deployment out of Creech:
-
-The Anduril YFQ-44A Fury CCA 2x en-route to Eglin (?)with YFQ-42A Vengeance 2x support CCA's to possibly take part in Emerald Flag being held there the month of December 2026.
-
-This is their first LFE deployment.
-
-Anduril YFQ-44A Fury CCA… pic.twitter.com/XeEoHLIV2P
-
-— 1776Girl (@sipjack1776) December 3, 2026
-
-The Air Force previously announced its plan to send CCAs to Emerald Flag this month.
-
-“We have not yet done a LFE with these [CCAs], for real,” Lt. Col. Lyndon “OTTO” Bartlett had said during a panel at the Air &amp; Space Forces Association’s (AFA) 2026 Air, Space &amp; Cyber Conference in September. “That’ll be our first tip dip [sic] of the toe in an actual force integration.”
-
-Bartlett is Director of Operations for the Experimental Operations Unit (EOU) at Nellis Air Force Base in Nevada. The squadron-sized EOU is a focal point for current efforts to ready its CCA for operational fielding toward the end of the decade.
-
-The Air Force’s 96th Test Wing at Eglin Air Force Base, which lies just to the northwest of Tyndall along the Florida Panhandle, has been leading Emerald Flag exercises since 2020. Crewed and uncrewed aircraft taking part in those events do routinely operate bases besides Eglin.
-
-Eglin has been a hub for advanced drone test and evaluation activities, and not just in support of Air Force programs, for years now. Tyndall also has a long history as a launch point for target drones, including full-scale QF-16 “Zombie Vipers,” in support of exercises and test activities in the extensive ranges out in the Gulf.</description>
-      <guid isPermaLink="false">https://www.twz.com/air/usaf-fighter-drones-fly-cross-country-to-their-first-large-scale-exercise</guid>
-      <category>ft:ok</category>
-      <pubDate>Thu, 03 Dec 2026 18:59:19 +0000</pubDate>
-      <source url="https://www.twz.com/feed">TWZ</source>
-    </item>
-    <item>
       <title>Polish prime minister Donald Tusk alleges NSO Group access to eavesdropping</title>
       <link>https://cyberscoop.com/poland-tusk-nso-group-pegasus-spyware-access/</link>
       <description>Polish Prime Minister Donald Tusk said Wednesday that Pegasus spyware maker NSO Group “had full access” to information the former governing party of the country collected from eavesdropping on communications involving himself and others — the latest allegation that the firm has greater entrée to the information its spyware gathers than previously claimed or known.
@@ -2616,29 +2751,6 @@ Prosecutors also said Tuesday that they had charged nine individuals related to 
       <source url="https://cyberscoop.com/feed/">CyberScoop</source>
     </item>
     <item>
-      <title>Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets</title>
-      <link>https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html</link>
-      <description>A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block.
-The bug, tracked as CVE-2026-139281, is rated 9.1 out of 10 by Red Hat and requires no credentials or user interaction. It comes into play only where fragmented IPv6 traffic reaches a vulnerable kernel.
-Kernel updates with the fix began shipping last week for the maintained stable branches, but Debian's stable releases are still waiting for patched packages, and Ubuntu is still evaluating its kernels. No attacks using the flaw have been confirmed in public sources as of publication.
-Netfilter is the packet-filtering framework inside the Linux kernel, and conntrack is the part of it that records network connections so that stateful rules written with iptables or nftables can act on them.
-The bug sits in the code that reassembles fragmented IPv6 packets, in net/ipv6/netfilter/nf_conntrack_reasm.c.
-That code stores the position of one header field in a variable that can only hold values up to 255. A long chain of IPv6 extension headers pushes the field past that limit, the stored position wraps around, and the wrong byte of the packet is overwritten during reassembly.
-Conntrack can then record a different destination than the one the kernel actually delivers the packet to. In the example in the fix, a two-fragment packet is recorded as traffic to UDP port 53, the DNS port, while its payload is delivered to UDP port 9999, so filtering rules that rely on the record can pass traffic they were meant to stop.
-The flaw has been in the kernel since the conntrack subsystem was added in version 2.6.15 in January 2006, making the vulnerable code almost 21 years old. The one-line upstream fix reached mainline Linux in 7.4-rc1 on November 1, and Red Hat's security advisory rates the flaw Critical.
-These are the first releases in each branch with the fix, per the CVE's affected ranges:
-Debian lists its stable releases, bookworm and trixie, as vulnerable as of today, including the kernels in its security channels (package status). Its development branches already carry the fixed 7.3.6. Ubuntu marks its standard kernel packages across supported releases as needing evaluation and assigns the flaw Medium priority (evaluation status).
-A kernel erratum for Red Hat Enterprise Linux 8 shipped today, and AlmaLinux published the matching update.
-Where updating has to wait, Red Hat suggests disabling IPv6 on systems that do not need it. Neither Debian nor Ubuntu lists a workaround.
-The flaw matters most when a host's own firewall rules are the only barrier between a sensitive service and the outside world.
-The technical details have been public since August 22, when Jérémy Jean, the researcher who wrote the fix, posted it to the Linux kernel mailing list (patch submission). The patch was merged upstream on October 19, and the CVE record followed this week, more than three months after the code change went public.
-The patch also credits AI help: it carries the trailer "Assisted-by: Codex:gpt-5". Neither the patch nor the upstream commit says what that assistance was: finding the bug, writing the fix, or checking it.</description>
-      <guid isPermaLink="false">https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html</guid>
-      <category>ft:ok</category>
-      <pubDate>Thu, 03 Dec 2026 18:23:43 +0000</pubDate>
-      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-    </item>
-    <item>
       <title>Over A Quarter Of Russia's Sabotage Recruits In Ukraine Are Minors, Kyiv Says. Here's How It Happens.</title>
       <link>https://www.rferl.org/a/ukraine-sabotage-russia-intelligence-teenagers-/33912745.html</link>
       <description>Last April, in a high school in the western Ukrainian town of Chop, on the border with Slovakia, a ninth-grade student pulled out a gun during a class before shooting and slightly wounding one of his classmates.
@@ -2666,15 +2778,6 @@ As part of the Schemes investigation, its journalists responded to job advertise
       <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
     </item>
     <item>
-      <title>Deadly Russian Strikes On Kyiv Continue For Third Straight Day</title>
-      <link>https://www.rferl.org/a/deadly-russian-strikes-on-kyiv-continue-for-third-straight-day/33912823.html</link>
-      <description>Russian attacks on Kyiv have continued for a third day, killing at least five people. After strikes hit central Kyiv and diplomatic sites on December 1-2, residents say the increasingly unpredictable attacks are keeping them in fear, RFE/RL correspondent Maryan Kushnir explains.</description>
-      <guid isPermaLink="false">https://www.rferl.org/a/deadly-russian-strikes-on-kyiv-continue-for-third-straight-day/33912823.html</guid>
-      <category>ft:fail</category>
-      <pubDate>Thu, 03 Dec 2026 17:55:20 +0000</pubDate>
-      <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
-    </item>
-    <item>
       <title>Iran’s war within: Regime survival and the Iranian resistance</title>
       <link>https://www.longwarjournal.org/archives/2026/12/irans-war-within-regime-survival-and-the-iranian-resistance.php</link>
       <description>Eight months into Iran’s war with the US and Israel, the Islamic Republic is tightening its grip on power despite mounting economic pressure and significant military losses. Bill Roggio is joined by FDD Research Analyst and Long War Journal contributor Janatan Sayeh to examine Supreme Leader Mojtaba Khamenei’s restructuring of Iran’s intelligence apparatus, his growing reliance on the Islamic Revolutionary Guard Corps, and the regime’s efforts to counter Israeli intelligence penetration and suppress domestic dissent.
@@ -2683,26 +2786,6 @@ Bill and Janatan also assess the state of the Iranian opposition, the growing mo
       <category>ft:ok</category>
       <pubDate>Thu, 03 Dec 2026 17:47:54 +0000</pubDate>
       <source url="https://www.longwarjournal.org/feed">FDD's Long War Journal</source>
-    </item>
-    <item>
-      <title>ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories</title>
-      <link>https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html</link>
-      <description>It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it.
-Some are using AI to collect and sort stolen credentials. Others are hiding malicious code in places few people think to check. Even security checks are being used as bait, while a compromised hacking forum shows that criminals have their own security problems.
-There are also some unsettling findings about how easily software can cross the boundaries meant to contain it. A few of these attacks require clever engineering; others work because ordinary systems give away more access than they should. The details are worth a closer look.
-The threats change every week. Subscribe, and we’ll alert you when each new ThreatsDay Bulletin is out.
--
-AI-powered mass credential theft An AI-powered campaign called React2Keys has leveraged the React2Shell vulnerability (CVE-2025-55182) to steal over 50,000 credentials from 19,000 Next.js hosts at 400 organizations worldwide. The activity employs an automated discovery pipeline that monitors six public Certificate Transparency logs every three minutes to identify newly issued TLS certificates and, by extension, newly deployed domains and add them to its scanning queue almost immediately. The attacks also plant an SSH key on compromised environments for persistent access. "The threat actor has been harvesting environment variables, application secrets, cloud and database credentials, API keys, authentication tokens and other sensitive information from exposed servers," CloudSEK said. "Its goal is to steal, validate, rank, and hoard high-value credentials: AI provider keys (Anthropic, OpenAI, Google Gemini and others), cloud provider keys and identities (AWS, Azure, GCP), databases, payment and registrar credentials, and cryptocurrency custody and exchange keys." The campaign, which started on November 9, 2026, has been described as a mass-exploitation effort that scans for vulnerable Next.js deployments, gains remote code execution, and harvests credentials and secrets. Only a small fraction of fingerprinted hosts (3%) pass initial filtering to meet the attacker's criteria for being exploitable. Alternate attack chains have been found to target flaws in Odoo (CVE-2026-25137) and WordPress (CVE-2026-63030 and CVE-2026-60137). The last exfiltration activity was observed on November 19, 2026. The top five affected organizations include SoftBank, Mercell, Fonasa, Senkadagala Finance, and Harvard University. Brazil, India, Germany, Russia, and France are among the most affected countries.
--
-711,000 email addresses exposed A recent incarnation of the BreachForums hacking forum has been breached by a rival forum and its data published publicly. According to Dark Web Informer, the data included 711,000 unique email addresses belonging to both registered users and individuals whose data appeared in forum posts and private messages.
--
-CAPTCHA to thwart MFA fraudMicrosoft Rolls Out New Entra ID Defenses Microsoft is rolling out new Entra ID defenses to block automated fraud targeting accounts that use telephony-based multifactor authentication (MFA). "Starting mid-November 2026, Microsoft Entra ID will add risk-based CAPTCHA verification for SMS and voice MFA to prevent automated fraud," Microsoft said. "Some users who use SMS or voice for MFA may be asked to complete a risk-based anti-bot verification step (CAPTCHA) before Microsoft sends an SMS verification code or initiates a verification call."
--
-Military aid lure drops Azalea RAT A spear-phishing campaign targeting Ukrainian government bodies has been observed delivering a NET-based remote access trojan called Azalea Agent 1.21.3. The activity was detected in around mid-October 2026. "The campaign used a seemingly legitimate email lure related to financial assistance for a Ukrainian military unit," Seqrite Labs said.</description>
-      <guid isPermaLink="false">https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html</guid>
-      <category>ft:ok</category>
-      <pubDate>Thu, 03 Dec 2026 17:45:35 +0000</pubDate>
-      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
     </item>
     <item>
       <title>Patria demonstrates AI-enabled SWARMR drone system in Finland</title>
@@ -2759,35 +2842,6 @@ Image: Geekerwan via Wikimedia Commons</description>
       <category>ft:ok</category>
       <pubDate>Thu, 03 Dec 2026 15:11:23 +0000</pubDate>
       <source url="https://warontherocks.com/feed/">War on the Rocks</source>
-    </item>
-    <item>
-      <title>#MyNameIsNotBibi: Afghan Women Take To Social Media To Assert Right To Their Own Names</title>
-      <link>https://www.rferl.org/a/afghan-women-my-name-is-not-bibi-my-name-is-not-bibi-social-media-campaign/33912714.html</link>
-      <description>Khadija Amin said people outside her home know her as Khadija, but her family calls her Maria.
-In Amin’s home country of Afghanistan, a long-standing tradition means that women are often addressed by nicknames or as "bibi" -- a respectful form of address for a woman similar to “lady” or “madam” in English -- rather than by their first names. Often "bibi" is added as a prefix or suffix to women's names.
-"I don't want anything added to the beginning or end of my name, or to be called by another name," said Amin, a 33-year-old journalist who now lives in Spain. "Every woman has the right to have her own identity and be known by her own name," she told RFE/RL Radio Azadi.
-To make her voice heard, Amin has joined a new social media campaign #MyNameIsNotBibi that calls for women to be recognized by their own identities. The campaign began after reports -- and widespread discussion on social media -- that Taliban officials in the northern province of Balkh had instructed hospitals and clinics to use "bibi" instead of female patients' names.
-Further unsubstantiated media reports claimed that derogatory words such as “goat” or “cow” could be used on women's medical records.
-The social media campaign, which began in November, has now attracted hundreds of Afghan women. Participants have posted their names and video messages under the campaign hashtag, saying that a person’s name is part of their identity and dignity.
-The campaign has also received support beyond social media -- and internationally.
-Solidarity demonstrations were held in several countries, including Argentina, Bolivia, Chile, Peru, and Spain. Hundreds of women marched in Bolivia's capital, La Paz, while a rally also took place in the Argentinian city of Salta.
-Contested Reports
-On November 12, the Afghan news outlet Zan Times and the British newspaper The Guardian reported that Taliban officials in the northern Balkh Province had given verbal instructions to hospitals, private health centers, and clinics in Mazar-e Sharif to use "bibi" instead of female patients' names, including for medical prescriptions.
-A later article in the Spanish newspaper El Pais amplified those claims. The article quoted German-based Afghan women’s rights activist Laleh Osmany as saying that women were also being referred to as "goats" or "cows."
-Osmany has since publicly denied saying that the Taliban issued any directive requiring women to be called by degrading names.
-She said she had been referring to long-standing cultural practices in parts of Afghanistan, where mentioning a woman’s name is sometimes considered inappropriate and alternative terms are occasionally used.
-In a December 2 statement, the Taliban-led Health Ministry called the reports regarding the names false. RFE/RL spoke with Taliban officials in Kabul and several provinces, all of whom denied that any such order had been issued.
-RFE/RL could not reach medical officials or doctors in Balkh. Two women in the province, who were receiving medical treatment, declined to comment.
-Long-Standing Practice
-Mariam Safi, head of the Canadian-based women’s rights research organization DROPS, said colleagues had told her that doctors in Afghanistan had been using "bibi" instead of women's names on medical prescriptions for some time.
-Safi said it was unclear whether doctors were doing this on their own or following verbal or written instructions from the Taliban.
-RFE/RL has not been able to independently verify whether such orders were issued by the Taliban or how widely the practice was followed.
-Religious scholar Fazl Hadi Wazin told RFE/RL that "bibi" is traditionally used in Afghan culture as an honorific expressing respect and esteem.
-"In our culture, women are called 'bibi' as a sign of appreciation, respect, and honor," Wazin said.</description>
-      <guid isPermaLink="false">https://www.rferl.org/a/afghan-women-my-name-is-not-bibi-my-name-is-not-bibi-social-media-campaign/33912714.html</guid>
-      <category>ft:ok</category>
-      <pubDate>Thu, 03 Dec 2026 15:09:22 +0000</pubDate>
-      <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
     </item>
     <item>
       <title>Intuit and OpenAI build NightFalcon to secure complex workflows</title>
@@ -3257,15 +3311,6 @@ url = {https://openai.com/index/the-demand-for-frontier-intelligence/}
       <source url="https://openai.com/blog/rss.xml">OpenAI News</source>
     </item>
     <item>
-      <title>How Man-Made Ice Towers Are Replacing Kyrgyzstan's Shrinking Glaciers</title>
-      <link>https://www.rferl.org/a/kygyzstan-climate-glaciers-water-agriculture/33912157.html</link>
-      <description>Kyrgyzstan's mountain villages are facing water shortages as climate change pushes back glaciers. But some communities have adopted an innovative way to store water through the winter in the form of "artificial glaciers."</description>
-      <guid isPermaLink="false">https://www.rferl.org/a/kygyzstan-climate-glaciers-water-agriculture/33912157.html</guid>
-      <category>ft:fail</category>
-      <pubDate>Wed, 02 Dec 2026 19:58:32 +0000</pubDate>
-      <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
-    </item>
-    <item>
       <title>Anti-Taliban resistance attack claims decline in November amid further fragmentation</title>
       <link>https://www.longwarjournal.org/archives/2026/12/anti-taliban-resistance-attack-claims-decline-in-november-amid-further-fragmentation.php</link>
       <description>Armed groups opposing Taliban rule in Afghanistan, including the National Resistance Front (NRF), Afghan Freedom Front (AFF), Afghan United Front (AUF), and several other organizations, claimed 45 attacks in November, down from 82 the previous month. The decline likely reflects the onset of winter weather, which is expected to limit resistance operations until next year. FDD’s Long War Journal excluded four particularly questionable claims from its assessment but could not independently verify all of the remaining 41.
@@ -3539,6 +3584,21 @@ An adversary would not need to decrypt the information traveling through the fib
       <source url="https://warontherocks.com/feed/">War on the Rocks</source>
     </item>
     <item>
+      <title>After American Primacy</title>
+      <link>https://www.foreignaffairs.com/united-states/after-american-primacy</link>
+      <description>For a decade, Democrats have struggled to forge a coherent foreign policy. Instead, the unifying force for the party’s foreign policy apparatus has been opposition to President Donald Trump. As American power was marshaled to serve the personal interests of an authoritarian president, hawkish neoconservatives, technocratic stewards of national security, and progressive forces assembled under an anti-Trump tent.
+This coalition supported Joe Biden when he assumed the presidency. Throughout the Biden years, the foundations of the United States’ conventional role in the world—its national security bureaucracy, its alliances, and its rhetorical commitment to a rules-based order—were temporarily fortified, most notably to support NATO expansion and Ukraine’s defense. Meanwhile, the administration’s commitment to industrial policy responded to diminishing public confidence in American-led globalization, prioritizing sectors such as clean energy and advanced semiconductors for protection and investment.
+But the heterogeneous Democratic coalition bred occasional incoherence as Biden reverted to outdated notions of American primacy. Biden hastily ended the U.S. presence in Afghanistan, but after the shambolic withdrawal, he did not pursue a broader dismantling of the “war on terror.” In the Middle East, the administration chose not to return to the Joint Comprehensive Plan of Action, demanding a “longer and stronger” nuclear agreement from Tehran. Biden also embraced Trump’s Abraham Accords, which excluded Palestinians from the normalization of relations between Israel and the Arab states. And he provided unconditional support for Israel’s assault on Gaza, despite ample evidence that Israeli forces were committing war crimes on a staggering scale. In Asia, the administration ratcheted up competition with China, embracing a zero-sum race for AI reinforced by a web of export controls.
+The Democratic Party cannot go backward.
+By 2024, the administration found itself out of step with domestic politics and global realities. A $95 billion arms package for Israel, Taiwan, and Ukraine reinforced the perception of a Washington establishment more focused on primacy abroad than the cost of living at home. Biden’s oft-declared battle between democracy and autocracy presumed a degree of domestic and global support that never materialized. For voters facing rising costs and stagnant wages, paeans to American exceptionalism rang hollow: a defense of a status quo that no longer existed and had not served their interests when it did. This allowed Trump to run successfully—albeit cynically—as the antiwar candidate committed to focusing on problems at home.
+Since Trump took office in 2025, he has broken his promise to keep the United States out of “forever wars,” fracturing his coalition in the process. Yet many Democrats have still not reckoned with the failures of pursuing primacy. Aside from that of the party’s progressive wing, the initial response to the attacks on Venezuela and Iran was tepid. The Trump administration’s proposed $1.5 trillion defense budget, meanwhile, rarely draws the kind of opprobrium that Democrats reserve for threats to cut off Ukraine. And the growing backlash against AI has come from communities across the country rejecting data centers, not Washington, which remains credulous of arguments that the federal government must cater to Big Tech or else the United States might lose its edge over China.
+Ultimately, an opposition party does not settle on a new foreign policy until it chooses a candidate for the presidency. The upcoming primary campaign will be the Democrats’ first competitive nomination process since 2020—and the first since 2004 without a clear front-runner. Whoever wins that race must recognize that the era of American hegemony is over, and so is the international order it buttressed. The wreckage of the Trump era means that whatever comes next will, by necessity, look different from what came before.</description>
+      <guid isPermaLink="false">https://www.foreignaffairs.com/united-states/after-american-primacy</guid>
+      <category>ft:ok</category>
+      <pubDate>Wed, 02 Dec 2026 09:00:00 +0000</pubDate>
+      <source url="https://www.foreignaffairs.com/rss.xml">FA RSS</source>
+    </item>
+    <item>
       <title>How the Cartels Are Infiltrating Africa</title>
       <link>https://www.foreignaffairs.com/africa/how-latin-america-cartels-are-infiltrating-africa</link>
       <description>In August of this year, South African authorities discovered a clandestine methamphetamine lab near the country’s northeastern border with $37 million worth of drugs and equipment. They arrested two Zimbabweans, one Malawian, and two Mexican drug traffickers. Since 2023, 14 Mexican-operated laboratories have been raided in Kenya, Mozambique, Nigeria, and South Africa. Many more probably went undetected.
@@ -3565,21 +3625,6 @@ DESIGN PRINCIPLES
 A workable European security framework must accept three basic principles. First, because rivalry will continue, both Ukraine and NATO need to maintain forces capable of denying Russia easy military gains. Without them, the vulnerability of Ukraine or NATO’s eastern flank will invite renewed war. Russia, of course, should similarly have a military capable of defending its territory.
 Next, European countries must expect that Russia will violate any rules that they set and decide in advance what consequences will follow. A core group of countries—which might include France, Germany, Poland, the United Kingdom, and the Nordic and Baltic states—should respond quickly and in unison to any credible allegation of a Russian violation, unless a sufficient number of them decides otherwise.</description>
       <guid isPermaLink="false">https://www.foreignaffairs.com/ukraine/europes-path-peace-russia-shapiro</guid>
-      <category>ft:ok</category>
-      <pubDate>Wed, 02 Dec 2026 09:00:00 +0000</pubDate>
-      <source url="https://www.foreignaffairs.com/rss.xml">FA RSS</source>
-    </item>
-    <item>
-      <title>After American Primacy</title>
-      <link>https://www.foreignaffairs.com/united-states/after-american-primacy</link>
-      <description>For a decade, Democrats have struggled to forge a coherent foreign policy. Instead, the unifying force for the party’s foreign policy apparatus has been opposition to President Donald Trump. As American power was marshaled to serve the personal interests of an authoritarian president, hawkish neoconservatives, technocratic stewards of national security, and progressive forces assembled under an anti-Trump tent.
-This coalition supported Joe Biden when he assumed the presidency. Throughout the Biden years, the foundations of the United States’ conventional role in the world—its national security bureaucracy, its alliances, and its rhetorical commitment to a rules-based order—were temporarily fortified, most notably to support NATO expansion and Ukraine’s defense. Meanwhile, the administration’s commitment to industrial policy responded to diminishing public confidence in American-led globalization, prioritizing sectors such as clean energy and advanced semiconductors for protection and investment.
-But the heterogeneous Democratic coalition bred occasional incoherence as Biden reverted to outdated notions of American primacy. Biden hastily ended the U.S. presence in Afghanistan, but after the shambolic withdrawal, he did not pursue a broader dismantling of the “war on terror.” In the Middle East, the administration chose not to return to the Joint Comprehensive Plan of Action, demanding a “longer and stronger” nuclear agreement from Tehran. Biden also embraced Trump’s Abraham Accords, which excluded Palestinians from the normalization of relations between Israel and the Arab states. And he provided unconditional support for Israel’s assault on Gaza, despite ample evidence that Israeli forces were committing war crimes on a staggering scale. In Asia, the administration ratcheted up competition with China, embracing a zero-sum race for AI reinforced by a web of export controls.
-The Democratic Party cannot go backward.
-By 2024, the administration found itself out of step with domestic politics and global realities. A $95 billion arms package for Israel, Taiwan, and Ukraine reinforced the perception of a Washington establishment more focused on primacy abroad than the cost of living at home. Biden’s oft-declared battle between democracy and autocracy presumed a degree of domestic and global support that never materialized. For voters facing rising costs and stagnant wages, paeans to American exceptionalism rang hollow: a defense of a status quo that no longer existed and had not served their interests when it did. This allowed Trump to run successfully—albeit cynically—as the antiwar candidate committed to focusing on problems at home.
-Since Trump took office in 2025, he has broken his promise to keep the United States out of “forever wars,” fracturing his coalition in the process. Yet many Democrats have still not reckoned with the failures of pursuing primacy. Aside from that of the party’s progressive wing, the initial response to the attacks on Venezuela and Iran was tepid. The Trump administration’s proposed $1.5 trillion defense budget, meanwhile, rarely draws the kind of opprobrium that Democrats reserve for threats to cut off Ukraine. And the growing backlash against AI has come from communities across the country rejecting data centers, not Washington, which remains credulous of arguments that the federal government must cater to Big Tech or else the United States might lose its edge over China.
-Ultimately, an opposition party does not settle on a new foreign policy until it chooses a candidate for the presidency. The upcoming primary campaign will be the Democrats’ first competitive nomination process since 2020—and the first since 2004 without a clear front-runner. Whoever wins that race must recognize that the era of American hegemony is over, and so is the international order it buttressed. The wreckage of the Trump era means that whatever comes next will, by necessity, look different from what came before.</description>
-      <guid isPermaLink="false">https://www.foreignaffairs.com/united-states/after-american-primacy</guid>
       <category>ft:ok</category>
       <pubDate>Wed, 02 Dec 2026 09:00:00 +0000</pubDate>
       <source url="https://www.foreignaffairs.com/rss.xml">FA RSS</source>
