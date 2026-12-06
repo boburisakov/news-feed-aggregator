@@ -7,7 +7,328 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 09:14:07 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 17:55:37 +0000</lastBuildDate>
+    <item>
+      <title>China’s Mysterious Trimaran Is An Ultra-Modular Uncrewed Arsenal Ship (Updated)</title>
+      <link>https://www.twz.com/sea/mystery-chinese-trimaran-is-a-stealthy-drone-arsenal-ship-built-around-containerized-weapons</link>
+      <description>We have just gotten a much clearer idea of the exact configuration of the exotic trimaran vessel caught on satellite at Jiangnan Shipyard in Shanghai last week. We can now say definitively that this is a stealthy uncrewed warship that is built entirely to host modular, containerized payloads, and a remarkable number of them for its size. The vessel in Shanghai is around 180 feet long, but it could be a demonstrator with the production version reflected in the model being a bit larger.
+
+The images were spotted on Chinese internet by KAROTASU (@type36512) on X.
+
+500トン級大型無人艇
+
+最近、江南造船の衛星画像で確認されたアレ。模型を見る限り正体はトリマラン型コンテナモジュール式大型無人艇。第16回珠海航展(珠海高欄港)で実艇が展示される模様
+
+(微博 AC一派胡言已翻篇20261205) pic.twitter.com/f9wrpM1bdt
+
+— KAROTASU (@type36512) December 5, 2026
+
+Images out of the biennial Zhuhai Air Show and arms expo, which has a major naval component, shows a model of the vessel we have seen in the satellite imagery. The ship is uncrewed and features a narrow trimaran design. It has a pair of short-range gun turrets on the sponsons on either side of its narrow bow. The main structures above the outboard hull segments are for containerized payloads — primarily kinetic weaponry. The model shows the same short-range gun and missile system in one container as is on its sponsons, as well as a long-range missile launcher system installed. A VLS container mounted forward of the gun system is also visible. It has dozens of cells for smaller weapons — drones being the likely focus.
+
+You can read all about how sea-launched drone swarms will be a major facet of future naval warfare in our feature predicting this from a few years back linked here.
+
+A roll-up door system appears capable of covering these large side payload bays, which explains why they show up as solid in the satellite imagery. It would also allow the ship to enjoy a reduced radar signature when the weapons are not needed for immediate launch.
+
+The actual ship docked at Jiangnan Shipyard on Changxing Island in Shanghai. (Vantor)
+
+The strange stern cutout ‘swim step-like’ area, which we thought would be for a containerized payload, certainly is. In the imagery we see a large container with a mast-mounted sensor system as well as a small vertical launch array and a multi-rotor-UAV bay.
+
+We also see what appears to be more containers inset into the bow and into the superstructure between the main payload bays. The one on the forward superstructure houses a sensor system. The one of the bow has no apertures or systems mounted on it. Regardless, these bays would allow more sensors or weapons to be installed as needed, including modular VLS arrays. The utility of the large black array between the outer hull payload bays isn’t clear. It could be another VLS array or even a solar panel.
+
+We also see a large door system on the front area of the superstructure, where a bridge would traditionally be. It isn’t clear what this is for. It could be for loading in systems or it could be covering another array of some kind.
+
+Finally, we see an obelisk-like main mast. Other sensors and communications antennas are seen dotting the top of the ship’s structure.
+
+Overall, this is actually an impressive vessel built entirely for modular payload flexibility. They have packed a ton of containers onto not a huge ship, and the low-profile, faceted design, as well as the roll-up door provisions, should help with reducing the ship’s radar signature, especially if the stern module isn’t installed. Its trimaran design would make it especially useful in littoral areas, where it can hide amongst small islands and other geography and move quickly from point to point.
+
+It certainly fits the bill as a modular uncrewed arsenal and sensor ship.
+
+I would go so far as to say it is one of those designs that looks a bit like fantasy, but in China’s case, it is sitting in the water now. We will have to see if this ends up being a one-off demonstrator or if larger ambitions are realized for this intriguing vessel.
+
+UPDATE:</description>
+      <guid isPermaLink="false">https://www.twz.com/sea/mystery-chinese-trimaran-is-a-stealthy-drone-arsenal-ship-built-around-containerized-weapons</guid>
+      <category>ft:ok</category>
+      <pubDate>Sun, 06 Dec 2026 17:38:20 +0000</pubDate>
+      <source url="https://www.twz.com/feed">TWZ</source>
+    </item>
+    <item>
+      <title>FBI urges automated defenses against AI-powered cyberattacks</title>
+      <link>https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/</link>
+      <description>The FBI warns that hackers are using artificial intelligence to automate cyberattacks against government agencies and private-sector organizations worldwide, urging defenders to automate incident response to match the speed of these attacks.
+In a public service announcement published Saturday, the FBI shared updated indicators of compromise (IOCs) and defensive recommendations for attacks involving ARTEX and other AI-powered hacking frameworks.
+Since at least October 2026, threat actors have conducted AI-powered campaigns targeting organizations worldwide across multiple critical infrastructure sectors, including government and law enforcement.
+The warning comes after a November FBI advisory on ARTEX, an open-source penetration testing framework that uses AI agents to automate cyberattacks with minimal human intervention.
+The framework has been linked to several previously disclosed security incidents, including the ConnectWise Cloud Backup supply-chain attack and data breaches at South Korean financial institutions.
+The FBI now warns that ARTEX is part of a broader shift toward largely autonomous cyberattacks.
+The agency has published a list of 102 IP addresses associated with AI-powered attack activity, along with network and behavioral indicators that defenders can use to investigate potential intrusions.
+Indicators specific to ARTEX include references to the framework in HTTP User-Agent strings, such as "artex-auth-pentest," suspicious filenames, and accounts created within seconds of one another using similar naming conventions.
+Other suspicious activity includes sudden spikes in network traffic, rapid API requests, authentication probing, password spraying, and attempts to use recently discovered credentials.
+However, the FBI warns that attackers may change their User-Agent strings after completing reconnaissance, so those may not be reliable ways to block or detect attacks. The advisory also warns that AI agents can impersonate legitimate security scanners or use the targeted organization's domain name in user agents to appear as a company tool.
+To defend against automated attacks, the FBI recommends:
+- Automating the revocation of compromised credentials and isolation of affected systems.
+- Replacing persistent machine credentials with short-lived tokens and narrowly scoped permissions.
+- Monitoring identity logs for unexpected credentials, permission changes, and privileged role assignments.
+- Implementing API rate limits and monitoring for abnormal request volumes.
+- Reducing internet-facing services and restricting access to administrative interfaces.
+- Continuously scanning for exposed secrets and conducting automated security testing.
+The FBI also warns that attackers can exploit combinations of seemingly minor misconfigurations to gain administrative access, urging organizations to prioritize fixing weaknesses that provide a path to sensitive data and critical systems.
+Organizations deploying internal AI tools that work on external content, such as emails, invoices, and support tickets, should also require human approval before those tools can perform sensitive operations.
+The FBI encourages organizations that detect suspected AI-powered attacks to preserve logs and report the activity to their local FBI field office or the Internet Crime Complaint Center (IC3).
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question</description>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/</guid>
+      <category>ft:ok</category>
+      <pubDate>Sun, 06 Dec 2026 17:23:14 +0000</pubDate>
+      <source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
+    </item>
+    <item>
+      <title>Taliban continues to shelter and support foreign terrorist groups in Afghanistan</title>
+      <link>https://www.longwarjournal.org/archives/2026/12/taliban-continues-to-shelter-and-support-foreign-terrorist-groups-in-afghanistan.php</link>
+      <description>The Movement of the Taliban in Pakistan, the Turkistan Islamic Party, the Islamic Movement of Uzbekistan, the Islamic Jihad Union, and Jamaat Ansarullah are among a host of foreign terrorist organizations that continue to receive sanctuary and support from the Taliban, according to the United Nations Analytical Support and Sanctions Monitoring Team. Members of several of these groups reportedly serve in the Taliban’s security forces, while others have been issued Afghan passports and identification cards.
+The Monitoring Team documented the presence of the foreign terrorist groups and their relationships with the Taliban in its latest report on Afghanistan, which was issued on December 3. The groups are part of a broader network of terrorist organizations with ties to the Taliban, including Al Qaeda, whose relations with the Taliban, the Monitoring Team noted, “remained close.”
+The Taliban has repeatedly denied that terrorist groups, with the exception of the Islamic State’s Khorasan Province, operate in Afghanistan. The Monitoring Team noted that “No Member State has supported that view.” [See FDD’s Long War Journal report “Taliban denies Afghanistan is a haven for terrorists.”]
+The Movement of the Taliban in Pakistan
+The Movement of the Taliban in Pakistan (Tehrik-e-Taliban Pakistan, or TTP), which the Monitoring Team described as “the most active terrorist group based in Afghanistan,” continues to wage its insurgency in Pakistan with the support of both the Afghan Taliban and Al Qaeda. The TTP conducts attacks against the Pakistani state daily.
+The majority of the TTP’s estimated 6,000 to 7,000 fighters are based in Afghanistan, according to the Monitoring Team. The number of attacks conducted by the group inside Pakistan has reached its highest level since May 2022, less than a year after the Taliban seized control of Afghanistan.
+“The Taliban continued to provide support to TTP in terms of logistics/finance, recruitment and training, arms supply and operational facilities, among other things,” the Monitoring Team reported.
+The TTP’s insurgency in Pakistan and the Afghan Taliban’s support for it are the primary reasons for the escalating conflict between the Afghan Taliban and the Pakistani military.
+Additionally, Al Qaeda, which has provided training and other assistance to the TTP for years, publicly backed the TTP’s current operations against Pakistan for the first time in a statement issued by As Sahab, Al Qaeda’s official media outlet, on April 28. The jihadist group called for the overthrow of the Pakistani government. [See the LWJ report “Afghan Taliban and Al Qaeda aiding Pakistani Taliban’s insurgency.”]
+The Turkistan Islamic Party
+The Turkistan Islamic Party (TIP), which is also known as the Eastern Turkistan Islamic Movement, continues to operate under the protection of the Taliban. Its emir, Abdul Haq al Turkistani, who serves on Al Qaeda’s executive leadership council, has relocated from Kabul to Badakhshan province. In February 2025, the Monitoring Team reported that Turkistani was directing the TIP’s fighters in Syria from his base in Afghanistan.
+The TIP trains at Taliban camps alongside other terrorist groups, including Al Qaeda. One UN member state reported that approximately 250 TIP members have joined the Taliban’s police force.
+Central Asian terrorist groups
+Other Central Asian terror groups that are allied with Al Qaeda and the Taliban, such as the Islamic Jihad Union, the Islamic Movement of Uzbekistan (IMU), and Jamaat Ansarullah, also continue to operate in Afghanistan.
+The Taliban reportedly appointed Hamidullo, the emir of the Islamic Jihad Union, to coordinate the activities of Central Asian terrorist groups in Afghanistan. Meanwhile, the IMU continues to operate training camps and has reportedly expanded its presence in the country.
+Jamaat Ansarullah, which is also known as the Tajik Taliban, has been implicated in terrorist attacks inside Tajikistan since 2025.</description>
+      <guid isPermaLink="false">https://www.longwarjournal.org/archives/2026/12/taliban-continues-to-shelter-and-support-foreign-terrorist-groups-in-afghanistan.php</guid>
+      <category>ft:ok</category>
+      <pubDate>Sun, 06 Dec 2026 17:04:51 +0000</pubDate>
+      <source url="https://www.longwarjournal.org/feed">FDD's Long War Journal</source>
+    </item>
+    <item>
+      <title>Poland Signs Up to Build an American Cruise Missile That Flies 500 Miles, but It Has Not Ordered Any Yet</title>
+      <link>https://sofrep.com/news/poland-signs-up-to-build-an-american-cruise-missile-that-flies-500-miles-but-it-has-not-ordered-any-yet/</link>
+      <description>Anduril says a surface-launched Barracuda-500M cruise missile goes together in about 30 hours with ten common hand tools. On Dec. 2 in Washington, PGZ Vice President Arkadiusz Bąk signed for Polska Grupa Zbrojeniowa and Military Aviation Works No. 2, targeting about 1,000 missiles a year and first assembly within a year. PGZ has published no first-phase quantity or price, regulatory approvals remain pending, and the Polish Armed Forces have placed no order.
+Anduril says 70 percent of the missile is commodity parts. Nobody has said who finds a target 900 kilometers away or holds its track until the missile arrives.
+Why Poland and Why Bydgoszcz
+Poland already flies Lockheed Martin’s Joint Air-to-Surface Standoff Missile Extended Range, or JASSM-ER, and in 2025 Washington cleared it to buy up to 821 more. Lockheed’s line also supplies a U.S. force that fired more than 1,000 JASSM-ERs in the first four weeks of the Iran war, Bloomberg reported April 4, against a scheduled 2026 rate of 396 of that model and a ceiling near 860 if the line built nothing but JASSMs. The missile costs about $1.5 million a round.
+WZL-2 has spent decades overhauling Soviet-era aircraft. Building cruise missiles is entirely new work for the plant.
+Anduril’s July 6 announcement said the partners planned thousands of missiles; the signed deal transfers production technology. It also opens Polish customization of missiles and launchers. Majority European content could qualify it for European Union SAFE loans. Bąk says PGZ will be the exclusive co-producer and representative for Eastern and Northern Europe.
+Who Else Sells This Reach
+Barracuda exceeds 500 nautical miles, about 926 kilometers. Lockheed unveiled a cheaper ground-launched version in Wiesbaden, Germany, claiming more than 900 kilometers and a 1,000-pound-class warhead at up to half JASSM-ER’s cost. It has announced no serial-production date. Germany signed a contract Dec. 18, 2025, to prepare a serial production line for Taurus Neo, which MBDA says will reach beyond 500 kilometers, while Kongsberg’s Naval Strike Missile, which Poland already fires from coastal batteries, reaches more than 250 kilometers in its Block 1A version.
+Deputy State Assets Minister Konrad Gołota said unnamed countries signed a preliminary agreement at the NATO summit in Ankara to buy Polish-built missiles. On Sept. 25, Latvian President Edgars Rinkēvičs said he looked forward to completing a Barracuda purchase. A line able to build 1,000 missiles a year is a considerable thing to own in a country that has ordered none.
+Where the Low Price Shows Up
+Anduril publishes no price but claims lower cost than traditional precision weapons. Barracuda carries a 100-pound warhead against JASSM-ER’s 1,000-pound class. Its published speed of about 190 to 500 knots makes a 500-nautical-mile flight last roughly one to 2.6 hours. A 20-foot container holds up to 16 rounds. Someone has to drive the container, fire it and reload it.
+A solid rocket booster pushes each missile clear. Anduril put $75 million of its own money and $58 million in Defense Production Act funds into its Mississippi motor plant. Nobody has said where Bydgoszcz gets first-phase boosters or engines. Nobody has published how many 100-pound warheads it takes to kill a target one JASSM-ER can handle.
+Who Finds the Target
+For an airfield or fuel depot, an analyst needs coordinates and a recent image. Poland’s four ICEYE MikroSAR radar-imaging satellites, operated by ARGUS since May 15, can supply that image when an orbit passes overhead.
+A mobile launcher takes more. Someone has to find it, keep custody of the track for the whole flight and update the missile over a data link the enemy will try to jam. An operator selects targets in Lattice or other fire-control software; the missile page lists no seeker.</description>
+      <guid isPermaLink="false">https://sofrep.com/news/poland-signs-up-to-build-an-american-cruise-missile-that-flies-500-miles-but-it-has-not-ordered-any-yet/</guid>
+      <category>ft:ok</category>
+      <pubDate>Sun, 06 Dec 2026 17:00:07 +0000</pubDate>
+      <source url="https://www.sofrep.com/feed/">SOFREP</source>
+    </item>
+    <item>
+      <title>SOFREP Interview: How Paul “Roscoe” White Went From Crew Chief to F-35 Instructor</title>
+      <link>https://sofrep.com/news/f-35-instructor-roscoe-white-on-his-new-book-maximum-afterburner-and-the-fighter-pilot-mindset/</link>
+      <description>White has spent much of his adult life moving fast. He entered the Air Force in 1997 as an enlisted F-15 crew chief, later earned a commission and served 21 years. He became an F-15E Strike Eagle weapons systems officer before making an unlikely jump into the F-35 training world. He writes fiction and tells a fine story. He also has the useful habit of admitting when the official numbers smell like cotton candy.
+We spoke for more than an hour about fighter culture and the pilot shortage, then took a hard turn into what Hollywood gets wrong. Beneath it all ran a simpler story about preparation meeting luck at high speed.
+A Misrouted Application
+White did not enter the Air Force with a family map showing him the route to a fighter cockpit. He liked airplanes, so he enlisted and became a crew chief. After finishing his bachelor’s degree, he submitted an Officer Training School package. His commander stopped it.
+“He said it’s not good enough,” White told me.
+White responded by earning a master’s degree. A year and a half later, the same commander backed him. Then White sent his application to the wrong selection board. He wanted to become a maintenance officer but applied to a rated board for aircrew instead.
+A master sergeant at Randolph Air Force Base called him. “You got a great package,” the sergeant said. “You want to fly for a living?”
+White said yes. “That’s literally the way it happened,” he said. “Just dumb luck.”
+White had done enough work beforehand to walk through when the bureaucracy accidentally pointed him toward it. Had his first package gone through earlier, he believes he might have spent his career in a missile silo.
+The WSO Who Teaches F-35 Pilots
+White’s last active-duty assignment brought him to Luke Air Force Base, where he flew in two-seat F-16s with the Republic of Singapore Air Force. The F-35 transition was already underway there, and he saw a possible second career taking shape.
+There was one problem. The instructor jobs required pilots with 1,500 hours of pilot time. White was a weapons systems officer, or WSO, not a pilot. He had logged more than 1,500 flight hours in the F-15E and F-16, but none of it counted as pilot time. He applied anyway and heard no repeatedly.
+Then the contractor running the program collided with an old American truth: qualified fighter pilots could earn more money elsewhere. In 2018, the company widened its search to experienced WSOs who could teach much of the syllabus. White got the first call.
+The interview panel asked how a backseater planned to earn credibility among single-seat fighter pilots.
+“Easy, man,” White replied. “I’m going to win the small victories. I’ll win the brief. I’ll win the debrief. When they ask a question, I’ll know the answer.”
+It worked. White says he became the first WSO to serve as an Air Force F-35 instructor. The challenge he expected never arrived. Tactics did not care which seat had been printed on his résumé.
+That lesson came from the Strike Eagle. If something had to happen and the person responsible missed it, the other crewmember acted. “At the end of the day, I die six feet after you,” White said. “It doesn’t matter. If we need to do something, it has to get done.”
+The Pilot Shortage
+The Air Force graduated 1,518 new pilots in fiscal 2026, its most since 1991. Just under 1,000 went to active duty, with the rest going to the Guard, the Reserve and international students. White called that a real achievement, then let the air out of the press release.
+“That graduating 1,500 pilots in a year translates to maybe 200 fighter pilots, probably less than 200 fighter pilots down the road,” he said. More important, raw production does not replace the experience leaving at the top as veteran aviators retire or head to the airlines. “You’re comparing apples and hand grenades.”
+The problem extends beyond head count. Aircraft availability and instructor shortages constrict training. So does the number of tankers deployed overseas.</description>
+      <guid isPermaLink="false">https://sofrep.com/news/f-35-instructor-roscoe-white-on-his-new-book-maximum-afterburner-and-the-fighter-pilot-mindset/</guid>
+      <category>ft:ok</category>
+      <pubDate>Sun, 06 Dec 2026 16:00:23 +0000</pubDate>
+      <source url="https://www.sofrep.com/feed/">SOFREP</source>
+    </item>
+    <item>
+      <title>OpenAI, Anthropic say their nonpublic cryptography research presents no ‘immediate threat to the public’</title>
+      <link>https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/</link>
+      <description>Following a week of intense speculation and online rumors, OpenAI and Anthropic joined together to provide further details about their cryptography research, stressing that the findings don’t present “an immediate threat” to encryption or the broader public.
+
+In a joint statement released Saturday, the companies said they both independently discovered the flaws and reported them to the federal government, adding that the findings do not aren’t on the cusp of breaking encryption standards today and will not affect post-quantum cryptographic standards.
+
+“In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet,” the companies said. “The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.”
+
+The statement follows a messy and confusing disclosure process around two separate cryptographic findings discovered with the use of AI systems.
+
+One paper, already released by Anthropic, purports to find theoretical weaknesses in two of the “post-quantum” algorithms that cryptographers are planning to implement to protect data and systems against quantum computers.
+
+No such computer exists, and it could be years before one emerges. While the past week has given rise to some questions about how much modern AI systems can close that gap, the statement from OpenAI and Anthropic suggest their technology isn’t close to completely breaking any form of modern cryptography.
+
+The findings suggest that the underlying mathematical foundations behind the algorithms may be weaker than expected, but not enough to discontinue their use. In fact, the NSA has not announced any plans to move off ML-KEM, one of the affected algorithms, in their own post-quantum migration.
+
+The second discovery, which has not been made public, is only known to affect some cryptographic standards in use today. However, neither the AI companies nor the federal government have identified those standards or provided details around whether the vulnerabilities merely weaken some of the mathematical assumptions behind them or crack them completely.
+
+The lack of details has provided an information vacuum that has been filled with increasingly dire speculation online, from concerns that RSA or elliptic curve encryption were badly compromised or completely broken, to fears that the financial and banking sectors along with major parts of the internet were days or weeks away from being vulnerable.
+
+The statements by OpenAI and Anthropic strongly suggest they do not view the threat as imminent, but also reflect uncertainty over how long that era may last. They endorsed moving to post-quantum cryptography and announced they would be speeding up their own migration timelines.
+
+They also pushed back against arguments in favor of restricting U.S. AI companies from engaging in cryptographic research.
+
+“AI is advancing quickly, and American labs are not the only research labs,” the statement continued. “We and everyone else can address these challenges by taking the steps the NSA has laid out. Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier.”</description>
+      <guid isPermaLink="false">https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/</guid>
+      <category>ft:ok</category>
+      <pubDate>Sun, 06 Dec 2026 15:27:03 +0000</pubDate>
+      <source url="https://cyberscoop.com/feed/">CyberScoop</source>
+    </item>
+    <item>
+      <title>Monash IVF data breach exposes fertility, patient data</title>
+      <link>https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/</link>
+      <description>Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients.
+The firm says it identified the incident between December 1 and 2 and found that the attacker exploited a website vulnerability and used social engineering to access its systems.
+Monash IVF is one of Australia’s largest fertility providers, with reported annual revenue of AUD 269.5 million and 11,423 stimulated cycles across its Australian and international operations.
+It operates fertility clinics, labs and day hospitals, and its services include in vitro fertilization (IVF), where eggs are fertilized in a lab, as well as reproductive genetic testing and ultrasound.
+Although the investigation is in its early stages, Monash IVF found that the attacker accessed and copied "sensitive information including health and treatment information" associated with some patients.
+For some individuals, the set of compromised details includes the following data types:
+- Names
+- Contact details
+- Dates of birth
+- Government IDs
+- Medicare numbers
+- Bank account and financial details
+The company has yet to determine the number of impacted individuals.
+Monash IVF has notified the Office of the Australian Information Commissioner as well as the Australian Cyber Security Center, and has set up a dedicated support line for customers.
+The investigation is underway with the help of external cybersecurity and forensics experts, and Monash IVF said it will take time to determine the exact scope and impact for each client.
+After determining the impact, the company promised to contact affected individuals directly.
+In the meantime, the firm said its clinics, labs, and hospitals are operating normally without disruption, and there has been no impact on stored embryos, eggs, or sperm.
+The company said that treatment appointments are continuing as scheduled, and clients do not need to take any further action in relation to this incident.
+At the time of writing, no ransomware group has claimed the attack on Monash IVF.
+BleepingComputer has contacted the firm with questions about the incident, and we will update this post with any statements we receive.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question</description>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/</guid>
+      <category>ft:ok</category>
+      <pubDate>Sun, 06 Dec 2026 15:13:25 +0000</pubDate>
+      <source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
+    </item>
+    <item>
+      <title>oPt: Japan-funded assistive devices to support dignity and mobility in Gaza</title>
+      <link>https://reliefweb.int/report/occupied-palestinian-territory/japan-funded-assistive-devices-support-dignity-and-mobility-gaza</link>
+      <description>Country: occupied Palestinian territory
+
+Source: UNOPS
+
+Please refer to the attached file.
+
+More than 2,100 essential assistive products have arrived in Gaza to expand rehabilitation support for injured people and persons with disabilities, with a financial contribution from the Government of Japan, and through the joint efforts of UNOPS, the global partnership it hosts, ATscale, and other humanitarian partners.
+
+Across Gaza, rehabilitation needs far outpace existing services. The World Health Organization (WHO) estimates that 43,000 people, including roughly 10,000 children, have sustained life-changing injuries since October 2023, while no rehabilitation facility remains fully functional. The UN Committee on the Rights of Persons with Disabilities also indicates that 83 per cent of persons with disabilities have lost their assistive devices, leading to “serious obstacles to evacuation” and leaving damaged roads and pathways impassable.
+
+Funded by the Government of Japan, UNOPS is working with our hosted partnership ATscale, the Global Partnership for Assistive Technology, and humanitarian partners to deliver vital assistive products to Gaza. The first batch of emergency kits arrived in Gaza in November 2026 as part of a $3.8 million project financed by Japan, aimed at facilitating humanitarian access and enhancing delivery of medical and rehabilitation services through provision of equipment.</description>
+      <guid isPermaLink="false">https://reliefweb.int/report/occupied-palestinian-territory/japan-funded-assistive-devices-support-dignity-and-mobility-gaza</guid>
+      <category>ft:ok</category>
+      <pubDate>Sun, 06 Dec 2026 15:01:37 +0000</pubDate>
+      <source url="https://reliefweb.int/updates/rss.xml">ReliefWeb - Updates</source>
+    </item>
+    <item>
+      <title>After Decades Of Restrictions, Iranian Women Win Right To Ride Motorcycles</title>
+      <link>https://www.rferl.org/a/iran-women-motorcycle-licenses-religious-restrictions/33914287.html</link>
+      <description>Iran has begun issuing motorcycle licenses to women after years of legal challenges and amid growing numbers of women defying restrictions by riding motorcycles on public roads.
+The state-controlled Tehran Times reported that the first license was issued to a woman on December 6 following a practical riding test attended by senior police officials, including national police chief Ahmad-Reza Radan.
+“Issuing licenses to women begins today, and details of registration, training, and written and practical tests will be announced in the coming days,” Radan told official media.
+Footage broadcast by Iranian media showed women wearing helmets over their hijabs, or Islamic headscarves, riding motorcycles along a designated test course as spectators looked on.
+A 23-year-old woman who said she was among the first recipients of the documentation urged other Iranian women to “obtain a license.”
+“I think women are more law-abiding,” she told local reporters.
+Although Iranian law did not explicitly prohibit women from riding motorcycles, authorities had refused to issue them licenses for decades following the 1979 Islamic Revolution.
+The conservative religious establishment deemed a woman riding a motorcycle to be immoral and unacceptable.
+A 2010 traffic law made the police responsible for issuing motorcycle licenses to men but made no provision for women, who were, however, allowed to compete in motorcycle races.
+Mahdieh Ilkhani, a motorcycle racing champion who runs a training school for women, told RFE/RL’s Radio Farda on December 5 that she had already taken the licensing test and was waiting for her document to be issued.
+Against the backdrop of an economic crisis exacerbated by the war with the United States and Israel, Ilkhani said financial pressures and traffic congestion in Tehran had prompted a growing number of women to take up motorcycling.
+“Over the past year or two, women have increasingly been coming to us because they genuinely need this means of transportation,” she said, describing motorcycles as “an inexpensive means of transport.”
+“Given the current economic circumstances, we know that not every woman can afford to buy a car,” she added.
+Women who rode on public roads without licenses faced fines, the confiscation of their motorcycles, and legal and insurance complications in the event of an accident.
+Campaigners had long sought to overturn the restrictions through petitions and legal challenges.
+In 2019, Fatemeh Eftekhari, a woman from the central city of Isfahan, successfully challenged the traffic police in court after being denied a motorcycle license.</description>
+      <guid isPermaLink="false">https://www.rferl.org/a/iran-women-motorcycle-licenses-religious-restrictions/33914287.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Sun, 06 Dec 2026 14:07:49 +0000</pubDate>
+      <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
+    </item>
+    <item>
+      <title>Ridge Sunday Cartoon: Trump Says He’s ‘Very Happy’ With Hegseth After Replacement Report</title>
+      <link>https://sofrep.com/news/ridge-sunday-cartoon-trump-says-hes-very-happy-with-hegseth-after-replacement-report/</link>
+      <description>The caption under this week’s Ridge Sunday cartoon reads “Very happy. Just asking around.” The cartoon, an AI-made SOFREP illustration, puts President Donald Trump in the Oval Office with one arm around War Secretary Pete Hegseth and, out of Hegseth’s sight, a sheet of paper behind his back titled “Who could replace Pete?”
+The paper stands for one report. On Dec. 2, The Washington Post reported that Trump had asked aides and allies about possible replacements for Hegseth, sounding out friends and advisers over Thanksgiving at Mar-a-Lago, according to people familiar with the discussions. Names that surfaced included CIA Director John Ratcliffe, Florida Gov. Ron DeSantis and Sen. Dan Sullivan of Alaska.
+Trump denies it. In a Truth Social post on Dec. 3, he called the report “FALSE AND COMPLETELY WITHOUT MERIT” and wrote that he is “VERY HAPPY WITH THE JOB THAT PETE HEGSETH IS DOING.” The speech balloon in the cartoon borrows that line.
+Hegseth’s side says he is staying. Pentagon spokesman Sean Parnell told the Post that Hegseth intends to serve out the rest of Trump’s term, and White House spokeswoman Olivia Wales said Hegseth is “doing an exceptional job leading the Pentagon.”
+Why the Question Keeps Coming Up
+The replacement talk lands as Hegseth’s position in Washington gets harder. Democrats take control of both chambers of Congress in January, and lawmakers in both parties have criticized his handling of the Iran war and his firing of senior officers, Politico reported. Rep. Thomas Massie of Kentucky led a failed effort last month to impeach him.
+Trump has defended Hegseth in public throughout, and the original Post report carried the White House’s statement of support alongside the names. The president has also denied earlier reports about shake-ups in his top team, including one about chief of staff Susie Wiles, whom he replaced with Stephen Miller in early November.
+Where Things Stand
+Hegseth is a repeat subject here. SOFREP’s Nov. 14 cartoon caught his party being called out by a sentinel at the Tomb of the Unknown Soldier, and SOFREP has since weighed what Hegseth’s Caracas deal means for American leverage. For now the War Department has the same secretary it had a week ago, and the only list of successors is the one the Post says exists and the president says does not.
+Sign In
+Two ways to continue to read this article.</description>
+      <guid isPermaLink="false">https://sofrep.com/news/ridge-sunday-cartoon-trump-says-hes-very-happy-with-hegseth-after-replacement-report/</guid>
+      <category>ft:ok</category>
+      <pubDate>Sun, 06 Dec 2026 14:00:24 +0000</pubDate>
+      <source url="https://www.sofrep.com/feed/">SOFREP</source>
+    </item>
+    <item>
+      <title>How Finland Used a Folk Song to Stop Soviet Mines From Exploding</title>
+      <link>https://sofrep.com/news/the-sakkijarven-polkka-when-the-finns-used-their-jam-to-jam-soviet-radio-controlled-mines/</link>
+      <description>AI-generated summary of this article. AI can make mistakes — read the full article.
+During the Continuation War, Finnish forces employed unconventional tactics to reclaim Vyborg from the Soviets, notably using the folk song 'Säkkijärven polka' to jam radio-controlled mines. This innovative strategy significantly reduced casualties from the mines, allowing Finnish engineers to safely disarm them.
+Key points from this article:
+- The Finnish used the folk song 'Säkkijärven polka' to jam Soviet radio-controlled mines in Vyborg during the Continuation War.
+- How the jamming of the mines allowed Finnish engineers to disarm them safely, resulting in only 12 out of 1000 mines exploding.
+- Why this matters is that it showcases the ingenuity of Finnish tactics in warfare, turning a cultural element into a military advantage.
+When Finland reclaimed the city of Vyborg during Continuation War, the Soviets left the city with tons of radio wave detonated mines. The Finns busted out their secret weapon, the Säkkijärven polkka, a folk song to disarm them.
+Eighty-five years ago this fall, Finnish engineers turned a popular folk song into an improvised electronic warfare weapon, using “Säkkijärven polkka” to jam Soviet radio-controlled mines hidden throughout Vyborg.
+Advertisement
+It’s safe to say that the Finns were brilliant and unconventional when it came to war tactics, and they proved that during the Winter War. They had this Motti tactic to immobilize and destroy Soviet army columns by blocking the road with a bundle of logs. There was also this one bizarre time when they annihilated an entire Soviet battalion that stopped their attack to eat Finnish sausage stew they found while overrunning their mess tents. The tactics continued during the Continuation War. In this particular instance, they utilized a folk song called Säkkijärven polka to stop the Soviet mines from detonating
+Vyborg Mines
+When the Winter War between the Soviet Union and Finland ended in 1940, they signed the Moscow Peace Treaty, and a ceasefire immediately followed. However, the peace did not last long. The hostilities resumed just 15 months after the Winter War ended when Finland decided to ally with the Nazis to invade. They wanted to regain the territories they lost in the Winter War. This second conflict was called the Continuation War.
+The Finns succeeded in taking back the city of Vyborg from the USSR, driving Red Army units into a retreat. Of course, the Soviets wouldn’t just back down without a fight, so they rigged the city with mines and explosives while retreating. There were so many of these mines that many Finnish soldiers died from their explosions, and civilians were not allowed to return to their homes even after the city was reclaimed.
+Advertisement
+What confused the Finns was that the mines kept detonating, even when no one was setting them off. The initial theory was that these mines were set on timers; it was not until August 1941 that they discovered 1300 pounds of explosives along with their triggering device. They found out that these mines were not rigged with timers but triggered through radio signals
+Advertisement
+Jouko Pohjanpalo
+They immediately brought the devices to the Finnish Communications Department, where Juoko Pohjanpalo, the Captain of Engineering and expert in radio communications, discovered that these ingenious triggering devices included a radio receiver with three tuning forks that vibrated at specific frequencies. A specific three-note radio transmission would cause these forks to vibrate and set off the mines.</description>
+      <guid isPermaLink="false">https://sofrep.com/news/the-sakkijarven-polkka-when-the-finns-used-their-jam-to-jam-soviet-radio-controlled-mines/</guid>
+      <category>ft:ok</category>
+      <pubDate>Sun, 06 Dec 2026 13:00:56 +0000</pubDate>
+      <source url="https://www.sofrep.com/feed/">SOFREP</source>
+    </item>
+    <item>
+      <title>oPt: Gaza Protection Cluster Snapshot | Protection Monitoring | Reporting Period from 1 - 30 November 2026</title>
+      <link>https://reliefweb.int/report/occupied-palestinian-territory/gaza-protection-cluster-snapshot-protection-monitoring-reporting-period-1-30-november-2026</link>
+      <description>Country: occupied Palestinian territory
+
+Sources: Protection Cluster, UN Office of the High Commissioner for Human Rights
+
+Please refer to the attached file.
+
+INTRODUCTION
+
+Findings from the current reporting period indicate that protection risks affecting displaced populations across Gaza remain severe and interconnected, with deteriorating shelter conditions, persistent insecurity, and increasing economic and humanitarian pressures continuing to undermine safety, dignity, and wellbeing. The onset of winter and recent heavy rainfall have further exposed the inadequacy of makeshift shelters, with flooding, damaged tents, and poor drainage increasing families' exposure to cold, loss of belongings, and further displacement. These concerns are compounded by insecurity in and around displacement sites, including fears of stray bullets, theft, and the presence of explosive ordnance and hazardous debris, particularly affecting children and other vulnerable groups.
+
+Communities also reported persistent barriers to accessing safe water, adequate sanitation, healthcare, essential medicines, and humanitarian assistance. Insufficient and irregular assistance, limited livelihood opportunities, and rising living costs are forcing households to adopt increasingly constrained coping strategies, including borrowing, purchasing essential items on credit, and selling personal belongings to meet immediate needs. Children face additional protection concerns linked to disrupted education, increased household responsibilities, and exposure to unsafe environments, while older persons and persons with disabilities continue to experience disproportionate barriers to accessing services and assistance. Despite these challenges, community committees, volunteers, women's groups, and informal support networks remain important in coordinating assistance, sharing information, and supporting vulnerable households, although their capacities remain overstretched.
+
+The Protection Monitoring System (PMS) continues to provide timely and systematic evidence on protection risks affecting displaced populations across Gaza. Through a combination of Key Informant Interviews (KIIs) and Focus Group Discussions (FGDs), the system captures both quantitative trends and qualitative community perspectives to inform protection analysis and response planning. This snapshot presents an overview of current protection risk severity scores, examines evolving trends since monitoring began in August 2024, and highlights the key protection concerns, impacts, coping mechanisms, and community capacities identified during the most recent reporting period.</description>
+      <guid isPermaLink="false">https://reliefweb.int/report/occupied-palestinian-territory/gaza-protection-cluster-snapshot-protection-monitoring-reporting-period-1-30-november-2026</guid>
+      <category>ft:ok</category>
+      <pubDate>Sun, 06 Dec 2026 11:26:23 +0000</pubDate>
+      <source url="https://reliefweb.int/updates/rss.xml">ReliefWeb - Updates</source>
+    </item>
     <item>
       <title>What Trump, Hegseth and Vought said at Reagan, plus a check in on VC funding</title>
       <link>https://breakingdefense.com/2026/12/what-trump-hegseth-and-vought-said-at-reagan-plus-a-check-in-on-vc-funding/</link>
@@ -73,49 +394,6 @@ Asked what went wrong with the administration’s budget gambit, Calvert said th
       <category>ft:ok</category>
       <pubDate>Sun, 06 Dec 2026 02:05:28 +0000</pubDate>
       <source url="https://breakingdefense.com/feed/">Breaking Defense</source>
-    </item>
-    <item>
-      <title>China’s Mysterious Trimaran Is An Ultra-Modular Uncrewed Arsenal Ship</title>
-      <link>https://www.twz.com/sea/mystery-chinese-trimaran-is-a-stealthy-drone-arsenal-ship-built-around-containerized-weapons</link>
-      <description>We have just gotten a much clearer idea of the exact configuration of the exotic trimaran vessel caught on satellite at Jiangnan Shipyard in Shanghai last week. We can now say definitively that this is a stealthy uncrewed warship that is built entirely to host modular, containerized payloads, and a remarkable number of them for its size. The vessel in Shanghai is around 180 feet long, but it could be a demonstrator with the production version reflected in the model being a bit larger.
-
-The images were spotted on Chinese internet by KAROTASU (@type36512) on X.
-
-500トン級大型無人艇
-
-最近、江南造船の衛星画像で確認されたアレ。模型を見る限り正体はトリマラン型コンテナモジュール式大型無人艇。第16回珠海航展(珠海高欄港)で実艇が展示される模様
-
-(微博 AC一派胡言已翻篇20261205) pic.twitter.com/f9wrpM1bdt
-
-— KAROTASU (@type36512) December 5, 2026
-
-Images out of the biennial Zhuhai Air Show and arms expo, which has a major naval component, shows a model of the vessel we have seen in the satellite imagery. The ship is uncrewed and features a narrow trimaran design. It has a pair of short-range gun turrets on the sponsons on either side of its narrow bow. The main structures above the outboard hull segments are for containerized payloads — primarily kinetic weaponry. The model shows the same short-range gun and missile system in one container as is on its sponsons, as well as a long-range missile launcher system installed. A VLS container mounted forward of the gun system is also visible. It has dozens of cells for smaller weapons — drones being the likely focus.
-
-You can read all about how sea-launched drone swarms will be a major facet of future naval warfare in our feature predicting this from a few years back linked here.
-
-A roll-up door system appears capable of covering these large side payload bays, which explains why they show up as solid in the satellite imagery. It would also allow the ship to enjoy a reduced radar signature when the weapons are not needed for immediate launch.
-
-The actual ship docked at Jiangnan Shipyard on Changxing Island in Shanghai. (Vantor)
-
-The strange stern cutout ‘swim step-like’ area, which we thought would be for a containerized payload, certainly is. In the imagery we see a large container with a mast-mounted sensor system as well as a small vertical launch array and a multi-rotor-UAV bay.
-
-We also see what appears to be more containers inset into the bow and into the superstructure between the main payload bays. The one on the forward superstructure houses a sensor system. The one of the bow has no apertures or systems mounted on it. Regardless, these bays would allow more sensors or weapons to be installed as needed, including modular VLS arrays. The utility of the large black array between the outer hull payload bays isn’t clear. It could be another VLS array or even a solar panel.
-
-We also see a large door system on the front area of the superstructure, where a bridge would traditionally be. It isn’t clear what this is for. It could be for loading in systems or it could be covering another array of some kind.
-
-Finally, we see an obelisk-like main mast. Other sensors and communications antennas are seen dotting the top of the ship’s structure.
-
-Overall, this is actually an impressive vessel built entirely for modular payload flexibility. They have packed a ton of containers onto not a huge ship, and the low-profile, faceted design, as well as the roll-up door provisions, should help with reducing the ship’s radar signature, especially if the stern module isn’t installed. Its trimaran design would make it especially useful in littoral areas, where it can hide amongst small islands and other geography and move quickly from point to point.
-
-It certainly fits the bill as a modular uncrewed arsenal and sensor ship.
-
-I would go so far as to say it is one of those designs that looks a bit like fantasy, but in China’s case, it is sitting in the water now. We will have to see if this ends up being a one-off demonstrator or if larger ambitions are realized for this intriguing vessel.
-
-UPDATE:</description>
-      <guid isPermaLink="false">https://www.twz.com/sea/mystery-chinese-trimaran-is-a-stealthy-drone-arsenal-ship-built-around-containerized-weapons</guid>
-      <category>ft:ok</category>
-      <pubDate>Sat, 05 Dec 2026 23:11:25 +0000</pubDate>
-      <source url="https://www.twz.com/feed">TWZ</source>
     </item>
     <item>
       <title>Hegseth calls $1.5T ask an ‘absolute requirement’</title>
@@ -1065,31 +1343,6 @@ You can subscribe to The Diplomat’s Asia Geopolitics podcast on Apple Podcasts
       <source url="https://thediplomat.com/feed/">The Diplomat</source>
     </item>
     <item>
-      <title>Conroe Shooting: Four Texas Deputies Wounded, Fifth Saved by Body Armor in Hostage Rescue</title>
-      <link>https://sofrep.com/news/conroe-shooting-four-texas-deputies-wounded-fifth-saved-by-body-armor-in-hostage-rescue/</link>
-      <description>Four Montgomery County sheriff’s deputies were shot Friday morning when a family-violence call near Conroe, Texas, turned into a hostage rescue and close-range gunfight. A fifth deputy was struck by gunfire, but his body armor stopped the round.
-Two deputies suffered serious wounds, one to the abdomen and another to the back. Both underwent surgery and remained in serious condition Friday afternoon. Two others were shot in the forearm and hand and were in stable condition, according to the Montgomery County Sheriff’s Office.
-Deputies killed the gunman, 45-year-old Buck Caples, a parolee with a violent record. They rescued a woman and three children from the house. An 18-year-old inside suffered a minor shrapnel injury from a shot Caples fired before deputies entered.
-The shooting unfolded in the Artavia neighborhood southeast of Conroe, north of Houston. Authorities secured the scene and said there was no continuing threat to the public, although investigators remained at the house Friday afternoon.
-A Family-Violence Call Becomes a Hostage Rescue
-Deputies responded to the 14900 block of Galileo Gates Drive at approximately 6:45 a.m. after receiving a family-violence call. The Montgomery County Sheriff’s Office said Caples had fired inside the residence and was holding one of the occupants at gunpoint when deputies made entry.
-The 911 caller reported that Caples had forced his way into the home, and he had a previous relationship with the people who lived there. Sheriff Wesley Doolittle said Caples was on parole at the time, with a record that included an aggravated kidnapping conviction, violence and weapons offenses.
-Caples had barricaded himself inside the house. Deputies outside heard a gunshot and believed someone had been hit, and when they saw Caples holding one of the victims at gunpoint, the team went in rather than wait him out. He opened fire on the entry team.
-Five Deputies Face the Gunfire
-Four of the five deputies hit served on the sheriff’s office SWAT team. The fifth belonged to the department’s Crime Reduction Unit.
-Caples shot one deputy in the abdomen and another in the back. Both went into surgery Friday morning, and Doolittle later briefed reporters outside Memorial Hermann The Woodlands Medical Center. The deputies shot in the forearm and hand were expected to recover.
-The fifth deputy took a direct hit to his protective armor. The round did not penetrate, and medical personnel evaluated and cleared him at the scene.
-During the exchange, deputies moved the hostages out of the residence. None was struck by gunfire during the rescue. Caples was killed inside the house.
-Sheriff Credits Deputies With Saving the Family
-“We want to highlight the bravery of these men who ran toward danger to save this family,” Doolittle said. “These deputies are heroes, and there is no doubt in my mind that they saved this family’s life today.”
-Doolittle said Caples was armed with a handgun. Authorities have not released the names of the wounded deputies, and the officer-involved shooting remains under investigation.
-The sheriff’s office warned of a heavy police presence on Galileo Gates Drive for much of the day and asked residents to avoid the area.</description>
-      <guid isPermaLink="false">https://sofrep.com/news/conroe-shooting-four-texas-deputies-wounded-fifth-saved-by-body-armor-in-hostage-rescue/</guid>
-      <category>ft:ok</category>
-      <pubDate>Fri, 04 Dec 2026 20:54:18 +0000</pubDate>
-      <source url="https://www.sofrep.com/feed/">SOFREP</source>
-    </item>
-    <item>
       <title>Millions of PLCs At Risk From 40 New CODESYS Bugs</title>
       <link>https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs</link>
       <description>Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution.</description>
@@ -1203,33 +1456,6 @@ As the United States tries to squeeze Iran economically, Iran has been escalatin
       <category>ft:ok</category>
       <pubDate>Fri, 04 Dec 2026 20:00:38 +0000</pubDate>
       <source url="https://warontherocks.com/feed/">War on the Rocks</source>
-    </item>
-    <item>
-      <title>The Thing: How a Wooden Eagle Spied on America for Seven Years</title>
-      <link>https://sofrep.com/news/russia-once-used-schoolchildren-to-bug-the-us-embassy-in-moscow/</link>
-      <description>On August 4, 1945, Soviet schoolchildren presented US Ambassador W. Averell Harriman with a hand-carved wooden replica of the Great Seal of the United States.
-It was a handsome piece of work. The American eagle spread its wings above the shield, clutching its arrows and olive branch like a respectable bird with nothing to hide.
-That last part was a lie.
-Hidden inside the carving was one of the most ingenious listening devices of the early Cold War. It had no battery, no wires and no conventional electronic transmitter. American technicians would later call it “The Thing,” which sounds like a cheap horror movie until you remember that it sat behind the US ambassador’s desk for seven years.
-A Friendship Already Going Bad
-World War II had ended in Europe three months earlier, but the war itself was not over. The United States had not yet dropped the atomic bomb on Hiroshima, Japan had not surrendered, and nobody had signed anything aboard the USS Missouri. The wartime alliance between Washington and Moscow was already cracking. Joseph Stalin was tightening his grip on Eastern Europe, American officials were growing wary of Soviet intentions, and everyone in the room could smell the coming trouble even if nobody had yet hung a “Cold War” sign over the door.
-Against that backdrop, the carved seal arrived as a gesture of gratitude and friendship from members of the Soviet Vladimir Lenin All-Union Pioneer Organization. The group served as a communist youth movement for children roughly 10 to 15 years old.
-Children made perfect delivery agents. Nobody wants to be the suspicious American who tears apart a gift from smiling schoolchildren in red neckerchiefs.
-The children, of course. did not build the bug. But they delivered it.
-The Soviet security service responsible for the operation was not technically the KGB. That name did not appear until 1954. In 1945, Soviet state security operated through agencies with names such as the People’s Commissariat for State Security, followed later by the Ministry of State Security. The titles changed. The business remained the same.
-Harriman had the seal hung in his second-floor study at Spaso House, the US ambassador’s official residence in Moscow. It occupied an excellent position near the ambassador’s desk, where sensitive conversations took place within range of its hidden ear.
-The eagle had landed, and it was listening.
-The Musical Inventor Behind the Bug
-The device came from Lev Sergeyevich Termen, better known in the West as Leon Theremin.
-Theremin was a brilliant Russian physicist and inventor who created the electronic musical instrument bearing his name. A musician plays the theremin without touching it, moving both hands near antennas to control pitch and volume. Its eerie electronic wail later became a fixture of science-fiction films. Theremin also spent years inside the Soviet prison system. He worked in a secret laboratory known as a sharashka, where jailed scientists designed technology for the state under conditions that gave “government contract” a much darker meaning.
-Under orders from Soviet security chief Lavrentiy Beria, Theremin developed the cavity resonator hidden inside the Great Seal. The same man who created an instrument played without touching it had produced a microphone powered without plugging it in. That was no coincidence. Theremin understood how to make invisible energy do useful and deeply unsettling things.
-How The Thing Worked
-The Thing was a passive cavity resonator.
-A tiny opening beneath the eagle’s beak allowed sound from the room to reach a thin metal diaphragm. When someone spoke, the diaphragm vibrated and changed the electrical characteristics of the resonant cavity behind it. Soviet operators outside Spaso House could aim a high-frequency radio signal at the seal.</description>
-      <guid isPermaLink="false">https://sofrep.com/news/russia-once-used-schoolchildren-to-bug-the-us-embassy-in-moscow/</guid>
-      <category>ft:ok</category>
-      <pubDate>Fri, 04 Dec 2026 20:00:11 +0000</pubDate>
-      <source url="https://www.sofrep.com/feed/">SOFREP</source>
     </item>
     <item>
       <title>Russia Summons British, French Ambassadors Amid 'Fake' Transcript Row</title>
@@ -1542,34 +1768,6 @@ Australia was among 60 economies subjected to new U.S. tariffs in July.</descrip
       <source url="https://thediplomat.com/feed/">The Diplomat</source>
     </item>
     <item>
-      <title>Watch: Navy SEAL Turned Delta Force Surgeon Dr. Bob Adams on Hell Week, Failed Chutes and Battlefield Medicine</title>
-      <link>https://sofrep.com/news/watch-navy-seal-turned-delta-force-surgeon-dr-bob-adams-on-hell-week-failed-chutes-and-battlefield-medicine/</link>
-      <description>AI-generated summary of this article. AI can make mistakes — read the full article.
-Former Navy SEAL Bob Adams, now a retired Army Medical Corps colonel and Delta Force surgeon, discusses his Hell Week experience, parachute failures, battlefield medicine, and the factors behind a recent SEAL trainee death.
-Key points from this article:
-- Adams survived BUD/S class 81, served 18 years in the Navy, then 18 years as an Army physician, retiring as a colonel and Delta Force command surgeon.
-- In SOFREP Radio Episode 588 he recounts Hell Week, three parachute malfunctions, and a night ambulance run through enemy territory.
-- He attributes the 2022 death of SEAL candidate Kyle Mullen to mandatory COVID‑19 vaccinations, though Navy investigations cited pneumonia and systemic medical‑care failures.
-- Adams shares practical advice on shooting, endurance running, improvising medical tools, and using fly‑fishing for mental‑health maintenance.
-- His memoir, *Six Days of Impossible: Navy SEAL Hell Week – A Doctor Looks Back*, details his class and why only 11 of 70 candidates completed Hell Week.
-Dr. Bob Adams was one of 11 men out of 70 to finish his SEAL class, then went to medical school and became a Delta Force command surgeon, and on SOFREP Radio he talks Hell Week, failed parachutes and battlefield medicine.
-Of the 70 men who started his Basic Underwater Demolition/SEAL (BUD/S) class, 11 made it through. Bob Adams was one of them. He went on to spend 18 years in the Navy, then switched services, started medical school at 36 and served another 18 years as an Army physician. He retired as a Medical Corps colonel after a tour as a command surgeon with Delta Force. Few people have seen special operations from both sides of the stretcher.
-Advertisement
-In SOFREP Radio Episode 588, posted to YouTube on Feb. 27, 2022, Dr. Adams sits down with host Aaron “Rad” Radl for a wide-ranging conversation about Hell Week, failed parachutes, battlefield medicine and what it takes to keep your head straight after a lifetime in uniform.
-A Doctor Looks Back at Hell Week
-After his time as a Navy commander, Adams turned his medical training on his own past. His book Six Days of Impossible: Navy SEAL Hell Week – A Doctor Looks Back revisits the men of BUD/S Class 81 who shivered and struggled beside him through a winter Hell Week, and asks why 11 of 70 finished what most could not.
-The episode was recorded weeks after Seaman Kyle Mullen died on Feb. 4, 2022, hours after his class completed Hell Week, while a second candidate was hospitalized. Adams gives his own view: he believes Hell Week itself is very unlikely to be to blame, and he points instead to the mandatory COVID shots the candidates had received. It is his opinion, offered as a physician who went through the evolution himself, and it is the most pointed part of the conversation.
-Advertisement
-The Navy’s investigations later pointed elsewhere. Naval Special Warfare Command’s line of duty investigation, released in October 2022, found that Mullen died of acute pneumonia, with an enlarged heart as a contributing factor. A separate Naval Education and Training Command review found that medical care for SEAL candidates was “poorly organized, poorly integrated and poorly led,” and that Mullen’s death may have been preventable, AP reported.
-Three Bad Chutes and a Night Run Through Enemy Territory
-Some of the most memorable stories come from his time with the Airborne. Adams describes the three times his main parachute failed in freefall and he had to pull his reserve. He also recounts a middle-of-the-night ambulance transfer through enemy territory.
-As a colonel in the U.S. Army Medical Corps, Adams managed five large full-service family practice clinics, served as a command surgeon with Delta Force and was a department chief for the Department of Deployment Health.</description>
-      <guid isPermaLink="false">https://sofrep.com/news/watch-navy-seal-turned-delta-force-surgeon-dr-bob-adams-on-hell-week-failed-chutes-and-battlefield-medicine/</guid>
-      <category>ft:ok</category>
-      <pubDate>Fri, 04 Dec 2026 18:00:43 +0000</pubDate>
-      <source url="https://www.sofrep.com/feed/">SOFREP</source>
-    </item>
-    <item>
       <title>NIST mulls more ‘aggressive’ timeline on PQC migration as Google phases out older forms of encryption</title>
       <link>https://cyberscoop.com/nist-post-quantum-encryption-standards-deprecation-timeline/</link>
       <description>As the public continues to sift through a series of cryptic announcements from government and industry urging faster implementation of newer, “post-quantum” forms of encryption, the National Institute for Standards and Technology stood behind its security vetting process and said it was mulling a more “aggressive” timeline in response.
@@ -1746,33 +1944,6 @@ As neutrality is enshrined in its constitution, Austria is not a member of NATO 
       <source url="https://www.defensenews.com/arc/outboundfeeds/rss/">Defense News</source>
     </item>
     <item>
-      <title>US Army Buys 840 Laser-Guided Rockets for Drone Defense in the Middle East</title>
-      <link>https://sofrep.com/news/the-army-is-sending-35-vampire-counter-drone-rocket-trucks-and-840-laser-guided-rockets-to-the-middle-east/</link>
-      <description>AI-generated summary of this article. AI can make mistakes — read the full article.
-The Army redirected about $30 million from a Ukraine‑replacement fund to buy 840 APKWS laser‑guided rockets for 35 VAMPIRE counter‑drone launchers destined for CENTCOM, but delivery has not been confirmed.
-Key points from this article:
-- Nearly $30 M is being reprogrammed to purchase 840 APKWS 70 mm rockets (~$35,000 each) for 35 VAMPIRE launchers.
-- The funds come from cost‑savings in the Ukraine Replacement Transfer Fund and are classified as a congressional special‑interest emergency purchase.
-- VAMPIRE is a truck‑mounted system designed to engage mid‑size drones (Group 2/3), crewed by artillery personnel.
-- The launchers were previously ordered in June for $106 M, but the Army has not confirmed whether the launchers or rockets have arrived in the CENTCOM theater.
-- The acquisition follows recent drone threats, including an Iranian Shahed drone strike in Kuwait that killed six U.S. soldiers.
-The Army is shifting nearly $30 million to buy 840 laser-guided rockets as the basic load for 35 VAMPIRE counter-drone launchers it says it will field in the U.S. Central Command area, according to a reprogramming document posted Dec. 2.
-The Army is shifting nearly $30 million in leftover Ukraine-replacement funds to buy 840 Advanced Precision Kill Weapon System (APKWS) laser-guided 70mm rockets as the basic ammunition load for 35 VAMPIRE counter-drone launchers headed for the U.S. Central Command area, according to a War Department reprogramming document posted Dec. 2. The money is priced and approved, but nobody has said whether the launchers or rockets have reached the theater.
-Advertisement
-What the Money Buys
-The 840 rounds work out to 24 rockets for each of the 35 launchers. Nearly $30 million across 840 rockets comes to roughly $35,000 a round, which makes the reprogramming almost entirely an ammunition buy. Each APKWS starts life as an ordinary unguided Hydra 70 with a laser-guidance section fitted between the warhead and the motor, and that section is most of what the Army is paying for.
-The money comes from “post award cost savings” on mortars, grenades, artillery propellants, fuzes, primers and unspecified demolition munitions in the Ukraine Replacement Transfer Fund. “The APKWS will be used as the replacement item for the Hydra-70 rockets provided to Ukraine in support of the international effort to counter Russian aggression,” the document said, adding that the shift “does not change the purpose for which funds were originally appropriated.” By the document’s own account, the purpose of the money has not changed. The shelf it was meant to restock now rides in the bed of a truck somewhere in the Central Command area, and the rockets on it can steer.
-At roughly $35,000 a round, APKWS costs a fraction of an AIM-120 at about $1 million or an AIM-9X at about $450,000. This is also the second time in two years the services have rushed truck-mounted rocket launchers to the region; five EAGLS launchers went there in 2024. The document flags the buy as a congressional special interest item.
-Advertisement
-L3Harris valued the Army’s June VAMPIRE order at $106 million. Inside Defense has reported that the contract covers 35 systems, the same number in the reprogramming document, which suggests the June order bought the launchers and this paperwork buys what they shoot. L3Harris said in October that initial deliveries arrived within two months of the order. The company did not say how many launchers were delivered or where they went.
-Who Crews It
-VAMPIRE, short for Vehicle-Agnostic Modular Palletized Intelligence, Surveillance and Reconnaissance Rocket Equipment, is an L3Harris kit that mounts a launcher and sensor on an ordinary truck.</description>
-      <guid isPermaLink="false">https://sofrep.com/news/the-army-is-sending-35-vampire-counter-drone-rocket-trucks-and-840-laser-guided-rockets-to-the-middle-east/</guid>
-      <category>ft:ok</category>
-      <pubDate>Fri, 04 Dec 2026 17:00:34 +0000</pubDate>
-      <source url="https://www.sofrep.com/feed/">SOFREP</source>
-    </item>
-    <item>
       <title>Hanwha Aerospace and Nammo partner to boost Norwegian artillery testing</title>
       <link>https://www.army-technology.com/news/hanwha-nammo-norway-artillery/</link>
       <description>Hanwha Aerospace has formalised a partnership with Norwegian defence firm Nammo Raufoss to develop enhanced artillery testing capabilities at Nammo’s test centre in Raufoss, Norway.</description>
@@ -1845,42 +2016,6 @@ Please refer to the attached file.</description>
       <source url="https://reliefweb.int/updates/rss.xml">ReliefWeb - Updates</source>
     </item>
     <item>
-      <title>Ukraine Health Cluster Bulletin #10 (October 2026)</title>
-      <link>https://reliefweb.int/report/ukraine/ukraine-health-cluster-bulletin-10-october-2026</link>
-      <description>Country: Ukraine
-
-Source: Health Cluster
-
-Please refer to the attached file.</description>
-      <guid isPermaLink="false">https://reliefweb.int/report/ukraine/ukraine-health-cluster-bulletin-10-october-2026</guid>
-      <category>ft:fail</category>
-      <pubDate>Fri, 04 Dec 2026 15:58:01 +0000</pubDate>
-      <source url="https://reliefweb.int/updates/rss.xml">ReliefWeb - Updates</source>
-    </item>
-    <item>
-      <title>China-Iran Trade Reroutes Through Central Asia As Border Congestion Mounts</title>
-      <link>https://www.rferl.org/a/china-iran-trade-central-asia-transit-routes-us-sanctions/33912706.html</link>
-      <description>With maritime routes disrupted by war, China and Iran are turning increasingly to Central Asia's railways and roads, opening new pathways for goods and travelers but also straining regional infrastructure and drawing scrutiny from Washington due to its sanctions on Tehran.
-The Iran conflict, now in its 10th month, has forced Beijing to scramble to find new avenues to ship cargo across Asia, sometimes overloading roads and the two rail corridors that run via Central Asia -- one through Kazakhstan and Turkmenistan, the other through Uzbekistan -- to Iran.
-"The current crisis has pushed China and Iran to make fuller use of previously underused transit options," Richard Pomfret, an expert on Eurasian trade and a senior associate fellow at Johns Hopkins University's SAIS Europe, told RFE/RL.
-For Iran, trade with China is a vital lifeline for its sanctions-hit economy. Beijing's oil purchases are one of the few sources of inflows to Iran's state budget, with much of the oil transported by so-called shadow fleets -- networks of tankers that obscure their ownership or activities to evade sanctions.
-Iran not only provides China with a cheap source of oil, it also provides Beijing with a strategic transit hub in the Middle East that can also be used as a gateway to Europe and beyond. The relationship also provides China with a geopolitical counterweight to the influence Washington wields in the region.
-Chinese exports to Iran fell 50 percent in the first 10 months of 2026 compared with the same period a year earlier, according to Chinese customs data. But it is now showing signs of rebounding.
-Before the conflict broke out in February, around one freight train a week travelled from Xi'an to Tehran. By October, Kazakhstan's Transport Ministry said container traffic on the route had more than tripled.
-Meanwhile, a second corridor running through Uzbekistan has gained momentum with the launch of a dedicated China-Iran freight train carrying 55 containers of passenger car components, consumer goods, and other cargo, according to UzTemirYulKonteyner, Uzbekistan Railways' container-freight operator.
-The launch points to growing demand for reliable overland routes through Central Asia, an Uzbekistan Railways official who requested anonymity for security reasons told RFE/RL.
-"This railway line had existed for a long time," he said. "Until September 2026, transit trains between China and Iran had mostly bypassed Uzbekistan, travelling directly from Kazakhstan to Turkmenistan. But the current crisis has pushed China and Iran to make fuller use of previously underused transit options, including all transport modes available to Kazakhstan: rail, road and sea."
-Pomfret said that while overland routes have trade-offs, ultimately they could benefit landlocked Central Asian countries once geopolitical conditions allow.
-"China-Iran routes through Kazakhstan-Uzbekistan-Turkmenistan are faster than ocean shipping and appear to be working smoothly but are presumably more expensive than shipping," he said. "Central Asian countries will welcome more efficient rail services through Iran because ports like Bandar Abbas are the closest ocean ports for their own trade."
-Unprecedented Congestion
-Chinese goods are also moving in growing volumes by road through Kazakhstan and Uzbekistan toward Turkmenistan and Iran, as witnessed by border congestion.
-In November, a line of trucks at the Kazakhstan-Uzbekistan border stretched around 40 kilometers, with drivers reporting waits of up to three days.</description>
-      <guid isPermaLink="false">https://www.rferl.org/a/china-iran-trade-central-asia-transit-routes-us-sanctions/33912706.html</guid>
-      <category>ft:ok</category>
-      <pubDate>Fri, 04 Dec 2026 15:40:41 +0000</pubDate>
-      <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
-    </item>
-    <item>
       <title>Taliban dramatically expands network of madrasas in Afghanistan</title>
       <link>https://www.longwarjournal.org/archives/2026/12/taliban-dramatically-expands-network-of-madrasas-in-afghanistan.php</link>
       <description>The Taliban has more than quadrupled the number of religious schools and other religious institutions in Afghanistan since it seized control of the country in August 2021, the United Nations Analytical Support and Sanctions Monitoring Team reported. Among these institutions are an estimated 1,100 “jihadi madrasas” that indoctrinate approximately 26,000 students and serve as recruiting grounds for the Taliban. Previous Monitoring Team reports have noted that Al Qaeda is known to operate its own network of madrasas in Afghanistan.
@@ -1934,31 +2069,6 @@ The authorities focused on the national security risks, rather than exploring wh
       <category>ft:ok</category>
       <pubDate>Fri, 04 Dec 2026 15:09:00 +0000</pubDate>
       <source url="https://thediplomat.com/feed/">The Diplomat</source>
-    </item>
-    <item>
-      <title>WFP Yemen Country Brief, November 2026</title>
-      <link>https://reliefweb.int/report/yemen/wfp-yemen-country-brief-november-2026</link>
-      <description>Country: Yemen
-
-Source: World Food Programme
-
-Please refer to the attached file.
-
-HIGHLIGHTS
-
-Escalating fighting, disrupted roads, severe supply shortages and soaring prices threaten to deepen humanitarian deprivation across conflict-affected GoY areas, with encircled Ta’iz facing particularly acute pressures, pushing households closer to the limits of their ability to cope.
-
-WFP is expanding its second line IDPs assistance in GoY affected areas while scaling up its blended response in Ta’iz encircled districts, reaching some 218,000 people through cash and in-kind assistance, emergency meals and nutrition support; with a plan to scale up even further.
-
-Despite mounting access risks, WFP maintains an agile operational posture, safeguarding people and critical stocks while preserving continuity of life-saving assistance and support to the wider humanitarian response.
-
-WFP requires USD 314 million to sustain its regular activities through May 2027 and support up to 1.5 million affected people, as hostilities intensify.
-
-WFP Yemen ICSP (2027–2029) was approved by the WFP 2026 Executive Board, with a USD 1.4 billion budget to assist 6.6 million beneficiaries.</description>
-      <guid isPermaLink="false">https://reliefweb.int/report/yemen/wfp-yemen-country-brief-november-2026</guid>
-      <category>ft:fail</category>
-      <pubDate>Fri, 04 Dec 2026 15:05:58 +0000</pubDate>
-      <source url="https://reliefweb.int/updates/rss.xml">ReliefWeb - Updates</source>
     </item>
     <item>
       <title>Amid Millions of Afghan Returns, Children and Youth Risk Being Overlooked</title>
@@ -2106,42 +2216,6 @@ The deal is expected to close in F5’s second fiscal quarter of 2027 pending re
       <source url="https://cyberscoop.com/feed/">CyberScoop</source>
     </item>
     <item>
-      <title>Hackers use 820 YouTube videos to spread Roblox-themed malware</title>
-      <link>https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/</link>
-      <description>A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware.
-The malware was distributed through 820 videos posted across 253 channels, which collectively accumulated at least 3 million views.
-The extensions target session cookies, email accounts, messaging data, social media accounts, AI service accounts, and can also capture data entered on website forms.
-About a third of the channels used in the campaign had been compromised and featured content unrelated to gaming, researchers at cybersecurity company Check Point said in a report shared with BleepingComputer.
-The videos advertised tools for running multiple Roblox accounts, adding shaders, or copying games and character clothing to trick players into visiting malicious sites and installing the Chrome extension.
-Links to the malware-distribution sites appeared in video descriptions or pinned comments. When the linked domains were flagged as malicious, operators updated the URLs on YouTube to direct viewers to new download locations.
-Users landing on the malicious sites would see instructions for downloading and installing the Chrome extension after enabling Developer mode, which allows adding extensions not vetted by Google.
-Check Point's report lists eight malicious extensions hosted on domains with names that appear to be related to the Roblox ecosystem:
-- Multi Roblox Account 1.0.0 – multirbx[.]pro
-- Multi Roblox Manager 2.4.8 – multiroblox[.]cc
-- Multi Roblox Manager 2.3.0 – rbxmulti[.]app, rbxmulti[.]guru
-- OMNIRBX 3.1.0 – omnirbx[.]cc
-- BloxShade 1.0.0 – bloxshade[.]vip
-- RobloxMulti 1.0.0 – robloxmulti[.]pro
-- Rbxnity 2.5.0 – rbxnity[.]com
-- RoMulti – romulti[.]app
-All 62 samples that Check Point researchers analyzed contained code for exfiltrating cookies, and 14 of them focused only on Roblox cookies.
-Among the service types targeted are email, social media, messaging, and AI, including ChatGPT, Claude, and Gemini.
-Some could also capture sensitive information such as passwords, payment card details, and even cryptocurrency wallet recovery phrases entered on website forms.
-In some cases, the extensions also supported executing commands on the victim’s browser issued directly from the command-and-control (C2), and returning the results to the attacker.
-The researchers also discovered a Windows launcher variant with an additional component that attempts to collect cookies from profiles and browsers other than Chrome.
-That launcher, delivered through the ‘Multi Roblox Manager’ extension, uses the ClickFix tactic to trick the user into executing a command that installed the extra component.
-The same launcher may also download infostealer malware from rbxroblox[.]net, which targets browser data, takes screenshots, and replaces cryptocurrency addresses copied to the clipboard.
-Check Point also found signs of AI use in the campaign, such as an ‘AGENTS.md’ file bundled with one extension that contained instructions for an AI coding agent, and also a website code comment that read like a brief for copying a competitor’s design.
-It is generally recommended to avoid downloading software from sites linked in YouTube comments and video descriptions, to download Chrome extensions only from the Chrome Web Store, and to avoid all unofficial game tools, cracks, hacks, and add-ons.
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-Bring your questions and get candid insights!
-Register and ask your question</description>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/</guid>
-      <category>ft:ok</category>
-      <pubDate>Fri, 04 Dec 2026 14:15:23 +0000</pubDate>
-      <source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
-    </item>
-    <item>
       <title>Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor</title>
       <link>https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor</link>
       <description>US government agencies, tech companies, and cybersecurity experts warn of new weaknesses in widespread encryption standards, though the details remain unclear.</description>
@@ -2209,38 +2283,6 @@ Economic engagement with China is likely to become more restrictive under a PP-l
       <category>ft:ok</category>
       <pubDate>Fri, 04 Dec 2026 13:34:00 +0000</pubDate>
       <source url="https://thediplomat.com/feed/">The Diplomat</source>
-    </item>
-    <item>
-      <title>OpenEMR healthcare software bugs exploited for credential theft</title>
-      <link>https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/</link>
-      <description>Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure.
-More than 1,000 attacks have been recorded by honeypots operated by threat intelligence platform VulnCheck, all originating from 14 IP addresses across seven countries.
-The security company observed the attacker exploiting eight vulnerabilities in total. Five were assigned identifiers on November 8, while the remaining three had been disclosed earlier in the year.
-OpenEMR is used by clinics, hospitals, and healthcare providers to manage electronic health records and run their practices. The open-source software handles patient charts, appointment scheduling, billing, and prescriptions. Clinics can host it on their own servers or use a hosted service.
-According to VulnCheck, over 100,000 medical providers worldwide use it, serving an estimated 200 million patients.
-“We observed the first attacks on November 9, just one day after the first batch of CVEs was issued. Between November 9 and November 27, 2026, our canary network captured 1,053 OpenEMR-specific attacks,” VulnCheck says in a report today.
-The company observed the following vulnerabilities being exploited in OpenEMR:
-- CVE-2026-124469 (fee sheet SQL injection, 594 attacks)
-- CVE-2026-124450 (arbitrary file read/write, 168 attacks)
-- CVE-2026-124490 (arbitrary file read/write, 105 attacks)
-- CVE-2026-124446 (arbitrary file read/write, 87 attacks)
-- CVE-2026-24849 (arbitrary file read, 56 attacks)
-- CVE-2026-126443 (Patient Finder authentication bypass, 36 attacks)
-- CVE-2026-32238 (OS command injection, 6 attacks)
-- CVE-2026-124488 (encounter form bypass, 1 attack)
-VulnCheck reports that the post-exploitation activity mostly involved credential theft and deploying PHP shells, which took less than four minutes.
-According to the researchers, one IP address stood out for exploiting CVE-2026-124469 and CVE-2026-32238 to deliver a multi-architecture implant that dropped an SSH backdoor if permissions allowed.
-Despite the critical sector targeted in these attacks and exploitation extending for nearly a month, the flaws have yet to be added to CISA’s Known Exploited Vulnerabilities (KEV) catalog.
-To defend against this activity, OpenEMR users are recommended to upgrade to version 8.5.0, currently the latest stable release, which addresses all eight exploited vulnerabilities (five were fixed in 8.3.0).
-If immediate patching is not possible, administrators are advised to restrict direct internet access to the affected systems as a temporary mitigation measure.
-For instances that were publicly reachable while vulnerable, administrators should check for indicators of compromise shared in VulnCheck’s report, particularly webshells and SSH keys.
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-Bring your questions and get candid insights!
-Register and ask your question</description>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/</guid>
-      <category>ft:ok</category>
-      <pubDate>Fri, 04 Dec 2026 13:05:24 +0000</pubDate>
-      <source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
     </item>
     <item>
       <title>Nonviolence or Nonexistence: King and Gandhi Today</title>
@@ -4449,43 +4491,6 @@ Russian analysts were quick to mimic Trump’s language.</description>
       <category>ft:ok</category>
       <pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
       <source url="https://www.foreignaffairs.com/rss.xml">FA RSS</source>
-    </item>
-    <item>
-      <title>Apparent Azerbaijan government-linked hackers target political prisoners’ spouses, think tank with malware</title>
-      <link>https://cyberscoop.com/azerbaijani-hackers-protopterus-malware-political-prisoners/</link>
-      <description>Hackers who researchers believe work on behalf of the Azerbaijani government are using custom malware to spy on the spouses of political prisoners there, as well as a regional think tank, according to reports published Tuesday.
-
-The perpetrators targeted the spouses by posing as human rights organizations that claimed to advocate for the imprisoned husbands, but instead delivered malware intended to eavesdrop on them, according to a joint investigation from Access Now, The Citizen Lab at the University of Toronto and Qurium’s DIE Project.
-
-“What struck me about this threat actor’s methods is its extreme cruelty towards the victims,” said Natalia Krapiva, senior tech-legal counsel at Access Now. “This exploits the advocacy structures that exist for prisoners of conscience, but also the love, care and dedication that the wives of political prisoners have for their husbands. The effect is not only to violate the privacy and digital security of those targeted, but to undermine the very support systems that keep political prisoners alive.”
-
-One of the targets is the wife of Azer Gasimli, an Azerbaijani opposition figure who began serving a 12-year prison sentence in March. National and international human rights groups have labeled him a political prisoner. His wife, Samira, is a journalist who advocates for political prisoners. She told CyberScoop she has seen multiple attempts to hack their email and social media accounts since her husband’s arrest in 2024.
-
-“After my husband’s arrest, I began to be very cautious and suspicious of strangers,” she said. “I check what is sent to me, I consult with friends I trust.”
-
-This time she was suspicious of a link in the email she received and didn’t open it. That’s when her consultations turned up evidence of malware.
-
-“Every time I realize this, I feel a sense of agitation and anger,” Samira Gasimli said. “And every time I ask myself, what are these people looking for, what are they trying to learn? After all, my husband has already been arrested and isolated from society.” She concluded that they must be seeking information about her advocacy work.
-
-The malware, whose creators apparently dubbed it Protopterus, can log keystrokes, record audio and take screen shots, and it cleans up after it steals data.
-
-“The malware runs as a standard Windows binary. It does not attempt to insert itself into another process’ memory, nor store its executable code in a packed format that must be decoded or decrypted,” The Citizen Lab’s report reads. “Persistence is established by setting a Windows registry key.”
-
-A Citizen Lab researcher observed that the attackers who targeted civil society had made a “marked step from the past,” moving from cobbled-together scripts or outsourced work from mercenary firms, to, in this case, custom spyware and highly selective deployment.
-
-The evolution allowed the hackers to go undetected for years in Protopterus’ case. The first activity dates to 2023 and the first known sample dates to 2024, but the first approach to Access Now from a would-be victim came this past April.
-
-Researchers discovered the hackers behind this particular campaign reaching out to targets last year via email, Facebook Messenger and WhatsApp. The outreach included messages to the Khar Center, an Azerbaijani think tank operating in exile.
-
-The message to the Khar Center came from someone who said they were writing from the European Endowment for Democracy to learn about the target’s human rights initiatives and plans, and included a malicious link.
-
-If run, the file redirects to a hacked website of the Caucasus branch of CARE International, a humanitarian organization.
-
-In a message to Samira Gasimli and another spouse of a political prisoner who chose to remain anonymous, the author claimed to be a Committee to Protect Journalists staffer who was interested in filing an appeal with the European Commission to draw attention to the persecution of the two husbands.</description>
-      <guid isPermaLink="false">https://cyberscoop.com/azerbaijani-hackers-protopterus-malware-political-prisoners/</guid>
-      <category>ft:ok</category>
-      <pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
-      <source url="https://cyberscoop.com/feed/">CyberScoop</source>
     </item>
     <item>
       <title>The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting</title>
