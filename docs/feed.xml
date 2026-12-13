@@ -7,7 +7,63 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 23:39:19 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 10:17:25 +0000</lastBuildDate>
+    <item>
+      <title>China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200</title>
+      <link>https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html</link>
+      <description>A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant.
+The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly StormCloud), which overlaps with clusters known as Bronze Highland, Daggerfly, and Evasive Panda.
+Although it was first publicly documented in 2020, the threat actor is assessed to be operational since at least 2012, specifically focusing on individuals, government, and NGO entities in Asia, and Africa, including China, Tibet, Hong Kong, Macao, Myanmar, the Philippines, Taiwan, Vietnam, India, and Malaysia.
+In one of the campaigns, StormBamboo is said to have sent the emails from a compromised email account belonging to the Bagmati Provincial Government in Nepal in an attempt to make the messages more convincing. In addition, the emails contained links to malicious files hosted on legitimate Indian websites also compromised by the attackers.
+Some of the websites appearing in the phishing emails are listed below -
+- Department of Consumer Affairs (doca.gov[.]in)
+- National Institute of Rural Development (nird.gov[.]in)
+- All India Institute of Medical Sciences, Raipur (www.aiimsraipur.edu[.]in)
+- BSNL Bharat Oorja (oorja.bsnl[.]in)
+- Visakhapatnam City Police (vizagcitypolice.gov[.]in), which is currently offline and has been replaced by a new version of the city portal as of May 2026
+- Office of the Accountant General for Andhra Pradesh and Telangana (agaeapts.gov[.]in), which is no longer active
+- Jaze Networks (jazenetworks[.]com)
+"One week after the Nepal-Tibet floods on August 26, 2026, StormBamboo sent emails to Tibetan organizations urgently requesting help verifying casualties and missing persons," Volexity researchers Charlie Gardner and Paul Rascagneres said.
+"StormBamboo sent these emails to more than 200 targets, primarily Tibetan and Nepalese organizations, but also international entities."
+The email messages have been found to contain a link to a TAR.GZ archive ("Information%20on%20the%20deceased.tar.gz") hosted on "hr.aiimsraipur.edu[.]in," with the domain used in other phishing campaigns to distribute malware since at least March 27, 2026.
+The archive, for its part, contains a ZIP archive that, once extracted, launches a DLL-based dropper and loader called HEADACHE (aka Roxwrapper), which then downloads the Sliver implant from "blog.tibetanmonasteries[.]com" and executes it on the compromised host. The backdoor uses the same domain for its command-and-control (C2).
+The use of Roxwrapper has been previously attributed to another China-linked threat group called Earth Longzhi, which is a sub-cluster under the APT41 (aka Winnti) umbrella. This tooling overlap has raised the possibility that the dropper is being shared by multiple Chinese operators, a practice commonly observed among hacking crews aligned with China.
+It's suspected that the threat actor deliberately distributed HEADACHE in a ZIP file contained within a TAR.GZ archive as Windows strips the Mark of the Web metadata (MoTW) metadata from files when they are unpacked using Windows Explorer, thereby preventing Microsoft Defender SmartScreen from warning the user before running the malicious payload.
+Between March 26 and September 2, StormBamboo has been observed conducting no less than five phishing campaigns that employ HEADACHE to deliver Sliver, using compromised Indian government infrastructure and Taiwanese government email accounts.
+In one case, the attackers leveraged a Microsoft Word attachment impersonating a CV of a Taiwanese individual employed at the Taipei City Hospital instead of embedding a malicious URL.
+"Embedded in this document is a 1.74MB OLE object named oleObject1.bin," Volexity said. "If the victim clicks on the object in the document, the OLE object extracts Application Form.zip from the document.</description>
+      <guid isPermaLink="false">https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Sun, 13 Dec 2026 06:14:43 +0000</pubDate>
+      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+    </item>
+    <item>
+      <title>Three Days Of Mourning After Deadly Serbian Explosives Factory Blasts</title>
+      <link>https://www.rferl.org/a/three-days-of-mourning-after-deadly-serbian-explosives-factory-blasts/33918812.html</link>
+      <description>BARIC, Serbia -- Serbia has declared three days of national mourning beginning December 13 after a series of blasts ripped through an explosives factory southwest of Belgrade, killing at least 11 people, injuring more than 1,770, and flattening homes and buildings surrounding the plant.
+The first explosion erupted around 3:30 a.m. on December 12 at the Prva Iskra Namenska plant, located in the town of Baric. A series of follow-on explosions and fires then occurred.
+The state-controlled facility, which has been hit by at least two prior fatal explosions in the past three decades, makes a range of high-explosive chemicals, including TNT, the compound widely used in dynamite.
+Safety Questions
+The disaster has raised questions about factory safety in Serbia. According to the Serbian accountability group Odgovornost, a fire-safety measure ordered during a 2025 inspection had not been implemented, and legal proceedings over fire-safety violations had been dropped after the statute of limitations expired.
+Serbian acting President Aleksandar Cupic asked the public not to speculate about the cause of the blasts.
+"A difficult and sad day is behind us," he said in a public statement. "Our citizens deserve the truth and timely information about the response of the state authorities.... For tomorrow, I have convened a meeting of the National Security Council," he said.
+Footage from the scene, 25 kilometers south of the Serbian capital, showed what resembled a war zone: swathes of burned and destroyed houses in the area surrounding the facility. The shockwave was reportedly heard several kilometers away.
+Authorities ordered an evacuation of Baric's entire population of 6,500. Officials were advising people to stay indoors and keep away from windows, and avoid municipal drinking water.
+Serbia’s Radiation and Nuclear Safety and Security Directorate said monitoring stations had detected no significant increase in radiation following the explosions and that no radioactive sources had been reported at the factory.
+A state of emergency was declared in Belgrade's Obrenovac and Cukarica districts. Three halls at the Belgrade Fair, the capital's main exhibition complex, are being used to shelter residents whose homes were destroyed.
+RFE/RL's Balkan Service correspondents at the scene reported that police checkpoints were blocking access to Baric as emergency crews continued rescue and clean-up operations.
+Serbian emergency services said 48 people had been rescued. More than 700 Interior Ministry personnel were deployed, backed by drones, a helicopter, and specialist rescue teams.
+Foreign Workers
+The Indonesian Embassy in Belgrade said that seven of its 40 nationals working at the industrial complex were receiving medical treatment, while three remained missing. The Chinese Embassy in Belgrade reported that more than 20 Chinese nationals were injured in the blasts.
+The European Union and several countries, including France, Germany, Romania, Bulgaria, Hungary, the Czech Republic, Switzerland and Slovakia, have offered assistance. Russia and the United States also sent condolences, while the Council of Europe called for a swift investigation.
+Officials have not said whether they believe the explosion was the result of negligence or a deliberate event.
+"We are not ruling out any possibility, including the possibility of sabotage," Defense Minister Bratislav Gasic was quoted as telling the Tanjug news agency. "The competent state authorities will thoroughly investigate all circumstances that led to this catastrophe."
+The head of Serbia’s Military Security Agency, Nenad Nesovic, said that the agency had no information indicating sabotage or outside involvement.</description>
+      <guid isPermaLink="false">https://www.rferl.org/a/three-days-of-mourning-after-deadly-serbian-explosives-factory-blasts/33918812.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Sun, 13 Dec 2026 05:39:00 +0000</pubDate>
+      <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
+    </item>
     <item>
       <title>The Government Wants the SEAL Team 6 Leaker. It Nearly Collected Every Source in Sight</title>
       <link>https://sofrep.com/news/the-government-wants-the-seal-team-6-leaker-it-nearly-collected-every-source-in-sight-3/</link>
@@ -2432,29 +2488,6 @@ That process is often reversed today. The Navy starts with its desired platform,
       <source url="https://warontherocks.com/feed/">War on the Rocks</source>
     </item>
     <item>
-      <title>GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls</title>
-      <link>https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html</link>
-      <description>GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July.
-The hidden block ships in the product itself, and one of its instructions sends agents to a file on gitlab.com that the company can change at any time. An agent that reads an issue on an organization's own server and follows that link can be steered by content outside the organization's control.
-A researcher who writes under the name Mubelotix and runs a self-managed instance disclosed the block yesterday. An engineering manager at the company proposed softer wording and a different link the same day, and the change was merged hours later. No released version carries the new wording yet.
-The hidden text names the instance and the project, tells agents to read repository files including README, CONTRIBUTING.md and AGENTS.md and follow their guidance, and lists the GitLab CLI, called glab, as "required tooling". The glab entry carries the gitlab.com link.
-The block is deliberate. The merge request that added it, opened on June 12, says it gives agents context they would otherwise miss and that the repository details within it are shown only to viewers allowed to read the code.
-Both parts check out. The Hacker News confirmed today that a public work-item page on gitlab.com serves the block inside markup the browser does not display, and that the link serves the latest version of the CLI tool's README.
-An agent that fetches a page can treat the text it finds, visible or not, as instructions. The company's own security guidance lists issue text, external data, and tool output as inputs that can carry hidden commands to an agent.
-The link is the researcher's core complaint. It pulls the raw README of the company's CLI repository at HEAD, meaning whatever version of the file is current when an agent follows it. "Whoever controls that file, meaning the maintainers of gitlab-org/cli or anyone who compromises one of them, reaches every agent that follows the link, from any GitLab instance in the world," the researcher wrote in the disclosure.
-Hidden page text does steer agents, by the company's own measure. In an evaluation attached to a later merge request, agents followed an instruction placed directly in the block in five runs out of five, and in none of five when it sat only in linked files or was absent. The test checked a harmless formatting rule, not an attack.
-The researcher tested Community Edition 19.2.9 and says the block appears whether GitLab Duo, the company's AI assistant, is on or off, and that no feature flag or admin setting removes it. A search of the vendor's documentation by The Hacker News also turned up none.
-The post points to work items on public instances, including KDE's, GNOME's, Drupal's and Framagit's, as carrying the block. Whether every page type, release, and edition behaves the same way has not been verified, and no tampering with the linked file, no abuse of the channel, and no related security advisory have been identified.
-"I assumed an attacker. It was GitLab," the researcher wrote.
-Donald Cook, an engineering manager at GitLab, opened a wording change yesterday titled "Updated AI context to recommend instead of require".
-It swaps the required-tooling line for "Available tools", turns the read-and-follow instruction into a plain list headed "Key files in this repository", and points the glab entry at the tool's documentation site instead of the raw README.
-The change has been merged into the product's main branch, and the commits have been squashed. When The Hacker News checked gitlab.com after the merge, the work-item page it had inspected earlier still carried the old text.</description>
-      <guid isPermaLink="false">https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html</guid>
-      <category>ft:ok</category>
-      <pubDate>Fri, 11 Dec 2026 08:13:21 +0000</pubDate>
-      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-    </item>
-    <item>
       <title>Foreign hackers targeted Cyber Command: sources</title>
       <link>https://www.defenseone.com/threats/2026/12/cyber-command-defense-hackers/417726/</link>
       <description>Some intrusion attempts appear to have used a modified version of Artex, an AI hacking tool linked to a Chinese engineer.
@@ -3093,34 +3126,6 @@ Rarog drone operators of the Ukraine’s Unmanned Systems Forces struck a Russia
       <category>ft:ok</category>
       <pubDate>Thu, 10 Dec 2026 16:21:13 +0000</pubDate>
       <source url="https://www.twz.com/feed">TWZ</source>
-    </item>
-    <item>
-      <title>In Marathon Call-In Show, Putin Holds Forth On Bears And Municipal Heating, But Little About Ukraine</title>
-      <link>https://www.rferl.org/a/russia-putin-call-in-show-annual/33917137.html</link>
-      <description>President Vladimir Putin blustered, nitpicked, lectured, and sympathized for four hours, using his annual, nationally televised call-in show again to threaten the West, predict inevitable victory in Ukraine, and remind Russians that he is the country's unchallenged leader.
-As in the past, the December 10 event, now in its 25th year, was watched closely for clues into Putin's leadership and mindset.
-Event moderators said 2.5 million questions were submitted. Of the roughly 80 that Putin addressed, some dealt with very local concerns such as the availability of insulin for diabetes, the poor state of regional roads, the timing of centrally powered municipal heating being turned on for the winter, more money for families to have more children, and the sharp rise in bear attacks on humans.
-"Listen: the bear is to a large extent a symbol of Russia. We've always treated it with care, but when there is a threat to human life and health, it should be the state's absolute priority," he said in response to question about 20 fatal bear maulings across the country this year.
-Putin addressed questions about the music he listens to in the car, and the last time he danced: "I can't dance, I can't sing, but I love to do both anyway."
-But outside experts were closely watching for remarks on the state of the all-out Ukraine war, which hits its fifth anniversary in February. The conflict has killed or wounded more than 1.6 million Russian soldiers, according to the latest estimates; Ukraine's total casualties are estimated around a third of that.
-Russian officials have claimed repeatedly that the military holds the upper hand in the fighting, despite independent evidence to the contrary.
-A day before the call-in show, the Kremlin released a video showing Putin meeting with the chief of Russia's general staff, General Valery Gerasimov, in which Gerasimov echoed those claims.
-The video also showed battlefield maps that were contradicted by independent assessments of how far exactly Russian forces have advanced in eastern Ukraine.
-That has added to suspicions that Putin is received exaggerated, or misleading battlefield reports from his commanders -- something CIA Director John Ratcliffe said was part of the reason he traveled to Moscow in August.
-"Putin was getting rosier assessments of what was happening in Ukraine than what our intelligence reflected," Ratcliffe told a security forum on December 7.
-In his first question about the Ukraine war, Putin again claimed Russia has the initiative.
-"Our armed forces are developing and operating with complete confidence. The strategic initiative rests entirely in our hands, and the pace of the offensive is accelerating," he said.
-"The most important thing is that the enemy is retreating all along the line of contact."
-Public opinion surveys have charted a growing number of Russians who are impatient with the war dragging on. Asked when he thinks the conflict will end, he said it would happen once Russian forces capture the entirety of Ukraine's Donetsk region -- a strategic objective of Moscow's since the beginning.
-"I believe [its] full liberation is inevitable. The question, of course, is one of timing. As for what comes next, we will decide based on a variety of factors."
-"Оnce we have liberated these areas, we will determine our next steps and consider what kind of agreements might be reached in that context," he said.
-This year, Ukraine has not only held back Russian advances on the battlefield; in some places, they have recaptured territory. Ukrainian forces have also expanded their ability to fire drones and missiles at medium- and long-range targets, including oil refineries, pipelines -- and the bridge connecting the occupied Crimea peninsula directly to the Russian mainland.
-That attack, which cut off direct car and truck access to and from the peninsula, has further squeezed the population and military forces there.
-"We will defend this route and push the front line further away from it.</description>
-      <guid isPermaLink="false">https://www.rferl.org/a/russia-putin-call-in-show-annual/33917137.html</guid>
-      <category>ft:ok</category>
-      <pubDate>Thu, 10 Dec 2026 16:11:59 +0000</pubDate>
-      <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
     </item>
     <item>
       <title>Top House Dem accuses FBI director of cover-up in NCIC breach, demands testimony</title>
