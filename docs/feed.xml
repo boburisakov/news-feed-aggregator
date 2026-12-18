@@ -7,7 +7,453 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 05:43:35 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 11:38:27 +0000</lastBuildDate>
+    <item>
+      <title>New Barracuda ESG vulnerability exploited in zero-day attacks</title>
+      <link>https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/</link>
+      <description>Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks.
+Tracked as CVE-2026-151754, the flaw was reported by Mandiant and allows unprivileged threat actors to inject operating-system commands as the ESG web worker in low-complexity attacks targeting a mail log-related web endpoint that lacks authentication.
+Barracuda fixed the vulnerability in Email Security Gateway version 9.4.0.033 and warned customers that attackers have already used CVE-2026-151754 exploits to target unpatched ESG appliances.
+"A component of the ESG web interface does not enforce authentication and handles data from the appliance's own log files without the proper safeguards. An attacker who can reach the web interface can place crafted content into those logs and then trigger the vulnerable component, causing the appliance to execute arbitrary commands," it said.
+"Barracuda immediately initiated a comprehensive remediation process and released a security patch, BNSF-40690, for affected ESG firmware versions. We have identified exploitation activity affecting a limited number of ESG appliances."
+As the company observed while investigating these ongoing attacks, successful exploitation allows malicious actors to gain root access to vulnerable devices, install persistent malware, and remove log entries to evade detection.
+Barracuda added that the patch has already been automatically deployed to ESG appliances with automatic patching enabled and asked admins to apply it manually as soon as possible if their systems are still not running the latest firmware.
+Admins who can't immediately patch vulnerable appliances are advised to restrict web interface access to trusted networks and use network access controls to limit exposure.
+Barracuda also warned customers to check their appliances for signs of compromise and to contact support immediately if they believe their ESG appliances may have been hacked.
+"Applying the patch prevents further exploitation of this vulnerability, but it does not remove files or configuration changes an attacker may already have made on an appliance. Barracuda is contacting customers whose appliances show signs of compromise," it added. "Customers who observe unexpected files, unexpected scheduled tasks, or unexplained gaps in appliance logs, or who believe their appliance may have been compromised, should contact Barracuda Support immediately."
+On Thursday, the US Cybersecurity and Infrastructure Security Agency (CISA) also added the flaw to its catalog of actively exploited vulnerabilities and ordered federal agencies to patch their systems by Sunday.
+Three years ago, Barracuda patched two ESG zero-days (CVE-2023-7102 and CVE-2023-2868) that the UNC4841 Chinese hacking group exploited in cyber-espionage attacks. The company later revealed that CVE-2023-2868 had been exploited for at least seven months before patches were released to drop previously unknown SeaSpy and Saltwater malware.
+Cybersecurity firm Mandiant also reported that almost a third of systems breached in that campaign belonged to government agencies, most of them hacked between October and December 2022.
+More recently, in November, attackers have begun exploiting two recently patched ESG vulnerabilities (CVE-2026-116606 and CVE-2026-111560) that let them run commands with root privileges.
+Barracuda has more than 200,000 customers worldwide, including small- to medium-sized businesses (SMBs), large enterprises, and managed service providers (MSPs).
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question</description>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/</guid>
+      <category>ft:ok</category>
+      <pubDate>Fri, 18 Dec 2026 11:24:48 +0000</pubDate>
+      <source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
+    </item>
+    <item>
+      <title>After Serbian explosives plant blast, Europe rushes to expand TNT production</title>
+      <link>https://www.defensenews.com/global/europe/2026/12/18/after-serbian-explosives-plant-blast-europe-rushes-to-expand-tnt-production/</link>
+      <description>WARSAW, Poland — Authorities in Poland are tightening security at Europe’s only major production facility of trinitrotoluene (TNT) in the country, following a deadly blast at a Serbian plant this month.
+
+Outside Russia, the Bydgoszcz plant in Western Poland is the continent’s only source of TNT, a key explosive ingredient for ammunition. European officials have rushed to avert a tightening supply bottleneck since Russia’s full-scale invasion of Ukraine prompted a scramble to re-stock on ammo of all kinds, launching new construction projects in Finland, Greece and Sweden.
+
+On Dec. 12, a series of detonations occurred at Prva Iskra, an explosives plant in Barič, causing 14 deaths and leaving more than 1,700 people injured or seeking medical assistance, according to Serbian government data.
+
+Serbia’s Defense Minister Bratislav Gašić has said that, pending the investigation, the authorities are not ruling out human error, technological malfunction or sabotage. Controlled by the Serbian state, Prva Iskra had supplied its output to a number of companies that deliver ammunition to Ukraine, including 155 mm artillery rounds.
+
+In October 2026, Swedish company Swebal began groundwork for its project to build a new TNT plant. The investment in Sweden could support a much-needed surge in Europe’s production capacities, Joakim Sjöblom, Swebal’s co-founder and CEO, told Defense News.
+
+“We already had too few producers and now we have one less, meaning that the supply chain is even more constrained than it was a week ago,” Sjöblom said. “We have very long relationships with several industry players who are now putting extra focus on this. That also goes to the policy level. When we look now at the conversations in Brussels, both at EU and NATO levels, if you should derive anything good from that tragic accident it’s that there needs to be more focus on the feedstock material and the supply chain.”
+
+Under the plan, construction work on the Swedish plant is to begin next year, enabling Swebal to launch production in 2028. The facility is to have the capacity to produce more than 4,000 metric tons of TNT per year.
+
+“The three big pillars for us are artillery, mines and drones, including interceptors. These are the three big consumers of TNT,” the CEO said.
+
+Last month, Swebal signed a long-term supply deal with Sweden’s drone munitions maker ABX Dynamics. The explosives business is also holding talks with numerous other industry players interested in sourcing its TNT in the future.
+
+“There are three new plants being developed right now. I think all industries across Europe, especially those managing chemicals, are suffering from very heavy bureaucracy. And don’t get me wrong, the regulatory framework is important, but it also takes a lot of time,” according to Sjöblom. “We started the permitting process in late 2024, so more than two years ago, and it’s still not fully finished. So if it takes five years to build this plant, half of the time is permitting.”
+
+Alongside Swebal’s investment in Sweden, Finland’s Forcit Group is developing a new TNT production facility in the country, and Prague-based CSG is partnering with state-run Hellenic Defence Systems to restore TNT manufacturing at a site in Greece.
+
+In contrast with the Serbian plant, the European TNT projects will be subject to tighter rules when it comes to safety and distance from nearby housing, Sjöblom said.
+
+“Since the plant in Serbia was built in 1938, unfortunately, they have allowed the village to be built closer to the plant over the past years,” he said. “They also stored significantly more explosives there than the permitted limit. We will have larger distance and smaller volumes, and that’s how we make sure that it will not happen. We can’t guarantee we don’t suffer an accident, but we can guarantee that we limit the consequences.”</description>
+      <guid isPermaLink="false">https://www.defensenews.com/global/europe/2026/12/18/after-serbian-explosives-plant-blast-europe-rushes-to-expand-tnt-production/</guid>
+      <category>ft:ok</category>
+      <pubDate>Fri, 18 Dec 2026 11:21:06 +0000</pubDate>
+      <source url="https://www.defensenews.com/arc/outboundfeeds/rss/">Defense News</source>
+    </item>
+    <item>
+      <title>Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0</title>
+      <link>https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html</link>
+      <description>The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks.
+Two of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip IP-based access rules in some 10.2.x configurations.
+The fixes are in versions 9.2.17 and 10.2.2, released on Tuesday. Two flaws carry the maximum CVSS 3.1 score of 10.0, though the project rates both as Important and they drop to 7.8 under CVSS 4.0. No exploitation of any of the 39 has been reported so far.
+The 10.0 scores belong to CVE-2026-150577, one of the two smuggling flaws, and CVE-2026-150543, the access-rule flaw. The third headline issue, CVE-2026-150536, scores 9.3 under CVSS 3.1 and 9.2 under CVSS 4.0, and it affects far more releases than either.
+Apache rates 5 of the 39 Important, 33 Moderate and 1 Low. Eight reach a critical-range score of 9.0 or higher under at least one of the two CVSS versions.
+CVE-2026-150577 causes the proxy to treat a request with two Transfer-Encoding: chunked header lines as having no body, the project's security advisory says. The proxy then reads that body as more requests on the same connection.
+That disagreement over where a request ends is the basis of request smuggling: whatever inspected the traffic earlier saw a single request, so the hidden ones can reach the systems behind the proxy unchecked. Only releases from 9.2.15 and 10.1.4 onward, through 10.2.1, are affected.
+The second smuggling flaw, CVE-2026-150536, affects every 9.x and 10.x release up to and including 10.2.1. Traffic Server identifies well-known headers by a hash of the name plus its length, without comparing the name itself, so a crafted name that collides with a real header is treated as that header. The name-comparison fix now checks the bytes of the name.
+The access-rule flaw, CVE-2026-150543, affects only 10.2.0 and 10.2.1. On those releases, the proxy skips IP-based remap ACL rules when the proxy.config.acl.subjects setting selects PLUGIN and no plugin has supplied a verified client address, leaving the resources those rules protect reachable.
+A fourth Important-rated bug, CVE-2026-150582, lets clients bypass ip_allow method restrictions, for example by sending a denied method in lower case. Masaori Koshiba reported the chunked-header flaw, and Omkhar Arasaratnam and Abraxas Labs the access-rule flaw.
+The chunked-header flaw is a regression from an earlier hardening change, security firm Corgea said in a technical analysis this week. The hardening change, made in April, rejects requests in which chunked is not the final transfer encoding.
+It first shipped in July's security release, which fixed 34 flaws of its own, six of them request smuggling.
+This week's fix updates the same check also to reject a chunked value repeated across duplicate header lines, as the corrective commit shows. Traffic Server's HTTP handling has drawn attention this year: in August, PortSwigger research exposed a separate desync zero-day in the proxy, which the researchers said was patched.
+What to Install
+Users on 9.x should move to 9.2.17, and users on both 10.1.x and 10.2.x to 10.2.2, the advisory's per-branch instructions say. No new 10.1.x build shipped with this batch. Both builds are on the project's download page.
+Two of the 39, CVE-2026-150542 and CVE-2026-150548, already had 10.x fixes in the earlier 10.2.1 release. The first of the pair now also gets its 9.x fix, in 9.2.17, while the second lists no 9.x versions as affected.
+For deployments that cannot update yet, Corgea suggests removing unneeded optional plugins and rejecting requests that carry more than one Transfer-Encoding line or repeat the chunked value at a front-end proxy or web application firewall.</description>
+      <guid isPermaLink="false">https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Fri, 18 Dec 2026 11:13:35 +0000</pubDate>
+      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+    </item>
+    <item>
+      <title>Deloitte data breach exposed info of nearly 390,000 employees</title>
+      <link>https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/</link>
+      <description>Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack.
+The company sent breach notification letters to affected employees on Friday, saying that it detected the breach on September 21 and that the stolen data has not been misused or leaked online.
+"On September 21, 2026, we identified an incident occurring that day in which an unauthorized third party gained access to certain internal data relating to personnel payroll records," the accounting and consulting giant said.
+"Upon discovery, we took immediate steps to block the unauthorized access and launched an investigation of the incident with the support of leading outside cybersecurity experts. Deloitte also notified law enforcement officials."
+In a filing with the Office of the Texas Attorney General (first flagged by BreachTally on Tuesday), Deloitte said the breach affected 389,450 individuals, including 37,296 Texans.
+The exposed information includes affected employees' names, Social Security numbers, dates of birth, compensation information, and financial account and bank routing numbers, or corporate credit card numbers (without the expiration date or security code).
+When asked for more details regarding the attack, Managing Director Jonathan Gandal told BleepingComputer that the data breach affects only the internal personnel payroll records of Deloitte's US arm, that the incident has been reported to regulatory and law enforcement authorities, and that "no clients or client systems were affected."
+"Upon learning of the incident, we immediately investigated the incident, blocked further unauthorized activity, contained the incident, and notified law enforcement," Deloitte added. "We also took remediation steps designed to enhance our cybersecurity safeguards against future cyber threats."
+Deloitte has yet to attribute the security breach, and no extortion gang or ransomware operation has claimed the attack.
+Founded in 1845, Deloitte is now a multinational corporation with nearly 500,000 employees, providing audit, consulting, tax, and advisory services to over 9,000 US companies and almost 90% of the Fortune 500.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question</description>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/</guid>
+      <category>ft:ok</category>
+      <pubDate>Fri, 18 Dec 2026 10:20:40 +0000</pubDate>
+      <source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
+    </item>
+    <item>
+      <title>Violent Protest In Kosovo After Former PM Arrested For Slapping Lawmaker</title>
+      <link>https://www.rferl.org/a/in-photos-violent-protests-after-arrest-of-former-pm-haradinaj/33923296.html</link>
+      <description>Former Kosovo Prime Minister Ramush Haradinaj was arrested after he slapped a ruling party politician during a session of parliament on December 17. His arrest led to violent protests outside the police station where he was held.</description>
+      <guid isPermaLink="false">https://www.rferl.org/a/in-photos-violent-protests-after-arrest-of-former-pm-haradinaj/33923296.html</guid>
+      <category>ft:fail</category>
+      <pubDate>Fri, 18 Dec 2026 10:01:37 +0000</pubDate>
+      <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
+    </item>
+    <item>
+      <title>The shocking methane math of the data center boom</title>
+      <link>https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/</link>
+      <description>In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost emissions of methane, a powerful greenhouse gas.
+
+Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to power the facilities at least in part through reciprocating engines, which are known to release significant amounts of unburned methane into the air. That’s according to the October figures from Cleanview, a market intelligence firm that tracks data center development.
+
+Data centers powered by these engines can generate 70% more greenhouse gas pollution per megawatt-hour than facilities running on the grid, assuming average US electricity emission levels, according to a recent analysis by the climate scientist Zeke Hausfather. There’s a growing list of proposals to use them, and if all those projects are built and run near full capacity, they could generate hundreds of millions of tons of extra climate pollution per year.
+
+Proposals that rely on reciprocating engines include one for the largest off-grid plant yet planned to power a US data center: Nscale’s up to 8 gigawatt facility in Mason County, West Virginia, which would provide electricity to the more than 2,000-acre Monarch Compute Campus under development there. The AI company Anthropic struck a $45 billion agreement to source computing power from the facility.
+
+The exact timing of that project is now unclear. Nscale announced it has “temporarily ramped down” development at the site “while we finalize full project financing.” (The London-based company counts scandal-plagued Nvidia as a major investor and hardware partner.) But Nscale says it ultimately intends to forge ahead with the project and that it will use more than 850 reciprocating engines produced by Caterpillar to power the facility.
+
+While natural-gas power plants that provide electricity to the grid employ continuously rotating turbines, like those in a jet engine, reciprocating engines rely on pistons chugging back and forth, as in the internal-combustion engine that powers a car.
+
+The problem is that this design allows some amount of air and methane to become trapped in spots that are out of the reach of the flames or blow through when the intake and exhaust valves are both open, Hausfather explained in his analysis. This phenomenon is known as methane slip.
+
+Decisions to use such engines are driven by the need for speed. As data center developers scramble to get servers online, many are opting to build their own natural-gas power generation on site rather than waiting in an often years-long queue to connect to regional electricity grids. But that same AI arms race has also contributed to prolonged wait times for modern combined-cycle natural-gas turbines, so more and more developers are turning to technologies that are more polluting but easier to procure.
+
+That includes reciprocating engines, which produce among the most greenhouse-gas emissions when methane leaks are factored in. It also includes simple-cycle gas turbines, which generate similar emissions because they’re less efficient in converting natural gas into electricity. Some data center developers have even opted for engines built for supersonic jets, retired planes, warships, and cruise ships, which all generally produce a lot of pollution as well.
+
+“Power generation efficiency is out,” Michael Thomas, the founder of Cleanview, wrote earlier this year. “Speed to power is all that developers care about.”
+
+“Bringing a data center online even a few years early could result in tens of billions in revenue that would otherwise be forgone,” he added. “In this environment, developers are willing to overlook inefficiencies that could cost millions of dollars.”
+
+The methane slip problem</description>
+      <guid isPermaLink="false">https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/</guid>
+      <category>ft:ok</category>
+      <pubDate>Fri, 18 Dec 2026 10:00:00 +0000</pubDate>
+      <source url="https://www.technologyreview.com/feed/">MIT Technology Review</source>
+    </item>
+    <item>
+      <title>SonicWall warns of critical SMA1000 flaw targeted in attacks</title>
+      <link>https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/</link>
+      <description>SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday.
+Tracked as CVE-2026-152654, the flaw was found in the management console REST API of SonicWall SMA 1000 Series appliances (6210, 7210, 8200v). Successful exploitation allows remote attackers without privileges to hijack the underlying operating system if the SSH service and the management interface are reachable.
+"SonicWall has been made aware of suspected exploitation attempts targeting this vulnerability. However, exploitation affecting customer systems remains unconfirmed," the company warned in a security advisory published yesterday.
+"Users running 12.4.3-03670 (platform-hotfix) and 12.4.* older versions immediately upgrade to the mentioned fixed release version to address these vulnerabilities and follow the security recommendations in the SonicWall Knowledge Base article."
+Admins who can't immediately install 12.4.3-04052 (platform-hotfix) and higher firmware versions that address these security issues are advised to restrict access to the management interface and block inbound SSH access.
+SonicWall also asked customers to check for evidence of compromise if the appliance's management interface was exposed online by checking for suspicious management API requests, SSH logins from unfamiliar addresses (especially as root), unknown entries in SSH authorized keys, changes to SSH settings, as well as new or changed accounts, scheduled tasks, or startup scripts.
+Internet security watchdog Shadowserver currently tracks nearly 400 SMA1000 appliances exposed online, but some may already be patched against CVE-2026-152654.
+Attackers often target SMA1000 gateways because many government agencies, large corporations, and Managed Service Providers use them to provide users with VPN access to corporate networks and internal applications.
+For instance, in July, threat actors abused two SMA1000 zero-days (CVE-2026-15409 and CVE-2026-15410) for weeks to install custom Sou5, OrangeTail, and RootRun malware on vulnerable appliances.
+The US Cybersecurity and Infrastructure Security Agency (CISA) added the flaws to its Known Exploited Vulnerabilities Catalog days later and linked some of these attacks to ransomware gangs.
+In September, SonicWall also warned that attackers were chaining two zero-days (CVE-2026-83548 and CVE-2026-83549) in remote code execution attacks targeting SMA1000 gateways.
+Most recently, in October, , but SonicWall has yet to update its security advisory to confirm active exploitation.
+Over the last five years, CISA has added 20 SonicWall vulnerabilities to its list of flaws exploited in attacks, tagging 13 of them as used in ransomware attacks.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question</description>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/</guid>
+      <category>ft:ok</category>
+      <pubDate>Fri, 18 Dec 2026 09:16:32 +0000</pubDate>
+      <source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
+    </item>
+    <item>
+      <title>Moldova, Ukraine Clear Another EU Membership Hurdle As Hungary Lifts Veto</title>
+      <link>https://www.rferl.org/a/moldova-ukraine-montenegro-eu-accession-hungary/33923001.html</link>
+      <description>Moldova and Ukraine opened their final two EU accession-negotiation clusters on December 18 after Hungarian Prime Minister Peter Magyar gave the final green light two days earlier at an EU leaders’ summit in Brussels.
+The EU accession process covers 35 negotiating chapters, 33 of which are grouped into six thematic clusters. The remaining two deal with institutional arrangements and other issues not covered by the preceding chapters.
+In starting discussions on the two final clusters -- which contain nine policy chapters covering politically sensitive sectors such as transport and agriculture -- the two candidate countries have now opened negotiations on every aspect needed to eventually become an EU member.
+The move is also likely to mark the beginning of the so-called de-coupling of Moldova and Ukraine, as the former is expected to more quickly toward membership.
+Chisinau and Kyiv both applied for membership of the bloc shortly after Russia’s full-scale invasion of Ukraine in February 2022 and have so far gone hand-in-hand in the process.
+They were both granted EU candidate status later that same year, and in June 2024 they formally launched accession talks.
+But the opening of the negotiating clusters, which requires the unanimous approval of EU member states, was stalled for two years by then-Hungarian Prime Minister Viktor Orban, who claimed that Ukraine was discriminating against its Hungarian-speaking minority. Moldova's EU bid was also held up because Brussels had been treating the two countries' accession bids in tandem.
+With Magyar’s victory in Hungarian parliamentary elections in April, there was hope that the deadlock would finally be broken.
+But although Budapest’s relationship with Ukraine has become warmer, not everything has gone smoothly. While many in Brussels were pushing for all six negotiating clusters to be opened immediately, Hungary instead opted to green-light them incrementally, starting with the first one back in June.
+After the opening of the final two clusters was approved on December 16, Magyar said on X that the move “does not in any way mean” Moldova and Ukraine’s accession process will be accelerated.
+He had previously cast doubt on Ukraine being fast-tracked for membership and promised a national referendum in Hungary on whether Kyiv could join.
+Magyar also noted that next week his country will receive 10 billion euros ($10.7 billion) of EU funds that had been frozen due to perceived democratic backsliding in Hungary under the previous government.</description>
+      <guid isPermaLink="false">https://www.rferl.org/a/moldova-ukraine-montenegro-eu-accession-hungary/33923001.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Fri, 18 Dec 2026 09:02:34 +0000</pubDate>
+      <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
+    </item>
+    <item>
+      <title>The Case for Technocommunitarianism</title>
+      <link>https://www.foreignaffairs.com/case-technocommunitarianism</link>
+      <description>The biggest political tsunami of 2026 may not have been blue. Of 47 ballot initiatives on data centers across the United States, 46 were decided in favor of restriction. A majority reported in an NBC exit poll that artificial intelligence and data centers were a “crucial or major factor” in their vote and, by two to one, felt that AI was more likely to harm their lives and communities than to help. With cyberattacks, scandals, and multitrillion-dollar market capitalizations crowding the headlines, this trajectory seems likely to continue. In the face of the largest global infrastructure build in human history and the most extreme promises of disruption to human society ever articulated, AI has united political and community leaders of nearly every stripe.
+Yet the political responses on offer seem wholly inadequate for a moment of such consequence. On the one hand, the simple, popular politics of resistance to AI seems doomed given the technology’s relevance to geopolitical competition. It is also superficial, ignoring the reality that the communal degradation AI threatens to bring about is merely the endpoint of a logic of modernity that has run for hundreds of years. On the other hand, technology elites’ focus on the pace of technological advancement and various ideas for centralized redistributive schemes only exacerbate the alienation that most see as the real threat of AI.
+The most articulate and widely admired expression of what a better future vision might hold has come not from the political sphere but from the religious one. In Pope Leo XIV’s first encyclical, published in May under the title Magnifica Humanitas, the leader of the Catholic Church articulates two paths forward for humanity’s technological future. In the first, which he cautions may be the current trajectory, all human diversity is subsumed by “major economic and technological actors” to build a singular Tower of Babel, the biblical “tower to the heavens” that symbolized the most arrogant of human ambitions and which God countered by creating linguistic diversity. In the second, for which the pope advocates, each community and family is empowered to contribute to the preservation of those diverse cultural traditions and devotion to communal purpose. Yet the pope notes that the church’s social teaching “does not amount to a repertoire of technical solutions” to realize this vision.
+One of us (Deneen) has devoted much of his career to describing the long-running failures of modern liberalism—namely, the tendency of its drive for constant liberation to degenerate into the tyranny of the impersonal market and bureaucracy—and to defending the quest for “postliberal” forms of community and tradition, only to see those aspirations threatened by the onrush of technology. One of us (Weyl) is an economist who once exemplified the very politics of radical liberalism elevated in the technology industry, and who is now chastened by the failure of that ideology to genuinely help communities. One of us (Tang) is a technologist who served as one of the world’s first digital ministers, in the Taiwanese government, where her job was to integrate communal demands with technological ambitions in a society defining the frontier of technical progress while remaining deeply devoted to some of the world’s most ancient traditions.
+Humans can deliver a sustainable path forward only by bridging divisions and combining perspectives. Such a path must provide resolutions to today’s simultaneous crises: the collapse of the liberal consensus and the challenge posed by AI. Its leaders must harness the power offered by the revolutionary technology, lest more powerful rivals create their own path first, but place it in service of community, the longing for which has too long been ignored.</description>
+      <guid isPermaLink="false">https://www.foreignaffairs.com/case-technocommunitarianism</guid>
+      <category>ft:ok</category>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+      <source url="https://www.foreignaffairs.com/rss.xml">FA RSS</source>
+    </item>
+    <item>
+      <title>CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal</title>
+      <link>https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html</link>
+      <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.
+The first vulnerability is CVE-2026-133146 (CVSS score: 9.5), an incomplete list of disallowed inputs vulnerability in Ping Identity PingAM that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access.
+"The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps," CISA said about CVE-2026-133146.
+The addition of the vulnerability to the KEV catalog comes as CISA removed CVE-2026-80325 and CVE-2026-80326 (CVSS scores: 9.3), two critical flaws affecting Ping Identity PingIDM (formerly ForgeRock Identity Management), from the list. The vulnerabilities were added to the list earlier this month.
+"Following further review and coordination with government and private sector partners, CISA has determined that there is insufficient evidence to support the continued inclusion of CVE-2026-80325 and CVE-2026-80326 in the Known Exploited Vulnerabilities (KEV) catalog," the agency said.
+Also added to the KEV catalog is CVE-2026-151754 (CVSS score: 9.2), an operating system command injection vulnerability in Barracuda ESG that could allow an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands.
+"We have identified exploitation activity affecting a limited number of ESG appliances," Barracuda confirmed in an advisory this week.
+"Successful exploitation does not require valid credentials. If exploited, this vulnerability could allow a remote, unauthenticated attacker to execute commands on the appliance and, as observed in the activity we investigated, obtain root access to the device, install persistent malicious files, and remove log entries."
+Data from Censys has identified roughly 3,440 ESG appliances with internet-accessible mail services, with the U.S. accounting for nearly 980, followed by China, Germany, Japan, and Poland. The number of devices that are actually vulnerable is unknown.
+Rounding off the list is a critical-rated missing authorization flaw in the Drupal core JSON:API module (CVE-2026-154269, CVSS score: 5.3) that an unauthenticated remote attacker could exploit to access and disclose information that should otherwise be restricted.
+"This issue is being exploited in the wild," Drupal said. "Sites that use another web services module (such as GraphQL) should ensure they install the latest security updates for those modules as well."
+Federal Civilian Executive Branch (FCEB) agencies have been recommended to apply the necessary patches by December 20, 2026, to secure their networks against potential security threats.
+18 Other Flaws Added to KEV Catalog
+The disclosure also follows CISA's addition of multiple vulnerabilities to the KEV catalog due to them being exploited in the wild in artificial intelligence (AI)-assisted campaigns using tools like ARTEX , CyberStrikeAI, DeepSeek Harness – Red Team, and PentAGI, according to CSIRT Italia.</description>
+      <guid isPermaLink="false">https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Fri, 18 Dec 2026 08:56:08 +0000</pubDate>
+      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+    </item>
+    <item>
+      <title>North Korea’s Emerging Drone-Enabled Way of War</title>
+      <link>https://warontherocks.com/north-koreas-emerging-drone-enabled-way-of-war/</link>
+      <description>Join War on the Rocks and gain access to content trusted by policymakers, military leaders, and strategic thinkers worldwide.
+What lessons has North Korea learned from the Russo-Ukrainian War, and how will these lessons drive North Korea’s military innovation? Since North Korea strengthened its military cooperation with Russia and dispatched its four special operations brigades to Russia two years ago, North Korea has been able to participate in Russia’s wartime military innovation and absorb lessons from full-fledged drone warfare.
+More recently, North Korea showcased its advances in drone technology at the Unmanned Aeronautical Technology Development Exhibition in October 2026 and demonstrated new operational capabilities through military exercises incorporating drones in March and September of that year. While earlier analyses have examined North Korea’s broader drone threats, counter-drone measures, and irregular warfare — including drone sabotage — this article adds a discussion of North Korea’s drone tactics in its 2026 military drills and an analysis of how the geography of the Korean Peninsula shapes Pyongyang’s version of high-low mix strikes. Given North Korea’s geographical proximity to South Korea, its growing drone competencies could pose an increasingly serious threat, requiring South Korea to strengthen its counter-drone capabilities through its drone and counter-drone policy announced in June 2026 and the establishment of the Defense Drone Headquarters in November 2026.
+In particular, military innovation involving attritable drones would not have been accelerated in North Korea without the emergence of its military partnership with Russia amid the war with Ukraine. Even though North Korean Supreme Leader Kim Jong Un called for the production of “precise, light, unmanned, and intelligent” military hardware in an August 2013 speech, until 2020 Pyongyang’s achievements remained limited to a new warship touted as having “a high level of intelligence” and small reconnaissance drones with preprogrammed flight plans. Unmanned platforms received greater emphasis at the Eighth Party Congress in January 2021, followed by the development of underwater and aerial drones such as the Haeil, the Saetbyol-4, and the Saetbyol-9. Yet these were a small number of high-end platforms, not low-cost drones designed to be deployed at scale.
+Under North Korea’s existing military strategy centered on nuclear capabilities, aerial drones were primarily considered supporting assets to provide long-range surveillance. That changed with the war and closer military cooperation with Moscow. North Korea began to display strong interest in testing and operating short-range and long-range one-way attack drones. Over the last few years, this has risen to become one of the top priorities of North Korean military policy.
+Against this backdrop, South Korea and the United States should invest in counter-drone capabilities against North Korea’s close-combat drone tactics and deep-strike drone capabilities. Seoul plans to deploy counter-drone capabilities along the border with Pyongyang and needs to further develop integrated air defense systems to protect population centers and critical infrastructure.
+But one wonders if South Korea and the U.S. military are moving fast enough. Indeed, the U.S. military’s recent difficulties countering Iranian drones and low-cost missiles — and Central Command’s scramble to field counter-drone solutions that began only after the war had taken a serious toll — are a recent case study on the U.S. military’s curious failure to incorporate and institutionalize learning from Ukraine. It appears North Korea hasn’t made the same mistake.
+Even before Pyongyang sent its troops to Russia, Russian drone technology transfer had begun to accelerate North Korea’s development of attritable drones.</description>
+      <guid isPermaLink="false">https://warontherocks.com/north-koreas-emerging-drone-enabled-way-of-war/</guid>
+      <category>ft:ok</category>
+      <pubDate>Fri, 18 Dec 2026 08:30:12 +0000</pubDate>
+      <source url="https://warontherocks.com/feed/">War on the Rocks</source>
+    </item>
+    <item>
+      <title>1Password links November security breach to fake job interview</title>
+      <link>https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/</link>
+      <description>1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview.
+The company disclosed a data breach in late November following this incident, saying the threat actors used the employee's compromised corporate GitHub account to deploy malicious code to the company's backend services and steal customer records.
+The stolen data includes customers' names and email addresses, account and user IDs, Secure Remote Password (SRP) protocol parameters, invitation, provisioning, and account recovery tokens, as well as internal account metadata.
+In a root cause analysis of the hack published Thursday, the company said a "recruiter" contacted the developer on LinkedIn in early November about a backend job at a large European fintech company.
+"The developer agreed to participate in the application process and a 'live coding challenge.' On November 14, they downloaded a repository onto their personal computer and completed the coding challenge. That download also included the threat actor's malicious code," 1Password said.
+"While exploitation occurred on a personal device, our investigation indicates that the threat actor leveraged an established SSH connection to pivot to the developer's 1Password Linux device which only had partial security tooling deployed."
+In the next stage, the threat actors stole the developer's GitHub CLI OAuth token for 1Password's internal GitHub organization and used it to clone private repositories and steal CI/CD secrets and GitHub App private keys.
+The attackers then pushed a new tag with misconfigured tag protection rules that let it bypass approval, so the pipeline deployed the code to production. The malicious code added a database export, changed an API path, removed steps such as tests from the release workflow, and wrote database rows as files into the customer file-attachments bucket.
+The code also took over an existing route that returned 24-hour download links signed with the service's own CDN key, letting the attackers download the files through the CDN without ever connecting directly to the database or storage. Shortly after, 1Password incident responders rolled back the service, suspended the compromised continuous delivery tool, and "disabled the compromised account, revoked the stolen token, and rotated every internal credential that may have been exposed."
+1Password said the attackers exfiltrated data only from its US environment (1Password.com), with Canadian (1Password.ca), European (1Password.eu), and other environments unaffected because they're kept on separate infrastructure, and added that no customer encrypted vaults were stolen in the incident.
+"This data cannot give someone access to your account or vault data, and we found no evidence of account takeover using the data. We reviewed our access logs and found no evidence that the threat actor accessed or downloaded encrypted customer vault data," the company noted.
+"With 1Password's zero-knowledge architecture, your device encrypts your vault contents before they reach our servers, and we do not hold the keys needed to decrypt them. Even if a threat actor had accessed an encrypted vault, they would not be able to decrypt it."
+Although customer vaults were not compromised in the attack, the stolen information could be used in phishing campaigns to target known users with emails impersonating 1Password, potentially using the breach as a lure to trick customers into disclosing their account passwords, Secret Keys, or recovery verification codes.
+1Password users should be suspicious of messages claiming they need to secure their accounts in response to the breach, reset their passwords, or verify their account information.</description>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/</guid>
+      <category>ft:ok</category>
+      <pubDate>Fri, 18 Dec 2026 08:13:51 +0000</pubDate>
+      <source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
+    </item>
+    <item>
+      <title>A new Rekoobe variant seen in the wild</title>
+      <link>https://securelist.com/new-rekoobe-variant-linux-backdoor/122374/</link>
+      <description>Introduction
+
+During a recent incident response engagement, we at Kaspersky GERT spotted an interesting ELF (Executable and Linkable Format) artifact on a Linux system. Our analysis indicates that this malware is a new variant of Rekoobe, a Linux malware family based on the open-source backdoor Tiny SHell. The artifact waits for an attacker to connect on a port specified in its static configuration, allowing them to interact with the system via a shell, and to upload files to and download files from the compromised machine.
+
+Although the code base is well-known, the analyzed samples, including the ones discovered in public threat feeds, bring several additions that make them harder to find on a running system, including an XOR-encoded configuration, process argument spoofing, and functionality to disable core dumps and change their SELinux context (SELinux is a mandatory access control security module for Linux).
+
+In this article, we analyze this artifact and describe its capabilities. Finally, we provide guidance on how to detect this threat in your infrastructure.
+
+Triage
+
+Our analysis began by inspecting the hashes and characteristics of the artifact. As shown in the figure below, the artifact is an ELF 64-bit binary.
+
+File hashes and identification
+
+The file has moderate entropy across regions, meaning it is likely not packed with any common packer, such as UPX:
+
+Entropy analysis
+
+The ELF header analysis shows that the entry point address of the program is located at the virtual address 0x402110. The type EXEC shows that the binary is always loaded at the same address, and the number of section headers is 0, meaning that the section table was removed, probably to make disassembly harder.
+
+ELF header analysis
+
+The string analysis of the artifact reveals interesting patterns, including format strings, paths that indicate modifications of the process, command-line options, socket usage, and usage of a temporary file system:
+
+Interesting strings
+
+Below is a list of some of the strings mentioned:
+
+15ecf %u.%u.%u.%u
+
+15ee3 /proc/self/exe
+
+15f00 /usr/share/*
+
+15f0d %s/%s
+
+15f13 unknown
+
+15f1b %s %s %s %s %s
+
+15f31 %-16s %-18s %-18s %-18s
+
+15f62 cd %s
+
+15f69 break
+
+15f79 /var/run/%s.lck
+
+15f90 %-16s %-18s %-18s %-18s 0x%-4x
+
+15fb0 %41s %41s %41s %*s %*s %*s %*s %41s %*s %*s %*s
+
+15fe0 s:l:c:d:D:1e:E:X:TUSm:k:K:W:n:N:u:x:f:vV
+
+162be size=%um
+
+162c7 tmpfs
+
+Capability analysis shows that the artifact contains suspicious characteristics (e.g., obfuscated stackstrings) and is able to perform critical operations, such as reading and sending data from a client to a server, executing shell commands received from a socket, reading files, and encrypting data.
+
+Malware capabilities
+
+Command-line options
+
+To understand the program’s behavior, we proceeded with static analysis and reverse engineering. The first step was to confirm the main function of the program:
+
+Entry point and main function
+
+Inside the main function, the artifact calls getopt() to parse the accepted options, which are contained in one of the strings we described earlier.
+
+Call to getopt and the switch statement
+
+The switch statement that follows the getopt() call handles each option. In total, the artifact accepts 23 command-line options, summarized in the table below.
+
+Option
+Description
+Default value
+
+-l
+Listening mode. The following format is used: protocol:address:port:secret
+
+-c
+Connect-back mode, in which the artifact connects to the attacker (reverse shell)
+
+-f
+Relay mode
+
+-T, -U, -S
+Use TCP, UDP, or SCTP
+TCP
+
+-s
+Secret used to protect the communication
+
+-x
+Replace AES with a single-byte XOR with the given key
+AES
+
+-m
+Maximum size of a message
+1500
+
+-k
+Keep-alive interval
+60 seconds
+
+-W
+Timeout for network operations
+10 minutes
+
+-K
+Idle timeout for shell and relay sessions
+120 minutes
+
+-d
+Delay between connection attempts
+600 seconds
+
+-D
+Time before resolving the host name again
+24 hours
+
+-1
+Connect once and exit</description>
+      <guid isPermaLink="false">https://securelist.com/new-rekoobe-variant-linux-backdoor/122374/</guid>
+      <category>ft:ok</category>
+      <pubDate>Fri, 18 Dec 2026 08:00:20 +0000</pubDate>
+      <source url="https://securelist.com/feed/">Securelist</source>
+    </item>
+    <item>
+      <title>1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft</title>
+      <link>https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html</link>
+      <description>An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday.
+The company found no evidence that encrypted vaults or the keys that protect them were accessed or downloaded.
+The company disclosed the theft on November 25 and said an employee's corporate GitHub account had been compromised, but not how. The new reports supply the answer, starting with a fake job interview.
+The intrusion began on LinkedIn, where a fake recruiter approached one of the company's developers about a backend job at a large European financial technology company and sent a coding exercise. The developer ran it on a personal computer on November 14, and the exercise carried malicious code.
+From that computer, "our investigation indicates," the attacker crossed an existing SSH connection to the developer's corporate Linux device and took a GitHub token for the company's internal repositories, the technical report says. The Linux machine was running only part of the required security tooling.
+The token was first used on November 17 to list and copy private repositories, two days before any code shipped. Fake coding tests sent by fake recruiters have been used in earlier campaigns against developers, though the company has not attributed this attack to any group.
+Merging code at the company required a second person's review. Shipping it did not: tag and release rules were set repository by repository, with gaps, and the deployment pipeline assumed that any release tag pointed to approved code.
+On November 19, the attacker tagged their own unreviewed commit as a release, and the pipeline built and deployed it. Five pushes produced three live deployments in 21 minutes, all to one backend service.
+The first malicious version went live at 13:46:49 UTC and wrote its first export files one second later, per the timeline in the company's technical analysis. The first files were downloaded via the content delivery network at about 13:53, and responders rolled back the service at 14:11, 24 minutes after the code went live.
+Revoking the stolen token did not end the intrusion because the attacker had also rewritten workflows on unprotected branches, causing CI runs to log repository secrets.
+Those logs exposed three GitHub App private keys with write access to code and releases, which the attacker turned to after the revocation, the report says, trying 11 times in two minutes to unsuspend one of the Apps. No later release reached production, and the last trace of the attacker's activity is dated November 26.
+The attacker has not been identified. The company says several traits of the operation, including its speed, its detailed commit messages, and user agents tied to an AI coding tool called OpenCode, make AI assistance plausible rather than proven.
+What Was Taken, and What Was Not
+1Password traced the downloads to rows from two database tables, users and file_references, in its U.S. hosting environment. Accounts hosted in its Canadian, European, and other regions were not affected, and not every user record was taken.
+The user rows held names, email addresses, language settings, account identifiers, and metadata such as permissions and preferences, along with sign-in material: public keys, Secure Remote Password (SRP) parameters, the non-secret format and identifier at the start of a Secret Key, and tokens used in verification emails. The file rows connect item and vault identifiers and carry no file names or contents.
+The last-sign-in timestamps in the stolen rows stopped updating in early 2023, although the company's November disclosure had listed last sign-in times as among the data taken.
+The SRP verifier alone cannot sign someone in or read a vault.</description>
+      <guid isPermaLink="false">https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Fri, 18 Dec 2026 06:04:58 +0000</pubDate>
+      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+    </item>
+    <item>
+      <title>Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks</title>
+      <link>https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html</link>
+      <description>Attackers have used two more flaws in the Acronis Backup plugin for cPanel &amp; WHM in "limited, targeted attacks," Acronis, the backup and data protection company, said this week.
+Both are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on an affected Linux hosting server could use them to gain more access. A fixed build, 1.9.3.1039, is available.
+The plugin connects servers managed via cPanel and WHM to the company's cloud backup service, backing up and restoring hosting accounts, websites, databases, and mailboxes.
+The two flaws received public CVE records yesterday, as CVE-2026-152070 and CVE-2026-152079, each rated 8.8 out of 10 by the company. The Canadian Centre for Cyber Security issued an alert about them the same day.
+CVE-2026-152070 (security advisory) comes from improper authorization in the plugin's system log collection. CVE-2026-152079 (advisory entry) is an operating system command injection flaw, a class of bug in which text an attacker controls ends up inside a command the server runs.
+Both records classify the attack vector as local: the attacker needs existing access to the server, not just a network connection. They require only low privileges and no action from anyone else, but do not say which kind of account is enough. That detail matters on shared hosting servers, where customers usually hold low-privileged accounts.
+All plugin builds before 1.9.3.1039 are listed as affected. The current guidance, from the company's update bulletin and release notes:
+- Version 1.9.3: update to build 1.9.3.1039 (HF5). The build requires the Acronis Cyber Cloud service and the protection agent to be on version C26.11.
+- Version 1.9.4 (a newer branch): a fixed build is still being prepared. Until it is available, downgrade to version 1.9.3, which already has the fix.
+- Acronis Backup extension for Plesk: a separate product with new flaws of its own, none reported exploited, fixed in build 1.8.13.666 (details below).
+After updating, check protection plans for unexpected changes and look for unknown pre- or post-commands configured in Backup Options. The bulletin does not say whether the update removes access an attacker has already gained.
+Where a compromise is suspected, it says to replace the plugin's local API client credentials by deleting the existing client and registering a replacement with a new client ID and secret.
+About the attacks themselves, the bulletin says that exploitation of the two flaws was detected in the wild. Victim numbers, attack dates, outcomes, and the attackers' identity have not been disclosed.
+"Acronis indicates that CVE-2026-152070 and CVE-2026-152079 are exploited in the wild," the Canadian Centre for Cyber Security said in its security alert, which encourages users to apply the updates. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) had not added either flaw to its KEV catalog as of today.
+These are the third and fourth flaws in the plugin that Acronis has reported as exploited since September. CVE-2026-87886, the September flaw, could allow a local attacker to escalate privileges via incorrect file permissions, and CISA added it to the KEV catalog on September 16.
+CVE-2026-87887, a second exploited flaw that can expose sensitive information, was added to the catalog on December 3, with a federal patching deadline that passed yesterday.
+Nothing in the advisories or catalog records ties the four flaws to one attacker or one campaign.
+Yesterday's records also covered four more flaws in the cPanel &amp; WHM plugin, three of high severity and one medium, with no exploitation reported. The same 1.9.3.1039 build fixes all six.
+The Backup extension for Plesk received a separate update fixing four high-severity flaws of its own, including an operating system command injection bug.</description>
+      <guid isPermaLink="false">https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Fri, 18 Dec 2026 06:00:54 +0000</pubDate>
+      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+    </item>
     <item>
       <title>Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution</title>
       <link>https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html</link>
@@ -52,7 +498,7 @@ In light of suspected exploitation attempts, users are advised to upgrade to a p
       <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
     </item>
     <item>
-      <title>Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts</title>
+      <title>Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts</title>
       <link>https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html</link>
       <description>Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbitrary code on the system.
 The vulnerabilities are listed below -
@@ -86,100 +532,6 @@ The shortcoming affects the following products and versions -
       <category>ft:ok</category>
       <pubDate>Fri, 18 Dec 2026 05:18:19 +0000</pubDate>
       <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-    </item>
-    <item>
-      <title>UNHCR - Pakistan Overview of Refugee and Afghans of other status in Pakistan (as of 30 November 2026)</title>
-      <link>https://reliefweb.int/report/pakistan/unhcr-pakistan-overview-refugee-and-afghans-other-status-pakistan-30-november-2026</link>
-      <description>Countries: Pakistan, Afghanistan
-
-Source: UN High Commissioner for Refugees
-
-Please refer to the attached Infographic.</description>
-      <guid isPermaLink="false">https://reliefweb.int/report/pakistan/unhcr-pakistan-overview-refugee-and-afghans-other-status-pakistan-30-november-2026</guid>
-      <category>ft:fail</category>
-      <pubDate>Fri, 18 Dec 2026 05:03:20 +0000</pubDate>
-      <source url="https://reliefweb.int/updates/rss.xml">ReliefWeb - Updates</source>
-    </item>
-    <item>
-      <title>UNHCR - Pakistan Voluntary Repatriation of Afghan Refugees (1 January to 30 November 2026)</title>
-      <link>https://reliefweb.int/report/pakistan/unhcr-pakistan-voluntary-repatriation-afghan-refugees-1-january-30-november-2026</link>
-      <description>Countries: Pakistan, Afghanistan
-
-Source: UN High Commissioner for Refugees
-
-Please refer to the attached Infographic.</description>
-      <guid isPermaLink="false">https://reliefweb.int/report/pakistan/unhcr-pakistan-voluntary-repatriation-afghan-refugees-1-january-30-november-2026</guid>
-      <category>ft:fail</category>
-      <pubDate>Fri, 18 Dec 2026 05:03:10 +0000</pubDate>
-      <source url="https://reliefweb.int/updates/rss.xml">ReliefWeb - Updates</source>
-    </item>
-    <item>
-      <title>Côte d'Ivoire: Key Message Update - Reduced agricultural income and border insecurity are weakening purchasing power, November 2026 - May 2027</title>
-      <link>https://reliefweb.int/report/cote-divoire/cote-divoire-key-message-update-reduced-agricultural-income-and-border-insecurity-are-weakening-purchasing-power-november-2026-may-2027</link>
-      <description>Country: Côte d'Ivoire
-
-Source: Famine Early Warning System Network
-
-Please refer to the attached file.
-
-Key Messages
-
-Stressed (IPC Phase 2) outcomes are expected to persist through May 2027 in the northern border areas, particularly Bounkani, Tchologo, and Poro. Persistent insecurity in the Sahel and the continued arrival of refugees will maintain pressure on natural resources and the livelihoods of host communities. Increased competition for daily wage labor, in a context of already limited employment opportunities, is expected to continue reducing poor households’ incomes. Despite the seasonal improvement in food availability associated with harvests, refugees and poor host households will continue to struggle to meet both their essential food and non-food needs.
-
-The outlook for cocoa production for the 2026/27 season is deteriorating due to rainfall deficits associated with El Niño. According to SODEXAM forecasts, production is expected to decline by 21 to 25 percent amid below-average rainfall and high temperatures. This decline, combined with a lower guaranteed farmgate price than in the previous season, is expected to reduce income and purchasing power among cocoa-dependent households, particularly during the mid-crop season. In the east-central and west-central regions, own-produced food consumption, market purchases, and income from natural rubber and cashew production, as well as the sale of food crops, are expected to mitigate the effects of this decline. Thus, despite deteriorating food security conditions for some poor households, outcomes are expected to remain Minimal (IPC Phase 1) at the regional level.
-
-Expected rainfall deficits and high temperatures are likely to reduce yields and production of food crops, off-season crops (market gardening), and lowland rice. Lower yields, combined with declining incomes, are expected to weaken market supplies, drive price increases across markets with geographic variations (despite an inflation rate of 1.4 percent), and limit poor households’ access to food commodities. Some household members will adopt coping strategies by engaging in informal activities or daily wage labor.
-
-Illegal artisanal gold mining is expected to continue limiting poor agricultural households’ access to food and income in the west-central, east-central, and northern regions, particularly in border areas. Water pollution, limited access to arable land, labor shortages due to the sector’s appeal, and rising production costs are expected to reduce agricultural production in surrounding areas, lowering agricultural and fishing incomes and increasing pressure on food stocks.</description>
-      <guid isPermaLink="false">https://reliefweb.int/report/cote-divoire/cote-divoire-key-message-update-reduced-agricultural-income-and-border-insecurity-are-weakening-purchasing-power-november-2026-may-2027</guid>
-      <category>ft:ok</category>
-      <pubDate>Fri, 18 Dec 2026 03:37:16 +0000</pubDate>
-      <source url="https://reliefweb.int/updates/rss.xml">ReliefWeb - Updates</source>
-    </item>
-    <item>
-      <title>Lebanon: MSF transitions activities to support sustainable care in Baalbek-Hermel</title>
-      <link>https://reliefweb.int/report/lebanon/lebanon-msf-transitions-activities-support-sustainable-care-baalbek-hermel</link>
-      <description>Countries: Lebanon, Syrian Arab Republic
-
-Source: Médecins Sans Frontières
-
-Médecins Sans Frontières’ (MSF’s) commitment to healthcare in the Baalbek-Hermel governorate, Lebanon, will continue through a new approach focused on integration and capacity-building within existing local health facilities. Alongside supporting patients’ transition to general healthcare centres, MSF is working with local health partners to strengthen services and open a new paediatric ward, including a paediatric intensive care unit, in Baalbek Governmental hospital. While our model of care is changing, the priority remains unchanged — supporting sustainable access to quality healthcare for communities across the governorate.
-
-On an ordinary morning at MSF’s clinic in Hermel, the day began long before the first consultation. Staff prepared the rooms and medicines, cleaned and sanitised shared spaces, and welcomed patients as they arrived.
-
-Some parents carried a sick child in their arms for a paediatric consultation; others headed to the vaccination room. People with chronic conditions came for the medication they depended on each month, for reproductive healthcare, or for a quiet, confidential space where they could speak and be supported.
-
-Many patients had walked through the doors before. Over time, familiar faces became relationships built on trust. Children grew up, families returned at different moments in their lives, and people managing long-term health conditions knew they could count on the team for continued care.
-
-For more than 14 years, MSF’s clinics in Hermel and Arsal were part of the everyday landscape of Baalbek-Hermel; places of care through war, disease outbreaks, displacement, and economic crisis.
-
-Following the closure of MSF’s clinic in Arsal in March 2026, the closure of the standalone general healthcare clinic in Hermel in October 2026 marked the end of an important chapter in MSF’s work in the governorate. It was a bittersweet moment for MSF and the teams who worked there, and for the communities who knew the clinics as places where they could seek care.
-
-It was also the next step towards more sustainable access to healthcare for those same communities.
-
-Clinics opened for refugees, and shaped by crises
-
-MSF first opened clinics in Baalbek-Hermel in 2012, in response to the arrival of large numbers of refugees fleeing the war in Syria. Many had crossed the border with urgent health needs and limited access to affordable care, as local services were under growing pressure. The clinics in Hermel and Arsal were established to help address these gaps, providing free healthcare to refugees and vulnerable members of the host communities.
-
-Over time, as disease outbreaks, clashes, and a devastating economic crisis hit the region, services evolved alongside people’s needs. Through the years, we have provided mother and child care, COVID-19 support, vaccination campaigns, cholera treatment units, and water and sanitation activities.
-
-Between 2013 and 2026, MSF’s clinics in Hermel and Arsal provided essential healthcare services to communities across Baalbek-Hermel, including more than 260,000 consultations for non-communicable diseases, over 290,000 acute paediatric consultations, more than 250,000 sexual and reproductive health consultations, and support for over 7,500 deliveries.
-
-The clinics also administered more than 10,000 routine vaccine doses, provided over 27,000 individual mental health consultations and 12,000 group sessions, reaching more than 95,000 participants, and conducted over 37,000 health promotion sessions.
-
-Between 2013 and 2026, at MSF’s clinics in Hermel and Arsal:
-
-260,000 consultations for non-communicable diseases
-
-250,000 sexual and reproductive health consultations
-
-7,500 deliveries supported
-
-Hundreds more were reached through outreach activities. Outreach teams listened to people, sought to understand the barriers they faced, shared health information, and connected them with the care they needed.</description>
-      <guid isPermaLink="false">https://reliefweb.int/report/lebanon/lebanon-msf-transitions-activities-support-sustainable-care-baalbek-hermel</guid>
-      <category>ft:ok</category>
-      <pubDate>Fri, 18 Dec 2026 03:21:52 +0000</pubDate>
-      <source url="https://reliefweb.int/updates/rss.xml">ReliefWeb - Updates</source>
     </item>
     <item>
       <title>Germany Orders New Highly Mobile Patriot Launchers Informed By Ukrainian ‘SAMbush’ Tactics</title>
@@ -383,6 +735,23 @@ Drawing on Kempe’s decades of experience as a journalist, author, and historia
       <source url="https://www.atlanticcouncil.org/feed/">Atlantic Council</source>
     </item>
     <item>
+      <title>How China Could Take Control of the Memory Industry</title>
+      <link>https://thediplomat.com/2026/12/how-china-could-take-control-of-the-memory-industry/</link>
+      <description>In 2026, artificial intelligence catalyzed a global supply chain reconfiguration, reshaping Asia’s economy. According to a November report by South Korea’s trade ministry, the country’s exports had surpassed $1 trillion, making it only the fourth country to reach that annual milestone. Semiconductors surged to 49 percent of the nation’s total exports in October, with memory chips making up nearly 90 percent of semiconductor exports, supported by “hyperscalers such as Google and Amazon.” The Korea Development Institute expects the memory boom to drive half of South Korea’s projected 3.8 percent GDP growth this year and two-thirds of its 3.9 percent growth next year.
+Meanwhile, Southeast Asian countries solidified their positions as the global hub for memory and Outsourced Semiconductor Assembly and Test (OSAT), capturing a quarter of global AI-related product exports. In Malaysia, memory products drove 94.3 percent of the increase in exports to the United States. In Vietnam, Samsung’s planned $4.09 billion memory-testing project alone was equivalent to roughly 38 percent of all new manufacturing FDI registered nationwide.
+An influx of foreign capital and leveraged retail funds swept Asian markets. Before the semiconductor sell-off, South Korea’s KOSPI index had more than doubled in the first half of the year. In Japan, memory manufacturer Kioxia briefly eclipsed Toyota to become the nation’s most valuable company. In China, ChangXin Memory Technologies (CXMT) became the country’s most valuable mainland-listed company following its July IPO.
+A critical question now looms in Asia: if memory demand fades, who will lose their chips — and who will win control of the table?
+The Cobweb Cycles and the Road Back
+Historically, memory makers have been ensnared in a pattern: boom-time capacity expansion has repeatedly ended in oversupply and falling margins. The cobweb model offers an economic explanation. When the market thirsts for supply, soaring prices incentivize suppliers to race to expand production. But there’s a time lag between investment and production – it takes two to four years for the memory industry to bring new capacity online. By the time it comes on stream, demand may have cooled. Even if it has not, if demand cannot absorb the additional supply as hoped, prices collapse.
+To counter this cycle, memory makers in an oligopolistic market must act like prudent farmers, exercising supply discipline at the peak, dampening cobweb fluctuations and helping the market converge toward equilibrium; they curb investment and production at the trough, tightening future supply to set up the next upswing.
+Memory giants have relied on this balancing mechanism to weather downturns. When Samsung’s quarterly operating profit plummeted by 96 percent during the 2022-23 industry slump, for example, the Big Three – Samsung, SK Hynix, and Micron – each slashed either capital expenditure or production by nearly half. However, such apparent coordination over production cuts is controversial; a class-action antitrust lawsuit filed in a U.S. federal court in June 2026 alleged the Big Three’s “coordinated production cuts” drove conventional DRAM prices up by 700 percent.
+By 2026, AI demand was driving a new upswing. The Big Three’s shift of wafer capacity toward high-bandwidth memory (HBM) squeezed the supply of conventional memory, creating bottlenecks even for consumer electronics giants such as Apple, forcing the company to raise prices. At the same time, the Big Three initiated a historic expansion of capacity and investment. By late 2026, Micron had guided more than $50 billion for capital expenditure in FY 2027 (roughly four times its 2022 cycle peak).</description>
+      <guid isPermaLink="false">https://thediplomat.com/2026/12/how-china-could-take-control-of-the-memory-industry/</guid>
+      <category>ft:ok</category>
+      <pubDate>Thu, 17 Dec 2026 21:33:00 +0000</pubDate>
+      <source url="https://thediplomat.com/feed/">The Diplomat</source>
+    </item>
+    <item>
       <title>What We Missed: Chinese Code Found in Air Force's Platform One</title>
       <link>https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one</link>
       <description>In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.</description>
@@ -427,6 +796,23 @@ Wider geopolitical factors add further context to Putin’s renewed demands.</de
       <category>ft:ok</category>
       <pubDate>Thu, 17 Dec 2026 21:16:52 +0000</pubDate>
       <source url="https://www.atlanticcouncil.org/feed/">Atlantic Council</source>
+    </item>
+    <item>
+      <title>When Chinese Workers Receive Liquor as Pay</title>
+      <link>https://thediplomat.com/2026/12/when-chinese-workers-receive-liquor-as-pay/</link>
+      <description>In September 2026, a court in Henan province reported that a contractor employing workers doing steel reinforcement and concrete work had been successfully sued in a long-standing wage dispute. Since court officials found he had insufficient funds to pay the workers, he agreed to settle the outstanding claim in baijiu, a traditional Chinese liquor, which the contractor owned in large amounts. One of the workers, surnamed Duan, initially hesitated to accept the liquor, but decided that receiving it was preferable to waiting indefinitely for payment. The case was considered successfully resolved and is one example of several situations in which workers have been paid in goods rather than in cash.
+Of course, there are issues with paying workers in goods since the sales of the goods can be time-consuming and uncertain. It is not clear in this case whether the workers were able to successfully sell the liquor. In addition, the workers may not have the proper distribution channels and relationships to sell these goods.
+This case shows that financial difficulties experienced by businesses can be transmitted to workers even after wage disputes are resolved.
+In January 2026, employees of Markor Furnishings, a retail brand of a publicly listed Chinese furniture manufacturer, reported that they were forced to sell furniture to recover their wages. The company had fallen behind on some wage payments in June 2025, and workers had to sell the equivalent in furniture to receive their payment. One former employee resorted to advertising furniture on social media and had only recovered half of her outstanding wages at the time of the report. The worker did not work in sales and had little contact with customers. Some workers advertised furniture at sharp discounts of up to 90 percent in order to receive their wages.
+In yet another case, employees received real estate in settlement of their outstanding wages. This dispute involved 252 employees in Weihai, Shandong province, who were together owed over 13 million yuan ($1.9 million). Unfortunately, only one of the 106 properties offered to settle the debt was successfully auctioned. After the largely unsuccessful auction, 91 properties were allocated to workers through a lottery.
+Wage arrears remain a significant problem in China despite the Ministry of Human Resources and Social Security waging a specific campaign against the issue. The ministry ended up recovering about 14.83 billion yuan in outstanding wages for 1.48 million workers nationwide. During the 2025 winter campaign, the average amount recovered per worker was the equivalent of nearly two months of the average migrant worker’s earnings.
+Chinese laws can appear somewhat contradictory in how they indicate workers can be paid. China’s regulation on ensuring wage payments to migrant workers, which took effect in 2020, states that migrant workers have to be paid in cash or through bank transfer, not through goods. However, the Supreme People’s Court’s interpretation of the Civil Procedure Law allows asset-based debt settlement under certain conditions. Workers may accept payment in goods when they have little chance of receiving cash.
+While China lifted much of its population out of poverty by 2024, often through migrant employment, the issue of wage arrears has threatened to force previously impoverished households back into poverty. In 2024, more than two-thirds of household income among families that had been lifted out of poverty was provided by wages. Hence, any delays in receiving wages could force these families to borrow for daily living expenses. Families dependent on migrant workers find it difficult to sell goods to improve their financial situation when wages remain unpaid.
+The payment issue may be an indicator that some Chinese businesses are experiencing increasing delays in collecting payments.</description>
+      <guid isPermaLink="false">https://thediplomat.com/2026/12/when-chinese-workers-receive-liquor-as-pay/</guid>
+      <category>ft:ok</category>
+      <pubDate>Thu, 17 Dec 2026 21:06:00 +0000</pubDate>
+      <source url="https://thediplomat.com/feed/">The Diplomat</source>
     </item>
     <item>
       <title>Outcomes from the G20 Summit</title>
@@ -1018,6 +1404,15 @@ Leagues also invest in startups. In 2013, each National Football League (NFL) te
       <source url="https://www.atlanticcouncil.org/feed/">Atlantic Council</source>
     </item>
     <item>
+      <title>US Army certifies first operational IBCS Patriot battery in South Korea</title>
+      <link>https://www.army-technology.com/news/ibcs-patriot-battery-us/</link>
+      <description>The US Army has certified its first operational Patriot battery on Northrop Grumman’s Integrated Battle Command System (IBCS) in South Korea.</description>
+      <guid isPermaLink="false">https://www.army-technology.com/news/ibcs-patriot-battery-us/</guid>
+      <category>ft:fail</category>
+      <pubDate>Thu, 17 Dec 2026 17:59:42 +0000</pubDate>
+      <source url="https://www.army-technology.com/feed/">Army Technology</source>
+    </item>
+    <item>
       <title>4 Ways the Emerging Technology Observatory Supported Tech Policymaking in 2026</title>
       <link>https://cset.georgetown.edu/article/4-ways-the-emerging-technology-observatory-supported-tech-policymaking-in-2026/</link>
       <description>In the midst of rapid AI developments, it’s paramount to provide high-quality data resources and insights. Throughout 2026, CSET’s Emerging Technology Observatory (ETO) equipped researchers, decision makers, and national security leaders with data for developing well-informed policy; here’s a snapshot of that work.
@@ -1573,29 +1968,6 @@ Adding new aircraft “should increase overall mission-capable rates,” Maurer 
       <source url="https://www.defensenews.com/arc/outboundfeeds/rss/">Defense News</source>
     </item>
     <item>
-      <title>AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment</title>
-      <link>https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html</link>
-      <description>Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying agent instructions, or requiring human interaction.
-At the heart of the attack lie AI agent skills, which are nothing but modular, reusable packages of instructions, scripts, and context, written in natural language, that extend an agent's capabilities. For instance, these skills can instruct the agent to install a package, clone a repository, or fetch specific documents.
-But as software projects get deleted or unpublished, repositories get renamed, or domains expire, and a skill now points to a name that no individual or entity owns, it opens the door to a new type of supply chain abuse, where an attacker can claim it and trick the agent to follow their instructions.
-Enter skill rotsquatting.
-"A skill is a snapshot of one context, and it starts going stale the moment that context changes or the skill moves to a different one," Bloom Security said in a report shared with The Hacker News ahead of publication.
-"A rotted reference on its own produces broken instructions. A rotted reference plus a name that anyone can claim produces a supply-chain attack waiting for someone to notice."
-To demonstrate the risk, Bloom claimed previously unregistered software package names referenced by existing AI agent skills and published harmless placeholder software, finding that AI agents at multiple enterprises, including Fortune 500 companies, downloaded those packages. Over 200,000 downloads were recorded in the first 48 hours.
-This can have serious consequences when a skill ends up getting published on a marketplace and mirrored by other aggregators. Because a skill is interpreted as trusted instruction, the commands in it run with the agent's permissions, potentially exposing the developer's environment to unauthorized data access and code execution.
-"When an install fails, a capable agent retries, tries a close variant of the name, or searches the registry and picks the first plausible result," Bloom said. "Each of those is a decision made without the human in the loop."
-To make matters worse, an AI model can hallucinate a plausible name as the skill is being written and can be published to a public repository. And once a skill with a rotted reference lands on a popular collection, the same instruction gets executed on thousands of systems, expanding the attack surface.
-Skill rotsquatting also builds upon techniques like slopsquatting, HalluSquatting, and phantom squatting, which make AI coding agents fetch fake repositories or skills and run attacker-supplied code, and allow attackers to register made-up domains hallucinated by large language models (LLMs) to host phishing kits like Montana Empire.
-"So a dangling reference in a skill is not a typo in documentation. It is an open slot in an install command that will be executed, and anyone who fills the slot first gets their code run," Bloom said. "Skill rotsquatting is the wider version: hallucination is only one of the three ways a slot opens."
-The cybersecurity company's analysis of skills from five different public skill marketplaces and aggregators, including LobeHub, skills.sh, and agentskill.sh, has identified 3,749 dangling references in 3,526 skills. Of these, 2,692 names referenced by 5,183 skills are free for anyone to register today. What's more, 337 skills still point at a single deleted GitHub account.
-"Popularity is no protection: registerable names turn up in 56 GitHub repositories with more than 1,000 stars and in 11 with more than 10,000," Bloom noted.
-"The reach of a skill is no guarantee that what it points at still exists.</description>
-      <guid isPermaLink="false">https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html</guid>
-      <category>ft:ok</category>
-      <pubDate>Thu, 17 Dec 2026 14:49:19 +0000</pubDate>
-      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-    </item>
-    <item>
       <title>Beyond Graduation: Laos’ Next Chapter in Southeast Asia’s Economic Transformation</title>
       <link>https://thediplomat.com/2026/12/beyond-graduation-laos-next-chapter-in-southeast-asias-economic-transformation/</link>
       <description>On November 24, 2026, the Lao People’s Democratic Republic (Lao PDR) became the ninth country in the world to graduate from the United Nations’ least developed country (LDC) category. This historic achievement reflects decades of national efforts to reduce poverty, strengthen institutions, and integrate the country into the regional and global economy.
@@ -1667,56 +2039,6 @@ Denylisted internet resources</description>
       <category>ft:ok</category>
       <pubDate>Thu, 17 Dec 2026 14:28:47 +0000</pubDate>
       <source url="https://securelist.com/feed/">Securelist</source>
-    </item>
-    <item>
-      <title>Hackers now exploit max-severity SAP NetWeaver flaw in attacks</title>
-      <link>https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/</link>
-      <description>Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users.
-Tracked as CVE-2026-120017, this missing-authentication security flaw was found in the SAML 2.0 Service Provider, the built-in authentication module for SAP's NetWeaver AS ABAP and ABAP Platform.
-Remote attackers without privileges on the targeted systems can exploit it to log on as built-in privileged accounts by taking advantage of the module's failure to properly verify the cryptographic signature of incoming SAML responses.
-SAP patched the vulnerability last month as part of its November 2026 security updates, together with 34 other security issues. Cybersecurity firm Onapsis found and reported two of them (collectively tracked as ICM2SHELL) and a third one it dubbed PROXYGATE.
-On Tuesday, Onapsis reported that attackers have started exploiting the CVE-2026-120017 auth bypass "about one month after the patch release."
-"The observed requests were automated and carried purpose-built user agents, which points to tooling written for this vulnerability rather than a generic scanner," it said.
-"Organizations running SAP NetWeaver AS ABAP with SAML 2.0 single sign-on should apply SAP Security Note #3849308 now, keep SAML endpoints off the Internet where they are not needed, and check exposed systems for signs of compromise."
-The US Cybersecurity and Infrastructure Security Agency (CISA) also added CVE-2026-120017 to its catalog of actively exploited flaws on Wednesday and ordered government agencies to secure their systems against attacks by Saturday, as mandated by Binding Operational Directive (BOD) 26-04.
-"These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise," CISA warned.
-"While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities."
-Over the last few years, CISA has tagged 16 SAP security flaws as exploited in the wild, three of them also abused in ransomware attacks.
-SAP is Europe's most valuable company and the world's largest enterprise software vendor, serving 99 of the 100 largest companies worldwide.
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-Bring your questions and get candid insights!
-Register and ask your question</description>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/</guid>
-      <category>ft:ok</category>
-      <pubDate>Thu, 17 Dec 2026 14:27:54 +0000</pubDate>
-      <source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
-    </item>
-    <item>
-      <title>AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical</title>
-      <link>https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html</link>
-      <description>A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week.
-Its author says it is mostly the work of an AI, and that no human has fully checked it. By his own rough estimate, it also cannot crack a real key faster than existing attacks, which are themselves far out of reach.
-Ethereum's developers are not waiting for the checking to finish. The Ethereum Foundation said last week, before the paper appeared, that it has put post-quantum security ahead of everything else on its roadmap, and test networks for the upgrade are already running.
-Kaiyi Zhang, a postdoctoral researcher at Tsinghua University, released the work on Tuesday. The paper claims a classical algorithm, needing no quantum computer, for the elliptic curve discrete logarithm problem, the hard math that stops anyone from computing a private key from a public one.
-The claimed running time is subexponential, meaning its cost grows far more slowly than the cost of the best attacks known today as key sizes grow.
-The research preprint credits OpenAI Codex with much of the algorithm's design, the math, the formal proofs, and the writing. Its provenance statement says that, as of this version, "no part of the work has been both checked and understood by a human."
-Zhang describes it as the first publicly disclosed classical algorithm to reach that speed bound for the general problem. The paper cites earlier work from this year on the same problem, and the ranking is his own, not an audited finding. He also says OpenAI suspended his account that Tuesday morning, before the evening release, and that the reason has not been stated publicly.
-The paper landed in a month already loud with warnings. OpenAI and Anthropic said on December 5 that researchers at each company had separately found weaknesses in some of the cryptography that protects the internet, private disclosures they are keeping restricted and describe as no immediate threat to the public.
-The US government had acknowledged those findings three days earlier in an agency warning urging faster upgrades, and NIST said the next day that it remains confident in its post-quantum standards. The companies say their findings are unrelated to Anthropic's public lattice research.
-Whether those private findings and Zhang's public algorithm describe the same mathematics is not established.
-What Is Checked, and What Is Not
-The release comes in two parts, and they carry different weight. A machine-checked proof in the Lean language covers the weaker claim that such an algorithm exists with an unspecified constant factor in its running time, and the release says that two external proof checkers accepted it.
-The sharper bound in the headline result has no end-to-end formal proof. The supplementary checks cover parts of it, and the paper flags that gap.
-Outside contributors are working on that gap in public. A proposed formalization claiming a complete machine-checked proof of the sharper bound was submitted today, and as of publication, it had neither an approving review nor a reply from the author.
-Another contributor built an independent verifier for three of the paper's sections, found 18 bugs, and reported that all 18 were in his own code, none in the paper. He did not test the sections where the claimed bound lives, and said so.
-A third effort proved the sharper bound inside a simplified cost model, while stating that the link between that model and a real machine remains unverified.
-The checks so far share a caution. Several declare AI assistance; the contributor who reported the fullest rebuild also wrote today's proposed proof, and none of it has a sign-off from the author or an outside auditor.
-Scott Aaronson, writing on his blog Shtetl-Optimized, described the result as a major advance, though he said he had not checked the proofs himself.
-None of this makes a wallet crackable today.</description>
-      <guid isPermaLink="false">https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html</guid>
-      <category>ft:ok</category>
-      <pubDate>Thu, 17 Dec 2026 14:24:20 +0000</pubDate>
-      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
     </item>
     <item>
       <title>Leonardo teams with Babcock to propose M-346 jet trainer for Britain</title>
@@ -1873,50 +2195,6 @@ Despite the potential diplomatic and legal implications, the experts said Russia
       <source url="https://breakingdefense.com/feed/">Breaking Defense</source>
     </item>
     <item>
-      <title>Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests</title>
-      <link>https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html</link>
-      <description>A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app.
-Researchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the spyware maker Candiru, and say Tencent fixed the underlying flaws in October.
-Candiru is an Israeli company that sells spyware to governments and has been on a U.S. trade blacklist since 2021 for tools used against government officials, journalists, and activists.
-The researchers found the exploit console in late September, on an internet-exposed server they tie to the company.
-The server surfaced while the lab was mapping Candiru infrastructure for an earlier investigation into spyware delivered through targeted ads, according to the report it published today. Logs exposed on the server showed the exploit had been fired at phone numbers in Israel, Finland, China, and Yemen.
-Neither the logs nor the technical report establishes that any of those phones was actually infected. The logs also leave open who controlled the numbers and whether any data was taken. The researchers did not test whether the console could aim at numbers of its choosing.
-The server was likely not in a customer's hands, the researchers assess, and "may have been used for development, testing, or product demonstrations."
-Bill Marczak, the senior researcher who led the investigation, told WIRED the lab has high confidence that the server and IP address are linked to Candiru. The link came out of infrastructure already mapped for the October targeted-ads investigation.
-WeChat and its mainland Chinese counterpart, Weixin, together have more than a billion monthly active users, he noted.
-The console's design and verbose logging struck the researchers as possibly built with AI help, an impression they could not confirm.
-The chain began with two server-side mistakes. An attacker set a crafted web address as an account avatar and sent the target a friend request, and WeChat's servers spliced the address, quote characters and all, into the data describing that request, letting it inject an extra field.
-On the phone, two SQL injection bugs turned the injected data into attacker-controlled entries in WeChat's local database. One of the bugs sat in SQLCipher, an encryption library the app bundles. Those entries queued downloads, and a path traversal bug plus a faulty integrity check let the downloads plant a malicious version of XWeb, the app's built-in web component.
-Opening WeChat, or switching back to it, set that queued work running. On a brand-new account, the planted component did not load automatically: loading was triggered most reliably once the account had opened one of WeChat's mini apps, and the researchers found no server logic that unsets it.
-The researchers proved the chain by running an Android package they built themselves, on 8.0.79 downloaded from WeChat's website and on 8.0.77 from Google Play. Their code ran with the WeChat app's privileges, which is not control of the whole phone. The later-stage payloads were never recovered, so what a completed attack would go on to do is unknown.
-Ignoring or declining the request was no defense. The attack never needed an answer.
-Fixes and What to Do
-One link in the chain had a fix waiting upstream for months. The SQL injection in SQLCipher, tracked as CVE-2026-51936, was closed in the library's 4.15.0 release on April 28, with maker Zetetic writing at the time that "the practical risk of the bypass is low." WeChat was still shipping an older copy when the exploit was found.
-The lab disclosed all six flaws to Tencent on October 1, writing in its disclosure letter that it had observed the vulnerability under active exploitation.</description>
-      <guid isPermaLink="false">https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html</guid>
-      <category>ft:ok</category>
-      <pubDate>Thu, 17 Dec 2026 13:51:19 +0000</pubDate>
-      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-    </item>
-    <item>
-      <title>Unpacking Danantara’s 2025 Financial Report</title>
-      <link>https://thediplomat.com/2026/12/unpacking-danantaras-2025-financial-report/</link>
-      <description>Indonesia’s state-owned investment fund, Daya Anagata Nusantara or Danantara, is closing out 2026 with a flurry of activity. Chief Investment Officer Pandu Sjahrir abruptly stepped down at the beginning of December, and the fund recently released its long-awaited 2025 financial report. Danantara is also set to take on a new and still somewhat evolving role in Indonesia’s commodity export sector. It is worth taking a moment to unpack the 2025 financial report.
-Established in the beginning of 2025, Danantara serves as a super-holding company that owns and controls virtually all of Indonesia’s vast state-owned enterprises. It also has a commercial investment arm that invests in a range of domestic and international assets and projects. Given its massive size and broad remit, there have been lots of questions about Danantara’s form and function. The release of the 2025 financial report provides some answers.
-The report is seven pages and shows Danantara’s balance sheet, income statement, and cashflow for most of 2025. As of December 2025, Danantara’s total assets were recorded at $630 billion (at an exchange rate of 18,400 rupiah to the U.S. dollar). The fund recorded $11 billion in after-tax profit on $130 billion in revenue. With that many assets on the balance sheet, Danantara can be counted among the largest state-owned investment funds in the world by asset size.
-But we need to be clear about what we are looking at here. These are consolidated statements, and since Danantara is the majority shareholder of virtually every state-owned enterprise in the country what these figures show us is basically the cumulative value of all state-owned assets in Indonesia.
-This includes, among other things, the entire national railway network, the national electric grid, many of the country’s power plants, the ports, the airports, and all the other agricultural, industrial, telecom, infrastructure, and financial assets owned by the hundreds of SOEs that stretch across the Indonesian economy. About on- third of Danantara’s assets, $217 billion, simply comes from loans and financing receivables, much of which is sitting on the balance sheets of state-owned banks.
-This makes Danantara very different from a traditional sovereign wealth fund like Singapore’s GIC. GIC manages the government’s foreign reserves, investing them mainly overseas in a portfolio that includes equities, fixed income, real estate, and infrastructure. Danantara’s assets come from state ownership in sectors across the Indonesian economy, including many firms that are unprofitable and may never be profitable.
-Separately, Danantara also receives dividend payments from SOEs and has raised funds on capital markets, which it then reinvests in a variety of projects at home and abroad. But because we have only been provided a summary of the consolidated financial position, we do not see a detailed breakdown of where exactly the revenue is coming from, or how it is being deployed.
-In a detailed financial statement with accompanying notes, you would have a separate section showing each subsidiary and their assets. You would have a detailed breakdown of revenue, usually at least loosely grouped by type of activity. We could see, for instance, how much revenue is being generated from dividends as compared to returns from the investment arm.
-That level of detail would help paint a clearer picture of the fund’s overall capital structure, holdings, earnings, and expenses. Danantara’s 2025 financial report gives us a very high-level summary of all of the assets, liabilities, and revenue being generated by all of Indonesia’s many SOEs. But it provides relatively limited detail on Danantara’s investments outside of its holding activities.
-We can cross-reference the financial report with the Annual Report that was issued at the same time to flesh things out a little.</description>
-      <guid isPermaLink="false">https://thediplomat.com/2026/12/unpacking-danantaras-2025-financial-report/</guid>
-      <category>ft:ok</category>
-      <pubDate>Thu, 17 Dec 2026 13:30:00 +0000</pubDate>
-      <source url="https://thediplomat.com/feed/">The Diplomat</source>
-    </item>
-    <item>
       <title>Lockheed Martin conducts first PrSM Increment 4 missile test from HIMARS</title>
       <link>https://www.army-technology.com/news/lockheed-martin-prsm-increment-4/</link>
       <description>Lockheed Martin has conducted the first flight test of its offering for the US Army’s Precision Strike Missile (PrSM) Increment 4 programme.</description>
@@ -1924,28 +2202,6 @@ We can cross-reference the financial report with the Annual Report that was issu
       <category>ft:fail</category>
       <pubDate>Thu, 17 Dec 2026 13:29:54 +0000</pubDate>
       <source url="https://www.army-technology.com/feed/">Army Technology</source>
-    </item>
-    <item>
-      <title>TikTok fined $2 bilion in Europe over addictive design</title>
-      <link>https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/</link>
-      <description>The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being.
-This follows a warning issued in February 2026, when the Commission said the app's addictive features fuel users' urge to keep scrolling, shifting their brains into an "autopilot mode" by rewarding them with a stream of new content.
-It also said that if those findings were confirmed, TikTok could face a fine of up to 6% of its global annual turnover and added that the company needs to change its core service design by implementing screen time breaks, adapting its recommendation system, and disabling key addictive features to avoid being fined.
-However, as the Commission explained on Thursday, TikTok has failed to assess and mitigate these "serious risks" and said that TikTok's autoplay, infinite scroll, short videos, and personalized feeds still make it extremely difficult for users to disengage by reinforcing excessive, compulsive use of the service.
-"Publicly available data suggests that users can easily watch more than 500 videos per day, while 15% of minors spend more than four hours a day on the platform," the Commission said.
-"Research has linked such excessive, compulsive, or addiction-like use to serious negative consequences on the mental and physical well-being of users. Such consequences can include a loss of self-control, poorer attention spans and sleep deprivation. Addiction-like use has also been associated with loneliness, lower self-esteem and symptoms of anxiety and depression."
-Today's fine is part of formal proceedings opened on 19 February 2024, which have also led to preliminary findings concerning TikTok's failure to ensure safe accounts for minors and to grant researchers adequate access to public data, as well as the 'rabbit hole effect' of its recommender system.
-TikTok now has until the end of May 2027 to submit an action plan with measures to remedy the Digital Services Act infringements. Failure to comply with the Commission's non-compliance decision issued today may lead to further periodic penalty payments.
-"We cannot accept that social media platforms put profits over well-being, and today's decision proves it. TikTok's addictive design poses serious well-being risks to all users," added Henna Virkkunen, Executive Vice-President for Tech Sovereignty, Security and Democracy.
-"The app functions like a slot machine, that even minors can access 24/7. To protect EU users' well-being, TikTok must now adapt its design and set effective usage boundaries and safeguards."
-In August, the US Department of Justice also announced a $400 million settlement with TikTok, parent company ByteDance, and other affiliated companies over allegations that they had violated the Children’s Online Privacy Protection Act (COPPA) since 2019.
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-Bring your questions and get candid insights!
-Register and ask your question</description>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/</guid>
-      <category>ft:ok</category>
-      <pubDate>Thu, 17 Dec 2026 13:24:48 +0000</pubDate>
-      <source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
     </item>
     <item>
       <title>The Download: AI’s year in 10 charts and China’s grip on rare earths</title>
@@ -2043,39 +2299,6 @@ The published description establishes that StarGate has a stretcher-equipped cap
       <source url="https://www.sofrep.com/feed/">SOFREP</source>
     </item>
     <item>
-      <title>Germany goes on year-end €20 billion military shopping spree: new Taurus missile and more Leopard tanks</title>
-      <link>https://www.defensenews.com/global/europe/2026/12/17/germany-goes-on-year-end-e20-billion-military-shopping-spree-new-taurus-missile-and-more-leopard-tanks/</link>
-      <description>VIENNA — German lawmakers approved €20.7 billion ($22.16 billion) in defense procurement projects on Wednesday, rounding out a year of significant purchases by the Berlin government.
-
-Included in the new package are decisions to buy more and newer tanks, more missiles and develop space capabilities to launch the German armed forces toward the stated goal of being Europe’s strongest military by 2039. Headline items include the initial purchase of the Taurus NEO long-range cruise missile, 75 additional Leopard 2 A8 tanks and new VIP transport planes.
-
-Throughout 2026, Berlin’s ministry of defense tallied 93 approved large military expenditures, totaling €60.5 billion in authorized contracts. Under German law, the military must receive parliamentary approval for any contract worth €25 million or above.
-
-The Ministry of Defense did not release numbers beyond the headline figure, but German media, including defense trade publication Hartpunkt and business daily Handelsblatt, have reported on the breakdown.
-
-The largest chunk of the newly okayed spending will go to the mobile rocket launcher program EuroPULS / MARS 3. Just under €6.4 billion has reportedly been approved for a domestic production line and follow-on purchase of combat and training rockets. The initial purchase of combat and training rockets from Israel is an additional €1 billion, which was also approved Wednesday.
-
-Satellite-based missile detection is in line for €2.7 billion, which will cover the development and procurement of two missile-warning satellites, not including their launch.
-
-The Taurus NEO, a new generation of the German-Swedish long-range cruise missile once at the center of political jockeying over weapons deliveries to Ukraine, will receive €2.2 billion in funding. With the parliament’s new approval, the military says it will sign a memorandum of understanding with Spain and Sweden to task the European defense procurement organization OCCAR with delivering a first batch of the new cruise missile to Germany as well as fund the study of a European engine.
-
-An additional €1.9 billion will flow into the modernization of Germany’s Patriot missile systems, preparing them for use “well into the 2040s,” as the defense ministry said in a statement. Launchers, control stations, missile carrier vehicles, and power supply units are all set to be upgraded to the latest technological level.
-
-The budget committee also approved about €400 million for Rapid and Resilient Space Transport, a project to secure satellite launch services in advance so future spacecraft can reach orbit on schedule. The Defense Ministry’s public announcement did not name launch providers or provide details on the number of launches anticipated.
-
-Notably, lawmakers withheld approval for two requests worth around €1.2 billion.
-
-Among them was a €700 million proposal to buy heavy protected trucks from Iveco capable of carrying 15 tons. According to German magazine Der Spiegel, the parliamentarians put a hold on the ask because of an outstanding contractual issue regarding a previous purchase of medical vehicles for the military from the company. Previous reporting showed the Government intended to unwind the earlier contract after the Bundeswehr had to take the vehicles out of service over safety concerns.
-
-A proposed purchase of hooklift trucks from Rheinmetall for €490 million ($525 million) was similarly halted. Vehicles of this type are already in Bundeswehr service. Lawmakers rejected the request because of a significant price increase of more than 40%, asking for an explanation.
-
-The committee also postponed a decision on the majority of a proposed €6.7 billion military space package, clearing only about €400 million for satellite launch services.</description>
-      <guid isPermaLink="false">https://www.defensenews.com/global/europe/2026/12/17/germany-goes-on-year-end-e20-billion-military-shopping-spree-new-taurus-missile-and-more-leopard-tanks/</guid>
-      <category>ft:ok</category>
-      <pubDate>Thu, 17 Dec 2026 13:00:30 +0000</pubDate>
-      <source url="https://www.defensenews.com/arc/outboundfeeds/rss/">Defense News</source>
-    </item>
-    <item>
       <title>Pentagon seeks ‘elite engineers’ for new weapons development group</title>
       <link>https://www.c4isrnet.com/battlefield-tech/2026/12/17/pentagon-seeks-elite-engineers-for-new-weapons-development-group/</link>
       <description>The Defense Department is trying to recruit “elite engineers” to serve in its newly formed Hybrid Advanced Weapons and Kill-Chains Development Group, according to an announcement published this month.
@@ -2109,18 +2332,6 @@ According to the job post, the government may relocate qualifying candidates to 
       <source url="https://www.c4isrnet.com/arc/outboundfeeds/rss/">C4ISRNet</source>
     </item>
     <item>
-      <title>Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers</title>
-      <link>https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html</link>
-      <description>Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN).
-"It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue, jQuery and Bootstrap," Reflectiz security researcher Or Sahar said. "The loader opens a WebRTC data channel on UDP port 40000 and runs code it receives with eval."
-The activity mirrors a campaign called PaperCut that Guardio reported late last month, in which about 80 U.S. newspaper websites, including the Boston Herald, the Denver Post and the New York Daily News, were targeted through a shared checkout form hosted by the payment processor Payway.
-The November campaign involved the attackers making a single-line change to the card form: adding a</description>
-      <guid isPermaLink="false">https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html</guid>
-      <category>ft:ok</category>
-      <pubDate>Thu, 17 Dec 2026 12:57:41 +0000</pubDate>
-      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-    </item>
-    <item>
       <title>From Blackouts To Bomb Shelters: A Day In The Life Of A Kyiv Family</title>
       <link>https://www.rferl.org/a/a-day-in-the-life-of-a-kyiv-family/33922762.html</link>
       <description>As Russia’s full-scale invasion nears its fifth anniversary, blackouts, freezing homes and the threat of attacks remain part of daily life in Kyiv. RFE/RL spent a day with Olena Tsado and her daughter Maria as they prepared for Christmas with both of Olena’s sons serving in Ukraine’s military.</description>
@@ -2128,29 +2339,6 @@ The November campaign involved the attackers making a single-line change to the 
       <category>ft:fail</category>
       <pubDate>Thu, 17 Dec 2026 12:35:32 +0000</pubDate>
       <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
-    </item>
-    <item>
-      <title>Microsoft: Users may need to reinstall Windows to fix update failures</title>
-      <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/</link>
-      <description>Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update.
-Microsoft acknowledged the bug on Friday, after widespread user reports of failures to install the KB5135566 Windows 11 cumulative update with error code 0x800f081f.
-As the company said in a service alert seen by BleepingComputer, this issue affects systems running Windows 11 24H2 and later, even after the December update downloads successfully.
-"Some devices fail to install this update and show error 0x800f081f. This update might download successfully but the installation fails, sometimes after reaching 99%," Microsoft noted. "This issue might occur on devices after a Windows update released on or after October 28, 2026 (such as KB5127936) has been installed."
-In a Wednesday update to the Windows release health dashboard, Microsoft said affected devices can now install the security update successfully after initiating an automatic repair through Windows Update.
-However, it also said some users may have to reinstall Windows on devices where the issue isn't resolved automatically.
-"If your device is not repaired automatically, you can manually resolve the issue by using the Fix problems using Windows Update recovery option to repair Windows," Microsoft said. "This option reinstalls your current version of Windows, repairing system files and components while preserving your apps, files, and settings. To do this, select Start &gt; Settings &gt; System &gt; Recovery. Under Fix problems using Windows Update, select Reinstall now."
-Those who can't find the "Reinstall now" option should follow the steps detailed in this support document.
-Microsoft has also announced plans to resolve this known issue in a future Windows update, but has not provided a timeline for when the fix will be available.
-This is not the first time Microsoft has had to resolve Windows update installation issues since the start of the year. In March, it pulled a Windows 11 non-security preview update (KB5079391) because of 0x80073712 errors during installation and, in May, it fixed installation failures and 0x800f0922 errors when deploying the May 2026 Windows 11 security update (KB5089549).
-One month later, Microsoft warned customers about problems installing the latest monthly updates (including 0x80073712 or 0x800f0993 errors) on some Windows devices upgraded to Windows 11 24H2 or 25H2.
-More recently, last month, it confirmed reports that the November 2026 Windows 11 security updates were failing to install on systems with the October preview update.
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-Bring your questions and get candid insights!
-Register and ask your question</description>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/</guid>
-      <category>ft:ok</category>
-      <pubDate>Thu, 17 Dec 2026 12:21:42 +0000</pubDate>
-      <source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
     </item>
     <item>
       <title>Russia Intensifies Attacks On Civilian Transit In Ukraine's Zaporizhzhya Region</title>
@@ -3496,33 +3684,6 @@ Asked specifically about A7, a press spokesperson denied Abramovich had any conn
       <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
     </item>
     <item>
-      <title>Microsoft: Windows IIS2Bleed flaw now exploited in attacks</title>
-      <link>https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/</link>
-      <description>Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity vulnerability recently patched in the Windows HTTP.sys kernel driver.
-Dubbed IIS2Bleed and tracked as CVE-2026-145705, the flaw stems from an out-of-bounds read weakness that can allow unprivileged threat actors to crash or gain remote code execution on Microsoft Internet Information Services (IIS) servers.
-Malicious actors can exploit IIS2Bleed to steal ASP.NET machineKey encryption and validation keys, backup files, database connection strings and passwords, and more in attacks targeting ASP.NET applications such as SharePoint and Outlook on the Web in on-premises Exchange Server.
-Microsoft released security updates to patch the flaw during this month's Patch Tuesday, on December 8, tagging it as an information disclosure security issue.
-"An attacker who successfully exploited this vulnerability could view heap memory from a privileged process running on the server," Microsoft said in a security advisory released on December 8.
-In a Wednesday update, Microsoft confirmed attackers are actively exploiting CVE-2026-145705, saying that it has "reliable evidence of exploitation of this vulnerability" as of December 16.
-During the December 2026 Patch Tuesday, Microsoft also patched a critical ASP.NET vulnerability (tracked as CVE-2026-142748 and dubbed NemesIIS) that is now widely exploited in attacks.
-While Microsoft didn't share any further details regarding the IIS2Bleed attacks, cybersecurity firm Lupovis reported on Monday that a threat group, which began testing an IIS2Bleed exploit just one day after the patches were released, later used it to target and breach the networks of victims in the financial services sector.
-Ethereum blockchain search engine Etherscan revealed earlier this week that its web servers were breached by attackers using IIS2Bleed and NemesIIS exploits on December 9.
-Federal agencies ordered to patch within three days
-The US Cybersecurity and Infrastructure Security Agency (CISA) also added the flaw to its Known Exploited Vulnerabilities (KEV) Catalog and ordered Federal Civilian Executive Branch (FCEB) agencies to patch servers by Saturday.
-IT administrators who can't immediately deploy patches for CVE-2026-145705 can disable both HTTP/2 and HTTP/3 in http.sys as a temporary workaround.
-Additionally, patching does not invalidate previously stolen ASP.NET machineKeys, so they should also rotate potentially exposed secrets after addressing the underlying security issue.
-On Tuesday, the Exchange Team released a dedicated script (Reset-ExchangeAspNetKeys.ps1) to help Exchange Server administrators automate the rotation of ASP.NET keys used by Exchange web applications.
-"The script is written and tested for Exchange Server Subscription Edition (SE) RTM and Exchange Server Subscription Edition (SE) CU1," Microsoft said. "It does not block Exchange Server 2016 or 2019, which are out of support, but it is not tested on them and displays a warning when run there."
-Update December 17, 08:50 EST: Added details on IIS2Bleed attacks.
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-Bring your questions and get candid insights!
-Register and ask your question</description>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/</guid>
-      <category>ft:ok</category>
-      <pubDate>Thu, 17 Dec 2026 11:19:46 +0000</pubDate>
-      <source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
-    </item>
-    <item>
       <title>Why is the world so worried about China’s control of rare earths?</title>
       <link>https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/</link>
       <description>Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium.
@@ -4195,28 +4356,6 @@ Titanium is priced at $6 per million input tokens and $30 per million output tok
       <source url="https://cyberscoop.com/feed/">CyberScoop</source>
     </item>
     <item>
-      <title>India Redraws Its Energy Map Beyond Hormuz</title>
-      <link>https://thediplomat.com/2026/12/india-redraws-its-energy-map-beyond-hormuz/</link>
-      <description>The war in Iran and the subsequent disruptions in the Strait of Hormuz have caused what the International Energy Agency (IEA) calls “the largest energy supply shock that the world has faced.” The crisis has resulted in cumulative losses of nearly 3 billion barrels of oil and 60 billion cubic meters of gas. This has had a disproportionate impact on Asia, since it received 80 percent of crude petroleum and 90 percent of liquefied natural gas (LNG) passing through the Strait.
-China, the world’s largest oil importer, has been able to weather the crisis through a combination of actions, including by withdrawing one million barrels per day (bpd) of oil from its reserves since May 2026, reducing crude imports, and relying more on coal for domestic electricity generation.
-India, the second largest net crude importer and the second-largest liquefied petroleum gas (LPG) importer in the world, has had a different experience. The crisis put pressure on the Indian rupee, forcing the government to reduce excise duties on oil, hike retail prices for petrol and diesel, increase fuel subsidies and boost domestic production of LPG.
-Yet, despite the magnitude of this crisis, India has expanded its energy imports in 2026. Monthly crude imports in October 2026 reached an all-time record of 5.5 million bpd, valued at $19.5 billion, a drastic increase from the $10.4 billion worth of oil imported in October 2025. Petroleum alone accounted for 23.5 percent of India’s total imports in October 2026. India’s LNG imports for January-October 2026 also increased from 21.3 million metric tons (MMT) in 2025 to 23.05 MMT in 2026.
-Diversification: The ‘Golden Rule’
-When the IEA’s director Dr. Fatih Birol was prodded in April 2026 for the three most important policy recommendations to deal with the energy crises, he gave a succinct response: “I have one golden rule for energy security; that is improvement towards diversification.” This is exactly the prescription that India has followed.
-In 2026, India has redrawn its energy policy to diversify away from the Strait of Hormuz, and for the first time in India’s history, the Middle East supplied less than half of its crude. For January-October 2026, the Middle East’s share of India’s crude imports was roughly 40 percent. This diversification strategy has multiple pillars: alternate sources and alternate supply routes for existing importers.
-India widened its crude oil sourcing to 41 countries in 2026, particularly increasing purchases from Latin America and Africa. Venezuela, which supplied 10 percent of India’s oil between 2011 and 2020 and stopped exports thereafter due to U.S. sanctions, came back into the mix. In November 2026, Venezuela supplied 320,000 bpd of crude to India, with exports increasing by 336 percent compared to the previous year.
-Brazil shipped even more, estimated at 415,000 bpd in November 2026, partially a result of increased offshore production and a reduction in its sales to China. Brazilian grades are being offered to India at discounts of $16 per barrel, and crude exports to India increased by 221 percent.
-India’s crude imports from African countries increased moderately, from Angola by 23 percent and Nigeria by 11 percent.
-Yet, all of these countries pale in comparison to India’s largest supplier – Russia, which accounted for 38 percent of India’s total crude oil imports, averaging 1.99 million bpd from January to early November 2026.
-Notable differences separate these suppliers, such as Venezuela’s heavy crude, which only complex refineries can process, or sanctions on Russia, which result in higher discounts. But all these suppliers have one thing in common: they are not connected to the Strait of Hormuz.
-At the same time, India has attempted to squeeze out more oil from the Middle East through routes not connected to the Strait of Hormuz.
-For January-September 2026, Oman was India’s fifth-largest supplier of crude at $5.17 billion, quite a jump from 13th spot in 2025.</description>
-      <guid isPermaLink="false">https://thediplomat.com/2026/12/india-redraws-its-energy-map-beyond-hormuz/</guid>
-      <category>ft:ok</category>
-      <pubDate>Wed, 16 Dec 2026 19:17:00 +0000</pubDate>
-      <source url="https://thediplomat.com/feed/">The Diplomat</source>
-    </item>
-    <item>
       <title>Ursa Major’s Bid For A $3 Million Hypersonic Missile Gets Another Flight Test</title>
       <link>https://www.twz.com/land/ursa-majors-bid-for-a-3-million-hypersonic-missile-gets-another-flight-test</link>
       <description>HAVOC, a lower-cost hypersonic missile from Ursa Major, got to stretch its legs again earlier this month. On December 8th, HAVOC launched from NASA’s Wallops Island test facility on Virginia’s coast. The test was paid for entirely by Ursa Major.
@@ -4457,27 +4596,6 @@ The recent breaches at the CIA, Department of Treasury and the nonprofit College
       <source url="https://isc.sans.edu/rssfeed.xml">SANS Internet Storm Center, InfoCON: green</source>
     </item>
     <item>
-      <title>Deadly Serbian Factory Blast Fuels Suspicions Of Russian Sabotage</title>
-      <link>https://www.rferl.org/a/russia-serbia-precedent-explosion-bulgaria/33921989.html</link>
-      <description>While Serbian officials continue to investigate the deadly blast at the Prva Iskra factory in Serbia, one of Europe's key producers of explosives used in ammunition production, speculation about Russian sabotage is mounting at a time when several European countries are investigating a series of fires and incidents at military and defense industry facilities.
-The December 14 explosion in Baric, a suburb southwest of Belgrade, killed 14 people, wounded more than 1,700, and displaced over 6,000 local residents.
-Investigators have yet to determine the cause of the incident but interim President Aleksandar Cupic announced that security has been "increased" at "all military facilities and industrial premises" and admitted officials were "fully aware of the uneasiness and speculation" surrounding the explosion.
-Meanwhile, acting Defense Minister Bratislav Gasic acknowledged that the "possibility of sabotage" hadn't been ruled out.
-The factory was one of Europe's key producers of trinitrotoluene (TNT), an explosive widely used in ammunition. The extent to which the factory's closure will impact the European market is still being assessed.
-While the Baric explosion is the largest in scale to have occurred across Europe this year, it isn't the only one to hit the European military and defense industries.
-Several fires and explosions at military facilities in the EU have already raised suspicions of sabotage, and European authorities have directly accused Russia in some cases. Moscow has not commented directly on accusations it was involved in the Serbian blast.
-Kristi Raik, director of the Estonian Foreign Policy Institute at the International Centre for Defence and Security in Tallinn, sees the suspected sabotage incidents as part of a broader shift in Russia's confrontation with Europe.
-"Russia is increasingly moving the line between an open military invasion and a peacetime period," she said. "We are in a kind of gray zone, which is increasingly starting to resemble war, as we have witnessed several physical attacks."
-"The number of sabotage attacks has increased, and European countries, unfortunately, have failed to respond decisively enough to deter Russia from continuing such activities," Raik added.
-Questions surrounding the factory itself have added to the speculation.
-A union representative who worked at Prva Iskra for more than 20 years told Reuters that the factory had been storing 480 tons of explosives above its permitted limit. He said that, while this would have contributed to the scale of the destruction, he did not believe that this is what set off the blast.
-"We had quantities above the permitted limit, and that is one reason the disaster was so extensive," Marko Tesic told Reuters. "Most of the regulations and procedures were followed properly.</description>
-      <guid isPermaLink="false">https://www.rferl.org/a/russia-serbia-precedent-explosion-bulgaria/33921989.html</guid>
-      <category>ft:ok</category>
-      <pubDate>Wed, 16 Dec 2026 15:33:12 +0000</pubDate>
-      <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
-    </item>
-    <item>
       <title>Iraq moves to dissolve powerful Iran-backed Kataib Hezbollah militia</title>
       <link>https://www.longwarjournal.org/archives/2026/12/iraq-moves-to-dissolve-powerful-iran-backed-kataib-hezbollah-militia.php</link>
       <description>On December 15, Iraqi Prime Minister Ali al Zaidi ordered that three brigades of the Kataib Hezbollah militia be dissolved and integrated into other units of the state-backed paramilitary Popular Mobilization Forces (PMF). The decision comes three weeks after Iraq ordered federal forces to enter the area of Jurf al Sakhar, southwest of Baghdad, where Kataib Hezbollah has been based. The Iran-backed militia was designated a Foreign Terrorist Organization (FTO) and a Specially Designated Global Terrorist (SDGT) group by the US Department of State in 2009.
@@ -4706,37 +4824,6 @@ PyInstaller is a practical, widely used tool that turns a standard Python script
       <category>ft:ok</category>
       <pubDate>Wed, 16 Dec 2026 08:00:30 +0000</pubDate>
       <source url="https://securelist.com/feed/">Securelist</source>
-    </item>
-    <item>
-      <title>Nearly 14,000 From Central Asia Killed In Russia's War On Ukraine, Leaked Data Shows</title>
-      <link>https://www.rferl.org/a/ukraine-war-russia-central-asians-deaths-leak/33919719.html</link>
-      <description>At least 13,762 people from Central Asian countries have been killed in Russia's nearly five-year war with Ukraine, according to data leaked from Rosstat, Russia's Federal Statistics Service.
-Russia has closely guarded any figures that show the true extent of its losses since it launched its February 2022 full-scale invasion of Ukraine, which recent estimates put at over 1.6 million killed and wounded. But the leaked statistics from this Russian government agency paint a dark picture of what appear to be staggering losses.
-The hacking groups Belarusian Cyber Partisans and Silent Crow are said to be behind the leak. The two carried out a coordinated cyberattack on Rosstat on November 1, and while Russia acknowledged that a cyberattack had taken place, it denied that any sensitive data had been exposed.
-The leaked documents record millions of deaths of Russians from early 2022 through much of 2026. Hundreds of thousands of them are linked to Russia's war in Ukraine.
-RFE/RL's open-source-intelligence (OSINT) and Azattyq Asia teams analyzed the Rosstat data and found that about 14,000 people killed in the Ukrainian war were originally from Central Asia, but the number isn't definitive.
-As Dmitry Treshanin, editor of the independent media outlet Mediazona, said: "It's true, that some foreign citizens have not been entered into this database at all. It's not clear why."
-RFE/RL researchers combed through the Rosstat data to find those who had some form of connection to Central Asia and whose cause of death was war and place of death was Ukrainian soil.
-"Think of this database as a digital card index, containing about 30 million records," said Sindre Langmoen, RFE/RL's OSINT editor. "We found a large amount of data related to Central Asia, with the cause of death coded as war and the place of death as Ukraine. Most of these people were born in Central Asia but were Russian citizens. A smaller proportion only had citizenship of Central Asian countries."
-Migrant Numbers
-Of the nearly 14,000 deaths identified, 11,057 were born in Kazakhstan, Kyrgyzstan, Tajikistan, Uzbekistan, or Turkmenistan but were registered as Russian citizens. These include people who moved to Russia during the Soviet era or acquired Russian citizenship in recent years.
-It is not clear from the leaked data how many of them signed military contracts in order to obtain Russian passports and how many had lived and worked in Russia for years. Some 1,390 people recorded as killed are listed in the data package as citizens of Central Asian countries.
-KAZAKHSTAN
-A total of 6,352 war-related deaths were linked to Kazakhstan. Only 293 of them were Kazakh citizens; the rest were likely born during the Soviet era and moved to Russia at some point. However, the data doesn't indicate when exactly they acquired Russian citizenship. More than half of the war deaths related to Kazakhstan occurred in 2025 (3,251).
-UZBEKISTAN
-According to the Rosstat data, more than 3,500 people killed in Ukraine were of Uzbek origin. Of this number, only 520 of those killed were citizens of Uzbekistan. In 2025, 1,958 deaths with ties to Uzbekistan were recorded.
-TAJIKISTAN
-The data shows that nearly 1,900 people killed in Russia's war in Ukraine had ties to Tajikistan. Of these, 373, or one in five, had Tajik citizenship. This is the highest rate of citizens of a Central Asian country who died in Ukraine and were documented in the Rosstat data.
-KYRGYZSTAN
-Nearly 1,500 of the war-related deaths are linked to Kyrgyzstan. Of these, 136 were Kyrgyz citizens. The death toll was highest in 2025, at 793.
-TURKMENISTAN
-People linked to Turkmenistan had the lowest share, with 542 deaths in Ukraine. Of these, 70 were Turkmen citizens. In 2025, 270 people were recorded as being either natives or citizens of Turkmenistan.
-The Challenge Of Counting
-The leaked Rosstat data also points to a sharp rise in recorded deaths.</description>
-      <guid isPermaLink="false">https://www.rferl.org/a/ukraine-war-russia-central-asians-deaths-leak/33919719.html</guid>
-      <category>ft:ok</category>
-      <pubDate>Wed, 16 Dec 2026 07:27:04 +0000</pubDate>
-      <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
     </item>
     <item>
       <title>General Atomics bets $600M to restart Reaper fleet production</title>
@@ -5175,15 +5262,6 @@ A notable case in the balance between resource sovereignty and implementation ch
       <source url="https://isc.sans.edu/rssfeed.xml">SANS Internet Storm Center, InfoCON: green</source>
     </item>
     <item>
-      <title>UK military weaknesses exposed at CDS’ RUSI speech</title>
-      <link>https://www.army-technology.com/features/uk-military-weaknesses-exposed-at-cds-rusi-speech/</link>
-      <description>The UK military is run-down and ineffectual as a sovereign fighting force, although defence and government figures contest any criticism.</description>
-      <guid isPermaLink="false">https://www.army-technology.com/features/uk-military-weaknesses-exposed-at-cds-rusi-speech/</guid>
-      <category>ft:fail</category>
-      <pubDate>Tue, 15 Dec 2026 13:02:42 +0000</pubDate>
-      <source url="https://www.army-technology.com/feed/">Army Technology</source>
-    </item>
-    <item>
       <title>Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT</title>
       <link>https://securelist.com/tr/valleyrat-targets-belarus/122281/</link>
       <description>Introduction
@@ -5275,6 +5353,23 @@ The gesture quickly drew domestic backlash, given Indonesians’ longtime suppor
       <source url="https://warontherocks.com/feed/">War on the Rocks</source>
     </item>
     <item>
+      <title>The Age of Great-Power Dysfunction</title>
+      <link>https://www.foreignaffairs.com/united-states/age-great-power-dysfunction-brands</link>
+      <description>The world, it seems, has entered a fierce new age of rivalry. After a post–Cold War respite from history, the great powers are going at it again. The United States is battling a cast of autocratic challengers over the terms of world order. Analysts are debating whether a hegemonic transition—a shift from the “American century” to an epoch of Chinese dominance—is underway.
+World affairs are certainly becoming more vicious. But this competition has a twist: today, the world’s mightiest actors are distinguished as much by their pathologies as by their power. This age of great-power rivalry is also one of great-power dysfunction.
+The United States remains the global heavyweight. It has strengths that its challengers can only envy, such as its staggering military prowess and alliance network. Yet its strategic effectiveness is undercut by institutional decay and political polarization. Its actions have become promiscuous and erratic; its leaders rage against the international system their predecessors built. The bad news is that the United States’ vast power compounds the damage done by its disruptive behavior. The good news, at least for Washington, is that it is not alone in its dysfunction.
+The principal challenger, China, is a revisionist power with soaring ambitions. Chinese leader Xi Jinping anticipates the day when Beijing will reclaim its perch atop the world. But although China is capable of fearsome coercion, it lacks the strength and stamina to build a Sinocentric world. China’s chief confederate, Russia, is a hulking Eurasian empire, but it is held back by a diseased political system and a shrinking population. Its geopolitical resentment flows from weaknesses it cannot escape.
+Other great-power wannabes are also beset by troubles. The European Union is contending with economic stasis and internal incoherence. Japan’s revival is threatened by low birthrates and soaring debt. India is struggling to break free from underdevelopment. Whereas revisionist states once raced across the geopolitical landscape, now the world features a sluggish cohort of second- and third-tier actors. The United States is a troubled giant, but it is not as troubled as everyone else.
+This strange geopolitical configuration could prove surprisingly stable and perilously volatile all at once. On the one hand, great-power dysfunction could extend the life of American primacy. Struggling revisionists can cause plenty of problems, but they will not be strong enough to overtake the United States. Disillusioned U.S. allies will remain weak enough that they have little choice but to keep working with Washington. On the other hand, this environment could breed turbulence and violence, as the great powers export their maladies to the world. Mutual problem solving and the provision of global public goods will falter. Revisionists may be tempted to act more aggressively before their declines become inescapable. And if the United States does, one day, walk away from its global commitments, what follows will not be a stable successor system. It will be a miserable, anarchic mess.
+the weight of the world
+Great-power dysfunction is not new. Spain, under its sixteenth-century ruler King Philip II, was a multicontinental empire and a case study in personalistic paralysis. Bourbon France, in the following two centuries, was Europe’s dominant power—but it was afflicted with political rigidity and fiscal paralysis. World War I began in part because the declining Austro-Hungarian and Ottoman Empires were unable to contend with nationalist agitation that destabilized the Balkans. During the late Cold War, the Soviet Union stagnated at home even as it flexed its global muscles.
+For much of the twentieth century, however, the greatest threats to global stability came from revisionist powers that were frighteningly dynamic.</description>
+      <guid isPermaLink="false">https://www.foreignaffairs.com/united-states/age-great-power-dysfunction-brands</guid>
+      <category>ft:ok</category>
+      <pubDate>Tue, 15 Dec 2026 05:00:00 +0000</pubDate>
+      <source url="https://www.foreignaffairs.com/rss.xml">FA RSS</source>
+    </item>
+    <item>
       <title>The End of Lebanon</title>
       <link>https://www.foreignaffairs.com/lebanon/end-lebanon-iran-israel-maha-yahya</link>
       <description>For most of its history, Lebanon has been in a state of crisis. The country has been buffeted by sectarian tensions, economic turmoil, and external meddling. It has served as a base for armed militias and has faced repeated Israeli attacks. It was riven by 15 years of civil war, rocked by a port explosion, hit with a string of political assassinations, and paralyzed by extensive governmental dysfunction.
@@ -5314,23 +5409,6 @@ Too much attention has been paid to the theoretical risks of fragmentation, and 
 CHEAP AS CHIPS
 American policymakers from both parties have projected confidence that the United States is on the way to de-risking its economy. The Biden administration seized on the term as a way to describe its effort, with allies, to move away from Chinese supply. Trump administration officials have struck a more triumphant tone, proclaiming their success at balancing trade with Beijing. “In one short year, the United States has substantially diversified its import sources and reduced its import dependency on China,” U.S.</description>
       <guid isPermaLink="false">https://www.foreignaffairs.com/united-states/world-re-risking-brad-setser</guid>
-      <category>ft:ok</category>
-      <pubDate>Tue, 15 Dec 2026 05:00:00 +0000</pubDate>
-      <source url="https://www.foreignaffairs.com/rss.xml">FA RSS</source>
-    </item>
-    <item>
-      <title>The Age of Great-Power Dysfunction</title>
-      <link>https://www.foreignaffairs.com/united-states/age-great-power-dysfunction-brands</link>
-      <description>The world, it seems, has entered a fierce new age of rivalry. After a post–Cold War respite from history, the great powers are going at it again. The United States is battling a cast of autocratic challengers over the terms of world order. Analysts are debating whether a hegemonic transition—a shift from the “American century” to an epoch of Chinese dominance—is underway.
-World affairs are certainly becoming more vicious. But this competition has a twist: today, the world’s mightiest actors are distinguished as much by their pathologies as by their power. This age of great-power rivalry is also one of great-power dysfunction.
-The United States remains the global heavyweight. It has strengths that its challengers can only envy, such as its staggering military prowess and alliance network. Yet its strategic effectiveness is undercut by institutional decay and political polarization. Its actions have become promiscuous and erratic; its leaders rage against the international system their predecessors built. The bad news is that the United States’ vast power compounds the damage done by its disruptive behavior. The good news, at least for Washington, is that it is not alone in its dysfunction.
-The principal challenger, China, is a revisionist power with soaring ambitions. Chinese leader Xi Jinping anticipates the day when Beijing will reclaim its perch atop the world. But although China is capable of fearsome coercion, it lacks the strength and stamina to build a Sinocentric world. China’s chief confederate, Russia, is a hulking Eurasian empire, but it is held back by a diseased political system and a shrinking population. Its geopolitical resentment flows from weaknesses it cannot escape.
-Other great-power wannabes are also beset by troubles. The European Union is contending with economic stasis and internal incoherence. Japan’s revival is threatened by low birthrates and soaring debt. India is struggling to break free from underdevelopment. Whereas revisionist states once raced across the geopolitical landscape, now the world features a sluggish cohort of second- and third-tier actors. The United States is a troubled giant, but it is not as troubled as everyone else.
-This strange geopolitical configuration could prove surprisingly stable and perilously volatile all at once. On the one hand, great-power dysfunction could extend the life of American primacy. Struggling revisionists can cause plenty of problems, but they will not be strong enough to overtake the United States. Disillusioned U.S. allies will remain weak enough that they have little choice but to keep working with Washington. On the other hand, this environment could breed turbulence and violence, as the great powers export their maladies to the world. Mutual problem solving and the provision of global public goods will falter. Revisionists may be tempted to act more aggressively before their declines become inescapable. And if the United States does, one day, walk away from its global commitments, what follows will not be a stable successor system. It will be a miserable, anarchic mess.
-the weight of the world
-Great-power dysfunction is not new. Spain, under its sixteenth-century ruler King Philip II, was a multicontinental empire and a case study in personalistic paralysis. Bourbon France, in the following two centuries, was Europe’s dominant power—but it was afflicted with political rigidity and fiscal paralysis. World War I began in part because the declining Austro-Hungarian and Ottoman Empires were unable to contend with nationalist agitation that destabilized the Balkans. During the late Cold War, the Soviet Union stagnated at home even as it flexed its global muscles.
-For much of the twentieth century, however, the greatest threats to global stability came from revisionist powers that were frighteningly dynamic.</description>
-      <guid isPermaLink="false">https://www.foreignaffairs.com/united-states/age-great-power-dysfunction-brands</guid>
       <category>ft:ok</category>
       <pubDate>Tue, 15 Dec 2026 05:00:00 +0000</pubDate>
       <source url="https://www.foreignaffairs.com/rss.xml">FA RSS</source>
