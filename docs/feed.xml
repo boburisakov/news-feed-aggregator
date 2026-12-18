@@ -7,7 +7,218 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 00:17:30 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 05:43:35 +0000</lastBuildDate>
+    <item>
+      <title>Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution</title>
+      <link>https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html</link>
+      <description>ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance.
+Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code.
+"ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were notified directly," according to a description of the flaw on CVE.org. "We recommend customers promptly apply appropriate updates or upgrade to a patched release if they have not already done so."
+The company did not disclose when the attacks began, how many organizations are affected, and whether these efforts were successful. ServiceNow has deployed an update to hosted instances, and provided the update to its partners and self-hosted customers.
+- ServiceNow AI Platform Zurich - Patch 12a W48, Patch 12 W46 and later, Patch 12m W46 and later, Patch 12a W46 and later, and Patch 13 W46 and later
+- ServiceNow AI Platform Australia - Patch 5b W48, Patch 5a W46 and later, Patch 5b W46 and later, Patch 5c, Patch 6 W46 and later, Patch 6m W46 and later, Patch 7 W46 and later, Patch 8 W46 and later, and Patch 9
+- ServiceNow AI Platform Brazil - Patch 2 W46 and later and Patch 2m
+Also addressed in these versions are two other flaws -
+- CVE-2026-133518 (CVSS score: 6.9) - An access control vulnerability that could allow an unauthenticated user, in certain circumstances, to create, modify, or delete instance data beyond what was intended.
+- CVE-2026-129922 (CVSS score: 8.7) - A cross-site scripting (XSS) vulnerability that could allow an unauthenticated user, in certain circumstances, to cause script content to execute in the browser of another user who visits an affected page.
+Self-hosted customers are advised to apply the appropriate updates or upgrade to a patched release as soon as possible.</description>
+      <guid isPermaLink="false">https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Fri, 18 Dec 2026 05:21:43 +0000</pubDate>
+      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+    </item>
+    <item>
+      <title>SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability</title>
+      <link>https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html</link>
+      <description>SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild.
+The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of authentication bypass in the management API.
+"The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability," SonicWall said in an advisory.
+"A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system."
+The issue impacts SMA 1000 models 6210, 7210, and 8200v running 12.4.3-03670 (platform-hotfix) and older versions. It does not affect the following products -
+- SMA1000 models 6210, 7210, and 8200v running firmware version 12.5.0-03082 (platform-hotfix) or 12.5.* earlier versions
+- SMA 100 Series devices
+Vlad Stolyarov, a member of technical staff at Anthropic, has been credited with discovering and reporting the issue. SonicWall also said it "has been made aware of suspected exploitation attempts targeting this vulnerability" but said exploitation affecting customer systems remains unconfirmed.
+Patches for the flaw have been released in 12.4.3-04052 (platform-hotfix) and higher versions. If immediate action is not an option, SonicWall is recommending that organizations restrict management access to trusted administrative networks, limit SSH access to only specific administrator addresses, and check for the following indicators of compromise -
+- Management API requests from addresses outside administrative networks, especially those that succeeded without an associated administrator login.
+- Unexpected configuration exports.
+- Changes to SSH settings or SSH allowed-host lists that no administrator made.
+- Unknown entries in the SSH authorized_keys file.
+- SSH logins from unfamiliar addresses, especially as root.
+- New or changed accounts, scheduled tasks, or startup scripts.
+In light of suspected exploitation attempts, users are advised to upgrade to a patched release as soon as possible.</description>
+      <guid isPermaLink="false">https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Fri, 18 Dec 2026 05:21:26 +0000</pubDate>
+      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+    </item>
+    <item>
+      <title>Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts</title>
+      <link>https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html</link>
+      <description>Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbitrary code on the system.
+The vulnerabilities are listed below -
+- CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA device virtual PCI graphics adapter of VMware ESX, Workstation, and Fusion that could allow a malicious actor with local administrative privileges on a virtual machine that has 3D graphics acceleration enabled to execute code on the host. (Fixed in
+- CVE-2026-149557 (CVSS score: 9.3) - A heap-overflow vulnerability in the shared folders feature supporting 9PFS of VMware Workstation and Fusion that could allow a malicious actor with local administrative privileges on a virtual machine that has shared folders enabled to execute code on the host. (The 9PFS feature is disabled by default.)
+- CVE-2026-149558 (CVSS score: 9.3) - An out-of-bounds write vulnerability in the VMXNET3 virtual network adapter of VMware Workstation and Fusion that could allow a malicious actor with local administrative privileges on a virtual machine with VMXNET3 virtual network adapter to execute code on the host.
+- CVE-2026-149568 (CVSS score: 9.3) - An out-of-bounds write vulnerability in VMware Workstation, Fusion, and Remote Console that could allow a malicious actor to execute code on the host by convincing a user to open a specially crafted link.
+In a supplemental FAQ, Broadcom characterized CVE-2026-149556 as a virtual machine (VM) escape, adding that disabling 3D graphics may reduce exposure to the flaw.
+"However, the change requires a guest operating system reboot for every virtual machine that has 3D graphics enabled," it said. "The VCF Security Configuration Guide control vm-9.deactivate-non-essential-3d-features recommends keeping 3D graphics disabled on virtual machines that do not require them."
+Also patched by Broadcom is a high-severity "reparse point abuse" flaw in the Host-Guest File System (HGFS) shared folders feature of VMware Workstation for Windows that a malicious actor with local non-administrative privileges on a virtual machine could exploit to read, write, create, or delete files on the host outside the shared folder.
+Successful exploitation requires the virtual machine to have a writable shared folder enabled. It's tracked as CVE-2026-149559 (CVSS score: 8.1).
+The issues impact the following products and versions -
+- VMware Cloud Foundation and VMware vSphere Foundation 9.1.x.x - ESXi-9.1.2.0-25946735
+- VMware Cloud Foundation and VMware vSphere Foundation 9.0.x.x - ESXi-9.0.2.0200-25953133
+- VMware Cloud Foundation 5.x (ESX component) - 5.2.5
+- VMware ESX 8.0 - ESXi80U3m-25926933
+- VMware Workstation 26H1, 26H1u1 - 26H2
+- VMware Fusion 26H1, 26H1u1 - 26H2
+- VMware Remote Console 13.x - 13.1.2
+- VMware Telco Cloud Platform 5.0.x, 5.1.x (ESX component) - KB467817 (requires login)
+Another vulnerability of note is CVE-2026-149565 (CVSS score: 8.8), which is a command injection flaw in the SMB workflow of VMware vCenter that could allow a malicious actor with write access to the vCenter file-based backup repository to tamper with backup data to run arbitrary commands on vCenter.
+The shortcoming affects the following products and versions -
+- VMware Cloud Foundation and VMware vSphere Foundation 9.1.x.x - 9.1.2.0100
+- VMware Cloud Foundation and VMware vSphere Foundation 9.0.x.x - Patch pending
+- VMware vCenter 8.0 - 8.0 U3n
+- VMware Cloud Foundation 5.x (vCenter component) - Async patch to 8.0 U3n
+- VMware Telco Cloud Platform 3.0, 4.x, 5.0.x, 5.1.x, 5.2 (vCenter component) - KB467817 (requires login)
+- VMware Telco Cloud Infrastructure 3.0 (vCenter component) - KB467817 (requires login)
+"Update vCenter.</description>
+      <guid isPermaLink="false">https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Fri, 18 Dec 2026 05:18:19 +0000</pubDate>
+      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+    </item>
+    <item>
+      <title>UNHCR - Pakistan Overview of Refugee and Afghans of other status in Pakistan (as of 30 November 2026)</title>
+      <link>https://reliefweb.int/report/pakistan/unhcr-pakistan-overview-refugee-and-afghans-other-status-pakistan-30-november-2026</link>
+      <description>Countries: Pakistan, Afghanistan
+
+Source: UN High Commissioner for Refugees
+
+Please refer to the attached Infographic.</description>
+      <guid isPermaLink="false">https://reliefweb.int/report/pakistan/unhcr-pakistan-overview-refugee-and-afghans-other-status-pakistan-30-november-2026</guid>
+      <category>ft:fail</category>
+      <pubDate>Fri, 18 Dec 2026 05:03:20 +0000</pubDate>
+      <source url="https://reliefweb.int/updates/rss.xml">ReliefWeb - Updates</source>
+    </item>
+    <item>
+      <title>UNHCR - Pakistan Voluntary Repatriation of Afghan Refugees (1 January to 30 November 2026)</title>
+      <link>https://reliefweb.int/report/pakistan/unhcr-pakistan-voluntary-repatriation-afghan-refugees-1-january-30-november-2026</link>
+      <description>Countries: Pakistan, Afghanistan
+
+Source: UN High Commissioner for Refugees
+
+Please refer to the attached Infographic.</description>
+      <guid isPermaLink="false">https://reliefweb.int/report/pakistan/unhcr-pakistan-voluntary-repatriation-afghan-refugees-1-january-30-november-2026</guid>
+      <category>ft:fail</category>
+      <pubDate>Fri, 18 Dec 2026 05:03:10 +0000</pubDate>
+      <source url="https://reliefweb.int/updates/rss.xml">ReliefWeb - Updates</source>
+    </item>
+    <item>
+      <title>Côte d'Ivoire: Key Message Update - Reduced agricultural income and border insecurity are weakening purchasing power, November 2026 - May 2027</title>
+      <link>https://reliefweb.int/report/cote-divoire/cote-divoire-key-message-update-reduced-agricultural-income-and-border-insecurity-are-weakening-purchasing-power-november-2026-may-2027</link>
+      <description>Country: Côte d'Ivoire
+
+Source: Famine Early Warning System Network
+
+Please refer to the attached file.
+
+Key Messages
+
+Stressed (IPC Phase 2) outcomes are expected to persist through May 2027 in the northern border areas, particularly Bounkani, Tchologo, and Poro. Persistent insecurity in the Sahel and the continued arrival of refugees will maintain pressure on natural resources and the livelihoods of host communities. Increased competition for daily wage labor, in a context of already limited employment opportunities, is expected to continue reducing poor households’ incomes. Despite the seasonal improvement in food availability associated with harvests, refugees and poor host households will continue to struggle to meet both their essential food and non-food needs.
+
+The outlook for cocoa production for the 2026/27 season is deteriorating due to rainfall deficits associated with El Niño. According to SODEXAM forecasts, production is expected to decline by 21 to 25 percent amid below-average rainfall and high temperatures. This decline, combined with a lower guaranteed farmgate price than in the previous season, is expected to reduce income and purchasing power among cocoa-dependent households, particularly during the mid-crop season. In the east-central and west-central regions, own-produced food consumption, market purchases, and income from natural rubber and cashew production, as well as the sale of food crops, are expected to mitigate the effects of this decline. Thus, despite deteriorating food security conditions for some poor households, outcomes are expected to remain Minimal (IPC Phase 1) at the regional level.
+
+Expected rainfall deficits and high temperatures are likely to reduce yields and production of food crops, off-season crops (market gardening), and lowland rice. Lower yields, combined with declining incomes, are expected to weaken market supplies, drive price increases across markets with geographic variations (despite an inflation rate of 1.4 percent), and limit poor households’ access to food commodities. Some household members will adopt coping strategies by engaging in informal activities or daily wage labor.
+
+Illegal artisanal gold mining is expected to continue limiting poor agricultural households’ access to food and income in the west-central, east-central, and northern regions, particularly in border areas. Water pollution, limited access to arable land, labor shortages due to the sector’s appeal, and rising production costs are expected to reduce agricultural production in surrounding areas, lowering agricultural and fishing incomes and increasing pressure on food stocks.</description>
+      <guid isPermaLink="false">https://reliefweb.int/report/cote-divoire/cote-divoire-key-message-update-reduced-agricultural-income-and-border-insecurity-are-weakening-purchasing-power-november-2026-may-2027</guid>
+      <category>ft:ok</category>
+      <pubDate>Fri, 18 Dec 2026 03:37:16 +0000</pubDate>
+      <source url="https://reliefweb.int/updates/rss.xml">ReliefWeb - Updates</source>
+    </item>
+    <item>
+      <title>Lebanon: MSF transitions activities to support sustainable care in Baalbek-Hermel</title>
+      <link>https://reliefweb.int/report/lebanon/lebanon-msf-transitions-activities-support-sustainable-care-baalbek-hermel</link>
+      <description>Countries: Lebanon, Syrian Arab Republic
+
+Source: Médecins Sans Frontières
+
+Médecins Sans Frontières’ (MSF’s) commitment to healthcare in the Baalbek-Hermel governorate, Lebanon, will continue through a new approach focused on integration and capacity-building within existing local health facilities. Alongside supporting patients’ transition to general healthcare centres, MSF is working with local health partners to strengthen services and open a new paediatric ward, including a paediatric intensive care unit, in Baalbek Governmental hospital. While our model of care is changing, the priority remains unchanged — supporting sustainable access to quality healthcare for communities across the governorate.
+
+On an ordinary morning at MSF’s clinic in Hermel, the day began long before the first consultation. Staff prepared the rooms and medicines, cleaned and sanitised shared spaces, and welcomed patients as they arrived.
+
+Some parents carried a sick child in their arms for a paediatric consultation; others headed to the vaccination room. People with chronic conditions came for the medication they depended on each month, for reproductive healthcare, or for a quiet, confidential space where they could speak and be supported.
+
+Many patients had walked through the doors before. Over time, familiar faces became relationships built on trust. Children grew up, families returned at different moments in their lives, and people managing long-term health conditions knew they could count on the team for continued care.
+
+For more than 14 years, MSF’s clinics in Hermel and Arsal were part of the everyday landscape of Baalbek-Hermel; places of care through war, disease outbreaks, displacement, and economic crisis.
+
+Following the closure of MSF’s clinic in Arsal in March 2026, the closure of the standalone general healthcare clinic in Hermel in October 2026 marked the end of an important chapter in MSF’s work in the governorate. It was a bittersweet moment for MSF and the teams who worked there, and for the communities who knew the clinics as places where they could seek care.
+
+It was also the next step towards more sustainable access to healthcare for those same communities.
+
+Clinics opened for refugees, and shaped by crises
+
+MSF first opened clinics in Baalbek-Hermel in 2012, in response to the arrival of large numbers of refugees fleeing the war in Syria. Many had crossed the border with urgent health needs and limited access to affordable care, as local services were under growing pressure. The clinics in Hermel and Arsal were established to help address these gaps, providing free healthcare to refugees and vulnerable members of the host communities.
+
+Over time, as disease outbreaks, clashes, and a devastating economic crisis hit the region, services evolved alongside people’s needs. Through the years, we have provided mother and child care, COVID-19 support, vaccination campaigns, cholera treatment units, and water and sanitation activities.
+
+Between 2013 and 2026, MSF’s clinics in Hermel and Arsal provided essential healthcare services to communities across Baalbek-Hermel, including more than 260,000 consultations for non-communicable diseases, over 290,000 acute paediatric consultations, more than 250,000 sexual and reproductive health consultations, and support for over 7,500 deliveries.
+
+The clinics also administered more than 10,000 routine vaccine doses, provided over 27,000 individual mental health consultations and 12,000 group sessions, reaching more than 95,000 participants, and conducted over 37,000 health promotion sessions.
+
+Between 2013 and 2026, at MSF’s clinics in Hermel and Arsal:
+
+260,000 consultations for non-communicable diseases
+
+250,000 sexual and reproductive health consultations
+
+7,500 deliveries supported
+
+Hundreds more were reached through outreach activities. Outreach teams listened to people, sought to understand the barriers they faced, shared health information, and connected them with the care they needed.</description>
+      <guid isPermaLink="false">https://reliefweb.int/report/lebanon/lebanon-msf-transitions-activities-support-sustainable-care-baalbek-hermel</guid>
+      <category>ft:ok</category>
+      <pubDate>Fri, 18 Dec 2026 03:21:52 +0000</pubDate>
+      <source url="https://reliefweb.int/updates/rss.xml">ReliefWeb - Updates</source>
+    </item>
+    <item>
+      <title>Germany Orders New Highly Mobile Patriot Launchers Informed By Ukrainian ‘SAMbush’ Tactics</title>
+      <link>https://www.twz.com/land/germany-orders-new-highly-mobile-patriot-launchers-informed-by-ukrainian-sambush-tactics</link>
+      <description>Raytheon has received a contract worth nearly $2 billion to supply new upgraded truck-based Patriot surface-to-air missile systems to Germany. The company says the improvements leverage lessons learned from the ongoing conflict in Ukraine. The Ukrainian armed forces have at times pushed Patriot systems very far forward to reach deeper into Russian-controlled territory and maneuvered them into position to ambush enemy aircraft. Being able to more readily position and reposition firing batteries also helps greatly with increasing the survivability of the launchers and the weapons they carry.
+
+Germany (or what was then West Germany) has been an operator of Patriot since the late 1980s. The German version of the system has notably included launchers mounted on 8×8 MAN trucks since it was first introduced. Several other countries subsequently acquired Patriot systems that used these truck-mounted launchers. This includes Israel, which retired its Patriots last year, and now Ukraine, among others.
+
+A German Patriot launcher mounted on an 8×8 MAN truck. Bundeswehr
+
+There are more versions of the Patriot system in circulation that use trailer-mounted launchers, which are in service with the U.S. Army as well as Ukraine. The U.S. Army has more recently been pursuing an entirely new family of mobile missile launchers with autonomous capabilities, versions of which could be able to fire Patriot interceptors, as part of a program called the Common Autonomous Multi-Domain Launcher (CAML).
+
+A complete Patriot system, or fire unit, also includes a multi-function radar (originally the AN/MPQ-53, and more commonly the AN/MPQ-65 today), as well as other fire control, communications, and support equipment. All of these elements have historically been mounted on a combination of trucks and trailers, as well.
+
+A graphic offering a general sense of all of the components of a typical U.S. Army Patriot battery. via GlobalSecurity.org
+
+Existing German Patriot fire units feature radars also mounted on 8×8 MAN trucks, as seen here. Bundeswehr
+
+“Building on Germany’s proven Patriot configuration and informed by operational lessons from Ukraine, the upgraded fire units will increase mobility, allowing forces to deploy quickly, reposition rapidly and operate with greater flexibility in contested environments,” per a press release Raytheon put out today. “Under the contract, Raytheon will modernize the system with next-generation power technology for launchers, radars and engagement control systems.”
+
+How significantly different the various components of the new truck-mounted Patriot fire units for Germany will be compared to their predecessors remains to be seen. The emphasis for these upgrades, however, is clearly on increasing operational maneuverability, and the flexibility and other benefits that come with that.
+
+On and off since at least 2023, Ukraine has employed Patriot in a far more mobile manner than has historically been associated with the system. Truck-mounted launchers, including ones supplied directly from Germany, have been key to these tactics. This has allowed Ukrainian forces to hold Russian aircraft at risk in areas deeper over occupied territory or inside that country’s airspace proper, as well as catch them off guard.
+
+A screen capture from a previously released Ukrainian Air Force video showing kill markings on a portion of a Ukrainian Patriot air defense system. Silhouettes of three Russian helicopters and two Russian combat jets all show the date May 13, 2023 (130523). Ukrainian authorities subsequently said all of those aircraft and helicopters were shot down inside Russian airspace. Defense Industry of Ukraine image</description>
+      <guid isPermaLink="false">https://www.twz.com/land/germany-orders-new-highly-mobile-patriot-launchers-informed-by-ukrainian-sambush-tactics</guid>
+      <category>ft:ok</category>
+      <pubDate>Fri, 18 Dec 2026 01:06:00 +0000</pubDate>
+      <source url="https://www.twz.com/feed">TWZ</source>
+    </item>
+    <item>
+      <title>Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)</title>
+      <link>https://isc.sans.edu/diary/rss/33636</link>
+      <description>If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out. A major vulnerability hits the news, and before you can get your morning coffee, your inbox and/or chat channels (or worse yet, your manager&amp;#;x26;#;39;s) are flooded with variations of the same message from senior leadership: "Saw this in the news: are we vulnerable? What are we doing about it?"</description>
+      <guid isPermaLink="false">https://isc.sans.edu/diary/rss/33636</guid>
+      <category>ft:fail</category>
+      <pubDate>Fri, 18 Dec 2026 01:04:20 +0000</pubDate>
+      <source url="https://isc.sans.edu/rssfeed.xml">SANS Internet Storm Center, InfoCON: green</source>
+    </item>
     <item>
       <title>Russian man gets 100 months in prison for role in oil and gas hacking conspiracy</title>
       <link>https://cyberscoop.com/russian-access-broker-artem-revenskii-100-months-prison-sector16-scada/</link>
@@ -641,6 +852,26 @@ The budget also allocates €45 million for work on dynamically networked sensor
       <source url="https://www.c4isrnet.com/arc/outboundfeeds/rss/">C4ISRNet</source>
     </item>
     <item>
+      <title>Sara Duterte Impeached, Barred From Running in the Philippines’ 2028 Election</title>
+      <link>https://thediplomat.com/2026/12/sara-duterte-impeached-barred-from-running-in-the-philippines-2028-election/</link>
+      <description>On Thursday, Sara Duterte, the vice president of the Philippines and daughter of former President Rodrigo Duterte, was found guilty by the Philippines Senate of amassing unexplained wealth. The vote concluded the impeachment process, meaning Sara Duterte is now removed from office – and, perhaps more importantly, barred from running for public office ever again. She had previously been seen as a top contender in the 2028 presidential election.
+Duterte was convicted by a vote of 15 senators in favor, four against, and one abstaining.
+The trial focused on supposed discrepancies in Duterte’s declared assets, as found in her annual Statement of Assets, Liabilities, and Net Worth (SALN), versus allegations that she and her husband held additional, undisclosed properties and bank accounts. The prosecution put the total value of unexplained wealth at 817 million Philippine pesos (around $12.7 million).
+Duterte dismissed the charges. Testifying on her own behalf on December 7, she denounced the impeachment as “a pattern of political persecution,” saying her opponents were “trying to eliminate me as a candidate for the 2028 election.”
+Those opponents, naturally, took a different view of the verdict. President Ferdinand Marcos Jr., the Dutertes’ ally-turned-enemy, said that the outcome proved “Our democracy is alive. Our constitution has triumphed. Our institutions have prevailed.”
+Marcos and Sara Duterte had forged an alliance ahead of the 2022 election, running as a united front. But their unity didn’t last long. Signs of friction emerged not long after Marcos and Duterte took office, with the vice president given the minister of education portfolio rather than a high profile role at the Ministry of National Defense.
+The alliance fell apart entirely when Marcos approved the arrest of Rodrigo Duterte on an outstanding warrant by the International Criminal Court (ICC). The elder Duterte’s own trial opened this month at The Hague, where he faces charges of crimes against humanity over his “war on drugs,” which is alleged to have killed thousands of Filipinos.
+The political rift soon impacted the vice president as well. Sara Duterte was impeached not once but twice by the House of Representatives. The first attempt to impeach her was struck down by the Supreme Court in July 2025. The Senate opened its trial over the second impeachment a year later. To be successfully impeached, Duterte needed to be convicted by two-thirds of senators, which at first looked like a tall order given the large number of Duterte allies in the body.
+As The Diplomat’s Mong Palatino wrote back in October, Duterte’s conviction became more and more likely as several of her allies in the Senate were charged with corruption – thus preventing them from attending the proceedings. “The absence of pro-Duterte senators has made it easier for the majority to lower the number of votes needed to convict the vice president,” Palatino noted. Because only 20 senators were able to participate, against the full count of 24, the number of votes needed for a conviction dropped from 16 votes to 14. Note that the final number of guilty votes was 15.
+To further increase the chances of success, the prosecution decided to drop several of the charges from the House impeachment – including alleged death threats against the First Family, misuse of confidential funds, and bribery – and focus the trial solely on Duterte’s unexplained and undeclared assets.
+In an interview with The Diplomat prior to Duterte’s impeachment trial, Filipino political scientist Richard Heydarian called the impeachment “the most consequential development in contemporary Philippine history” because of its impact on the 2028 election.
+“Sara Duterte has consistently been the frontrunner to be the next president of the Philippines,” Heydarian explained.</description>
+      <guid isPermaLink="false">https://thediplomat.com/2026/12/sara-duterte-impeached-barred-from-running-in-the-philippines-2028-election/</guid>
+      <category>ft:ok</category>
+      <pubDate>Thu, 17 Dec 2026 18:35:00 +0000</pubDate>
+      <source url="https://thediplomat.com/feed/">The Diplomat</source>
+    </item>
+    <item>
       <title>Rocket Lab wraps up Iridium buy, solidifying vertical integration push</title>
       <link>https://breakingdefense.com/2026/12/rocket-lab-wraps-up-iridium-buy-solidifying-vertical-integration-push/</link>
       <description>WASHINGTON ― Rocket Lab today announced it has completed its acquisition of satellite communications (SATCOM) provider Iridium, capping a five-year effort to build out its vertically integrated space and defense business.
@@ -697,6 +928,23 @@ However, ISKP was a relatively minor player in the US-led war in Afghanistan com
       <category>ft:ok</category>
       <pubDate>Thu, 17 Dec 2026 18:22:24 +0000</pubDate>
       <source url="https://www.longwarjournal.org/feed">FDD's Long War Journal</source>
+    </item>
+    <item>
+      <title>Central Asia’s Data Center Water Problem Is a Design Choice</title>
+      <link>https://thediplomat.com/2026/12/central-asias-data-center-water-problem-is-a-design-choice/</link>
+      <description>In the United States and Europe, water has become one of the most salient objections to new data centers. Moratoria on new data centers have multiplied across the United States this year, and Thailand has paused dozens of projects while it drafts rules on electricity, water, and site selection, according to the International Energy Agency (IEA). The IEA also found that nearly 40 percent of the world’s AI data center capacity sits in areas of high or extremely high water stress. Against this backdrop, every new AI data center announced in water-stressed Central Asia draws the same question: with what water?
+Regional data center plans are ambitious. Kazakhstan plans up to 1 gigawatt of AI data center capacity in Ekibastuz, the country’s coal-power heartland. In Uzbekistan, Shanghai LinkWise plans a 300-megawatt GPU campus in Karakalpakstan, the region hit hardest by the Aral Sea crisis, with more sites in Bukhara and Surkhandarya, while Saudi-backed DataVolt has begun building the first phase of a planned portfolio of up to 500 megawatts in Tashkent.
+“The Next AI Frontier: Central Asia and the Caucasus in the Global Technology Shift,” a new report published by the MIT Kuo Sharper Center for Prosperity and Entrepreneurship, which I co-authored, catalogs these and the region’s other operational and pipeline data centers, with their target capacities and dates. Most of the planned data centers are in the early phases of construction, with first phases due to come online from 2027.
+Concerns about water are warranted. These projects draw on contested public goods, water and electricity among them. Where those trade-offs are decided out of public view, AI infrastructure becomes an additional political risk. Yet most of these facilities are still being designed, which gives the region time to address concerns before construction begins. Doing so requires transparency in site selection, design, environmental impact and resource allocation.
+GPU clusters generate enormous heat, and how a data center removes that heat largely determines how much water it uses. There are four main options. The first, and oldest, is the evaporative cooling tower, which consumes water year-round and is the most water-intensive option. The second, the hybrid fluid cooler, evaporates water only in hot months and runs dry the rest of the year. The third draws in outside air directly and needs water only on the hottest days, above roughly 29 degrees C (84.2 degrees F).
+The fourth option is closed-loop direct liquid cooling, now the industry’s best practice for dense AI clusters. In direct-to-chip systems, a water-glycol mix flows through cold plates mounted on the chips. In immersion systems, the servers sit in tanks of a non-conductive fluid that absorbs their heat directly. Either way, the coolant stays in a sealed loop and almost no water evaporates. Microsoft, for example, says its newest AI data center designs consume zero water for cooling, saving more than 125,000 cubic meters a year per facility.
+In parts of Central Asia, the climate certainly helps. The region’s cold steppe and mountains allow outside air to carry much of the cooling load for months at a time.
+Kazakhstan’s Data Center Valley in Ekibastuz disclosed its cooling design early. In our case study of the campus, “The Next AI Frontier” notes that “closed-loop immersion cooling holds water consumption well below conventional systems, with the cold climate further easing thermal load, while canal water is reserved for domestic and fire-safety use.” Dry coolers and outside air are projected to do much of the work for up to seven months a year.
+The water-use figures are modest. Kazakhstan’s Water Ministry puts the campus’s needs at full capacity at about 840,000 cubic meters a year, which it describes as an insignificant share of the canal’s supply that can be delivered without limiting existing users. By comparison, a 150-megawatt hyperscale data center with typical U.S.</description>
+      <guid isPermaLink="false">https://thediplomat.com/2026/12/central-asias-data-center-water-problem-is-a-design-choice/</guid>
+      <category>ft:ok</category>
+      <pubDate>Thu, 17 Dec 2026 18:20:00 +0000</pubDate>
+      <source url="https://thediplomat.com/feed/">The Diplomat</source>
     </item>
     <item>
       <title>First squadron to shoot down Japanese plane in WWII resurrected for F-35 training</title>
@@ -1042,19 +1290,6 @@ Bringing production into Germany is not a new concept for Israeli firms. For ins
       <source url="https://breakingdefense.com/feed/">Breaking Defense</source>
     </item>
     <item>
-      <title>Yemen Minimum Expenditure Basket (MEB) and Multipurpose Cash Assistance (MPCA) Transfer Value Update for Encircled Ta’iz - December 2026 Summary Note (Effective immediately; transition until 31 December 2026)</title>
-      <link>https://reliefweb.int/report/yemen/yemen-minimum-expenditure-basket-meb-and-multipurpose-cash-assistance-mpca-transfer-value-update-encircled-taiz-december-2026-summary-note-effective-immediately-transition-until-31-december-2026</link>
-      <description>Country: Yemen
-
-Source: UN Office for the Coordination of Humanitarian Affairs
-
-Please refer to the attached Infographic.</description>
-      <guid isPermaLink="false">https://reliefweb.int/report/yemen/yemen-minimum-expenditure-basket-meb-and-multipurpose-cash-assistance-mpca-transfer-value-update-encircled-taiz-december-2026-summary-note-effective-immediately-transition-until-31-december-2026</guid>
-      <category>ft:fail</category>
-      <pubDate>Thu, 17 Dec 2026 16:18:39 +0000</pubDate>
-      <source url="https://reliefweb.int/updates/rss.xml">ReliefWeb - Updates</source>
-    </item>
-    <item>
       <title>Hegseth announces expansion of Drone Dominance program to 8 categories</title>
       <link>https://www.defensenews.com/video/2026/12/17/hegseth-announces-expansion-of-drone-dominance-program-to-8-categories/</link>
       <description>Defense Secretary Pete Hegseth announced that the Pentagon’s Drone Dominance program will expand beyond small attack drones to eight categories he dubbed the “Elite 8,” and include a wide range of systems.</description>
@@ -1336,19 +1571,6 @@ Adding new aircraft “should increase overall mission-capable rates,” Maurer 
       <category>ft:ok</category>
       <pubDate>Thu, 17 Dec 2026 14:49:49 +0000</pubDate>
       <source url="https://www.defensenews.com/arc/outboundfeeds/rss/">Defense News</source>
-    </item>
-    <item>
-      <title>Ukraine Cash Working Group, 2 December 2026 [Meeting Minutes] [EN/UK]</title>
-      <link>https://reliefweb.int/report/ukraine/ukraine-cash-working-group-2-december-2026-meeting-minutes-enuk</link>
-      <description>Country: Ukraine
-
-Source: Ukraine Cash Working Group
-
-Please refer to the attached file.</description>
-      <guid isPermaLink="false">https://reliefweb.int/report/ukraine/ukraine-cash-working-group-2-december-2026-meeting-minutes-enuk</guid>
-      <category>ft:fail</category>
-      <pubDate>Thu, 17 Dec 2026 14:49:21 +0000</pubDate>
-      <source url="https://reliefweb.int/updates/rss.xml">ReliefWeb - Updates</source>
     </item>
     <item>
       <title>AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment</title>
@@ -1896,25 +2118,6 @@ The November campaign involved the attackers making a single-line change to the 
       <guid isPermaLink="false">https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html</guid>
       <category>ft:ok</category>
       <pubDate>Thu, 17 Dec 2026 12:57:41 +0000</pubDate>
-      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-    </item>
-    <item>
-      <title>When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027</title>
-      <link>https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html</link>
-      <description>AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and presents numerous areas of opportunities.
-On December 9, CISA added six vulnerabilities to its Known Exploited Vulnerabilities Catalog based on evidence of active exploitation, and the same day the SANS Internet Storm Center reported that exploit code for a newly patched Microsoft IIS flaw, NemesIIS, was already circulating, one day after the patch shipped. Many of the processes cybersecurity teams rely on, including periodic patch cycles, severity scores assigned one vulnerability at a time, approval chains that take days or weeks, and the routine tasks that have long trained new practitioners, were built for a slower pace and are now being reshaped by AI.
-Heading into 2027, this raises questions about how organizations test themselves, how they rank risk, how fast they respond, who has the authority to act, what resources will be available, how new people learn the work, and what happens when autonomous agents are involved. The predictions below take each in turn.
-1. Penetration testing shifts from a discrete event to a persistent continuous capability
-By the end of 2027, penetration testing will increasingly shift from a discrete event to a persistent capability. AI agents will continuously explore attack surfaces, analyze source code, identify vulnerabilities, validate exploitability, discover relationships among seemingly independent security flaws, and chain them together in a powerful exploit. Many organizations will likely see the strong emergence of VulnOps, a continuous cycle of vulnerability discovery, validation, prioritization, remediation, and verification.
-Human penetration testers will increasingly focus on orchestrating AI agents, creative attack strategies, understanding business context, challenging assumptions, and helping organizations understand and address the business implications of their findings. Traditional penetration tests will remain extremely valuable as independent, human-led assessments that challenge the assumptions and blind spots of these continuous systems. With AI as a tool, the best penetration testers will accomplish things in a week that would have taken an entire team months just a year ago.
-2. Attack paths get evaluated alongside individual vulnerabilities in VulOps processes
-More than any scoring systems themselves changing or updating in the new year, the way in which vulnerability scores are operationalized will change. While systems like CVSS provide a useful, standardized description of vulnerability severity, AI-enabled adversaries will increasingly exploit combinations of individually unremarkable vulnerabilities, misconfigurations, and excessive privileges to achieve devastating results.
-For example, take five vulnerabilities, none of which individually warrants an emergency response, that together provide an attacker with a path to domain administrator privileges or access to an organization's most sensitive data. AI will make discovering those relationships dramatically easier and autonomously so. Organizations need to increasingly evaluate the severity of attack paths alongside the severity of individual vulnerabilities, considering their specific environments, blast radius, business operations, and the rapidly changing capabilities of adversaries.
-3. Measure time to risk reduction, not just time to patch in VulnOps metrics
-Organizations must break the habit of treating vulnerability remediation as an administrative process done from time to time. Vulnerability management needs to become a real-time operational discipline, much like incident response.</description>
-      <guid isPermaLink="false">https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html</guid>
-      <category>ft:ok</category>
-      <pubDate>Thu, 17 Dec 2026 12:40:00 +0000</pubDate>
       <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
     </item>
     <item>
@@ -3267,24 +3470,6 @@ The CIR found that Russia has repeatedly awarded its highest state honor to sold
       <source url="https://isc.sans.edu/rssfeed.xml">SANS Internet Storm Center, InfoCON: green</source>
     </item>
     <item>
-      <title>Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations</title>
-      <link>https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html</link>
-      <description>Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode.
-The FTC said the settlement is the largest amount ever obtained for a violation of the Children's Online Privacy Protection Rule. The agency said Google violated privacy laws for children by enabling its AI (aka super intelligence or SI)-powered Gemini chatbot and search services by default without any clear notification or parental consent.
-"Google pushed its new and highly sensitive SI-powered chatbot onto children without obtaining their parents' consent and then embedded an SI-feature into Google search without giving parents the option to use search free from SI," said Christopher Mufarrige, director of the FTC's Bureau of Consumer Protection. "Parents, not technology companies, get to decide when and how their children interact with powerful new technologies."
-The FTC alleged that Google "deceptively and unfairly integrated" Gemini-powered chatbot features into Google Search for children under the age of 13 without giving parents the ability to turn them off.
-It also accused the tech giant of pushing the same version of its Gemini chatbot it deployed to teens without including any additional safeguards, adding that it ignored warnings from employees and went back on its own plan to offer Gemini to young users only after developing a version that was trained to provide responses suitable for those users and after obtaining consent from parents.
-The company failed to clearly communicate to parents that its Gemini chatbot would be enabled by default for users under the age of 13 during the Google account signup process.
-"Instead, Google included a few oblique references to Gemini and 'generative AI' among the list of services children would have access to, which were buried behind 'show more' buttons that users had to click on to see," the FTC said. "The only notice Google provided to parents who had already created accounts for their children was an email that never explicitly indicated the service would be turned on by default."
-The complaint also pointed out that the company's internal testing of the version of Gemini it was offering to children under 13 would allow them to look up and get information about topics like vaping and sexual encounters.
-Furthermore, it said Google made a deliberate decision to remove parents from the decision-making process by turning Gemini on by default and offered no way for parents or schools to disable AI mode integration in search results.
-"These practices not only violated the COPPA Rule but also the FTC Act by deceiving parents that they could control their children's use of Gemini," the FTC said.</description>
-      <guid isPermaLink="false">https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html</guid>
-      <category>ft:ok</category>
-      <pubDate>Thu, 17 Dec 2026 11:30:39 +0000</pubDate>
-      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-    </item>
-    <item>
       <title>Private Jets, A Russian Oligarch, And A Kremlin-Backed Sanctions Evasion Scheme</title>
       <link>https://www.rferl.org/a/russia-georgia-abramovich-ivanishvili-jets-sanctions/33922605.html</link>
       <description>On October 31, a privately operated Gulfstream jet landed at an airport in the British town of Farnborough, southwest of London.
@@ -3478,24 +3663,6 @@ Although it is already late in the game, it is not too late to prevent this loom
       <category>ft:ok</category>
       <pubDate>Thu, 17 Dec 2026 09:00:01 +0000</pubDate>
       <source url="https://www.foreignaffairs.com/rss.xml">FA RSS</source>
-    </item>
-    <item>
-      <title>To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17</title>
-      <link>https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html</link>
-      <description>The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release.
-The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC.
-"These releases are part of PHP's regular four-week release cycle and will address security vulnerabilities affecting all supported PHP versions," the maintainers said. "The highest severity is CRITICAL."
-However, the foundation noted that the critical-rated issues require either non-default configuration or uncommon setups. Users are advised to prepare their environments to upgrade promptly once the releases become available.
-The development comes nearly a month after the PHP Foundation released security updates to address multiple critical security flaws, including CVE-2026-115560 and CVE-2026-129289, that could be exploited to achieve remote code execution on affected deployments.
-"PHP's session upload progress feature lets an unauthenticated request write attacker bytes into the session store," Zest Security's Dvir Sasson said about CVE-2026-115560.
-"When one part of a deployment writes sessions in the php_binary or php_serialize format and another part reads them in the default php format, a single | in a form field becomes an unserialize() of attacker data. With a stock gadget from Guzzle, that is remote code execution as the PHP worker."
-CVE-2026-129289, according to security researcher Aviral Srivastava, is a decade-old PHP request smuggling flaw that allows an unauthenticated attacker to turn unread HTTP request data into an unauthorized FastCGI request and remote code execution.
-"An attacker sends an HTTP request containing data that PHP doesn't completely consume," Srivastava said. "Under certain conditions, when the backend connection is reused, PHP-FPM interprets the leftover bytes as an entirely new FastCGI request."
-"That forged request can manipulate PHP configuration, bypass front-end routing restrictions, and execute attacker-controlled PHP code with the privileges of the PHP-FPM worker."</description>
-      <guid isPermaLink="false">https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html</guid>
-      <category>ft:ok</category>
-      <pubDate>Thu, 17 Dec 2026 08:47:35 +0000</pubDate>
-      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
     </item>
     <item>
       <title>From the Iran war to the Mecca Pact: The Middle East’s year of strategic realignment</title>
@@ -4106,25 +4273,6 @@ On April 6, a US defence source told ABC News that the Pentagon believed the IRG
       <source url="https://www.geopoliticalmonitor.com/feed/">Geopolitical Monitor</source>
     </item>
     <item>
-      <title>Tajikistan Needs to Free Manuchehr Kholiqnazarov</title>
-      <link>https://thediplomat.com/2026/12/tajikistan-needs-to-free-manuchehr-kholiqnazarov/</link>
-      <description>December 24, 2026 marks the 49th birthday of Manuchehr Kholiqnazarov, and yet another birthday that he will spend behind bars. The lawyer and former director of the Lawyers’ Association of Pamir (LAP) in Tajikistan’s Gorno Badakhshan Autonomous Region (GBAO), is serving a long prison sentence following his 2022 conviction on on charges that are widely regarded as unfounded and brought in retribution for his human rights work.”
-His daughter, Oiqand Sohibnazarova, remembers her father as especially fond of birthdays.
-Birthdays were my dad’s favorite celebrations. Our family tradition is to celebrate every birthday at a warm family dinner table surrounded by loved ones. This year my father is turning 49 and it is his fifth birthday spent away from us. My father deserves to celebrate his favorite days with the people he loves and keeping him behind bars is not only unjust and unlawful but also inhumane. I urge each and every human being to stand with us in speaking out against injustice, and let the world know its true heroes – the guardians of human dignity.
-Kholiqnazarov suffered persecution by the Tajikistani authorities following his participation in joint state-civil society investigations into the indiscriminate and excessive use of force by law enforcement officers against participants of mass protests in GBAO in November 2021. He was arrested in May 2022; the trial against him took place behind closed doors in December 2022 and failed to meet international fair trial standards. Kholiqnazarov is now serving a 15-year sentence in prison in Dushanbe and suffers from poor health including severe back problems.
-His daughter characterized her father as a hero for the work he did focused on human rights.
-I know that every child views their father as a hero – a guardian, role model, and a reliable hand in a chaotic world. However, my father is not just a hero to his children; he is a hero to a vast number of people who were inspired, protected, and shielded by him. He has devoted his life to protecting human rights. For many, he is a light of hope because of his unwavering commitment to justice and equality. However, he has been kept behind bars for over four years now since he was unfairly punished for his bravery and courage in opposing oppression.
-My father didn’t defend people’s rights just because it was his job; he did it because he cares about people and considers it is his responsibility as a lawyer and a man to protect others, even at the cost of his freedom. His work led him to areas most people never see, and he remained persistent in his conviction that dignity belongs to everyone, regardless of where they were born, their ethnicity, or what they could contribute in return.
-Numerous international actors, including the U.N. Special Rapporteur on Human Rights Defenders, the U.N. Working Group on Arbitrary Detention and other international human rights experts have raised concerns about Kholiqnazarov ’s unjust imprisonment and called for his release.
-On December 10, Human Rights Day, Sohibnazarova spoke of her father’s continued belief in justice.
-When I last spoke to my father, he reaffirmed his belief that ‘Justice will undoubtedly prevail, eventually.’ If, after four years of detention, my father continues to hold firmly to his hope for justice, then I have even more reasons to remain hopeful. I continue to believe that he will be released soon and that, ultimately, justice will prevail over injustice. And for me, his enduring faith in justice, despite the circumstances, remains a profound source of strength and hope.
-The international community must continue to stand in solidarity with Kholiqnazarov and other human rights defenders in Tajikistan. Governments, international organizations, and human rights institutions should maintain pressure on the Tajikistani authorities, raise his case in bilateral and multilateral engagements, and insist on his immediate and unconditional release.</description>
-      <guid isPermaLink="false">https://thediplomat.com/2026/12/tajikistan-needs-to-free-manuchehr-kholiqnazarov/</guid>
-      <category>ft:ok</category>
-      <pubDate>Wed, 16 Dec 2026 18:32:00 +0000</pubDate>
-      <source url="https://thediplomat.com/feed/">The Diplomat</source>
-    </item>
-    <item>
       <title>US Army sends crewless cargo ship on 90-day logistics trial</title>
       <link>https://www.c4isrnet.com/battlefield-tech/2026/12/16/army-sends-crewless-cargo-ship-on-90-day-logistics-trial/</link>
       <description>On Tuesday, the Army sent a cargo ship out to sea without a single crew member on board. Launched from Charleston, South Carolina, the ship will begin a 90-day trial, sailing between the continental United States and Caribbean and Central American ports.
@@ -4148,25 +4296,6 @@ The autonomous vessels have also been used in combat. In July, U.S. Central Comm
       <category>ft:ok</category>
       <pubDate>Wed, 16 Dec 2026 18:19:22 +0000</pubDate>
       <source url="https://www.c4isrnet.com/arc/outboundfeeds/rss/">C4ISRNet</source>
-    </item>
-    <item>
-      <title>After China-US Summit, Beijing Speaks for Trump on Taiwan</title>
-      <link>https://thediplomat.com/2026/12/after-china-us-summit-beijing-speaks-for-trump-on-taiwan/</link>
-      <description>As 2026 draws to a close, U.S. President Donald Trump and Chinese President Xi Jinping have met an unusual four times in a single year: in Beijing in May, at the White House in September, in Shenzhen in November, and in Miami in December. None of the four meetings produced a China-U.S. joint statement. Beijing’s ambitions on Taiwan in particular appear to have made little headway; the White House’s written statements never mentioned Taiwan.
-Yet after each summit, China’s official state news agency, Xinhua, framed its own narrative. In May, Xi warned that if the Taiwan question is not handled properly, “the two countries will have clashes and even conflicts.” In September, he urged Washington to “adhere to the correct position of opposing Taiwan independence.” And after a dinner on December 15, Beijing claimed Trump had said that the United States “does not support the views and actions of the leader of the Taiwan region.” Beijing escalated its framing step by step until it was putting words in the U.S. president’s mouth.
-Washington has neither confirmed nor denied any of it, apparently to keep its formal Taiwan policy strategically ambiguous. In Beijing in May, Secretary of State Marco Rubio said, “U.S. policy on the issue of Taiwan is unchanged as of today.” Asked whether the United States would defend Taiwan if Beijing attacked, Trump declined to say; strategic ambiguity remains intact. And the formulation Beijing wants most – that the United States opposes “Taiwan independence” – has not appeared in any U.S. document.
-Meanwhile, U.S. material support continues. In December 2025, Washington approved an $11.1 billion arms package for Taiwan, the largest on record. The 66 F-16 Block 70 fighters Taiwan ordered in 2019 have been delayed, but five have landed at Chihhang Air Base in Taitung since October, and six more are expected before the end of 2026. Taiwanese pilots have flown the new fighters across the Pacific, and units are converting to the aircraft as planned.
-Not all the news is good for Taiwan, however. Congress informally cleared a new $14 billion arms package in January 2026, yet the White House has kept it frozen ever since. In May, Trump himself called it “a very good negotiating chip,” and he has acknowledged discussing arms sales with Xi.
-After four Trump-Xi meetings, Beijing has been able to advance its preferred narrative precisely because of Washington’s silence. When the White House does not publish its own version of what Trump and Xi said about Taiwan, Xinhua’s narrative stands uncorrected.
-In the face of this, Taiwan’s most persuasive response is not to complain, but to show its partners, as clearly as it can, that it is able to carry its own weight.
-In May, the Legislative Yuan passed a special defense budget that reserves up to NT$480 billion (about US$15 billion) for the next U.S. arms package. The funding is in place; all that’s missing is Trump’s signature.
-Taiwan is also reforming its reserves. On December 11, the Ministry of National Defense announced that, starting in 2027, reservists will train in fixed units once a year for four consecutive years, 14 days at a time. The total number of training days and call-ups stays the same, but the shorter interval means reservists will no longer let their skills lapse during two-year gaps. South Korea, Israel, and Singapore all treat their reserves as real combat power, and Taiwan should too.
-The new U.S. Congress convenes in January. After the midterms, 12 of the 38 members of the Senate Taiwan Caucus and 63 of the 220 members of the House’s Congressional Taiwan Caucus are leaving: 75 old friends gone at once. Democrats have also retaken both chambers. Taiwan must speed up its outreach to Capitol Hill – turning new members into new friends, closing the gap, and doing so across party lines.
-In 2027, the Trump administration should move quickly to formally notify Congress of the $14 billion package.</description>
-      <guid isPermaLink="false">https://thediplomat.com/2026/12/after-china-us-summit-beijing-speaks-for-trump-on-taiwan/</guid>
-      <category>ft:ok</category>
-      <pubDate>Wed, 16 Dec 2026 17:51:00 +0000</pubDate>
-      <source url="https://thediplomat.com/feed/">The Diplomat</source>
     </item>
     <item>
       <title>Russia Spending $7.5 Billion A Year On Propaganda And Disinformation, New Report Says</title>
@@ -4801,39 +4930,6 @@ Gould, meanwhile, was asked by Sen.</description>
       <source url="https://cset.georgetown.edu/feed/">Center for Security and Emerging Technology</source>
     </item>
     <item>
-      <title>We Get Our Best Look At Lockheed’s Ramjet-Powered PrSM Increment 4 After Its First HIMARS Launch</title>
-      <link>https://www.twz.com/land/we-get-our-best-look-at-lockheeds-ramjet-powered-prsm-increment-4-after-its-first-himars-flight</link>
-      <description>Lockheed Martin has conducted the first flight test of its Precision Strike Missile (PrSM) Increment 4 offering, launching the ramjet-powered weapon from an M142 High Mobility Artillery Rocket System (HIMARS) and demonstrating its transition from booster propulsion to its ramjet-powered sustainer. The announcement also includes the best look yet at the missile itself, with newly released imagery showing the full weapon on static display, as seen at the top of this story.
-
-Visually, the most immediately noticeable difference from the baseline PrSM is the air intake incorporated into the nose of the Increment 4 design, reflecting its ramjet-powered propulsion architecture. This gives the missile a distinctly different forward profile from the original PrSM ballistic missile, which has a conventional pointed nose. The Increment 4 also features changes to its mid-body configuration and aerodynamic surfaces, including prominent strakes. The design retains the familiar general layout needed to fit within the existing PrSM launcher container.
-
-An earlier view shows the nose of the PrSM Increment 4 missile, including the intake for the ramjet, with a black protective cover. Lockheed Martin
-
-The test marks a significant milestone in Lockheed Martin’s effort to develop a substantially longer-range version of the Army’s emerging premier precision-strike weapon. Increment 4 is intended to give the Army a missile capable of reaching targets at least 621 miles (1,000 kilometers) away, roughly double the range of the baseline PrSM, while providing the ability to engage both relocatable land targets and moving maritime targets.
-
-The flight test demonstrated two important aspects of Lockheed Martin’s approach, namely compatibility with the Army’s existing HIMARS launcher and the successful in-flight transition between the missile’s booster and ramjet propulsion systems.
-
-A Different Kind Of PrSM
-
-The most significant feature of the Increment 4 design is its propulsion architecture.
-
-The baseline PrSM Increment 1 is a conventional short-range ballistic missile with a stated range of at least approximately 310 miles (500 kilometers). Increment 4 is intended to approximately double that reach through the introduction of a ramjet propulsion solution supplied by L3Harris.
-
-An Increment 1 Precision Strike Missile (PrSM). Lockheed Martin
-
-The architecture uses a booster to accelerate the missile to the high speeds needed for ramjet operation, typically several times the speed of sound. Ramjets cannot generate sufficient thrust to accelerate from a standstill and must first be brought up to high Mach speeds before they can sustain propulsion. Once that transition occurs, the ramjet can continue producing thrust throughout the powered portion of flight, rather than relying solely on the initial boost and a subsequent ballistic trajectory. Most operational ramjet missiles cruise around Mach 2.5 to Mach 3, but there is potential to go beyond that, too. This propulsion system is intended to give Increment 4 substantially greater range and greater flexibility in reaching distant targets.
-
-The December test is particularly notable because it moves the booster-to-ramjet transition from a ground-based demonstration into an actual flight environment. Lockheed Martin had previously announced completion of a Direct Connect Transition Test in February 2026, validating the propulsion handoff in a ground-test setting.
-
-Demonstrating the transition in flight is an important step toward proving the integrated propulsion system. However, Lockheed Martin has not disclosed the full flight profile, achieved range, speed, or other detailed performance parameters. Nor does the announcement establish that the missile has demonstrated its full 1,000-kilometer objective or successfully engaged a moving maritime target.
-
-How Increment 4 Fits Into The PrSM Family</description>
-      <guid isPermaLink="false">https://www.twz.com/land/we-get-our-best-look-at-lockheeds-ramjet-powered-prsm-increment-4-after-its-first-himars-flight</guid>
-      <category>ft:ok</category>
-      <pubDate>Tue, 15 Dec 2026 21:34:42 +0000</pubDate>
-      <source url="https://www.twz.com/feed">TWZ</source>
-    </item>
-    <item>
       <title>Realists at Odds: The Greatest Family Feud in International Affairs</title>
       <link>https://warontherocks.com/realists-at-odds-the-greatest-family-feud-in-international-affairs/</link>
       <description>Join War on the Rocks and gain access to content trusted by policymakers, military leaders, and strategic thinkers worldwide.
@@ -5179,23 +5275,6 @@ The gesture quickly drew domestic backlash, given Indonesians’ longtime suppor
       <source url="https://warontherocks.com/feed/">War on the Rocks</source>
     </item>
     <item>
-      <title>The Age of Great-Power Dysfunction</title>
-      <link>https://www.foreignaffairs.com/united-states/age-great-power-dysfunction-brands</link>
-      <description>The world, it seems, has entered a fierce new age of rivalry. After a post–Cold War respite from history, the great powers are going at it again. The United States is battling a cast of autocratic challengers over the terms of world order. Analysts are debating whether a hegemonic transition—a shift from the “American century” to an epoch of Chinese dominance—is underway.
-World affairs are certainly becoming more vicious. But this competition has a twist: today, the world’s mightiest actors are distinguished as much by their pathologies as by their power. This age of great-power rivalry is also one of great-power dysfunction.
-The United States remains the global heavyweight. It has strengths that its challengers can only envy, such as its staggering military prowess and alliance network. Yet its strategic effectiveness is undercut by institutional decay and political polarization. Its actions have become promiscuous and erratic; its leaders rage against the international system their predecessors built. The bad news is that the United States’ vast power compounds the damage done by its disruptive behavior. The good news, at least for Washington, is that it is not alone in its dysfunction.
-The principal challenger, China, is a revisionist power with soaring ambitions. Chinese leader Xi Jinping anticipates the day when Beijing will reclaim its perch atop the world. But although China is capable of fearsome coercion, it lacks the strength and stamina to build a Sinocentric world. China’s chief confederate, Russia, is a hulking Eurasian empire, but it is held back by a diseased political system and a shrinking population. Its geopolitical resentment flows from weaknesses it cannot escape.
-Other great-power wannabes are also beset by troubles. The European Union is contending with economic stasis and internal incoherence. Japan’s revival is threatened by low birthrates and soaring debt. India is struggling to break free from underdevelopment. Whereas revisionist states once raced across the geopolitical landscape, now the world features a sluggish cohort of second- and third-tier actors. The United States is a troubled giant, but it is not as troubled as everyone else.
-This strange geopolitical configuration could prove surprisingly stable and perilously volatile all at once. On the one hand, great-power dysfunction could extend the life of American primacy. Struggling revisionists can cause plenty of problems, but they will not be strong enough to overtake the United States. Disillusioned U.S. allies will remain weak enough that they have little choice but to keep working with Washington. On the other hand, this environment could breed turbulence and violence, as the great powers export their maladies to the world. Mutual problem solving and the provision of global public goods will falter. Revisionists may be tempted to act more aggressively before their declines become inescapable. And if the United States does, one day, walk away from its global commitments, what follows will not be a stable successor system. It will be a miserable, anarchic mess.
-the weight of the world
-Great-power dysfunction is not new. Spain, under its sixteenth-century ruler King Philip II, was a multicontinental empire and a case study in personalistic paralysis. Bourbon France, in the following two centuries, was Europe’s dominant power—but it was afflicted with political rigidity and fiscal paralysis. World War I began in part because the declining Austro-Hungarian and Ottoman Empires were unable to contend with nationalist agitation that destabilized the Balkans. During the late Cold War, the Soviet Union stagnated at home even as it flexed its global muscles.
-For much of the twentieth century, however, the greatest threats to global stability came from revisionist powers that were frighteningly dynamic.</description>
-      <guid isPermaLink="false">https://www.foreignaffairs.com/united-states/age-great-power-dysfunction-brands</guid>
-      <category>ft:ok</category>
-      <pubDate>Tue, 15 Dec 2026 05:00:00 +0000</pubDate>
-      <source url="https://www.foreignaffairs.com/rss.xml">FA RSS</source>
-    </item>
-    <item>
       <title>The End of Lebanon</title>
       <link>https://www.foreignaffairs.com/lebanon/end-lebanon-iran-israel-maha-yahya</link>
       <description>For most of its history, Lebanon has been in a state of crisis. The country has been buffeted by sectarian tensions, economic turmoil, and external meddling. It has served as a base for armed militias and has faced repeated Israeli attacks. It was riven by 15 years of civil war, rocked by a port explosion, hit with a string of political assassinations, and paralyzed by extensive governmental dysfunction.
@@ -5206,6 +5285,20 @@ TOSSED ABOUT
 Lebanon has always struggled to maintain its sovereignty. When the country was established, in 1920, as the Ottoman Empire collapsed, it was a French protectorate. It gained independence after World War II, but its authority has repeatedly been challenged. Palestinian armed groups, including the Palestine Liberation Organization, set up camp in the country in the 1960s and eventually took control of certain areas. Throughout the 1960s and 1970s, Israel conducted military operations both from the sky and on the ground. And in 1975, the country descended into civil war, as militias representing different ethnic groups clashed. Israel, seizing on this chaos, invaded Lebanon in 1978 and then again in 1982, with the stated aim of destroying the PLO. The group departed the country in the early 1980s, but Hezbollah, a Lebanese Shiite militia supported by the Islamic Republic of Iran, emerged out of the rubble of Israel’s invasion and filled the resulting vacuum.
 The 1989 Taif accord, negotiated in Saudi Arabia with global assistance, officially ended the Lebanese civil war and called on all of the country’s militias to disarm. It also called on Israel to withdraw from Lebanese territory and for Beirut to gain authority over all of its territory. But the accord called for a state-led effort to liberate Lebanese land under Israeli control, which Hezbollah used as an excuse to retain its arms.</description>
       <guid isPermaLink="false">https://www.foreignaffairs.com/lebanon/end-lebanon-iran-israel-maha-yahya</guid>
+      <category>ft:ok</category>
+      <pubDate>Tue, 15 Dec 2026 05:00:00 +0000</pubDate>
+      <source url="https://www.foreignaffairs.com/rss.xml">FA RSS</source>
+    </item>
+    <item>
+      <title>India After America</title>
+      <link>https://www.foreignaffairs.com/india/india-after-america-rao</link>
+      <description>At the beginning of 2025, India’s ambitions were climbing high. The country had experienced years of sustained economic growth. It built a strong technology sector and a well-educated population that has spread across the world. Critically, it was expanding its partnership with the United States. For decades, New Delhi had kept its distance from Washington. But as fears of Chinese might increased, that reticence gave way to growing friendship—a friendship that had broad bipartisan support in the United States. As a result, India was receiving even greater access to capital and defense equipment.
+For New Delhi, Donald Trump’s return to the U.S. presidency seemed like good news and an opportunity to sustain and deepen the partnership. Indian Prime Minister Narendra Modi and Trump had strong rapport during Trump’s first term, and the president’s hard-line record on China suggested that New Delhi would be more important than ever as a counterbalance to Beijing. But when Trump was sworn back in, these assumptions fell apart. Washington slapped high tariffs on Indian imports and enacted restrictions that made it harder for Indians to live in the United States. Trump courted Asim Munir, Pakistan’s army chief and de facto leader, after Islamabad and New Delhi fought a brief but bitter war in May 2025. The current U.S.-Israeli war on Iran has undermined India’s energy security. Meanwhile, New Delhi ran into trouble improving relations with Beijing, although the two sides retain functional ties.
+The reaction to these troubles should not be despair. But they do reinforce the need for New Delhi to much more proactively build and leverage its own power. Although India still has many strengths, it remains caught in a defensive crouch—reacting to global chaos when it should be throwing its weight around. To fix this problem, India must unilaterally invest more in its own power: military, technological, and human. By doing so, New Delhi can prove its value to the United States as well as other potential partners while refining its own independent diplomatic strategies for managing tensions with China and Pakistan. Otherwise, New Delhi will struggle to assume its rightful place as a global great power.
+CAST ADRIFT
+For most of the twentieth century after gaining independence, India stood apart. It had a relationship with the Soviet Union, from which it bought military goods. But it refused to join either the Soviet or the U.S. blocs during the Cold War, embracing what it called “nonalignment” instead. New Delhi did try to build a postcolonial coalition, and many newly independent states joined its nonaligned movement. But this could not shield the country from war with China and Pakistan, its two biggest neighbors.
+Yet things began to change as the Soviet Union collapsed and India opened its markets to outside investment. Foreign businesses started pouring money into the country, helping spark an economic turnaround. Western politicians who had been frosty to India during the Cold War began to see it as a smart place to invest—and as a geopolitical partner. This was especially true of U.S. leaders, who began making trips to New Delhi and inviting Indian officials to Washington. By the first decade of the twenty-first century, the two states were signing significant economic and military agreements. As U.S. competition with China intensified, such cooperation became particularly pronounced. During both Trump’s first administration and President Joe Biden’s term in office, the United States sent India billions of dollars’ worth of military equipment and signed off on large technology transfers, even though New Delhi retained its partnership with Russia.</description>
+      <guid isPermaLink="false">https://www.foreignaffairs.com/india/india-after-america-rao</guid>
       <category>ft:ok</category>
       <pubDate>Tue, 15 Dec 2026 05:00:00 +0000</pubDate>
       <source url="https://www.foreignaffairs.com/rss.xml">FA RSS</source>
@@ -5226,15 +5319,18 @@ American policymakers from both parties have projected confidence that the Unite
       <source url="https://www.foreignaffairs.com/rss.xml">FA RSS</source>
     </item>
     <item>
-      <title>India After America</title>
-      <link>https://www.foreignaffairs.com/india/india-after-america-rao</link>
-      <description>At the beginning of 2025, India’s ambitions were climbing high. The country had experienced years of sustained economic growth. It built a strong technology sector and a well-educated population that has spread across the world. Critically, it was expanding its partnership with the United States. For decades, New Delhi had kept its distance from Washington. But as fears of Chinese might increased, that reticence gave way to growing friendship—a friendship that had broad bipartisan support in the United States. As a result, India was receiving even greater access to capital and defense equipment.
-For New Delhi, Donald Trump’s return to the U.S. presidency seemed like good news and an opportunity to sustain and deepen the partnership. Indian Prime Minister Narendra Modi and Trump had strong rapport during Trump’s first term, and the president’s hard-line record on China suggested that New Delhi would be more important than ever as a counterbalance to Beijing. But when Trump was sworn back in, these assumptions fell apart. Washington slapped high tariffs on Indian imports and enacted restrictions that made it harder for Indians to live in the United States. Trump courted Asim Munir, Pakistan’s army chief and de facto leader, after Islamabad and New Delhi fought a brief but bitter war in May 2025. The current U.S.-Israeli war on Iran has undermined India’s energy security. Meanwhile, New Delhi ran into trouble improving relations with Beijing, although the two sides retain functional ties.
-The reaction to these troubles should not be despair. But they do reinforce the need for New Delhi to much more proactively build and leverage its own power. Although India still has many strengths, it remains caught in a defensive crouch—reacting to global chaos when it should be throwing its weight around. To fix this problem, India must unilaterally invest more in its own power: military, technological, and human. By doing so, New Delhi can prove its value to the United States as well as other potential partners while refining its own independent diplomatic strategies for managing tensions with China and Pakistan. Otherwise, New Delhi will struggle to assume its rightful place as a global great power.
-CAST ADRIFT
-For most of the twentieth century after gaining independence, India stood apart. It had a relationship with the Soviet Union, from which it bought military goods. But it refused to join either the Soviet or the U.S. blocs during the Cold War, embracing what it called “nonalignment” instead. New Delhi did try to build a postcolonial coalition, and many newly independent states joined its nonaligned movement. But this could not shield the country from war with China and Pakistan, its two biggest neighbors.
-Yet things began to change as the Soviet Union collapsed and India opened its markets to outside investment. Foreign businesses started pouring money into the country, helping spark an economic turnaround. Western politicians who had been frosty to India during the Cold War began to see it as a smart place to invest—and as a geopolitical partner. This was especially true of U.S. leaders, who began making trips to New Delhi and inviting Indian officials to Washington. By the first decade of the twenty-first century, the two states were signing significant economic and military agreements. As U.S. competition with China intensified, such cooperation became particularly pronounced. During both Trump’s first administration and President Joe Biden’s term in office, the United States sent India billions of dollars’ worth of military equipment and signed off on large technology transfers, even though New Delhi retained its partnership with Russia.</description>
-      <guid isPermaLink="false">https://www.foreignaffairs.com/india/india-after-america-rao</guid>
+      <title>The Age of Great-Power Dysfunction</title>
+      <link>https://www.foreignaffairs.com/united-states/age-great-power-dysfunction-brands</link>
+      <description>The world, it seems, has entered a fierce new age of rivalry. After a post–Cold War respite from history, the great powers are going at it again. The United States is battling a cast of autocratic challengers over the terms of world order. Analysts are debating whether a hegemonic transition—a shift from the “American century” to an epoch of Chinese dominance—is underway.
+World affairs are certainly becoming more vicious. But this competition has a twist: today, the world’s mightiest actors are distinguished as much by their pathologies as by their power. This age of great-power rivalry is also one of great-power dysfunction.
+The United States remains the global heavyweight. It has strengths that its challengers can only envy, such as its staggering military prowess and alliance network. Yet its strategic effectiveness is undercut by institutional decay and political polarization. Its actions have become promiscuous and erratic; its leaders rage against the international system their predecessors built. The bad news is that the United States’ vast power compounds the damage done by its disruptive behavior. The good news, at least for Washington, is that it is not alone in its dysfunction.
+The principal challenger, China, is a revisionist power with soaring ambitions. Chinese leader Xi Jinping anticipates the day when Beijing will reclaim its perch atop the world. But although China is capable of fearsome coercion, it lacks the strength and stamina to build a Sinocentric world. China’s chief confederate, Russia, is a hulking Eurasian empire, but it is held back by a diseased political system and a shrinking population. Its geopolitical resentment flows from weaknesses it cannot escape.
+Other great-power wannabes are also beset by troubles. The European Union is contending with economic stasis and internal incoherence. Japan’s revival is threatened by low birthrates and soaring debt. India is struggling to break free from underdevelopment. Whereas revisionist states once raced across the geopolitical landscape, now the world features a sluggish cohort of second- and third-tier actors. The United States is a troubled giant, but it is not as troubled as everyone else.
+This strange geopolitical configuration could prove surprisingly stable and perilously volatile all at once. On the one hand, great-power dysfunction could extend the life of American primacy. Struggling revisionists can cause plenty of problems, but they will not be strong enough to overtake the United States. Disillusioned U.S. allies will remain weak enough that they have little choice but to keep working with Washington. On the other hand, this environment could breed turbulence and violence, as the great powers export their maladies to the world. Mutual problem solving and the provision of global public goods will falter. Revisionists may be tempted to act more aggressively before their declines become inescapable. And if the United States does, one day, walk away from its global commitments, what follows will not be a stable successor system. It will be a miserable, anarchic mess.
+the weight of the world
+Great-power dysfunction is not new. Spain, under its sixteenth-century ruler King Philip II, was a multicontinental empire and a case study in personalistic paralysis. Bourbon France, in the following two centuries, was Europe’s dominant power—but it was afflicted with political rigidity and fiscal paralysis. World War I began in part because the declining Austro-Hungarian and Ottoman Empires were unable to contend with nationalist agitation that destabilized the Balkans. During the late Cold War, the Soviet Union stagnated at home even as it flexed its global muscles.
+For much of the twentieth century, however, the greatest threats to global stability came from revisionist powers that were frighteningly dynamic.</description>
+      <guid isPermaLink="false">https://www.foreignaffairs.com/united-states/age-great-power-dysfunction-brands</guid>
       <category>ft:ok</category>
       <pubDate>Tue, 15 Dec 2026 05:00:00 +0000</pubDate>
       <source url="https://www.foreignaffairs.com/rss.xml">FA RSS</source>
@@ -5347,90 +5443,6 @@ Already a subscriber? Sign in</description>
       <category>ft:ok</category>
       <pubDate>Mon, 14 Dec 2026 16:35:02 +0000</pubDate>
       <source url="https://www.geopoliticalmonitor.com/feed/">Geopolitical Monitor</source>
-    </item>
-    <item>
-      <title>Canada’s Arctic Radar Has a Farmland Problem</title>
-      <link>https://www.geopoliticalmonitor.com/canadas-arctic-radar-has-a-farmland-problem/</link>
-      <description>Canada’s Arctic Over-the-Horizon Radar (A-OTHR) was once due to reach full operating capability by 2031. A Department of National Defence (DND) Question Period note from May 2026 now says: “The full A-OTHR capability with two full-scale radar systems is anticipated by 2043.”
-The first stage, a transmitter on a permanent site and a receiver on a preliminary site in southern Ontario, is still due by the end of 2029. It rests on two parcels DND has already bought, one of them farmland in Clearview Township whose neighbours petitioned Ottawa to stop it. The sites for the full system, up to four of them, have not been chosen.
-A Fence Line at the Arctic Circle
-Canada’s radar, and a separate one the United States is building in Oregon, are meant to fix a common weakness. Out of the 50 radars of the North Warning System, 47 of them reside in Canada, spanning from Newfoundland and Labrador to Alaska’s North Slope. As a defence against Russia’s low-signature cruise missile, the system “looks like a picket fence,” as remarked by then-NORAD commander Gen. Glen VanHerck.
-By bouncing high-frequency signals off the ionosphere, the over-the-horizon radar overcomes the curvature of the Earth. A 1991 Rome Laboratory paper notes that Over-the-Horizon Backscatter (OTH-B) radars “operating at high latitudes are subject to periods of degradation.”
-To keep the signal from bouncing outside the auroral zone, DND places its sites south of the 46th parallel, in southern Ontario. Coverage, according to its timeline page, runs “from the Canada-United States border to the Arctic circle.”
-Subscribe to continue reading
-Ad-free access to every article, the full Geopolitics Weekly each week, and our premium maps and risk reports.
-From $12 for your first three months — cancel anytime.
-Subscribe now
-Not ready to subscribe? Get our latest analysis free by email each week, starting with this week’s Geopolitics Weekly.
-Already a subscriber? Sign in</description>
-      <guid isPermaLink="false">https://www.geopoliticalmonitor.com/canadas-arctic-radar-has-a-farmland-problem/</guid>
-      <category>ft:ok</category>
-      <pubDate>Mon, 14 Dec 2026 15:58:38 +0000</pubDate>
-      <source url="https://www.geopoliticalmonitor.com/feed/">Geopolitical Monitor</source>
-    </item>
-    <item>
-      <title>G20 Summit Opens in Miami Without Putin, MBS, or South Africa | Geopolitics Weekly</title>
-      <link>https://www.geopoliticalmonitor.com/g20-summit-opens-in-miami-without-putin-mbs-or-south-africa-geopolitics-weekly/</link>
-      <description>North America
-G20 in Miami: What to Watch
-What Happened
-President Trump hosts G20 leaders on December 14–15 at Trump National Doral, near Miami.
-Saudi Crown Prince Mohammed bin Salman will not be attending due to the war in Yemen. Neither will Vladimir Putin, despite an invitation from President Trump, who says the Russian leader will join by video. Moscow has not confirmed that. Representatives from global agencies such as the UN, IMF, and World Bank were also not invited, and founding member South Africa was left off the list following the US boycott of last year’s summit in Johannesburg.
-Some issues to watch:
-A Trump-Xi Meeting. Expectations will be tempered by the nothingburger of President Trump’s November visit to Shenzhen, and the White House has also already indicated that no new announcements are expected. With the trade truce expected to be extended, the bilateral relationship continues on the autopilot of Trump’s second term, where Washington lacks the leverage and/or political will to take Beijing to task on trade.
-New Trade Deals. Trump is expected to sign a trade agreement with Vietnamese President To Lam, US officials told Reuters on December 12, and there is a “good chance” of announcing “substantial completion of a trade deal” with India. No new announcement on ongoing North American trade talks with Mexico or Canada is expected.
-New Tea Leaves to Divine. Founded in 1999 and raised to a leaders’ summit in the wake of the 2008 financial crisis, the G20 was a way to mutually reinforce the financial structures undergirding the global system. It has experienced sweeping existential drift since then, devolving into a bilateral talk shop and political weapon. Looking beyond the ad hoc dealmaking, the summit will be open to interpretation on what, if any, role the format has in a post-hegemonic global system, and how Washington views its own role going forward. The closing text will be particularly telling: Washington is expected to issue a chair’s statement rather than a negotiated declaration, which would give President Trump a relatively free hand in crafting it.
-Subscribe to continue reading
-Ad-free access to every article, the full Geopolitics Weekly each week, and our premium maps and risk reports.
-From $12 for your first three months — cancel anytime.
-Subscribe now
-Not ready to subscribe? Get our latest analysis free by email each week, starting with this week’s Geopolitics Weekly.
-Already a subscriber? Sign in</description>
-      <guid isPermaLink="false">https://www.geopoliticalmonitor.com/g20-summit-opens-in-miami-without-putin-mbs-or-south-africa-geopolitics-weekly/</guid>
-      <category>ft:ok</category>
-      <pubDate>Mon, 14 Dec 2026 14:44:15 +0000</pubDate>
-      <source url="https://www.geopoliticalmonitor.com/feed/">Geopolitical Monitor</source>
-    </item>
-    <item>
-      <title>The cloud’s External layer: how pentesters cross the first trust boundary</title>
-      <link>https://securelist.com/how-pentesters-cross-the-first-trust-boundary/122280/</link>
-      <description>In our previous post, we covered the basics of cloud infrastructure, dividing it into three layers: External, Overlay, and Underlay. We also explained how penetration testing exposes real risks to the whole platform, from leaks of other customers’ data and hijacked IAM service accounts to a breakout into the provider’s control plane.
-
-Now we turn to the External layer and how an ordinary customer can breach the first trust boundary: break out of their own resource and reach the service runtime, someone else’s object (such as another user’s S3 bucket), an IAM service account, or an internal infrastructure component.
-
-Disclaimer: This post is provided for informational purposes only and should not be taken as encouragement to act. Any research into a provider’s infrastructure requires their official consent and must stay within the approved testing scope.
-
-Pentesting the External layer boils down to answering a few basic questions:
-
-What data does the provider service under assessment accept from users (parameters, resource IDs, links, configurations)? For example, when a customer creates a virtual machine (VM), they provide its name and a disk snapshot ID. That tells the pentester which fields they can manipulate.
-
-Which component processes this data (the compute orchestrator, for example)? On whose behalf does it act (the provider’s service role)? And whose target object does it end up accessing: one owned by the user, another customer, or the provider (for example, someone else’s disk snapshot or a system one)?
-
-Where exactly should the system check whether the current tenant is authorized to access this object? In the example mentioned above, the snapshot ownership check should run either at the API gateway, when the request arrives, or in the orchestrator itself, before it starts deploying the disk.
-
-Once you can answer these questions precisely, the cloud service is no longer a black box. What emerges is a clear chain of components that, for example, create and maintain a managed service. User data, resource IDs, and service account tokens travel along this chain. Where these components meet is where critical access control flaws most often arise.
-
-Glossary
-
-As usual, before we dive in, here are a few complex terms used in this article.
-
-Show definitions
-
-Management ingress is customer input that changes the configuration or state of cloud resources throughout their lifecycle, from YAML manifests and JSON parameters in API requests to settings for extensions, network bindings, node types, and backups.
-
-Public data ingress is the name for the interfaces customers use to interact with a deployed, running cloud service: a PostgreSQL connection port, the S3 API, message brokers, an SQL console, a serverless function’s HTTP endpoint, or a Kubernetes Ingress controller. What users send here isn’t resource configuration but the data the product handles in normal operation.
-
-Provider-mediated processing is the scenario when a customer submits a URL, archive, backup, image, or other artifact, and the platform’s own components download, unpack, convert, scan, restore, or run it, even before the guest OS starts.
-
-Provider wrapper is the name for the components a provider builds around a base product to turn it into a managed service: authentication, billing, quotas, management agents, backup, monitoring, and internal APIs. Customers see only these components’ interface in the control panel, not the inner workings, yet those inner workings often define the real trust boundaries.
-
-Bootstrap credentials are temporary credentials a component receives at initialization to connect to the cloud control plane and obtain permanent ones.
-
-Upstream components are the original open-source components a provider builds its service on, such as OpenStack, Kubernetes, or PostgreSQL, before any provider modifications. An upstream vulnerability is a flaw in such a component’s source code, as opposed to one in the provider wrapper.</description>
-      <guid isPermaLink="false">https://securelist.com/how-pentesters-cross-the-first-trust-boundary/122280/</guid>
-      <category>ft:ok</category>
-      <pubDate>Mon, 14 Dec 2026 10:00:49 +0000</pubDate>
-      <source url="https://securelist.com/feed/">Securelist</source>
     </item>
   </channel>
 </rss>
