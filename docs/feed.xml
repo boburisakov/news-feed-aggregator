@@ -7,7 +7,111 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 05:07:23 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 10:44:58 +0000</lastBuildDate>
+    <item>
+      <title>Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP</title>
+      <link>https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html</link>
+      <description>A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday.
+The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off.
+A kernel fix has been available since October. Horn ran the test on a modified kernel that widened the flaw's timing window, and his report does not claim the technique is practical for real attacks.
+The flaw, tracked as CVE-2026-98432, is a race in the code that sets up new IPv4 TCP connections. The kernel hands a connection request's IP options to the new socket without copying them, and a badly timed retransmission can leave one processor core reading those options after another has freed them, a bug type called a use-after-free.
+The bug has been present since kernel version 4.4, which means unpatched systems going back years carry it wherever they accept inbound IPv4 TCP connections. The kernel team rates it 9.8 out of 10 on the CVSS scale.
+Multipath TCP, or MPTCP, is an optional feature that lets a single connection use multiple network paths at once, and until this week, it was the main publicly discussed route to the flaw.
+In Anthropic's October demonstration, the AI company said on October 27 that an exploit built by one of its models used the flaw to run commands as root, without a login or user action, on a server with an MPTCP listener.
+A broader warning came two days later. The Go programming language's security team said in its October announcement that the "underlying bug is not specific to MPTCP" and that systems with no MPTCP listener may be open to similar attacks.
+Red Hat says the same in stronger terms in a bulletin updated December 5: turning MPTCP off is not a complete defense, the feature is not needed to reach the bug, and Red Hat Enterprise Linux is still vulnerable even though it ships with MPTCP disabled.
+Horn's technical analysis shows how a single connection can end up handled by two processor cores at once, the condition the flaw needs.
+Network cards spread incoming traffic across processor cores using receive-side scaling, or RSS, which normally keeps all of a connection's packets on one core by sorting them by their addresses and ports.
+Fragmented packets carry no port numbers, and on the card he tested, a Broadcom model with two receive queues, they were sorted by address alone and could land on a different core.
+His test program opened a connection to a server's SSH service, then sent a duplicate connection request split into IP fragments, putting two cores to work on the same connection simultaneously.
+A memory-error detector called KASAN then recorded the kernel reading freed memory in its IPv4 options code, the same use-after-free the October patch fixes. The memory had been freed by an SSH server child process exiting, which had to happen inside the race window for the error to fire.
+The setup was tuned to make the race easy to hit. He ran kernel 7.2.9, one release below the fixed 7.2.10, with KASAN enabled, and he patched a 200-millisecond delay into the vulnerable code to keep the race window open.
+His goal was "not to explore how feasible it is to exploit this bug in practice," he wrote, and the report claims no attacks and no code execution.
+What to Do Now
+The answer has not changed since October: run a kernel that contains the kernel fix. The CVE record lists the first fixed stable releases as 5.10.272, 5.15.223, 6.1.190, 6.6.159, 6.12.113, 6.18.56, and 7.2.10, with the mainline fix in 7.3.
+Distribution kernels carry the fix under their own version numbers:
+- Ubuntu: 5.15.0-203.213 for 22.04 LTS, 6.8.0-149.149 for 24.04 LTS, and 7.0.0-43.43 for 26.04 LTS, per the distribution's package status page and update notice. Older LTS releases get the fix through Ubuntu Pro.
+- Debian: 6.1.190-1 for Debian 12 and 6.12.113-1 for Debian 13 first carried the fix, per the project's security tracker.</description>
+      <guid isPermaLink="false">https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Sat, 19 Dec 2026 07:23:54 +0000</pubDate>
+      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+    </item>
+    <item>
+      <title>New US Bill Seeks To Rein In SpaceX Over Ukraine Satellite Restrictions</title>
+      <link>https://www.rferl.org/a/bill-targets-spacex-over-ukraine-satellite-disruptions/33923962.html</link>
+      <description>WASHINGTON -- A group of Democratic lawmakers in the US Congress is seeking to curb SpaceX's access to federal funding and government contracts over restrictions on satellite communications used by Ukraine's military, calling for an investigation into who authorized disruptions that Kyiv says weakened its battlefield defenses.
+The Ukraine Satellite Communications Accountability Act, introduced on December 16 by California Representative Sam Liccardo and seven Democratic co-sponsors, would freeze new federal funding, NASA support, and key regulatory licenses for satellite providers that restrict services to Ukraine's government or military.
+Liccardo, the bill's lead author, told RFE/RL on December 18 that he did not expect the legislation to pass during the final days of the current Congress. Its purpose, he said, was to create pressure and ensure similar disruptions never happen again.
+"When companies unilaterally decide to play politics with life-saving technology, they undermine not only America's relationships with our international partners, but also global confidence in Silicon Valley and American technology," the congressman said.
+"Congress will deploy our oversight powers in full force next Congress to ensure there is robust competition for critical national security technology," he added.
+The bill's co-sponsors are representatives Joe Neguse, Marilyn Strickland, Mary Gay Scanlon, Everton Blair, Nellie Pou, Sydney Kamlager-Dove, Jake Auchincloss, and Gilbert Ray Cisneros.
+Ukraine's Military Faces Satellite Disruptions
+The legislation follows repeated disruptions affecting Starlink and Starshield, satellite communications systems developed and operated by Elon Musk's SpaceX.
+Ukraine's military relies on both services, with Starshield -- the military-grade version of Starlink -- being particularly important for controlling fast-moving drones and supporting air-defense operations.
+On November 12, Ukrainian President Volodymyr Zelenskyy said the country's military had recorded significant disruptions to Starshield along the front line and in Russian-occupied territories.
+The reported speed restrictions disrupted drone operations, including strikes against moving targets, and made slower drones more vulnerable to Russian air defenses. Ukraine also uses Starshield to support interceptor systems designed to counter Russian attack drones and cruise missiles.
+Kyiv's top diplomat in Washington, Denys Sienik, told RFE/RL on December 18 that Ukrainian officials had discussed the restrictions with US officials and SpaceX, but the talks had yet to result in the restoration of the service.
+The disruptions came amid intensified Russian attacks on Ukrainian cities and critical infrastructure.
+Who Ordered The Restrictions?
+The central question remains who authorized the service restrictions.
+Musk denied personally ordering the throttling of Starlink and Starshield in Ukraine, attributing the decision to "the US military and ultimately POTUS," referring to President Donald Trump. The administration disputed his account, while US media reported that Musk personally ordered the Starlink shutdown.
+The conflicting accounts prompted Liccardo, alongside fellow California lawmakers Jimmy Panetta and Ro Khanna, to demand an investigation in a letter to then-White House Chief of Staff Susie Wiles. They questioned whether a private contractor had been allowed to influence "life-and-death national security decisions."
+No findings from an investigation have been made public.
+The new legislation would establish a five-member independent commission with subpoena powers to determine who made or approved the restrictions and whether federal officials were involved.</description>
+      <guid isPermaLink="false">https://www.rferl.org/a/bill-targets-spacex-over-ukraine-satellite-disruptions/33923962.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Sat, 19 Dec 2026 06:59:39 +0000</pubDate>
+      <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
+    </item>
+    <item>
+      <title>Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA</title>
+      <link>https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html</link>
+      <description>Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram.
+"This will help personalise your experience and show you better content, including more relevant ads and shopping recommendations," the social media giant said.
+The company has described Interests as a summary of a user's conversations with Muse, noting that it's rolling out the feature to work with partners and solicit user feedback. It also stressed that the content will not be used to serve personalized ads before March 31, 2027.
+The fundamental idea is that information gleaned from a user's chat with Muse will be used to deliver tailored content or ads they see on Facebook or Instagram. As an example, Meta said a user might see more Reels featuring scenic trails and ads about hiking gear if they have been chatting with Muse about hiking.
+In addition, Meta noted that users are in the driving seat, and that they have full visibility to edit or set rules that decide what kind of data Interests may or may not share with its other apps. Users can manage Interests by opening the connector in Settings, or disconnect it entirely to stop sharing.
+"Interests files are focused on tastes and preferences, and highly personal information is excluded," Meta added. "Interests is enabled for new users by default, but all users can choose to enable or disable Interests at any time."
+The development comes as Meta has begun testing with outside users a more private version of Muse where even the company cannot access the contents of users' conversations, according to Axios.
+Fake Meta Muse Apps Steal Facebook Credentials
+It also coincides with the discovery of five fake apps impersonating Meta Muse on Apple's App Store that are used to steal users' Facebook accounts, according to security researcher Hussein Saleh. The activity mirrors a prior wave that involved the use of iOS apps impersonating Meta's Ad Manager to steal Facebook account data.
+The apps, which all run from the same backend, are listed below. They have all been removed from the App Store as of writing.
+- Muse Agent - Advertisers (Bundle ID: com.elinorfairmont.museagentchatads)
+- Agen AI – Profit Tracker (Bundle ID: com.dragon.agenprofit)
+- Business Manager Pilot AI (Bundle ID: com.businesspopup.pilot)
+- Muse: AI Agent - AI Assistant (Bundle ID: com.muse.companion)
+- Muse Ai Prompt Helper: Agent (Bundle ID: com.nine.mice.assistant)
+"Each app passes Apple's review looking like a harmless AI tool, then a server flips it into a Meta login that loads the real Facebook sign-in and keeps the session," Saleh said. "Search the App Store for 'Muse,' 'Facebook,' or 'ads manager' and the paid result at the top can be one of them, carrying Meta's real Muse logo but published by someone who is not Meta."
+The fact that the Meta login is a remote configuration is why it's able to bypass Apple's app review process. Once it lands on the App Store, it switches its behavior in real-time to phone an external server ("support-url.fly.dev") and retrieve a Facebook login kit.
+The login page features a "Log in to with Facebook" button that, when clicked, opens a real Facebook login page where users can enter their credentials. But because the login screen opens as a browser window within the app, the instant the user signs in, their session information is captured and sent to the operator's server.
+"With that live session, the attacker is already logged into your Facebook on their own machine, without your password and without tripping two-factor again, because the session was minted after the genuine login," Saleh explained.
+"From there they reach whatever the account controls: Pages, ad accounts and their budgets, and linked Instagram and WhatsApp through the Accounts Center.</description>
+      <guid isPermaLink="false">https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Sat, 19 Dec 2026 06:57:04 +0000</pubDate>
+      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+    </item>
+    <item>
+      <title>Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers</title>
+      <link>https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html</link>
+      <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation.
+The pair of vulnerabilities affects the Acronis Backup plugin for cPanel and WHM for Linux before build 1.9.3.1039. They have been patched in version 1.9.3 HF5 released earlier this week.
+CVE-2026-152070 (CVSS score: 8.8) has been described as an improper authorization vulnerability in the system log collection component that could lead to local privilege escalation. CVE-2026-152079 (CVSS score: 8.8) is an operating system command injection bug that also allows for local privilege escalation.
+As previously reported by The Hacker News, their addition to the KEV catalog comes after the Canadian Centre for Cyber Security noted in an advisory that "CVE-2026-152070 and CVE-2026-152079 are exploited in the wild."
+There are currently no details on how the vulnerabilities are being exploited or who is behind these efforts. With the latest development, four different flaws in the product have been added to the KEV catalog since September 2026, the other two being CVE-2026-87886 (CVSS score: 7.8) and CVE-2026-87887 (CVSS score: 7.5).
+Customers who are running version 1.9.4 are advised to downgrade to version 1.9.3 to apply the hotfix.
+Federal Civilian Executive Branch (FCEB) agencies are being recommended to apply the fixes on January 1, 2027, pursuant to Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk.
+The development comes as Acronis released fixes for two more high- and one low-severity security vulnerabilities in the Acronis Backup plugin for cPanel and WHM on Friday -
+- CVE-2026-155513 (CVSS score: 8.8) - Local privilege escalation due to missing authorization
+- CVE-2026-152080 (CVSS score: 8.8) - Local privilege escalation due to operating system command injection vulnerability
+- CVE-2026-155514 (CVSS score: 3.3) - Local information disclosure due to time-of-check to time-of-use (TOCTOU) race condition
+Patches for the flaws are available in version 1.9.3 HF6 (build 1.9.3.1040). "Before you install this update, update Acronis Cyber Cloud and the protection agent to version C26.11," Acronis said.</description>
+      <guid isPermaLink="false">https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Sat, 19 Dec 2026 06:49:06 +0000</pubDate>
+      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+    </item>
     <item>
       <title>L3Harris breaks ground on $1B rocket motor campus as defense bill stalls</title>
       <link>https://www.defensenews.com/econ/2026/12/18/l3harris-breaks-ground-on-1b-rocket-motor-campus-as-defense-bill-stalls/</link>
@@ -532,6 +636,31 @@ Our IcePiercer® product is designed for higher-density computing environments w
       <category>ft:ok</category>
       <pubDate>Fri, 18 Dec 2026 19:44:00 +0000</pubDate>
       <source url="https://breakingdefense.com/feed/">Breaking Defense</source>
+    </item>
+    <item>
+      <title>Tchad - Rapport de situation Lac n°3 (30 novembre 2026)</title>
+      <link>https://reliefweb.int/report/chad/tchad-rapport-de-situation-lac-ndeg3-30-novembre-2026</link>
+      <description>Country: Chad
+
+Source: UN Office for the Coordination of Humanitarian Affairs
+
+Please refer to the attached file.
+
+FAITS SAILLANTS
+
+Choléra : Aucun nouveau cas ni décès signalé depuis le 18 novembre. Malgré cette accalmie, la surveillance communautaire, la prévention et l’accès rapide aux soins restent prioritaires, notamment à Liwa et Isseirom, les deux derniers foyers actifs présentant des taux élevés de contamination et de létalité.
+
+Arrivées en provenance du Niger : 1 761 personnes (284 ménages) ont été enregistrées à Al Djazira, dans le département de Daboua, à la suite de l’ordre de quitter le Niger d’ici au 31 décembre 2026. Les arrivées se poursuivent et les besoins en eau potable et en latrines restent prioritaires.
+
+Déplacements et besoins humanitaires : L’insuffisance des financements limite l’assistance aux 75 210 personnes déplacées internes depuis mai 2026, particulièrement en matière de protection, de santé, de nutrition, d’eau, d’hygiène et d’assainissement (EHA), d’abris et de sécurité alimentaire.
+
+Insécurité et accès humanitaire : Les attaques attribuées aux groupes armés non étatiques (GANE) contre des civils dans les départements de Fouli et de Kaya, ainsi que la poursuite des opérations militaires dans les zones insulaires, accentuent les contraintes d’accès humanitaire. Bien qu’aucun ciblage direct des acteurs humanitaires ne soit établi, l’insécurité sur certains axes routiers expose les équipes à des risques indirects.
+
+Réponse d’urgence : En novembre, le Mécanisme de réponse rapide (RRM) a assisté 15 100 personnes sur sept sites, notamment en vivres, transferts monétaires, articles ménagers essentiels et petits ruminants. Des besoins importants persistent en EHA, protection et éducation. Au 26 novembre, 4 des 16 alertes RRM restaient à valider, avec un risque de dépassement du délai d’éligibilité d’ici fin décembre.</description>
+      <guid isPermaLink="false">https://reliefweb.int/report/chad/tchad-rapport-de-situation-lac-ndeg3-30-novembre-2026</guid>
+      <category>ft:ok</category>
+      <pubDate>Fri, 18 Dec 2026 19:05:55 +0000</pubDate>
+      <source url="https://reliefweb.int/updates/rss.xml">ReliefWeb - Updates</source>
     </item>
     <item>
       <title>US-Brazil trade has more potential than tariffs suggest</title>
@@ -1890,6 +2019,19 @@ Magyar also noted that next week his country will receive 10 billion euros ($10.
       <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
     </item>
     <item>
+      <title>The Case for Technocommunitarianism</title>
+      <link>https://www.foreignaffairs.com/case-technocommunitarianism</link>
+      <description>The biggest political tsunami of 2026 may not have been blue. Of 47 ballot initiatives on data centers across the United States, 46 were decided in favor of restriction. A majority reported in an NBC exit poll that artificial intelligence and data centers were a “crucial or major factor” in their vote and, by two to one, felt that AI was more likely to harm their lives and communities than to help. With cyberattacks, scandals, and multitrillion-dollar market capitalizations crowding the headlines, this trajectory seems likely to continue. In the face of the largest global infrastructure build in human history and the most extreme promises of disruption to human society ever articulated, AI has united political and community leaders of nearly every stripe.
+Yet the political responses on offer seem wholly inadequate for a moment of such consequence. On the one hand, the simple, popular politics of resistance to AI seems doomed given the technology’s relevance to geopolitical competition. It is also superficial, ignoring the reality that the communal degradation AI threatens to bring about is merely the endpoint of a logic of modernity that has run for hundreds of years. On the other hand, technology elites’ focus on the pace of technological advancement and various ideas for centralized redistributive schemes only exacerbate the alienation that most see as the real threat of AI.
+The most articulate and widely admired expression of what a better future vision might hold has come not from the political sphere but from the religious one. In Pope Leo XIV’s first encyclical, published in May under the title Magnifica Humanitas, the leader of the Catholic Church articulates two paths forward for humanity’s technological future. In the first, which he cautions may be the current trajectory, all human diversity is subsumed by “major economic and technological actors” to build a singular Tower of Babel, the biblical “tower to the heavens” that symbolized the most arrogant of human ambitions and which God countered by creating linguistic diversity. In the second, for which the pope advocates, each community and family is empowered to contribute to the preservation of those diverse cultural traditions and devotion to communal purpose. Yet the pope notes that the church’s social teaching “does not amount to a repertoire of technical solutions” to realize this vision.
+One of us (Deneen) has devoted much of his career to describing the long-running failures of modern liberalism—namely, the tendency of its drive for constant liberation to degenerate into the tyranny of the impersonal market and bureaucracy—and to defending the quest for “postliberal” forms of community and tradition, only to see those aspirations threatened by the onrush of technology. One of us (Weyl) is an economist who once exemplified the very politics of radical liberalism elevated in the technology industry, and who is now chastened by the failure of that ideology to genuinely help communities. One of us (Tang) is a technologist who served as one of the world’s first digital ministers, in the Taiwanese government, where her job was to integrate communal demands with technological ambitions in a society defining the frontier of technical progress while remaining deeply devoted to some of the world’s most ancient traditions.
+Humans can deliver a sustainable path forward only by bridging divisions and combining perspectives. Such a path must provide resolutions to today’s simultaneous crises: the collapse of the liberal consensus and the challenge posed by AI. Its leaders must harness the power offered by the revolutionary technology, lest more powerful rivals create their own path first, but place it in service of community, the longing for which has too long been ignored.</description>
+      <guid isPermaLink="false">https://www.foreignaffairs.com/case-technocommunitarianism</guid>
+      <category>ft:ok</category>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+      <source url="https://www.foreignaffairs.com/rss.xml">FA RSS</source>
+    </item>
+    <item>
       <title>為科技社群主義一辯</title>
       <link>https://www.foreignaffairs.com/zh-hans/weikejishequnzhuyiyibian</link>
       <description>2026 年席捲美國政壇的最大海嘯，或許不是民主黨的「藍色浪潮」。全美 47 項與資料中心有關的公投提案中，有 46 項以贊成設限收場。美國國家廣播公司（NBC）的出口民調顯示，過半數選民表示，AI 與資料中心是左右自己投票的「關鍵或主要因素」；認為 AI 對自身生活與所在社區弊大於利的人，更是持相反看法者的兩倍。網路攻擊、醜聞與動輒數兆美元的企業市值輪番占據頭條，這股趨勢看來還會延續下去。面對人類史上規模最大的全球基礎建設工程，以及有史以來最極端、誓言顛覆人類社會的豪語，AI 讓幾乎各種立場的政治領袖與地方社群領袖，站到了同一陣線。
@@ -1912,19 +2054,6 @@ Read in English (閱讀英文版)
 科技與傳統
 科技業多數人和美國政府的部分人士，都想像美中正在競相開發所謂的「人工超級智慧」；然而，AI 對生產力成長幾乎毫無影響，因為技術雖然突飛猛進，社會卻未能同步演進，還撐不起它的普及。結果是，一項由寥寥幾處的一小群工程師開發出來的科技，在美國人眼中竟像是外人強加於己的東西；對一個長年習於領導全球的國家來說，這種處境幾乎前所未有。因此，要化解這些問題，就</description>
       <guid isPermaLink="false">https://www.foreignaffairs.com/zh-hans/weikejishequnzhuyiyibian</guid>
-      <category>ft:ok</category>
-      <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
-      <source url="https://www.foreignaffairs.com/rss.xml">FA RSS</source>
-    </item>
-    <item>
-      <title>The Case for Technocommunitarianism</title>
-      <link>https://www.foreignaffairs.com/case-technocommunitarianism</link>
-      <description>The biggest political tsunami of 2026 may not have been blue. Of 47 ballot initiatives on data centers across the United States, 46 were decided in favor of restriction. A majority reported in an NBC exit poll that artificial intelligence and data centers were a “crucial or major factor” in their vote and, by two to one, felt that AI was more likely to harm their lives and communities than to help. With cyberattacks, scandals, and multitrillion-dollar market capitalizations crowding the headlines, this trajectory seems likely to continue. In the face of the largest global infrastructure build in human history and the most extreme promises of disruption to human society ever articulated, AI has united political and community leaders of nearly every stripe.
-Yet the political responses on offer seem wholly inadequate for a moment of such consequence. On the one hand, the simple, popular politics of resistance to AI seems doomed given the technology’s relevance to geopolitical competition. It is also superficial, ignoring the reality that the communal degradation AI threatens to bring about is merely the endpoint of a logic of modernity that has run for hundreds of years. On the other hand, technology elites’ focus on the pace of technological advancement and various ideas for centralized redistributive schemes only exacerbate the alienation that most see as the real threat of AI.
-The most articulate and widely admired expression of what a better future vision might hold has come not from the political sphere but from the religious one. In Pope Leo XIV’s first encyclical, published in May under the title Magnifica Humanitas, the leader of the Catholic Church articulates two paths forward for humanity’s technological future. In the first, which he cautions may be the current trajectory, all human diversity is subsumed by “major economic and technological actors” to build a singular Tower of Babel, the biblical “tower to the heavens” that symbolized the most arrogant of human ambitions and which God countered by creating linguistic diversity. In the second, for which the pope advocates, each community and family is empowered to contribute to the preservation of those diverse cultural traditions and devotion to communal purpose. Yet the pope notes that the church’s social teaching “does not amount to a repertoire of technical solutions” to realize this vision.
-One of us (Deneen) has devoted much of his career to describing the long-running failures of modern liberalism—namely, the tendency of its drive for constant liberation to degenerate into the tyranny of the impersonal market and bureaucracy—and to defending the quest for “postliberal” forms of community and tradition, only to see those aspirations threatened by the onrush of technology. One of us (Weyl) is an economist who once exemplified the very politics of radical liberalism elevated in the technology industry, and who is now chastened by the failure of that ideology to genuinely help communities. One of us (Tang) is a technologist who served as one of the world’s first digital ministers, in the Taiwanese government, where her job was to integrate communal demands with technological ambitions in a society defining the frontier of technical progress while remaining deeply devoted to some of the world’s most ancient traditions.
-Humans can deliver a sustainable path forward only by bridging divisions and combining perspectives. Such a path must provide resolutions to today’s simultaneous crises: the collapse of the liberal consensus and the challenge posed by AI. Its leaders must harness the power offered by the revolutionary technology, lest more powerful rivals create their own path first, but place it in service of community, the longing for which has too long been ignored.</description>
-      <guid isPermaLink="false">https://www.foreignaffairs.com/case-technocommunitarianism</guid>
       <category>ft:ok</category>
       <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
       <source url="https://www.foreignaffairs.com/rss.xml">FA RSS</source>
@@ -2120,77 +2249,6 @@ Connect once and exit</description>
       <category>ft:ok</category>
       <pubDate>Fri, 18 Dec 2026 08:00:20 +0000</pubDate>
       <source url="https://securelist.com/feed/">Securelist</source>
-    </item>
-    <item>
-      <title>1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft</title>
-      <link>https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html</link>
-      <description>An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday.
-The company found no evidence that encrypted vaults or the keys that protect them were accessed or downloaded.
-The company disclosed the theft on November 25 and said an employee's corporate GitHub account had been compromised, but not how. The new reports supply the answer, starting with a fake job interview.
-The intrusion began on LinkedIn, where a fake recruiter approached one of the company's developers about a backend job at a large European financial technology company and sent a coding exercise. The developer ran it on a personal computer on November 14, and the exercise carried malicious code.
-From that computer, "our investigation indicates," the attacker crossed an existing SSH connection to the developer's corporate Linux device and took a GitHub token for the company's internal repositories, the technical report says. The Linux machine was running only part of the required security tooling.
-The token was first used on November 17 to list and copy private repositories, two days before any code shipped. Fake coding tests sent by fake recruiters have been used in earlier campaigns against developers, though the company has not attributed this attack to any group.
-Merging code at the company required a second person's review. Shipping it did not: tag and release rules were set repository by repository, with gaps, and the deployment pipeline assumed that any release tag pointed to approved code.
-On November 19, the attacker tagged their own unreviewed commit as a release, and the pipeline built and deployed it. Five pushes produced three live deployments in 21 minutes, all to one backend service.
-The first malicious version went live at 13:46:49 UTC and wrote its first export files one second later, per the timeline in the company's technical analysis. The first files were downloaded via the content delivery network at about 13:53, and responders rolled back the service at 14:11, 24 minutes after the code went live.
-Revoking the stolen token did not end the intrusion because the attacker had also rewritten workflows on unprotected branches, causing CI runs to log repository secrets.
-Those logs exposed three GitHub App private keys with write access to code and releases, which the attacker turned to after the revocation, the report says, trying 11 times in two minutes to unsuspend one of the Apps. No later release reached production, and the last trace of the attacker's activity is dated November 26.
-The attacker has not been identified. The company says several traits of the operation, including its speed, its detailed commit messages, and user agents tied to an AI coding tool called OpenCode, make AI assistance plausible rather than proven.
-What Was Taken, and What Was Not
-1Password traced the downloads to rows from two database tables, users and file_references, in its U.S. hosting environment. Accounts hosted in its Canadian, European, and other regions were not affected, and not every user record was taken.
-The user rows held names, email addresses, language settings, account identifiers, and metadata such as permissions and preferences, along with sign-in material: public keys, Secure Remote Password (SRP) parameters, the non-secret format and identifier at the start of a Secret Key, and tokens used in verification emails. The file rows connect item and vault identifiers and carry no file names or contents.
-The last-sign-in timestamps in the stolen rows stopped updating in early 2023, although the company's November disclosure had listed last sign-in times as among the data taken.
-The SRP verifier alone cannot sign someone in or read a vault.</description>
-      <guid isPermaLink="false">https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html</guid>
-      <category>ft:ok</category>
-      <pubDate>Fri, 18 Dec 2026 06:04:58 +0000</pubDate>
-      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-    </item>
-    <item>
-      <title>Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks</title>
-      <link>https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html</link>
-      <description>Attackers have used two more flaws in the Acronis Backup plugin for cPanel &amp; WHM in "limited, targeted attacks," Acronis, the backup and data protection company, said this week.
-Both are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on an affected Linux hosting server could use them to gain more access. A fixed build, 1.9.3.1039, is available.
-The plugin connects servers managed via cPanel and WHM to the company's cloud backup service, backing up and restoring hosting accounts, websites, databases, and mailboxes.
-The two flaws received public CVE records yesterday, as CVE-2026-152070 and CVE-2026-152079, each rated 8.8 out of 10 by the company. The Canadian Centre for Cyber Security issued an alert about them the same day.
-CVE-2026-152070 (security advisory) comes from improper authorization in the plugin's system log collection. CVE-2026-152079 (advisory entry) is an operating system command injection flaw, a class of bug in which text an attacker controls ends up inside a command the server runs.
-Both records classify the attack vector as local: the attacker needs existing access to the server, not just a network connection. They require only low privileges and no action from anyone else, but do not say which kind of account is enough. That detail matters on shared hosting servers, where customers usually hold low-privileged accounts.
-All plugin builds before 1.9.3.1039 are listed as affected. The current guidance, from the company's update bulletin and release notes:
-- Version 1.9.3: update to build 1.9.3.1039 (HF5). The build requires the Acronis Cyber Cloud service and the protection agent to be on version C26.11.
-- Version 1.9.4 (a newer branch): a fixed build is still being prepared. Until it is available, downgrade to version 1.9.3, which already has the fix.
-- Acronis Backup extension for Plesk: a separate product with new flaws of its own, none reported exploited, fixed in build 1.8.13.666 (details below).
-After updating, check protection plans for unexpected changes and look for unknown pre- or post-commands configured in Backup Options. The bulletin does not say whether the update removes access an attacker has already gained.
-Where a compromise is suspected, it says to replace the plugin's local API client credentials by deleting the existing client and registering a replacement with a new client ID and secret.
-About the attacks themselves, the bulletin says that exploitation of the two flaws was detected in the wild. Victim numbers, attack dates, outcomes, and the attackers' identity have not been disclosed.
-"Acronis indicates that CVE-2026-152070 and CVE-2026-152079 are exploited in the wild," the Canadian Centre for Cyber Security said in its security alert, which encourages users to apply the updates. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) had not added either flaw to its KEV catalog as of today.
-These are the third and fourth flaws in the plugin that Acronis has reported as exploited since September. CVE-2026-87886, the September flaw, could allow a local attacker to escalate privileges via incorrect file permissions, and CISA added it to the KEV catalog on September 16.
-CVE-2026-87887, a second exploited flaw that can expose sensitive information, was added to the catalog on December 3, with a federal patching deadline that passed yesterday.
-Nothing in the advisories or catalog records ties the four flaws to one attacker or one campaign.
-Yesterday's records also covered four more flaws in the cPanel &amp; WHM plugin, three of high severity and one medium, with no exploitation reported. The same 1.9.3.1039 build fixes all six.
-The Backup extension for Plesk received a separate update fixing four high-severity flaws of its own, including an operating system command injection bug.</description>
-      <guid isPermaLink="false">https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html</guid>
-      <category>ft:ok</category>
-      <pubDate>Fri, 18 Dec 2026 06:00:54 +0000</pubDate>
-      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-    </item>
-    <item>
-      <title>Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution</title>
-      <link>https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html</link>
-      <description>ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance.
-Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code.
-"ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were notified directly," according to a description of the flaw on CVE.org. "We recommend customers promptly apply appropriate updates or upgrade to a patched release if they have not already done so."
-The company did not disclose when the attacks began, how many organizations are affected, and whether these efforts were successful. ServiceNow has deployed an update to hosted instances, and provided the update to its partners and self-hosted customers.
-- ServiceNow AI Platform Zurich - Patch 12a W48, Patch 12 W46 and later, Patch 12m W46 and later, Patch 12a W46 and later, and Patch 13 W46 and later
-- ServiceNow AI Platform Australia - Patch 5b W48, Patch 5a W46 and later, Patch 5b W46 and later, Patch 5c, Patch 6 W46 and later, Patch 6m W46 and later, Patch 7 W46 and later, Patch 8 W46 and later, and Patch 9
-- ServiceNow AI Platform Brazil - Patch 2 W46 and later and Patch 2m
-Also addressed in these versions are two other flaws -
-- CVE-2026-133518 (CVSS score: 6.9) - An access control vulnerability that could allow an unauthenticated user, in certain circumstances, to create, modify, or delete instance data beyond what was intended.
-- CVE-2026-129922 (CVSS score: 8.7) - A cross-site scripting (XSS) vulnerability that could allow an unauthenticated user, in certain circumstances, to cause script content to execute in the browser of another user who visits an affected page.
-Self-hosted customers are advised to apply the appropriate updates or upgrade to a patched release as soon as possible.</description>
-      <guid isPermaLink="false">https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html</guid>
-      <category>ft:ok</category>
-      <pubDate>Fri, 18 Dec 2026 05:21:43 +0000</pubDate>
-      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
     </item>
     <item>
       <title>Germany Orders New Highly Mobile Patriot Launchers Informed By Ukrainian ‘SAMbush’ Tactics</title>
@@ -2998,15 +3056,6 @@ According to the job post, the government may relocate qualifying candidates to 
       <guid isPermaLink="false">https://www.rferl.org/a/a-day-in-the-life-of-a-kyiv-family/33922762.html</guid>
       <category>ft:fail</category>
       <pubDate>Thu, 17 Dec 2026 12:35:32 +0000</pubDate>
-      <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
-    </item>
-    <item>
-      <title>Russia Intensifies Attacks On Civilian Transit In Ukraine's Zaporizhzhya Region</title>
-      <link>https://www.rferl.org/a/russia-intensifies-attacks-on-civilian-transit-in-ukraine-s-zaporizhzhya-region/33922717.html</link>
-      <description>Russia has ramped up attacks on civilian transit in Ukraine. In recent weeks, strikes on buses and civilian infrastructure in the Zaporizhzhya region have killed and injured dozens. Two attacks on December 11 killed 27 people and injured 51 others.</description>
-      <guid isPermaLink="false">https://www.rferl.org/a/russia-intensifies-attacks-on-civilian-transit-in-ukraine-s-zaporizhzhya-region/33922717.html</guid>
-      <category>ft:fail</category>
-      <pubDate>Thu, 17 Dec 2026 12:06:30 +0000</pubDate>
       <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
     </item>
     <item>
@@ -5302,21 +5351,6 @@ The gesture quickly drew domestic backlash, given Indonesians’ longtime suppor
       <source url="https://warontherocks.com/feed/">War on the Rocks</source>
     </item>
     <item>
-      <title>The End of Lebanon</title>
-      <link>https://www.foreignaffairs.com/lebanon/end-lebanon-iran-israel-maha-yahya</link>
-      <description>For most of its history, Lebanon has been in a state of crisis. The country has been buffeted by sectarian tensions, economic turmoil, and external meddling. It has served as a base for armed militias and has faced repeated Israeli attacks. It was riven by 15 years of civil war, rocked by a port explosion, hit with a string of political assassinations, and paralyzed by extensive governmental dysfunction.
-Still, Lebanon was always able to muddle through these disasters. An intricate power-sharing system among the country’s ethnic communities gave each group’s leaders a reason to keep Lebanon together, in part by making sure they obtained resources, privileges, and influence. External powers often acted as arbiters and supplied financial, security, or political support to the state while the Lebanese diaspora sent back remittances. The country’s society found ways to work around the government’s failure to provide services, and security institutions did enough to stop local conflicts from spreading.
-But the country’s crises kept mounting. And today, Lebanon is confronting so many of them that it may fully break down. Two outside powers—Iran and Israel—are challenging Beirut’s control over its own territory and undermining its sovereignty by waging a war in the country, dealing Lebanon’s south unprecedented damage. Hundreds of thousands of Lebanese citizens have been displaced by that conflict, and entire towns have been demolished. The damage has disproportionately affected the country’s Shiites, who increasingly feel that they are under siege. Meanwhile, most of Lebanon’s population has lost access to its savings after the economy collapsed in 2019. The country’s broken finances will make it harder than ever for the government to rebuild damaged regions, and global turmoil and the world’s exhaustion with Lebanon’s problems will make it tough for Beirut to successfully solicit outside reconstruction support.
-The risk is not so much a return to civil war as a deeper long-term decay. Lebanon could see more frequent violence between its communities. Israel, which has already seized over 380 square miles of Lebanon’s south, could take and hold more. Most concerning, the central government may find it increasingly difficult to provide necessary services to its citizens. Lebanon, in other words, could cease to exist as a truly sovereign state. Instead, it may become a shadow of its already shrunken self.
-TOSSED ABOUT
-Lebanon has always struggled to maintain its sovereignty. When the country was established, in 1920, as the Ottoman Empire collapsed, it was a French protectorate. It gained independence after World War II, but its authority has repeatedly been challenged. Palestinian armed groups, including the Palestine Liberation Organization, set up camp in the country in the 1960s and eventually took control of certain areas. Throughout the 1960s and 1970s, Israel conducted military operations both from the sky and on the ground. And in 1975, the country descended into civil war, as militias representing different ethnic groups clashed. Israel, seizing on this chaos, invaded Lebanon in 1978 and then again in 1982, with the stated aim of destroying the PLO. The group departed the country in the early 1980s, but Hezbollah, a Lebanese Shiite militia supported by the Islamic Republic of Iran, emerged out of the rubble of Israel’s invasion and filled the resulting vacuum.
-The 1989 Taif accord, negotiated in Saudi Arabia with global assistance, officially ended the Lebanese civil war and called on all of the country’s militias to disarm. It also called on Israel to withdraw from Lebanese territory and for Beirut to gain authority over all of its territory. But the accord called for a state-led effort to liberate Lebanese land under Israeli control, which Hezbollah used as an excuse to retain its arms.</description>
-      <guid isPermaLink="false">https://www.foreignaffairs.com/lebanon/end-lebanon-iran-israel-maha-yahya</guid>
-      <category>ft:ok</category>
-      <pubDate>Tue, 15 Dec 2026 05:00:00 +0000</pubDate>
-      <source url="https://www.foreignaffairs.com/rss.xml">FA RSS</source>
-    </item>
-    <item>
       <title>The Age of Great-Power Dysfunction</title>
       <link>https://www.foreignaffairs.com/united-states/age-great-power-dysfunction-brands</link>
       <description>The world, it seems, has entered a fierce new age of rivalry. After a post–Cold War respite from history, the great powers are going at it again. The United States is battling a cast of autocratic challengers over the terms of world order. Analysts are debating whether a hegemonic transition—a shift from the “American century” to an epoch of Chinese dominance—is underway.
@@ -5334,30 +5368,30 @@ For much of the twentieth century, however, the greatest threats to global stabi
       <source url="https://www.foreignaffairs.com/rss.xml">FA RSS</source>
     </item>
     <item>
-      <title>India After America</title>
-      <link>https://www.foreignaffairs.com/india/india-after-america-rao</link>
-      <description>At the beginning of 2025, India’s ambitions were climbing high. The country had experienced years of sustained economic growth. It built a strong technology sector and a well-educated population that has spread across the world. Critically, it was expanding its partnership with the United States. For decades, New Delhi had kept its distance from Washington. But as fears of Chinese might increased, that reticence gave way to growing friendship—a friendship that had broad bipartisan support in the United States. As a result, India was receiving even greater access to capital and defense equipment.
-For New Delhi, Donald Trump’s return to the U.S. presidency seemed like good news and an opportunity to sustain and deepen the partnership. Indian Prime Minister Narendra Modi and Trump had strong rapport during Trump’s first term, and the president’s hard-line record on China suggested that New Delhi would be more important than ever as a counterbalance to Beijing. But when Trump was sworn back in, these assumptions fell apart. Washington slapped high tariffs on Indian imports and enacted restrictions that made it harder for Indians to live in the United States. Trump courted Asim Munir, Pakistan’s army chief and de facto leader, after Islamabad and New Delhi fought a brief but bitter war in May 2025. The current U.S.-Israeli war on Iran has undermined India’s energy security. Meanwhile, New Delhi ran into trouble improving relations with Beijing, although the two sides retain functional ties.
-The reaction to these troubles should not be despair. But they do reinforce the need for New Delhi to much more proactively build and leverage its own power. Although India still has many strengths, it remains caught in a defensive crouch—reacting to global chaos when it should be throwing its weight around. To fix this problem, India must unilaterally invest more in its own power: military, technological, and human. By doing so, New Delhi can prove its value to the United States as well as other potential partners while refining its own independent diplomatic strategies for managing tensions with China and Pakistan. Otherwise, New Delhi will struggle to assume its rightful place as a global great power.
-CAST ADRIFT
-For most of the twentieth century after gaining independence, India stood apart. It had a relationship with the Soviet Union, from which it bought military goods. But it refused to join either the Soviet or the U.S. blocs during the Cold War, embracing what it called “nonalignment” instead. New Delhi did try to build a postcolonial coalition, and many newly independent states joined its nonaligned movement. But this could not shield the country from war with China and Pakistan, its two biggest neighbors.
-Yet things began to change as the Soviet Union collapsed and India opened its markets to outside investment. Foreign businesses started pouring money into the country, helping spark an economic turnaround. Western politicians who had been frosty to India during the Cold War began to see it as a smart place to invest—and as a geopolitical partner. This was especially true of U.S. leaders, who began making trips to New Delhi and inviting Indian officials to Washington. By the first decade of the twenty-first century, the two states were signing significant economic and military agreements. As U.S. competition with China intensified, such cooperation became particularly pronounced. During both Trump’s first administration and President Joe Biden’s term in office, the United States sent India billions of dollars’ worth of military equipment and signed off on large technology transfers, even though New Delhi retained its partnership with Russia.</description>
-      <guid isPermaLink="false">https://www.foreignaffairs.com/india/india-after-america-rao</guid>
+      <title>The End of Lebanon</title>
+      <link>https://www.foreignaffairs.com/lebanon/end-lebanon-iran-israel-maha-yahya</link>
+      <description>For most of its history, Lebanon has been in a state of crisis. The country has been buffeted by sectarian tensions, economic turmoil, and external meddling. It has served as a base for armed militias and has faced repeated Israeli attacks. It was riven by 15 years of civil war, rocked by a port explosion, hit with a string of political assassinations, and paralyzed by extensive governmental dysfunction.
+Still, Lebanon was always able to muddle through these disasters. An intricate power-sharing system among the country’s ethnic communities gave each group’s leaders a reason to keep Lebanon together, in part by making sure they obtained resources, privileges, and influence. External powers often acted as arbiters and supplied financial, security, or political support to the state while the Lebanese diaspora sent back remittances. The country’s society found ways to work around the government’s failure to provide services, and security institutions did enough to stop local conflicts from spreading.
+But the country’s crises kept mounting. And today, Lebanon is confronting so many of them that it may fully break down. Two outside powers—Iran and Israel—are challenging Beirut’s control over its own territory and undermining its sovereignty by waging a war in the country, dealing Lebanon’s south unprecedented damage. Hundreds of thousands of Lebanese citizens have been displaced by that conflict, and entire towns have been demolished. The damage has disproportionately affected the country’s Shiites, who increasingly feel that they are under siege. Meanwhile, most of Lebanon’s population has lost access to its savings after the economy collapsed in 2019. The country’s broken finances will make it harder than ever for the government to rebuild damaged regions, and global turmoil and the world’s exhaustion with Lebanon’s problems will make it tough for Beirut to successfully solicit outside reconstruction support.
+The risk is not so much a return to civil war as a deeper long-term decay. Lebanon could see more frequent violence between its communities. Israel, which has already seized over 380 square miles of Lebanon’s south, could take and hold more. Most concerning, the central government may find it increasingly difficult to provide necessary services to its citizens. Lebanon, in other words, could cease to exist as a truly sovereign state. Instead, it may become a shadow of its already shrunken self.
+TOSSED ABOUT
+Lebanon has always struggled to maintain its sovereignty. When the country was established, in 1920, as the Ottoman Empire collapsed, it was a French protectorate. It gained independence after World War II, but its authority has repeatedly been challenged. Palestinian armed groups, including the Palestine Liberation Organization, set up camp in the country in the 1960s and eventually took control of certain areas. Throughout the 1960s and 1970s, Israel conducted military operations both from the sky and on the ground. And in 1975, the country descended into civil war, as militias representing different ethnic groups clashed. Israel, seizing on this chaos, invaded Lebanon in 1978 and then again in 1982, with the stated aim of destroying the PLO. The group departed the country in the early 1980s, but Hezbollah, a Lebanese Shiite militia supported by the Islamic Republic of Iran, emerged out of the rubble of Israel’s invasion and filled the resulting vacuum.
+The 1989 Taif accord, negotiated in Saudi Arabia with global assistance, officially ended the Lebanese civil war and called on all of the country’s militias to disarm. It also called on Israel to withdraw from Lebanese territory and for Beirut to gain authority over all of its territory. But the accord called for a state-led effort to liberate Lebanese land under Israeli control, which Hezbollah used as an excuse to retain its arms.</description>
+      <guid isPermaLink="false">https://www.foreignaffairs.com/lebanon/end-lebanon-iran-israel-maha-yahya</guid>
       <category>ft:ok</category>
       <pubDate>Tue, 15 Dec 2026 05:00:00 +0000</pubDate>
       <source url="https://www.foreignaffairs.com/rss.xml">FA RSS</source>
     </item>
     <item>
-      <title>The World Is Re-Risking</title>
-      <link>https://www.foreignaffairs.com/united-states/world-re-risking-brad-setser</link>
-      <description>There are few points of agreement across the Atlantic these days. But there is consensus on one thing: the United States and European countries want to “de-risk” their economies—and the risks at hand are posed by China. As global production is increasingly concentrated in China, and as Beijing learns how to weaponize its control over key supply chains, countries that depend on Chinese goods are looking to build alternative supply chains outside China’s control and weaponize their own chokepoints to balance against those controlled by China.
-Many analysts and some political leaders argue that this is already happening. The global economy, they claim, has already fractured, as countries seek to insulate themselves from geopolitical risks. Some cite Washington’s moves in recent years to direct trade away from China and toward Mexico, Taiwan, and countries in Southeast Asia and to invest in rare-earth refining capacity as evidence that de-risking is gathering momentum as a political-economic phenomenon. Others point to the decrease in the United States’ bilateral trade deficit with China. Europe, like Washington, hopes to reduce its exposure to China’s supply of rare-earth minerals, in addition to de-risking its energy supply from Russia. And after the upheaval of Trump’s second term, Europe is also reconsidering its growing reliance on the United States.
-China, meanwhile, has seemingly adopted a de-risking strategy of its own. At the direction of Chinese leader Xi Jinping, Beijing has embarked on a crash program to build wholly self-sufficient advanced manufacturing supply chains and an alternative global payment system that doesn’t rely on the U.S. dollar, and it has sought to scale back its visible holdings of dollar assets, including Treasuries. Chinese commentators hail the country’s growing exports to Southeast Asia and the developing world as a sign of China’s diminishing reliance on American demand. They see in these shifts proof that China’s export machine has insulated itself from the Trump administration’s tariffs—and that a more China-centric global economic order is imminent.
-Yet for all this talk, there is little evidence that the world is truly de-risking. Genuine de-risking requires costly, potentially unprofitable investments to create alternative supply chains—and that means working against the grain of the market. No one has made all the needed investments. New dependencies are growing faster than governments are reducing their existing ones. In a variety of sectors, the world is becoming more reliant on China for supplies, not less. China is becoming ever more reliant on the rest of the world for demand and quietly keeps adding to its stock of financial holdings in the United States and Europe. Beijing’s effort to avoid U.S. Treasuries means that those holdings are increasingly risky. These persistent imbalances across the world’s most significant geopolitical fault line suggest that the world is in fact “re-risking.”
-Too much attention has been paid to the theoretical risks of fragmentation, and too little to these existing risks. Reducing them will require the United States and Europe to reduce trade in critical products with China and pursue more balanced trade sheets so that China faces its own supply chain risks. And it will require China to accept smaller surpluses so it does not have to take more financial risks abroad. Talk alone will not make a re-risking world safer.
-CHEAP AS CHIPS
-American policymakers from both parties have projected confidence that the United States is on the way to de-risking its economy. The Biden administration seized on the term as a way to describe its effort, with allies, to move away from Chinese supply. Trump administration officials have struck a more triumphant tone, proclaiming their success at balancing trade with Beijing. “In one short year, the United States has substantially diversified its import sources and reduced its import dependency on China,” U.S.</description>
-      <guid isPermaLink="false">https://www.foreignaffairs.com/united-states/world-re-risking-brad-setser</guid>
+      <title>After Populist Economics</title>
+      <link>https://www.foreignaffairs.com/united-states/after-populist-economics-clausing</link>
+      <description>Over the past decade, in response to growing public frustration with the U.S. economy, a new strain of economic populism has gone from the fringes to the mainstream. Americans are fed up with rising costs, slow wage growth, and massive inequality. Political leaders have embraced heterodox policies that they have claimed would help workers, including the expanded use of tariffs, direct government ownership in corporations, and a retreat from the rules-based global trading system. Many of these actions have cut across parties: although the Biden administration broke with President Donald Trump’s economic policies favoring tax cuts and deregulation, it also adopted unconventional approaches in areas such as trade and industrial policy.
+This shift represents a systematic ideological break with the preceding 40 years. U.S. policymakers now shun greater international economic integration, pulling back from the pursuit of closer trading relationships around the world. Government intervention has often eclipsed markets as the preferred way to determine which companies should have access to resources. Numerous political leaders and advisers have come to distrust the “conventional wisdom” in economic policymaking, including a focus on budget constraints, commitment to prudent fiscal policy, and consideration of tradeoffs in crafting policy.
+The policies the United States has adopted in the past decade are meant to address widespread economic dissatisfaction. Waves of seismic technological change have computerized, digitized, and mechanized manufacturing, driving the loss of jobs. Meanwhile, decreased competition and the growing importance of large, highly profitable “superstar” firms have left American workers with a smaller share of income and have concentrated jobs in specific regions. Declines in the power of unions and changes in tax policy and regulation have exacerbated rather than reduced inequalities. The U.S. tax code, for example, has long taxed corporations’ foreign income at a lower rate than domestic income, encouraging the offshoring of production and adding to workers’ woes.
+These are real problems. But the new strain of populist economics has failed to solve them. Indeed, it has often hurt the very groups it purported to help. This is especially true of the “America first” economic policies of Trump’s second term, which have failed by all criteria—including the president’s own. U.S. companies have become less globally competitive because of higher input costs; domestic manufacturing employment has declined or remained stagnant; and real wage growth has been flat. The economic consequences of these policies, including higher prices, contributed to the resounding rebuke of Trump’s Republican Party in the 2026 midterm elections. And the inflation that resulted in part from Biden’s embrace of populist economics during his presidency was an important factor in the Democrats’ defeat in 2024.
+The Democratic Party’s midterm victories in November could mark the beginning of the end of many of the misguided policies of the second Trump administration. But the newly empowered Democratic majorities may be tempted to embrace a leftist version of the same misguided policies. They might, for example, try to overhaul existing systems with ideas such as “Medicare for all” or nationwide wealth taxes, which have high costs but a low probability of surviving political or legal challenges, or pursue less controversial reforms, including reducing carbon emissions or expanding early childhood education, but without focusing on how much they will cost.
+The solution to the failures of economic populism is not more economic populism. More populist or heterodox policies will only continue a cycle of failed promises and political backlash. What the United States needs are economic policies that deliver results. That means creating solutions that rely on rigorous empirical evidence and expertise rather than lofty ambitions and improvisation.</description>
+      <guid isPermaLink="false">https://www.foreignaffairs.com/united-states/after-populist-economics-clausing</guid>
       <category>ft:ok</category>
       <pubDate>Tue, 15 Dec 2026 05:00:00 +0000</pubDate>
       <source url="https://www.foreignaffairs.com/rss.xml">FA RSS</source>
