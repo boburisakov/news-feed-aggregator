@@ -7,7 +7,233 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 10:44:58 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 15:36:59 +0000</lastBuildDate>
+    <item>
+      <title>GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware</title>
+      <link>https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/</link>
+      <description>Threat actors are replying to bug reports on GitHub with tailored fake fixes that trick users into running a PowerShell command that installs malware.
+The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among several other projects.
+In at least one case, the developer who filed the bug report appears to have run the command.
+Replies written for each bug
+A researcher who asked not to be named told BleepingComputer they identified 50 malicious comments from 36 accounts across 45 repositories.
+BleepingComputer reviewed comments on Codex, Claude Code, Bambu Studio, and v2rayN, a proxy client with more than 123,000 stars on GitHub.
+All four point to the same domain. A fifth, on Audacity, was deleted by maintainers after a collaborator flagged it.
+Each reply is written for the issue it sits under. It claims to have hit the same bug, offers an invented root cause that reuses error strings and version numbers from the original report, and says the fix worked.
+The replies arrive fast, in some cases within minutes. On v2rayN, the bug report is in Chinese, while the fake fix is in English and correctly references details from the Chinese text and logs.
+The researcher says the personalization suggests the comments may be AI-generated, though this is unconfirmed.
+One command, one domain
+Each comment tells the user to open PowerShell and paste a one-line command.
+The command (shown below) assembles the domain syslog[.]sbs from fragments, so it never appears as plain text, then fetches and executes its contents in memory.
+Note: Readers should not copy-paste or run the command:
+The fragments are split differently from one comment to the next, likely to evade filters.
+At the time of writing, seven of the security vendors on VirusTotal flag the domain, while more than 50, including Google Safe Browsing, rate it clean.
+According to a ThreatFox entry, the domain only responds to requests with a PowerShell user agent. It serves a base64 and XOR-encoded loader that downloads a ZIP archive from a second server at 135.126.63[.]96.
+The archive contains runtime.exe, an executable posing as Microsoft's Sysinternals WinObj utility, which the loader launches.
+ThreatFox classifies it as an "Unknown Loader," and BleepingComputer has not yet determined the final payload.
+Issue author says the fix worked
+On the Claude Code issue, the developer who reported the bug replied to the fake fix.
+"I'm now seeing task lists after running this and restarting Claude. Why does this work?" they wrote.
+The malicious comment tells users to fully close and restart Claude Desktop after running the command, which may explain why the problem appeared to go away.
+The comments were hidden as "abuse", and the thread has since been locked.
+Responses elsewhere vary. Audacity's maintainers deleted the comment within about an hour of it being flagged.
+On Bambu Studio, the issue author warned others that "the response above is malware," but the comment itself remains visible, as do those on the Codex and v2rayN issues.
+Not limited to AI tools
+The targets are not limited to AI coding tools. Bambu Studio is a 3D printing slicer, Audacity an audio editor.
+A Reddit post describes bot accounts replying to issues on game recompilation projects with PowerShell commands disguised as GPU fixes. One commenter says they ran such a command "a couple weeks ago."
+The command was removed from the post, so BleepingComputer could not confirm whether it is part of the same campaign.
+GitHub has been abused this way before.
+In 2024, BleepingComputer reported on malware hosted through GitHub comments on Microsoft repositories, and on a fake "GitHub Scanner" campaign that used bogus issues to push the Lumma Stealer.
+The tactic is not unique to GitHub either.</description>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/</guid>
+      <category>ft:ok</category>
+      <pubDate>Sat, 19 Dec 2026 15:26:32 +0000</pubDate>
+      <source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
+    </item>
+    <item>
+      <title>Konami breach impacts up to 2.24 million accounts dating back to 2003</title>
+      <link>https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/</link>
+      <description>Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style.
+The company says that the incident impacts up to 2.24 million customer registration records and up to 6 million shipping transaction records.
+The hacker may have also obtained already sold digital game codes used for some Konami games and downloadable content.
+Konami is a major Japanese video game developer, publisher, and entertainment conglomerate, with an annual revenue of over $3 billion.
+They are known for video game titles such as Metal Gear Solid, eFootball (Pro Evolution Soccer), Silent Hill, Castlevania, and Bomberman, as well as the Yu-Gi-Oh! trading card game.
+Konami Style is the game company's official storefront in Japan, shipping to domestic addresses.
+According to Konami's announcement, customer data between July 24, 2003 and December 16, 2026, may have been leaked:
+- Name
+- Date of birth
+- Telephone number
+- Address
+- Email address
+- Purchase history (product ID, amount, date)
+- Login ID (passwords not included)
+The exposed shipping information records, totaling 6 million, include only names, telephone numbers, and addresses.
+Passwords were not included in the potentially exposed registration data, and the company confirmed that no credit card information was leaked.
+Konami highlighted its immediate response after detecting the unauthorized access, blocking the attackers from its network, suspending the affected service, and initiating emergency maintenance.
+The gaming company also launched an investigation into the incident and has reported the event to Japan's Personal Information Protection Commission.
+Konami plans to inform affected customers individually by email. The current recommended action is to be cautious about unsolicited communications that may impersonate the firm or its services.
+“Please exercise caution and refrain from accessing any URLs provided, replying, or disclosing personal information,” Konami advised.
+The company did not disclose any details about the attacker, and no ransomware group has claimed the attack as of writing.
+Konami's disclosure follows two other major data breaches affecting Japanese gaming companies in recent months. In October, Capcom disclosed a breach of its CAPCOM ID service that exposed data associated with 11.7 million accounts.
+In November, SEGA confirmed that a breach at its third-party newsletter provider exposed the email addresses of 2.2 million subscribers.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question</description>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/</guid>
+      <category>ft:ok</category>
+      <pubDate>Sat, 19 Dec 2026 15:17:34 +0000</pubDate>
+      <source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
+    </item>
+    <item>
+      <title>Special Forces Soldier Who Won $409K Betting on Maduro Raid Now Faces up to 20 Years in Prison</title>
+      <link>https://sofrep.com/news/special-forces-soldier-who-won-409k-betting-on-maduro-raid-now-faces-up-to-20-years-in-prison/</link>
+      <description>A Manhattan federal jury on Dec. 18 convicted Master Sgt. Gannon Ken Van Dyke, 38, an Army Special Forces soldier who helped plan and execute the Jan. 3 capture of Venezuelan President Nicolás Maduro, of wire fraud over Polymarket bets on the operation, acquitting him of four other federal charges and leaving him facing up to 20 years in prison.
+The $409,881 Payday
+Van Dyke walked out of court a convicted felon. Federal prosecutors unsealed the case against him in April. Polymarket says it caught the trades and referred them to authorities. Reporters and online sleuths had spotted the payouts within hours of the raid.
+As SOFREP previously reported, Van Dyke opened his Polymarket account on Dec. 26, 2025, and placed 13 trades between Dec. 27 and Jan. 2. He wagered more than $33,000 and made $409,881 in profits, more than four times his annual military pay.
+He placed several of those bets aboard USS Iwo Jima (LHD 7), the amphibious assault ship that took Maduro aboard after the raid. His final wager came shortly before 10 p.m. Eastern time on Jan. 2. Van Dyke never disputed placing the bets.
+Prosecutors said Van Dyke accessed the platform through a virtual private network (VPN) and moved most of his proceeds to a foreign cryptocurrency vault. He later asked Polymarket to delete his account, claiming he had lost access to his registered email address. By then, his extraordinary winnings had already attracted media attention.
+The Split Verdict
+The jury acquitted Van Dyke of commodities fraud, theft of nonpublic government information, unlawful use of confidential government information for personal gain, and conducting a monetary transaction involving criminally derived property.
+A juror told Reuters that prosecutors failed to establish proper venue in Manhattan for the three charges brought under the Commodity Exchange Act. The government could not establish that Van Dyke could reasonably have foreseen his transactions being processed in New York. Prosecutors satisfied the different venue requirement for wire fraud by establishing that the transactions passed through New York.
+The completed verdict form shows that jurors found Van Dyke participated in a scheme to use confidential government information to profit at the expense of other Polymarket traders. Read alongside the juror’s account, the form shows federal prosecutors proved the underlying conduct and managed to lose three counts on a map.
+Van Dyke’s Defense
+Van Dyke spent two days on the witness stand. He maintained that publicly available reporting drove his wagers and that he believed he was engaging in legal gambling.
+“I wanted to bet on my own life,” he told jurors.
+His attorneys argued that the operation remained uncertain until President Donald Trump authorized its execution. They also argued that the Army had no specific policy prohibiting prediction-market trading when Van Dyke placed his bets. The Pentagon did not issue a department-wide directive until October.
+Prosecutors pointed to existing nondisclosure agreements and military ethics regulations governing the use of privileged information for personal gain. Prosecutors said he had completed ethics training on the subject before placing a single bet. Under cross-examination, Van Dyke admitted he traded in the Venezuela markets while holding classified information about the mission.
+The government brought Special Forces personnel into a civilian courtroom under pseudonyms and wearing disguises to protect their identities. A Special Forces commander who took part in the mission testified to feeling betrayed upon learning about the wagers. Van Dyke also testified that another member of his team had bet on Maduro leaving power, although he did not identify that soldier.
+The Pentagon’s Operational Security Problem
+An adversary does not necessarily need a stolen operations order to recognize that something is happening.</description>
+      <guid isPermaLink="false">https://sofrep.com/news/special-forces-soldier-who-won-409k-betting-on-maduro-raid-now-faces-up-to-20-years-in-prison/</guid>
+      <category>ft:ok</category>
+      <pubDate>Sat, 19 Dec 2026 15:00:52 +0000</pubDate>
+      <source url="https://www.sofrep.com/feed/">SOFREP</source>
+    </item>
+    <item>
+      <title>VA Warns Veterans About Ghost Jobs and Holiday Job Scams Built to Steal Their Records</title>
+      <link>https://sofrep.com/news/va-warns-veterans-about-ghost-jobs-and-holiday-job-scams-built-to-steal-their-records/</link>
+      <description>AI-generated summary of this article. AI can make mistakes — read the full article.
+The VA warns that veterans seeking holiday seasonal work are being targeted by job scams that steal personal and financial information.
+Key points from this article:
+- Scammers pose as employers offering “Veterans Preferred” or federal jobs, using fake VA logos and military language.
+- Common schemes include ghost job postings, reshipping scams, and work‑from‑home resale frauds that require SSNs, banking details, or DD‑214 forms.
+- Red flags are offers via text or chat, interviews on WhatsApp/Telegram, and requests for personal data before a formal interview.
+- Victims lost about $920 million to government‑impersonation scams in 2025, with job‑related fraud reports exceeding 105,000 in 2024.
+- Veterans should verify jobs on official sites, never share military records or banking info, and report scams to the FTC or VA Privacy Service.
+VA is warning veterans hunting for holiday work that fake job posts, reshipping schemes and ghost jobs are being used to steal Social Security numbers, banking details and DD-214s.
+Veterans looking for seasonal or temporary work this holiday season are a target for fake job offers built to steal a Social Security number, banking details, military records, or VA benefits, VA warned in a Nov. 26 post.
+Advertisement
+The warning, from the department’s Office of Information and Technology, opens with a rule worth taping to the refrigerator: no real job requires you to hand over your personal information to get it.
+The person on the other end of these offers is easy to picture. A sergeant weeks from terminal leave, or a spouse halfway through a PCS move, checks a phone at the kitchen table after the kids are down. A text offers December work, decent pay, start Monday. The people who sent it know how to talk to that reader, and they dress the pitch accordingly.
+Three Scams to Know
+Three schemes lead the warning’s list. A ghost job is a posting that looks real for a job that does not exist. In a reshipping scam, someone posing as a shipping company hires you for “seasonal package inspection,” and you end up shipping stolen goods for them without knowing it. In a reselling scam, a stranger calls with a work-from-home offer to buy brand-name luxury products below store prices and sell them for more; you pay for the products, and the packages never arrive.
+Advertisement
+The pitch often arrives in uniform. Scammers borrow military language and claim to offer veteran-specific jobs. Fake posts carry labels like “Veterans Preferred” or fake government logos, VA’s own included, to lower a reader’s guard.
+The bait works because the language is real. Veterans’ preference is a genuine federal hiring rule, and federal jobs that carry it are posted on USAJOBS. A recruiter on WhatsApp promising federal veterans’ preference has failed the first check before he gets around to asking for your bank account.
+Advertisement
+The counterfeit VA logo also files these schemes under a larger and more expensive category. People reported losing about $920 million to government impersonators in 2025, up from $789 million in 2024, according to the Federal Trade Commission. Job scams climb on their own track, with more than 105,000 reported in 2024 and losses over $513 million, nearly triple the 2020 count.
+Warning Signs
+The tells show up early. A job offer that lands by text or chat with no formal interview is one. An interview conducted over WhatsApp, Telegram or Signal is another, and so is a recruiter writing from a Gmail address or a lookalike company domain. The clearest signal is a request for a Social Security number, banking details or a full DD-214 before any formal offer exists.
+Advertisement
+No legitimate employer needs your full DD-214 to decide whether you can stock shelves in December.</description>
+      <guid isPermaLink="false">https://sofrep.com/news/va-warns-veterans-about-ghost-jobs-and-holiday-job-scams-built-to-steal-their-records/</guid>
+      <category>ft:ok</category>
+      <pubDate>Sat, 19 Dec 2026 14:00:32 +0000</pubDate>
+      <source url="https://www.sofrep.com/feed/">SOFREP</source>
+    </item>
+    <item>
+      <title>Russian Families Say Police, Military Recruiters Abducting Men To Fight In Ukraine</title>
+      <link>https://www.rferl.org/a/russia-ukraine-war-military-recruitment-primorye-region/33920321.html</link>
+      <description>Families in Russia's Far Eastern Primorye region told RFE/RL that police officers and military recruiters are abducting men and forcing them to sign contracts to fight in Ukraine, using threats, beatings, and false criminal charges.
+Five families, whose names have been changed for their safety, described cases involving relatives who disappeared, mostly between late November and early December. Some were subsequently found in military units far from home. Others were sent toward the front despite their families' attempts to intervene.
+Vladislav Purpurovsky, a 26-year-old mechanic from Nakhodka, disappeared on November 30 after police officers allegedly asked him to accompany them to clarify matters related to his business.
+"Vlad went downstairs as he was, with just one phone and no documents. The security forces put him in a black car and abducted him," said a relative identified as Sergei.
+Purpurovsky's family was unable to locate him for four days. They later discovered he had been held in a detention facility in Artyom and accused of fraud.
+On December 3, his girlfriend received a call saying Purpurovsky had signed a military contract.
+"But he didn't sign it! It's fabricated," Sergei said.
+The following day, military personnel took Purpurovsky to a military unit in the city of Ussuriisk.
+Purpurovsky's relatives say he was denied access to a lawyer. His sister eventually met him, and Purpurovsky wrote a statement saying he had not signed any contract.
+On December 10, he was flown to Rostov-on-Don, a hub for Russian forces near the Ukrainian border.
+"They are simply stealing people. They steal them, fabricate cases, and hand them over to the military," his relatives said.
+Sergei Nemtsev, 47, disappeared in Partizansk on November 29.
+His daughter later learned he had been taken to the Amur region and was being transported to a military unit.
+Nemtsev told her that police officers had persuaded him to fill out what they described as a questionnaire.
+"I didn't know it was a contract. There was nothing about the special military operation," he told his daughter, according to a relative identified as Anna.
+Anna said officers threatened to plant drugs on him if he refused to cooperate.
+His family says he was issued a new passport, dog tag, and bank card even though his original passport and military identification remained at home. Nemtsev suffers from hypertension.
+They filed complaints with prosecutors and the Investigative Committee but were later told he had been sent to the combat zone.
+Relatives of 43-year-old Aleksandr Shuvalov, who is is undergoing treatment for multiple psychiatric diagnoses, say he was taken from his home in the village of Utesnoye on December 9 by men identifying themselves as military personnel.
+"They went door-to-door and caught people on the streets. Some cursed them out, and one man's wife managed to fight them off. But [Aleksandr] can't stand up for himself," a relative identified as Ivan said.
+In another case, 41-year-old Yevgeny Borovkov, who has cerebral palsy and chronic hepatitis C, was allegedly forced to sign a contract in September.
+His relative Arina said Borovkov told her recruiters had threatened to plant drugs on him and imprison him if he refused.
+A local investigation into his alleged abduction was closed without criminal charges.
+The decision cited a recruiter's account that Borovkov had signed voluntarily. His relatives say there was no mention of the witnesses who saw him being forced into a vehicle.
+Another man was allegedly beaten after refusing to sign a military contract. His wife said two men posing as police officers took him to an unidentified building and threatened him with prison.
+"He refused. They started beating him," she said.
+The man suffered broken ribs and lung injuries, according to his wife.</description>
+      <guid isPermaLink="false">https://www.rferl.org/a/russia-ukraine-war-military-recruitment-primorye-region/33920321.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Sat, 19 Dec 2026 13:08:51 +0000</pubDate>
+      <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
+    </item>
+    <item>
+      <title>The Russian Cyber Unit Built for Wartime Just Hit Two NATO Energy Systems in Peacetime</title>
+      <link>https://sofrep.com/news/fsb-centre-16-cyber-unit-tied-to-uk-and-poland-attacks/</link>
+      <description>AI-generated summary of this article. AI can make mistakes — read the full article.
+Britain sanctioned Russia’s FSB Center 16 for a June 2026 cyber‑attack on a UK energy‑sector target and linked the unit to similar destructive attacks on Poland’s renewable‑energy grid in December 2025.
+Key points from this article:
+- The UK announced sanctions on Center 16, calling the June attack the first known Russian state‑sponsored offensive against its energy sector, though it caused no supply outage.
+- Polish officials confirmed that the same unit carried out December 2025 sabotage of wind, solar farms and a heat‑power plant, exploiting open VPNs, default credentials and compromised firmware.
+- Center 16, also known as Berserk Bear, Dragonfly, Energetic Bear, Static Tundra and Turla, has a decade‑long record of infiltrating Western industrial‑control networks for intelligence and wartime use.
+- The attacks leveraged poorly secured edge devices (e.g., FortiGate firewalls without MFA, Hitachi RTU560 controllers with factory “Default” accounts) and attempted data‑wiping that was partially blocked by endpoint defenses.
+- Russia’s use of such low‑threshold cyber‑operations aims to avoid a collective NATO military response, leaving sanctions as the primary punitive tool.
+Britain said on Dec. 14, 2026, that Russia’s FSB Centre 16 almost certainly carried out an offensive cyberattack on its energy sector in June, and Poland ties the same unit to destructive attacks on its energy sector on Dec. 29, 2025.
+On Dec. 14, 2026, Britain said Russia’s Federal Security Service (FSB) Center 16 “almost certainly” carried out an offensive cyberattack on a UK energy-sector target in June, the first known Russian state attack of its kind against the UK, and sanctioned the unit. A unit known for over a decade for getting into Western networks and staying quiet has now used that access offensively against two NATO members in six months.
+Advertisement
+London and Warsaw
+Prime Minister Andy Burnham announced the sanctions as he arrived at the G20 summit in Miami. The government has not named the target but said it was not a nuclear site. The impact was limited, it said, and “at no point threatened Britain’s energy supply.”
+“Russian aggression doesn’t stop at Ukraine’s borders,” Burnham said. “This cyber-attack on our energy sector shows the lengths the Kremlin is willing to go to.”
+Britain reached its assessment working with Polish officials. Poland’s Ministry of Foreign Affairs said the same day that the Dec. 29, 2025, attacks “bore the hallmarks of deliberate sabotage” and attributed them to Center 16 “with a very high degree of confidence.” Kremlin spokesman Dmitry Peskov called the British accusations “utterly baseless” and said they had no foundation in fact.
+Advertisement
+Sabotage in the Snow
+Poland’s national computer emergency team, CERT Polska, reported on Jan. 30, 2026, that the attacks hit at least 30 wind and solar farms, a manufacturing company and a combined heat and power plant supplying heat to almost half a million customers. CERT Polska called them “purely destructive,” and they came during snowstorms just before New Year’s Eve.
+Each renewable substation had a FortiGate firewall with its VPN login open to the internet and no multi-factor authentication. Many Hitachi RTU560 remote-control units still used a factory account, helpfully named “Default.” The attackers logged in with it and uploaded firmware altered so the controller crashed and rebooted in a loop.
+Advertisement
+Generation continued, but grid operators lost contact with their substations. During a snowstorm, they could no longer see what was happening at those stations.
+At the heat and power plant, CERT Polska traced the attacker’s first activity to between March and May 2025. By late July, the attacker had copied the entire Active Directory database. On Dec. 29, the attacker returned through the FortiGate VPN using accounts without two-factor authentication and tried to wipe data.</description>
+      <guid isPermaLink="false">https://sofrep.com/news/fsb-centre-16-cyber-unit-tied-to-uk-and-poland-attacks/</guid>
+      <category>ft:ok</category>
+      <pubDate>Sat, 19 Dec 2026 13:00:54 +0000</pubDate>
+      <source url="https://www.sofrep.com/feed/">SOFREP</source>
+    </item>
+    <item>
+      <title>Ukrainian Security Service Charges 66-Year-Old In Deadly Kyiv Car Bombing</title>
+      <link>https://www.rferl.org/a/33924048.html</link>
+      <description>KYIV -- Ukraine's main security service, the SBU, has announced charges against a 66-year-old fugitive who it says is responsible for a car bomb attack that recently killed senior army officers in the country's capital.
+In posts on social media on December 19, the SBU also released video showing the moment of the explosion, which occurred on December 11, and blurred photographs of the wanted man.
+Statements by the SBU and Ukrainian prosecutors also provided details of how the attack was prepared and how the suspect was able to leave Ukraine.
+What Happened
+The car bombing took the lives of four men: Brigadier General Serhiy Sirchenko, Lieutenant Colonel Bohdan Kalynyuk, Major Viktor Romanyuk, and their driver, former National Guard serviceman Serhiy Ohiy.
+The video posted by the SBU on December 19 shows views from two surveillance cameras. In the first, the car drives along Velyka Zhytomyrska Street, a major road in the center of Kyiv, before exploding in a ball of flame. The second video shows the burning wreckage continuing down the road before it came to a stop.
+While Kyiv faces almost daily drone and missile strikes, the car bombing was a rare type of attack as Russia's full-scale invasion of Ukraine approaches the end of its fifth year.
+"It has been established that the perpetrator is a 66-year-old native of the Tomsk region" in Russia, the SBU said, adding he lived in Myrnohrad, in Russian-occupied eastern Ukraine, "and worked for enemy intelligence services."
+The attack has been classified as an act of terrorism. The suspect could face life imprisonment.
+An Elaborate Plot
+The SBU said "the pensioner drove a crossover utility vehicle (CUV) into Ukraine and registered it in his name, after which he brought the car, loaded with explosives, to Kyiv."
+The car was fitted with "a GSM module and an audio monitoring device to track the vehicle's movements and remotely detonate the explosives," the SBU said.
+According to statements from the SBU and Kyiv City Prosecutor's Office, Russian intelligence sent personal invitations to the officers inviting them to a fictitious defense industry forum.
+"They were sent invitations, booked hotel rooms, and provided with a car. This is the same car that later exploded. The driver was a man who, according to the pre-trial investigation, did not know about the plans to commit a terrorist act but only provided transportation services," the prosecutor's office said.
+By the time of the explosion, the suspect had already crossed the border into Poland, from where he subsequently traveled to Belarus, the statements said.
+Who Was Serhiy Sirchenko?
+Sirchenko was awarded the title of Hero of Ukraine, the country's highest state honor, by President Volodymyr Zelenskyy in 2023.
+Sirchenko had fought in eastern Ukraine since 2014, following Russia's annexation of Crimea and its backing of separatists in a war against Ukrainian government forces.
+Following Russia's full-scale invasion in 2022, Sirchenko carried out combat missions in the Zaporizhzhya region. He also served as deputy commander of the Eastern Operational Command.
+In December 2024, he took command of the 11th Army Corps. In April, he left the post after almost two years in command.</description>
+      <guid isPermaLink="false">https://www.rferl.org/a/33924048.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Sat, 19 Dec 2026 11:30:15 +0000</pubDate>
+      <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
+    </item>
     <item>
       <title>Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP</title>
       <link>https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html</link>
@@ -1634,32 +1860,6 @@ Another missile alert shatters that hope. Maria wakes her mother, urging her to 
       <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
     </item>
     <item>
-      <title>Marine Corps Cargo-Drone Test Should Measure Sustainment</title>
-      <link>https://sofrep.com/news/marine-corps-cargo-drone-test-should-measure-sustainment/</link>
-      <description>AI-generated summary of this article. AI can make mistakes — read the full article.
-The Marine Corps and Navy will conduct a Jan‑Feb 2027 demonstration of cargo drones for Tactical Resupply Unmanned Aircraft System Increment II, focusing on reliable, repeatable delivery of modest payloads rather than showcasing flashy flight performance.
-Key points from this article:
-- The demonstration runs Jan 25‑Feb 5 2027 after a 2026 solicitation; up to five autonomous flights will be evaluated for payload, range, and ground‑operation efficiency.
-- Required missions: a 100‑lb payload 40 nm out and return empty, and a 150‑lb payload 10 nm out and return empty, both without refueling and under 1,000 ft AGL at ≥50 kt.
-- Evaluators will measure prep time, crew workload, turnaround, maintenance, cargo condition, and failure‑handling procedures, not just flight success.
-- The test is a step toward a possible Other Transaction prototype; no production contract is guaranteed and any or all bidders may be selected.
-- Success will be judged by how well the system integrates into small‑unit logistics, minimizing additional equipment or specialist support.
-The Marine Corps and Navy are preparing to test TRUAS Increment II cargo drones from January 25 through February 5, 2027. The real test is not a polished flight video, but whether the aircraft can deliver supplies reliably without adding burden to small units.
-Imagine a small team waiting for batteries or medical supplies after its planned delivery route becomes unusable. The value of a cargo drone in that scenario depends on whether it arrives reliably, not how impressive its launch looked.
-Advertisement
-The Marine Corps and Navy are preparing to test new cargo aircraft for the Tactical Resupply Unmanned Aircraft System Increment II effort, which supports the Marine Corps Unmanned Logistics System – Air distribution mission. The Air Warfare Program Management Office at Naval Air Station Patuxent River, Maryland, scheduled the industry technology demonstration for January 25 through February 5, 2027, following an October 30, 2026, announcement and subsequent amendment. Applications closed November 30, 2026, with selected participants scheduled to be notified by December 18, 2026. That makes this a current acquisition story about an upcoming demonstration, not an announcement that a new fleet has entered service.
-The program aims to provide an organic aerial distribution capability for small-unit logistics support across the last tactical mile in Expeditionary Advanced Base Operations and distributed operations. That is a defined resupply problem, not a proposal to replace every truck or larger aircraft.
-Evaluators will watch up to five autonomous flights alongside ground setup, flight preparation, and refueling procedures. Those ground steps matter as much as the airframes themselves, because a system that takes too long to prep or demands specialized crews will struggle when a small unit needs resupply under pressure.
-Advertisement
-What the Test Requirements Ask For
-According to Amendment 0001 of the official demonstration announcement, the first required flight calls for a drone to carry a 100-pound payload 40 nautical miles, detach the cargo manually or automatically, and fly 40 nautical miles back to the launch site empty without refueling. The second flight requires carrying at least 150 pounds out to 10 nautical miles, dropping the load, and returning 10 nautical miles empty without refueling. Aircraft must cruise at no less than 50 knots, stay at or below 1,000 feet above ground level, and launch and recover without catapults, arresting nets, or cables, with a preference for a maximum gross takeoff weight up to 350 pounds.
-As Marine Corps Times reported on November 3, 2026, contractors will perform up to three additional flights if approved by the government to show unique features.</description>
-      <guid isPermaLink="false">https://sofrep.com/news/marine-corps-cargo-drone-test-should-measure-sustainment/</guid>
-      <category>ft:ok</category>
-      <pubDate>Fri, 18 Dec 2026 13:00:35 +0000</pubDate>
-      <source url="https://www.sofrep.com/feed/">SOFREP</source>
-    </item>
-    <item>
       <title>South Korea bets big on unmanned weaponry in standoff with the North</title>
       <link>https://www.c4isrnet.com/unmanned/2026/12/18/south-korea-bets-big-on-unmanned-weaponry-in-standoff-with-the-north/</link>
       <description>SEOUL — Faced by a belligerent neighbor to its north, one whose military outnumbers it by nearly three to one, South Korea is putting its trust in unmanned technology and systems to maintain an edge over Pyongyang.
@@ -1999,26 +2199,6 @@ Register and ask your question</description>
       <source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
     </item>
     <item>
-      <title>Moldova, Ukraine Clear Another EU Membership Hurdle As Hungary Lifts Veto</title>
-      <link>https://www.rferl.org/a/moldova-ukraine-montenegro-eu-accession-hungary/33923001.html</link>
-      <description>Moldova and Ukraine opened their final two EU accession-negotiation clusters on December 18 after Hungarian Prime Minister Peter Magyar gave the final green light two days earlier at an EU leaders’ summit in Brussels.
-The EU accession process covers 35 negotiating chapters, 33 of which are grouped into six thematic clusters. The remaining two deal with institutional arrangements and other issues not covered by the preceding chapters.
-In starting discussions on the two final clusters -- which contain nine policy chapters covering politically sensitive sectors such as transport and agriculture -- the two candidate countries have now opened negotiations on every aspect needed to eventually become an EU member.
-The move is also likely to mark the beginning of the so-called de-coupling of Moldova and Ukraine, as the former is expected to more quickly toward membership.
-Chisinau and Kyiv both applied for membership of the bloc shortly after Russia’s full-scale invasion of Ukraine in February 2022 and have so far gone hand-in-hand in the process.
-They were both granted EU candidate status later that same year, and in June 2024 they formally launched accession talks.
-But the opening of the negotiating clusters, which requires the unanimous approval of EU member states, was stalled for two years by then-Hungarian Prime Minister Viktor Orban, who claimed that Ukraine was discriminating against its Hungarian-speaking minority. Moldova's EU bid was also held up because Brussels had been treating the two countries' accession bids in tandem.
-With Magyar’s victory in Hungarian parliamentary elections in April, there was hope that the deadlock would finally be broken.
-But although Budapest’s relationship with Ukraine has become warmer, not everything has gone smoothly. While many in Brussels were pushing for all six negotiating clusters to be opened immediately, Hungary instead opted to green-light them incrementally, starting with the first one back in June.
-After the opening of the final two clusters was approved on December 16, Magyar said on X that the move “does not in any way mean” Moldova and Ukraine’s accession process will be accelerated.
-He had previously cast doubt on Ukraine being fast-tracked for membership and promised a national referendum in Hungary on whether Kyiv could join.
-Magyar also noted that next week his country will receive 10 billion euros ($10.7 billion) of EU funds that had been frozen due to perceived democratic backsliding in Hungary under the previous government.</description>
-      <guid isPermaLink="false">https://www.rferl.org/a/moldova-ukraine-montenegro-eu-accession-hungary/33923001.html</guid>
-      <category>ft:ok</category>
-      <pubDate>Fri, 18 Dec 2026 09:02:34 +0000</pubDate>
-      <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
-    </item>
-    <item>
       <title>The Case for Technocommunitarianism</title>
       <link>https://www.foreignaffairs.com/case-technocommunitarianism</link>
       <description>The biggest political tsunami of 2026 may not have been blue. Of 47 ballot initiatives on data centers across the United States, 46 were decided in favor of restriction. A majority reported in an NBC exit poll that artificial intelligence and data centers were a “crucial or major factor” in their vote and, by two to one, felt that AI was more likely to harm their lives and communities than to help. With cyberattacks, scandals, and multitrillion-dollar market capitalizations crowding the headlines, this trajectory seems likely to continue. In the face of the largest global infrastructure build in human history and the most extreme promises of disruption to human society ever articulated, AI has united political and community leaders of nearly every stripe.
@@ -2095,28 +2275,6 @@ Even before Pyongyang sent its troops to Russia, Russian drone technology transf
       <category>ft:ok</category>
       <pubDate>Fri, 18 Dec 2026 08:30:12 +0000</pubDate>
       <source url="https://warontherocks.com/feed/">War on the Rocks</source>
-    </item>
-    <item>
-      <title>1Password links November security breach to fake job interview</title>
-      <link>https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/</link>
-      <description>1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview.
-The company disclosed a data breach in late November following this incident, saying the threat actors used the employee's compromised corporate GitHub account to deploy malicious code to the company's backend services and steal customer records.
-The stolen data includes customers' names and email addresses, account and user IDs, Secure Remote Password (SRP) protocol parameters, invitation, provisioning, and account recovery tokens, as well as internal account metadata.
-In a root cause analysis of the hack published Thursday, the company said a "recruiter" contacted the developer on LinkedIn in early November about a backend job at a large European fintech company.
-"The developer agreed to participate in the application process and a 'live coding challenge.' On November 14, they downloaded a repository onto their personal computer and completed the coding challenge. That download also included the threat actor's malicious code," 1Password said.
-"While exploitation occurred on a personal device, our investigation indicates that the threat actor leveraged an established SSH connection to pivot to the developer's 1Password Linux device which only had partial security tooling deployed."
-In the next stage, the threat actors stole the developer's GitHub CLI OAuth token for 1Password's internal GitHub organization and used it to clone private repositories and steal CI/CD secrets and GitHub App private keys.
-The attackers then pushed a new tag with misconfigured tag protection rules that let it bypass approval, so the pipeline deployed the code to production. The malicious code added a database export, changed an API path, removed steps such as tests from the release workflow, and wrote database rows as files into the customer file-attachments bucket.
-The code also took over an existing route that returned 24-hour download links signed with the service's own CDN key, letting the attackers download the files through the CDN without ever connecting directly to the database or storage. Shortly after, 1Password incident responders rolled back the service, suspended the compromised continuous delivery tool, and "disabled the compromised account, revoked the stolen token, and rotated every internal credential that may have been exposed."
-1Password said the attackers exfiltrated data only from its US environment (1Password.com), with Canadian (1Password.ca), European (1Password.eu), and other environments unaffected because they're kept on separate infrastructure, and added that no customer encrypted vaults were stolen in the incident.
-"This data cannot give someone access to your account or vault data, and we found no evidence of account takeover using the data. We reviewed our access logs and found no evidence that the threat actor accessed or downloaded encrypted customer vault data," the company noted.
-"With 1Password's zero-knowledge architecture, your device encrypts your vault contents before they reach our servers, and we do not hold the keys needed to decrypt them. Even if a threat actor had accessed an encrypted vault, they would not be able to decrypt it."
-Although customer vaults were not compromised in the attack, the stolen information could be used in phishing campaigns to target known users with emails impersonating 1Password, potentially using the breach as a lure to trick customers into disclosing their account passwords, Secret Keys, or recovery verification codes.
-1Password users should be suspicious of messages claiming they need to secure their accounts in response to the breach, reset their passwords, or verify their account information.</description>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/</guid>
-      <category>ft:ok</category>
-      <pubDate>Fri, 18 Dec 2026 08:13:51 +0000</pubDate>
-      <source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
     </item>
     <item>
       <title>A new Rekoobe variant seen in the wild</title>
@@ -2393,27 +2551,6 @@ Zelenskyy disparaged any suggestion that he does not want to end the war as “n
       <source url="https://www.darkreading.com/rss.xml">darkreading</source>
     </item>
     <item>
-      <title>She Built Cover Identities for Delta Force. Feds Say She Gave a Reporter Operators’ Real Names</title>
-      <link>https://sofrep.com/news/she-helped-build-cover-identities-for-delta-force-prosecutors-say-she-exposed-the-system/</link>
-      <description>A former Army civilian who helped maintain false identities for Delta Force operators faces four Espionage Act counts in federal court in North Carolina. Prosecutors accuse Courtney Williams of revealing classified names, a cover alias and operational methods to a journalist and through social media. The case will test how hard the government can punish a source, and how much of its own cover system it must describe in court to do it.
-Before a Delta Force operator crosses a foreign border under an assumed name, somebody has to build the person he claims to be. The passport has to survive inspection. The credit history, employer, mailing address and online life all have to agree. One loose thread can turn a covert mission into an interrogation room.
-Williams, 40, worked inside that machinery at Fort Bragg. Each count carries up to 10 years in prison, although any sentence would depend on a conviction and federal sentencing rules. She is free on conditions that include a 10 p.m. to 7 a.m. curfew and location monitoring, and the court has barred her from social media and contact with the press.
-Eight months after her arrest, Williams still has not been arraigned. The court has moved that hearing three times at the defense’s request, with no objection from prosecutors, and it is now set for the term beginning Feb. 9 in Wilmington. Chief Judge Richard E. Myers II issued a protective order in September. Pretrial motions are due Jan. 12, 2027. No trial date has been set.
-What the Four Counts Allege
-The indictment never uses the name Delta Force. It calls Williams’ former employer a “Special Military Unit” stationed at Fort Bragg. The dates, job descriptions and published material leave little doubt about “the Unit” at the center of the case.
-Williams served four years in the Army as an interrogator and Arabic linguist before joining the Unit in 2010. She began as a cleared contractor, then became an Army civilian assigned to its Mission Support Troop with a Top Secret/Sensitive Compartmented Information clearance. Around 2015 to 2016, after an internal investigation, the unit suspended her access to classified information and moved her to a job that did not require it. The FBI affidavit does not say what the investigation found. She left in 2016.
-The nine-page indictment divides the alleged disclosures into four counts. Count One accuses Williams of exposing a SECRET//NOFORN cover alias through her own social media account between July 2022 and August 2025. Count Two concerns tactics, techniques and procedures allegedly given to a reporter who published them in an article and book. Count Three alleges that she gave the same reporter the true names of unit personnel and information about their capture during a sensitive mission in an unnamed foreign country.
-Count Four has received far less attention. It alleges that on Jan. 26, 2026, months after the book appeared, Williams disclosed additional procedures and the unit’s relationships with private companies used to “shape the information environment.”
-The indictment does not identify the recipient, platform or companies involved in that fourth count. It also does not say that the disclosure went to the same reporter. The FBI complaint, filed five days before the indictment, never mentions it. That complaint alleged a single offense, built on procedures given to the journalist. The cover alias, the captured personnel and the January 2026 disclosure all first appeared in the indictment. Any defense built entirely around her dealings with one journalist has to account for it.
-Prosecutors also want Williams to forfeit at least $15,000, which they describe as gross proceeds from the alleged offenses. The public filing does not explain where that figure came from.
-Ten Batches, a Thumb Drive and 180 Messages
-The FBI’s criminal complaint identifies more than 10 hours of calls and approximately 180 text messages between Williams and an unnamed journalist from 2022 through 2025.</description>
-      <guid isPermaLink="false">https://sofrep.com/news/she-helped-build-cover-identities-for-delta-force-prosecutors-say-she-exposed-the-system/</guid>
-      <category>ft:ok</category>
-      <pubDate>Thu, 17 Dec 2026 22:00:54 +0000</pubDate>
-      <source url="https://www.sofrep.com/feed/">SOFREP</source>
-    </item>
-    <item>
       <title>What We Missed: Chinese Code Found in Air Force's Platform One</title>
       <link>https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one</link>
       <description>In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.</description>
@@ -2513,62 +2650,6 @@ Daniel Kimmage, a New America fellow and former senior official at the State Dep
       <category>ft:ok</category>
       <pubDate>Thu, 17 Dec 2026 20:32:11 +0000</pubDate>
       <source url="https://www.defenseone.com/rss/all/">Defense One - All Content</source>
-    </item>
-    <item>
-      <title>Booking.com warns of third-party breach exposing ID verification data</title>
-      <link>https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/</link>
-      <description>Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data.
-In data breach notifications seen by BleepingComputer, the online travel booking platform says unauthorized third parties may have accessed personal information previously submitted as part of the company's identity verification process.
-The compromised data includes personal information from identification documents, images submitted during identity verification, and the results of those verifications.
-Booking.com has not disclosed the name of the affected service provider or the specific types of identification documents and personal information exposed in the breach.
-The company stresses that its own systems were not compromised in the incident.
-"We would like to assure you that Booking.com’s own systems were not affected by this incident; our systems and platforms remain safe and secure," reads the data breach notification.
-The notification says the third-party provider has investigated, remediated, and contained the breach and implemented additional security measures to protect its systems.
-Booking.com says it is now monitoring the investigation and the provider's response to reduce the risk of future security incidents.
-The company is warning affected individuals to watch for potential phishing and fraud attempts, particularly unsolicited emails, phone calls, and text messages requesting personal information or bank transfers.
-Booking.com also recommends that recipients use unique passwords for their online accounts and regularly review their bank and credit card statements, emails, rewards accounts, and tax documents for suspicious activity.
-It is currently unclear when the breach occurred, how many individuals were affected, and whether the incident impacts travelers, accommodation partners, or both.
-Yesterday, online travel booking platform Hostelworld also disclosed a data breach after attackers exploited a vulnerability in its systems to access guests' contact details and booking information. Customers later reported phishing attempts over WhatsApp using their private reservation details.
-BleepingComputer has emailed Booking.com with questions about the breach, including the name of the affected service provider and the number of impacted individuals, and will update this article when we receive a response.
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-Bring your questions and get candid insights!
-Register and ask your question</description>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/</guid>
-      <category>ft:ok</category>
-      <pubDate>Thu, 17 Dec 2026 20:19:23 +0000</pubDate>
-      <source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
-    </item>
-    <item>
-      <title>The Air Force Is Down to About 135 Reapers. General Atomics Is Betting Up to $600 Million It’ll Need More.</title>
-      <link>https://sofrep.com/news/mq-9-reaper-line-restarts-on-600-million-company-bet/</link>
-      <description>AI-generated summary of this article. AI can make mistakes — read the full article.
-General Atomics says it will spend up to $600 million of its own money to reopen the closed MQ-9 Reaper line in San Diego, with no announced Air Force order, after Iran war losses left about 135 Reapers to cover 56 combat lines.
-Read the full article for more on:
-- Important insights and detailed analysis
-- Expert commentary on current events
-- Breaking developments and updates
-General Atomics says it will spend up to $600 million of its own money to reopen the closed MQ-9 Reaper line in San Diego, with no announced Air Force order, after Iran war losses left about 135 Reapers to cover 56 combat lines.
-General Atomics Aeronautical Systems said Dec. 15 that it will spend up to $600 million of its own money to reopen the San Diego line that built the MQ-9A Reaper, seven months after the Air Force told senators it was down to about 135 of them. The service has announced no order for an aircraft off that line. Asked about the restart, it referred questions to General Atomics.
-Advertisement
-Those 135 aircraft were covering 56 round-the-clock combat lines, about 2.4 airframes per line before anyone subtracts the ones sitting in a hangar with the panels off. Twelve Air National Guard units in 11 states fly Reapers. When one comes back broken, the maintainer working on it has fewer spares behind him.
-What General Atomics Is Paying For
-The company plans to put up to $250 million into its San Diego plants and $350 million into “at-risk forecast expenditures” to restart the supply chain and the line. It will double repair capacity, rebuild older MQ-9As to fly from existing ground control stations, resume Block 5 production and later move to a new Block 10. “We must prime the production pump with at-risk forecast orders,” company president David R. Alexander said.
-The pump had been taken apart. General Atomics built 575 MQ-9As for the United States and its allies, then closed the line in 2025 for lack of orders. Workspaces went to other programs, and the supply chains for Reaper-only parts were canceled. Somebody now has to call those shops and ask who kept the tooling.
-Advertisement
-Spokesman C. Mark Brinkley says work has begun. “We are building new MQ-9A Block 5 Reapers right now, today,” he said. He would not confirm whether the company has contracts for them. Italy is one buyer on record. It ordered two new Block 5s in September through the U.S. Air Force, with delivery due at the end of 2027.
-A company official had given the Congressional Research Service (CRS) a longer clock, two to three years to restart the line, according to a Sept. 23 report. Both statements can be true. A shop can finish a few airframes well before its suppliers can support dozens a year.
-Advertisement
-Where Replacement Reapers Come From
-The Air Force has not disclosed how many MQ-9s it lost in Operation Epic Fury. Published estimates run from 24 to more than 50. The fleet has shrunk by more than half since fiscal 2022, through retirements, accidents and combat.
-In June, the Air Force said it intended to buy several unused Block 5s that General Atomics had built for customers who no longer needed them. The company had fewer than 10. The boneyard at Davis-Monthan Air Force Base, Arizona, held zero MQ-9s at the time, and zero is a hard number to refurbish.
-Advertisement
-The Wall Street Journal reported Dec. 14 that the military has dozens of older MQ-9s in storage. The rebuild plan rests on airframes like those, and on the maintainers who will have to make old hardware talk to current ground stations.
-What It Means at Cannon
-Air Force Special Operations Command flies Reapers from Cannon Air Force Base, New Mexico. In spring 2026, the 27th Special Operations Wing there began arming them with the GBU-39B Small Diameter Bomb, a 250-pound weapon that hangs from a dual rack and can glide up to 60 miles.</description>
-      <guid isPermaLink="false">https://sofrep.com/news/mq-9-reaper-line-restarts-on-600-million-company-bet/</guid>
-      <category>ft:ok</category>
-      <pubDate>Thu, 17 Dec 2026 20:00:13 +0000</pubDate>
-      <source url="https://www.sofrep.com/feed/">SOFREP</source>
     </item>
     <item>
       <title>Iranian espionage campaign targeting academics, former officials tracks alongside war</title>
@@ -3048,15 +3129,6 @@ According to the job post, the government may relocate qualifying candidates to 
       <category>ft:ok</category>
       <pubDate>Thu, 17 Dec 2026 13:00:00 +0000</pubDate>
       <source url="https://www.c4isrnet.com/arc/outboundfeeds/rss/">C4ISRNet</source>
-    </item>
-    <item>
-      <title>From Blackouts To Bomb Shelters: A Day In The Life Of A Kyiv Family</title>
-      <link>https://www.rferl.org/a/a-day-in-the-life-of-a-kyiv-family/33922762.html</link>
-      <description>As Russia’s full-scale invasion nears its fifth anniversary, blackouts, freezing homes and the threat of attacks remain part of daily life in Kyiv. RFE/RL spent a day with Olena Tsado and her daughter Maria as they prepared for Christmas with both of Olena’s sons serving in Ukraine’s military.</description>
-      <guid isPermaLink="false">https://www.rferl.org/a/a-day-in-the-life-of-a-kyiv-family/33922762.html</guid>
-      <category>ft:fail</category>
-      <pubDate>Thu, 17 Dec 2026 12:35:32 +0000</pubDate>
-      <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
     </item>
     <item>
       <title>Vibecoding comes to the mercenary spyware business</title>
