@@ -7,28 +7,90 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 23:55:56 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 03:56:48 +0000</lastBuildDate>
     <item>
-      <title>Benin: Key Message Update - Harvests improve market supply; insecurity in north, high fuel costs limit food access (November 2026 - May 2027)</title>
-      <link>https://reliefweb.int/report/benin/benin-key-message-update-harvests-improve-market-supply-insecurity-north-high-fuel-costs-limit-food-access-november-2026-may-2027</link>
-      <description>Country: Benin
+      <title>Critical Keycloak flaw reportedly exploited to hijack accounts</title>
+      <link>https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/</link>
+      <description>A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA).
+Keycloak is an open-source identity and access management (IAM) platform that provides centralized authentication, single sign-on (SSO), and user management for applications and services.
+The application also lets users sign in with accounts from other services, such as Google, GitHub, and Microsoft Entra ID, through a feature known as identity brokering.
+The vulnerability, tracked as CVE-2026-127227 and assigned a critical severity score of 9.6, was reported to Red Hat on November 12. It was publicly disclosed on December 15, when security updates were released.
+The vulnerability is caused by how Keycloak handles logins through external identity providers.
+When a user signs in successfully, Keycloak records that authentication was completed but fails to track which user was authenticated.
+This allows attackers to sign in using their own accounts and then trick Keycloak into logging them in as another user, including an administrator.
+Exploiting the vulnerability does not require the targeted user to interact with the attacker, nor does it require the attacker to know the victim's password or have access to their MFA device.
+While attackers need a valid account with an external identity provider configured in Keycloak, these can be easy to obtain in setups that allow users to log in using publicly available identity providers or offer self-service registration.
+A proof-of-concept (PoC) exploit has already been publicly released that demonstrates an account takeover, while a separate exploitation guide notes that differences in authentication workflows, identity providers, account linking, and custom authentication settings make reliable automated exploitation across deployments more challenging.
+Because Keycloak provides centralized authentication, compromising an account could let attackers access multiple connected applications and services with the victim's privileges.
+Compromising a realm administrator could have significantly more consequences, potentially allowing attackers to modify authentication settings, manage users, and change access permissions within the affected realm.
+On December 17, a post on Y Combinator's Hacker News claimed that the vulnerability was being actively exploited but provided no evidence of attacks. The post's title was subsequently changed to remove the claim of active exploitation.
+BleepingComputer has since learned that incident responders are investigating cyberattacks where the Keycloak vulnerability is suspected to have provided initial access.
+However, limitations in Keycloak's logging have made it difficult for investigators to conclusively determine whether the flaw was used to breach the organizations.
+On December 17, the Computer Emergency Response Team for the European Union (CERT-EU) issued an advisory warning that the flaw affects deployments using external identity brokering, including Red Hat builds of Keycloak 26.4 and 26.6 and Red Hat Single Sign-On 7.6.
+The flaw is fixed in upstream Keycloak 26.8.3, although the full range of affected upstream versions has not been established.
+Given the release of a public exploit code and reports of suspected attacks, administrators should install the security updates as soon as possible.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question</description>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/</guid>
+      <category>ft:ok</category>
+      <pubDate>Mon, 21 Dec 2026 03:53:54 +0000</pubDate>
+      <source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
+    </item>
+    <item>
+      <title>Haiti: Cientos de miles de personas atrapadas y sin atención médica por los combates y el bloqueo en Carrefour, Haití</title>
+      <link>https://reliefweb.int/report/haiti/cientos-de-miles-de-personas-atrapadas-y-sin-atencion-medica-por-los-combates-y-el-bloqueo-en-carrefour-haiti</link>
+      <description>Country: Haiti
 
-Source: Famine Early Warning System Network
+Source: Médecins Sans Frontières
+
+La intensificación de la violencia armada y el uso de drones explosivos han dejado aislada la zona desde principios de diciembre, con un saldo de al menos 300 víctimas mortales. Ante el cierre total de los servicios quirúrgicos, Médicos Sin Fronteras exige proteger los centros sanitarios y permitir el acceso sin obstáculos a la atención médica
+
+Puerto Príncipe, Haití, 18 de diciembre de 2026.- "Estamos muy preocupados. Cientos de miles de personas, incluidos nuestros compañeros y sus familias, se encuentran atrapadas en Carrefour y no pueden abandonar la zona, ya que las vías de acceso, tanto por carretera como por mar, están bloqueadas. La gente sufre amenazas o es agredida cuando intenta escapar. Las personas que han vivido bajo el control de las bandas se encuentran ahora atrapadas en el fuego cruzado entre las fuerzas del Estado y los grupos armados", afirma Maxime Seaynaeve, coordinador general de MSF en Haití..
+
+"La violencia y el bloqueo que sufre actualmente Carrefour están teniendo graves consecuencias para la población. Con la carretera principal intransitable y los desplazamientos hacia y desde la zona severamente restringidos, la gente se enfrenta a dificultades cada vez mayores para acceder a bienes y servicios esenciales, como alimentos, agua potable y atención sanitaria. Quienes intentan huir también se exponen a riesgos considerables. Las personas enfermas que necesitan ayuda no tienen adónde acudir. Hacemos un llamamiento urgente a todas las partes implicadas para que respeten a la población civil, protejan los centros sanitarios y permitan el acceso sin obstáculos a la atención sanitaria", concluye el coordinador general de MSF en Haití.
+
+Declaraciones de varios trabajadores de MSF desde Carrefour
+
+"No hay ningún centro de salud abierto, excepto algunos que abren durante unas horas cuando hay demanda. Pero no hay servicios de urgencias ni quirófanos. Hay personas que ahora mismo viven con balas en sus cuerpos y no pueden recibir ayuda porque todo está cerrado. Parte de mi familia está aquí conmigo. Los que estaban fuera de Carrefour se han quedado fuera. Los bancos y los servicios están totalmente paralizados, y esto complica mucho las cosas. También hay escasez de carbón y gas para cocinar".
+
+"La situación en Carrefour es realmente grave y precaria. Mi familia vive en un estado de pánico y miedo absoluto; no sabemos qué hacer ahora. Somos cinco: yo, mi mujer, mis dos hijas y la sobrina de mi mujer. No podemos hacer nada con respecto a nuestra salud; solo podemos confiar en la misericordia de Dios. En cuanto a los suministros, la situación es realmente difícil: los precios de los productos de primera necesidad suben cada día más, mientras que nuestros recursos son insuficientes para hacer frente a esta escalada de precios. Y los paquetes de alimentos son más escasos cada día".
+
+"Muchos no pueden salir de sus hogares porque temen sufrir palizas o ser asesinados. No tienen acceso a agua potable, comida ni dinero; los precios de los alimentos y otros productos están subiendo. Todas las actividades llevadas a cabo por instituciones públicas y privadas se han paralizado. Y tampoco pueden acceder al hospital.</description>
+      <guid isPermaLink="false">https://reliefweb.int/report/haiti/cientos-de-miles-de-personas-atrapadas-y-sin-atencion-medica-por-los-combates-y-el-bloqueo-en-carrefour-haiti</guid>
+      <category>ft:ok</category>
+      <pubDate>Mon, 21 Dec 2026 02:47:04 +0000</pubDate>
+      <source url="https://reliefweb.int/updates/rss.xml">ReliefWeb - Updates</source>
+    </item>
+    <item>
+      <title>oPt: Situational Analysis of Patients with Amputation in the Gaza Strip (December 2026)</title>
+      <link>https://reliefweb.int/report/occupied-palestinian-territory/situational-analysis-patients-amputation-gaza-strip-december-2026</link>
+      <description>Countries: occupied Palestinian territory, Italy
+
+Source: World Health Organization
 
 Please refer to the attached file.
 
-Key Messages
+Thousands of people with amputations in Gaza face years of waiting for prosthetic care, WHO warns
 
-Stressed (IPC Phase 2) outcomes are expected to persist in conflict-affected areas of the north through May 2027, with populations in Crisis (IPC Phase 3) in Alibori, Atacora, and Borgou. Ongoing harvests are gradually improving access to food and income through January 2027. However, insecurity will continue to constrain poor households’ access to their livelihoods and key markets, while the prolonged closure of the Niger–Benin border is restricting cross-border trade flows. Rising fuel prices are increasing transportation costs and exacerbating inflationary pressures. In Atacora, attacks by birds and crop pests have caused significant production losses, compounding the effects of insecurity on food access. Beginning in February 2027, seasonal stock depletion, combined with localized production deficits, will reduce the availability of staple foods. Some poor and displaced households are expected to increasingly resort to selling productive assets or reducing meal size or frequency.
+Jerusalem, 18 December 2026 –. According to Ministry of Health and WHO data, around 6600 people from Gaza with amputations need prosthetic and rehabilitation services. This includes 2758 patients who have undergone amputation since October 2023 and are still in Gaza, 434 (16%) of them children; about 2000 patients in Gaza who were already living with amputations before October 2023 and now need follow-up and new prostheses; and 1855 patients with amputations who have been medically evacuated from Gaza.
 
-Minimal (IPC Phase 1) outcomes are expected to prevail across the rest of the country through May 2027, despite localized pressures associated with rising transportation costs and the prices of some consumer goods. However, some very poor households may face Stressed (IPC Phase 2) outcomes. Ongoing harvests and seasonally increased food availability continue to improve households’ access to food and agricultural income. Stocks from new harvests, combined with income from the sale of cash crops and food crops, are supporting generally adequate food consumption.
+With prosthetic services in Gaza severely limited, it would take almost six years at current capacity to fit all people with amputations currently in Gaza with a prosthesis. Shortages of materials, supplies, qualified health workers and rehabilitation facilities risk making the wait even longer and increasing the likelihood of secondary disability.
 
-The security situation in Atacora has remained relatively under control, amid continued surveillance and security operations under Operation Mirador and strengthened security cooperation between Benin and its international partners, particularly the European Union, France, and India, as well as other factors that may have influenced security dynamics. However, the continued presence of armed groups and community clashes between hunter groups and Fulani communities are sustaining an atmosphere of insecurity and mistrust in several localities. This situation restricts household movement and access to some markets, limiting income-earning opportunities and food access, particularly for poor households.
+More than one in ten of the 2758 patients assessed with new amputations since October 2023 has lost more than one limb, bringing the number of documented amputated limbs to 3090. Of these, three in four (76%) are lower-limb amputations. The most common are above-knee (909 limbs) and below-knee (729 limbs) amputations, which require the most complex prosthetic fitting and rehabilitation.
 
-Although markets across the country are generally well supplied with food commodities and livestock and are functioning normally, conflict and insecurity are limiting trader presence and disrupting supplies to some markets in the northern zone. Supplies from ongoing harvests and carryover stocks remain high, increasing market availability. At the same time, weak export demand, linked to the continued export levy of 100 FCFA/kg and the ongoing closure of the Niger–Benin border, continues to exert downward pressure on local cereal prices, which remain below their five-year average. These prices support food access for households that rely heavily on market purchases but limit income from crop sales for farming households.</description>
-      <guid isPermaLink="false">https://reliefweb.int/report/benin/benin-key-message-update-harvests-improve-market-supply-insecurity-north-high-fuel-costs-limit-food-access-november-2026-may-2027</guid>
+Every person with an amputation needs integrated rehabilitation and long-term follow-up, including therapy, psychological support, patient education and ongoing management of complications. Their prostheses also need regular maintenance and replacement. People who need braces, orthopedic supports, or assistive products also need the same care and follow-up. Children face particular challenges. As they grow, their prostheses must be reassessed and replaced about every six months.
+
+About 65% of Gaza’s population lives in tents and makeshift shelters. Winter has made an already inaccessible environment even more dangerous. Flooding and sewage now prevent many people with disabilities from moving around their shelters, even to reach a toilet or other basic services. In these conditions, prostheses wear out around 30% faster and need replacing about every two years.
+
+Amputations make up less than 3% of all conflict-related injuries in Gaza. Tens of thousands of other people, with other injuries and chronic conditions, also need rehabilitation, which underlines the urgent need to scale-up services. Yet several factors continue to hold the expansion back.
+
+Restrictions on the entry of rehabilitation supplies remain a major barrier. Some key raw materials for making prostheses and orthoses have not been allowed into Gaza. Without new supplies of plaster powder, prosthetic and orthotic production could stop entirely within three months. Equipment for inpatient rehabilitation, such as exercise equipment, has also been blocked. As a result of supply shortage, only 21% of patients with new amputations since October 2023 (572 of 2,758) have been fitted with a permanent prosthesis by December 2026. Inpatient rehabilitation beds have increased from 140 to 203, but waiting lists remain long. Ongoing shortages and the deregistration of key rehabilitation organizations continue to disrupt services.
+
+The shortage of prosthetic and orthotic professionals is another major obstacle. At least 52 specialists are needed, but only one fully qualified prosthetist/orthotist is working in Gaza, alongside seven associate-level technologists and two retirees who have returned to service. Together, they can only produce around 1500 devices a year, against an estimated annual need of more than 7800 prostheses and orthoses.</description>
+      <guid isPermaLink="false">https://reliefweb.int/report/occupied-palestinian-territory/situational-analysis-patients-amputation-gaza-strip-december-2026</guid>
       <category>ft:ok</category>
-      <pubDate>Sun, 20 Dec 2026 23:38:21 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 23:45:26 +0000</pubDate>
       <source url="https://reliefweb.int/updates/rss.xml">ReliefWeb - Updates</source>
     </item>
     <item>
@@ -359,92 +421,6 @@ On December 19, Zelenskyy said the planned truces represented a "good chance" fo
       <category>ft:ok</category>
       <pubDate>Sun, 20 Dec 2026 11:12:44 +0000</pubDate>
       <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
-    </item>
-    <item>
-      <title>Statement by OCHA Sudan on deadly drone strikes in Nyala</title>
-      <link>https://reliefweb.int/report/sudan/statement-ocha-sudan-deadly-drone-strikes-nyala</link>
-      <description>Country: Sudan
-
-Source: UN Office for the Coordination of Humanitarian Affairs
-
-Please refer to the attached file.
-
-(Khartoum, 20 December 2026) OCHA is deeply alarmed by reports of deadly drone strikes on 19 December in Nyala, South Darfur State, that reportedly killed dozens of civilians and injured hundreds more.
-
-A drone strike hit a market in Derig displacement camp, while another reportedly killed several young people playing football.
-
-These were civilians going about their daily lives in a place where many had sought safety after fleeing conflict, only to face further violence.
-
-The escalating use of drones across Sudan is taking an increasingly devastating toll on civilians.
-
-International humanitarian law must be respected. Civilians and civilian infrastructure must be protected at all times. People fleeing violence must be able to find safety, not face further threats to their lives.
-
-***
-
-For more information, please contact: Dan Teng’o, dan.tengo@un.org; +249 91 253 2791</description>
-      <guid isPermaLink="false">https://reliefweb.int/report/sudan/statement-ocha-sudan-deadly-drone-strikes-nyala</guid>
-      <category>ft:fail</category>
-      <pubDate>Sun, 20 Dec 2026 09:02:03 +0000</pubDate>
-      <source url="https://reliefweb.int/updates/rss.xml">ReliefWeb - Updates</source>
-    </item>
-    <item>
-      <title>Afghanistan: Humanitarian Access Snapshot (November 2026)</title>
-      <link>https://reliefweb.int/report/afghanistan/afghanistan-humanitarian-access-snapshot-november-2026</link>
-      <description>Skip to main content
-
-Afghanistan
-
-Afghanistan: Humanitarian Access Snapshot (November 2026)
-
-- Format
-
-Infographic
-- Source
-- Posted
-- Originally published
-
-Disclaimer
-- UN Office for the Coordination of Humanitarian Affairs
-To learn more about OCHA's activities, please visit https://www.unocha.org/.</description>
-      <guid isPermaLink="false">https://reliefweb.int/report/afghanistan/afghanistan-humanitarian-access-snapshot-november-2026</guid>
-      <category>ft:ok</category>
-      <pubDate>Sun, 20 Dec 2026 07:00:05 +0000</pubDate>
-      <source url="https://reliefweb.int/updates/rss.xml">ReliefWeb - Updates</source>
-    </item>
-    <item>
-      <title>Yemen Market and Trade Bulletin November 2026 - Issued on 20th December 2026</title>
-      <link>https://reliefweb.int/report/yemen/yemen-market-and-trade-bulletin-november-2026-issued-20th-december-2026</link>
-      <description>Country: Yemen
-
-Source: Food and Agriculture Organization of the United Nations
-
-Please refer to the attached file.
-
-SHORT-TERM OUTLOOK AND IMPLICATIONS ON FOOD SECURITY:
-
-Acute food insecurity in Yemen is projected to worsen through early-to-mid 2027 as import dependency, climate shocks, funding shortfalls, and regional spillovers compound renewed conflict. Food Security Agriculture Cluster (FSAC) briefings put humanitarian needs about 18.9 million people—roughly 67% in SBA-controlled areas and 33% in GoY-controlled areas—including over 820,000 households requiring urgent agricultural emergency support. Since July (and intensifying from September across Ta’iz, the western coast, and southern flashpoints), fighting, displacement, and road/maritime disruptions have driven up fuel and freight costs while constraining humanitarian assistance. Combined with measles and cholera risks and humanitarian assistance cuts, prolonged blockade conditions affecting over one million people in Ta’iz and nearby areas since late September pose a credible risk of Famine (IPC Phase 5) without immediate access and scaled-up assistance.
-
-KEY HIGHLIGHTS:
-
-EXCHANGE RATES: Currency stability continued. In GoY-controlled areas, the Yemeni rial held broadly steady in November—trading roughly 4% stronger year-on-year and 10% above its three-year average.
-
-FOOD PRICES: Modest Decline in Key Imported Food Prices. Imported wheat flour and basmati rice prices fell by 2.0% and 2.2% month-on-month, respectively. Sunflower oil edged down 1.0%, while kidney bean prices ticked up slightly by 0.7%.
-
-MINIMUM FOOD BASKET (MFB): Food basket costs eased slightly. The minimum food basket edged down 1.2% month-on-month, yet remained 13.4% above a year earlier—keeping household food affordability under strain.
-
-FOOD AND FUEL IMPORTS: Wheat Imports Rebound as Southern Ports’ Fuel Arrivals Drop. Recorded wheat and flour imports rose 19.8% nationally, driven by a rebound in arrivals at southern ports. Over the same period, combined recorded petrol and diesel arrivals at southern ports fell 30.2%, while petrol and diesel import data for northern ports remained unavailable.
-
-FUEL PRICES: Fuel Prices Climb Further Above Last Year’s Levels. Diesel and petrol prices rose 3.5% and 5.1% month-on-month, respectively, staying roughly 59% and 50% above year-ago levels.
-
-TERMS OF TRADE (ToT): Wage Terms of Trade Improve, Yet Purchasing Power Lags. Agricultural and casual labor-to-wheat-flour terms of trade rose by 16.4% and 10.9%, respectively. Even so, casual labor purchasing power remained 16.7% below last year’s levels, with employment opportunities still constrained across conflict-affected areas.
-
-CASUAL LABOR WAGE RATES: Mixed Gains in Agricultural and Casual Labor Wages. Agricultural and casual labor wages rose 14.1% and 8.7% month-on-month, respectively. Year-on-year, agricultural wages stood 16.8% higher, while casual wages remained 4.6% below last year’s levels.
-
-LIVESTOCK PRICES: Small Ruminant Prices Dip Slightly, Remaining Above Multi-Year Averages: Goat and sheep prices fell by 2.8% and 2.0% month-on-month, respectively. Year-on-year, goat prices stood 2.9% lower while sheep prices were 1.5% higher, with both remaining above their three-year averages.</description>
-      <guid isPermaLink="false">https://reliefweb.int/report/yemen/yemen-market-and-trade-bulletin-november-2026-issued-20th-december-2026</guid>
-      <category>ft:ok</category>
-      <pubDate>Sun, 20 Dec 2026 06:27:52 +0000</pubDate>
-      <source url="https://reliefweb.int/updates/rss.xml">ReliefWeb - Updates</source>
     </item>
     <item>
       <title>US Intelligence Links Russia's GRU To Deadly Blasts At Serbian Arms Plant</title>
@@ -1369,31 +1345,6 @@ Our IcePiercer® product is designed for higher-density computing environments w
       <category>ft:ok</category>
       <pubDate>Fri, 18 Dec 2026 19:44:00 +0000</pubDate>
       <source url="https://breakingdefense.com/feed/">Breaking Defense</source>
-    </item>
-    <item>
-      <title>Tchad - Rapport de situation Lac n°3 (30 novembre 2026)</title>
-      <link>https://reliefweb.int/report/chad/tchad-rapport-de-situation-lac-ndeg3-30-novembre-2026</link>
-      <description>Country: Chad
-
-Source: UN Office for the Coordination of Humanitarian Affairs
-
-Please refer to the attached file.
-
-FAITS SAILLANTS
-
-Choléra : Aucun nouveau cas ni décès signalé depuis le 18 novembre. Malgré cette accalmie, la surveillance communautaire, la prévention et l’accès rapide aux soins restent prioritaires, notamment à Liwa et Isseirom, les deux derniers foyers actifs présentant des taux élevés de contamination et de létalité.
-
-Arrivées en provenance du Niger : 1 761 personnes (284 ménages) ont été enregistrées à Al Djazira, dans le département de Daboua, à la suite de l’ordre de quitter le Niger d’ici au 31 décembre 2026. Les arrivées se poursuivent et les besoins en eau potable et en latrines restent prioritaires.
-
-Déplacements et besoins humanitaires : L’insuffisance des financements limite l’assistance aux 75 210 personnes déplacées internes depuis mai 2026, particulièrement en matière de protection, de santé, de nutrition, d’eau, d’hygiène et d’assainissement (EHA), d’abris et de sécurité alimentaire.
-
-Insécurité et accès humanitaire : Les attaques attribuées aux groupes armés non étatiques (GANE) contre des civils dans les départements de Fouli et de Kaya, ainsi que la poursuite des opérations militaires dans les zones insulaires, accentuent les contraintes d’accès humanitaire. Bien qu’aucun ciblage direct des acteurs humanitaires ne soit établi, l’insécurité sur certains axes routiers expose les équipes à des risques indirects.
-
-Réponse d’urgence : En novembre, le Mécanisme de réponse rapide (RRM) a assisté 15 100 personnes sur sept sites, notamment en vivres, transferts monétaires, articles ménagers essentiels et petits ruminants. Des besoins importants persistent en EHA, protection et éducation. Au 26 novembre, 4 des 16 alertes RRM restaient à valider, avec un risque de dépassement du délai d’éligibilité d’ici fin décembre.</description>
-      <guid isPermaLink="false">https://reliefweb.int/report/chad/tchad-rapport-de-situation-lac-ndeg3-30-novembre-2026</guid>
-      <category>ft:ok</category>
-      <pubDate>Fri, 18 Dec 2026 19:05:55 +0000</pubDate>
-      <source url="https://reliefweb.int/updates/rss.xml">ReliefWeb - Updates</source>
     </item>
     <item>
       <title>US-Brazil trade has more potential than tariffs suggest</title>
@@ -2376,27 +2327,6 @@ For deployments that cannot update yet, Corgea suggests removing unneeded option
       <category>ft:ok</category>
       <pubDate>Fri, 18 Dec 2026 11:13:35 +0000</pubDate>
       <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-    </item>
-    <item>
-      <title>Deloitte data breach exposed info of nearly 390,000 employees</title>
-      <link>https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/</link>
-      <description>Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack.
-The company sent breach notification letters to affected employees on Friday, saying that it detected the breach on September 21 and that the stolen data has not been misused or leaked online.
-"On September 21, 2026, we identified an incident occurring that day in which an unauthorized third party gained access to certain internal data relating to personnel payroll records," the accounting and consulting giant said.
-"Upon discovery, we took immediate steps to block the unauthorized access and launched an investigation of the incident with the support of leading outside cybersecurity experts. Deloitte also notified law enforcement officials."
-In a filing with the Office of the Texas Attorney General (first flagged by BreachTally on Tuesday), Deloitte said the breach affected 389,450 individuals, including 37,296 Texans.
-The exposed information includes affected employees' names, Social Security numbers, dates of birth, compensation information, and financial account and bank routing numbers, or corporate credit card numbers (without the expiration date or security code).
-When asked for more details regarding the attack, Managing Director Jonathan Gandal told BleepingComputer that the data breach affects only the internal personnel payroll records of Deloitte's US arm, that the incident has been reported to regulatory and law enforcement authorities, and that "no clients or client systems were affected."
-"Upon learning of the incident, we immediately investigated the incident, blocked further unauthorized activity, contained the incident, and notified law enforcement," Deloitte added. "We also took remediation steps designed to enhance our cybersecurity safeguards against future cyber threats."
-Deloitte has yet to attribute the security breach, and no extortion gang or ransomware operation has claimed the attack.
-Founded in 1845, Deloitte is now a multinational corporation with nearly 500,000 employees, providing audit, consulting, tax, and advisory services to over 9,000 US companies and almost 90% of the Fortune 500.
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-Bring your questions and get candid insights!
-Register and ask your question</description>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/</guid>
-      <category>ft:ok</category>
-      <pubDate>Fri, 18 Dec 2026 10:20:40 +0000</pubDate>
-      <source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
     </item>
     <item>
       <title>The shocking methane math of the data center boom</title>
@@ -5437,6 +5367,106 @@ A notable case in the balance between resource sovereignty and implementation ch
       <category>ft:ok</category>
       <pubDate>Tue, 15 Dec 2026 14:49:44 +0000</pubDate>
       <source url="https://www.geopoliticalmonitor.com/feed/">Geopolitical Monitor</source>
+    </item>
+    <item>
+      <title>Apple Patches December 2026, (Tue, Dec 15th)</title>
+      <link>https://isc.sans.edu/diary/rss/33626</link>
+      <description>Apple today released another update across its entire OS ecosystem. This update fixes 331 different vulnerabilities. None of the vulnerabilities are labeled as already exploited.</description>
+      <guid isPermaLink="false">https://isc.sans.edu/diary/rss/33626</guid>
+      <category>ft:fail</category>
+      <pubDate>Tue, 15 Dec 2026 13:33:19 +0000</pubDate>
+      <source url="https://isc.sans.edu/rssfeed.xml">SANS Internet Storm Center, InfoCON: green</source>
+    </item>
+    <item>
+      <title>Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT</title>
+      <link>https://securelist.com/tr/valleyrat-targets-belarus/122281/</link>
+      <description>Introduction
+
+In October 2026, while monitoring active threat groups, we spotted a suspicious infection chain: phishing over Telegram followed by the deployment of ValleyRAT, a remote access Trojan typically linked to the Silver Fox group.
+
+What stands out is where the victim is located. Earlier Silver Fox campaigns hit several Asian countries and Russia; this time, the victim was in Belarus.
+
+The infection starts with a phishing message on Telegram. The message contains a ZIP archive with a malicious shortcut (LNK) file. When opened, the shortcut runs an obfuscated PowerShell command that kicks off the first stage of the infection. The initial payload then gains persistence in the compromised system and starts a multi-stage download process that ends with ValleyRAT being deployed.
+
+Interestingly, we found a similar infection chain on victim hosts in China, though we saw no Telegram phishing in those cases. This suggests the same multi-stage loading scheme may be used across regions and with different initial access vectors.
+
+Technical details
+
+Telegram phishing
+
+Using Telegram as a delivery channel fits Silver Fox’s known TTPs. The group has previously been reported to contact victims through messaging apps such as Telegram, WeChat, QQ, and WhatsApp, and to spread malware through those same apps.
+
+In the case we investigated, the infection began when the victim opened a malicious archive received on Telegram, named “срочный заказ на закупку.zip” (“urgent purchase order.zip”). The archive contained a malicious LNK file that, when opened, runs obfuscated PowerShell code to download and install the initial payload.
+
+Initial payload delivery
+
+The PowerShell code is obfuscated with reversed strings:
+
+Obfuscated PowerShell code
+
+Deobfuscated PowerShell code
+
+The code downloads the malicious archive Yonhu-55.zip from the C2 server at 82.23.246[.]75, extracts it to $env:APPDATA\Adobe\, and runs these executables:
+
+$env:APPDATA\Adobe\chgport.exe
+
+$env:APPDATA\Adobe\vmtoolsd.exe
+
+DLL sideloading
+
+The archive contains many files, most of which are icons. The attackers most likely added them to complicate analysis during incident response.
+
+Contents of the Yonhu-55.zip archive
+
+The files of interest are as follows:
+
+chgport.exe: a legitimate signed component of Tonghuashun software (elf.exe) from Hithink RoyalFlush Information Network Co., Ltd. The attackers use it to sideload the malicious LoggerCollector.dll module.
+
+LoggerCollector.dll (MD5 C49E92F2C497DF4D60E9C20077A0124A): a malicious module that loads shellcode from the BBC.bin file and executes it in memory.
+
+BBC.bin (PW.bin in some cases): a file containing encrypted shellcode that loads the Silver Fox backdoor.
+
+vmtoolsd.exe: a legitimate VMware Tools process signed by VMware, Inc. The attackers use it to sideload the malicious gmodule-2.0.dll.
+
+gmodule-2.0.dll (MD5 BAE3B3B21B3BC5D97D8EC37E2D897379): a malicious module that sets up persistence for LoggerCollector.dll by adding chgport.exe to autorun.
+
+Gaining persistence
+
+When launched, vmtoolsd.exe, which is vulnerable to DLL sideloading, loads the malicious gmodule-2.0.dll. The module’s main job is to add chgport.exe to autorun via the registry.
+
+Registry_key: "SOFTWARE\Microsoft\Windows\CurrentVersion\Run"
+Registry_value_name: "ChgUpSvc"
+Registry_value: "[current_directory]\chgport.exe"
+
+The registry value name varies from sample to sample. In the example above, it’s ChgUpSvc.
+
+The malicious loader
+
+When chgport.exe runs, it loads LoggerCollector.dll into memory. The library then loads shellcode from BBC.bin, decrypts it using XOR with the key 0x14, and injects it into rundll32.exe through process hollowing. The file name in the LoggerCollector.dll code is obfuscated and assembled piece by piece.
+
+How LoggerCollector.dll builds the BBC.bin file name
+
+BBC.bin shellcode</description>
+      <guid isPermaLink="false">https://securelist.com/tr/valleyrat-targets-belarus/122281/</guid>
+      <category>ft:ok</category>
+      <pubDate>Tue, 15 Dec 2026 08:48:06 +0000</pubDate>
+      <source url="https://securelist.com/feed/">Securelist</source>
+    </item>
+    <item>
+      <title>Under Prabowo, Indonesia’s Foreign Policy is Failing</title>
+      <link>https://warontherocks.com/under-prabowo-indonesias-foreign-policy-is-failing/</link>
+      <description>Join War on the Rocks and gain access to content trusted by policymakers, military leaders, and strategic thinkers worldwide.
+Mohammad Hatta, Indonesia’s first vice president, described his country’s foreign policy during the Cold War as “rowing between two reefs.” Successive leaders, including President Prabowo Subianto, have repeated Hatta’s guiding mantra of a “free and active” (bebas aktif) Indonesia as the country navigates a new era of great power competition between the United States and China. But under Prabowo’s leadership, Jakarta’s foreign policy can better be described as “unfree and reactive.”
+Since taking office in 2024, Prabowo has centralized political power and taken a more active role in Jakarta’s foreign affairs. He recently appointed a career diplomat to the role of foreign minister, replacing political loyalist Sugiono, who retains the position of Coordinating Minister for Human Development and Cultural Affairs. While the appointment of Arrmanatha Nasir, a career diplomat, instilled confidence among Indonesia’s diplomatic community, it remains to be seen how much authority the new foreign minister will wield in practice. Prabowo is simultaneously responding to multiple domestic political crises, including the recent resignation of Vice President Gibran Rakabuming Raka, a currency crisis, a contracting stock market, and MSCI’s recent threat to downgrade Indonesia’s market rating.
+For the past two years there has been a common refrain in Jakarta that Prabowo is the foreign minister. Unlike his predecessor Joko Widodo, Prabowo relishes overseas travel and sees himself as a visionary dealmaker. However, far from tactful hedging, his overactive diplomacy has eroded Indonesia’s freedom to maneuver by rushing to secure imbalanced or shortsighted agreements with the great powers.
+With each instance that Jakarta grants some seemingly minor concession to one of the two superpowers, the other comes to expect something in return to restore balance. As a result, Indonesia is gradually ceding autonomy over its foreign affairs and now finds itself reacting to external pressures instead of crafting a proactive and independent foreign policy to navigate a turbulent world. This reactive and conciliatory cycle holds lessons for other middle powers navigating great power competition.
+According to new data from the Lowy Institute’s 2026 Asia Power Index, a project I lead, Indonesia’s diplomatic influence dropped by the largest margin of any Southeast Asian country. Experts surveyed about leaders’ foreign policy effectiveness at both a regional and global level were critical of Prabowo’s handling of foreign policy, which they saw as incoherent and undermining Indonesia’s nonaligned status. As a result, among 27 countries, Indonesia fell two places to seventh, below Australia, India, and South Korea. While perceptions are subject to change year to year and do not reflect hard power, they influence the way other states behave and therefore shape the balance of power.
+Several recent examples underscore the deleterious impact that Prabowo’s efforts to woo the great powers have had on Indonesia’s nonaligned foreign policy. In January, Prabowo signed onto the Trump administration’s proposed Board of Peace during a trip to Davos. In the following month, he offered up to 8,000 Indonesian peacekeeping forces to assist with stabilization efforts in Gaza. While Prabowo secured deputy command of the Gaza stabilization force, it came at a cost to his political standing.
+The gesture quickly drew domestic backlash, given Indonesians’ longtime support for Palestinian statehood and vehement opposition to U.S. support for Israel.</description>
+      <guid isPermaLink="false">https://warontherocks.com/under-prabowo-indonesias-foreign-policy-is-failing/</guid>
+      <category>ft:ok</category>
+      <pubDate>Tue, 15 Dec 2026 08:30:22 +0000</pubDate>
+      <source url="https://warontherocks.com/feed/">War on the Rocks</source>
     </item>
   </channel>
 </rss>
