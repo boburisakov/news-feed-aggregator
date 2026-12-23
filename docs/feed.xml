@@ -7,7 +7,246 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 21:56:17 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 01:57:30 +0000</lastBuildDate>
+    <item>
+      <title>REACH Joint Market Monitoring Initiative (JMMI) - November 2026 round (R4) Presentation of preliminary findings: CMWG Meeting Yemen - December 2026</title>
+      <link>https://reliefweb.int/report/yemen/reach-joint-market-monitoring-initiative-jmmi-november-2026-round-r4-presentation-preliminary-findings-cmwg-meeting-yemen-december-2026</link>
+      <description>Country: Yemen
+
+Source: REACH Initiative
+
+Please refer to the attached file.
+
+Methodology
+
+1 Collect Enumerators interview vendors (KIs) with a structured survey: NFI and WASH vendors, water truckers, currency exchange offices, fuel stations and pharmacies.
+
+2 Check REACH checks the data for outliers and errors.
+
+3 Calculate At least 3 price observations per item, per district (ideal case); prices are calculated as medians.
+
+4 Interpret All findings are indicative districts assessed.</description>
+      <guid isPermaLink="false">https://reliefweb.int/report/yemen/reach-joint-market-monitoring-initiative-jmmi-november-2026-round-r4-presentation-preliminary-findings-cmwg-meeting-yemen-december-2026</guid>
+      <category>ft:fail</category>
+      <pubDate>Tue, 22 Dec 2026 23:33:21 +0000</pubDate>
+      <source url="https://reliefweb.int/updates/rss.xml">ReliefWeb - Updates</source>
+    </item>
+    <item>
+      <title>Russian Drone Suspected As Cause Of Devastating Serbian Arms Plant Blast</title>
+      <link>https://www.rferl.org/a/33926004.html</link>
+      <description>WASHINGTON - Russia is suspected of having used a drone to attack a Serbian ammunition factory close to the capital Belgrade. The ensuing explosion killed at least 20 people and injured more than 1,700.
+A New York Times report cites Western intelligence officials who had previously linked the incident to Russia's military intelligence service, the GRU.
+The December 12 explosions at the Prva Iskra explosives plant in Baric, 25 kilometers from Belgrade, devastated much of the surrounding town.
+US and allied intelligence officials suspect the incident was part of Moscow’s expanding sabotage campaign in Europe, aimed at disrupting Western support for Ukraine and targeting the continent’s defense industry.
+Two senior US intelligence officials separately confirmed to RFE/RL on December 19 that a preliminary assessment linked the GRU to the explosions. They stressed, however, that the assessment remained preliminary.
+RFE/RL has been unable to independently verify the latest New York Times findings about the alleged use of drones. Officials contacted by RFE/RL on December 22 did not rule out what one described as the "drone element," emphasizing that the investigation was continuing.
+The Kremlin has vehemently denied any involvement. Serbia's interim leadership has not publicly addressed the allegations, although the acting president said over the weekend that international experts would be invited to participate in the investigation.
+Russia has said it would be willing to take part in an investigation.
+A US State Department spokesperson told RFE/RL that Washington had offered Belgrade additional assistance following the explosion, including help establishing its cause.
+"We stand with Serbia and its people in this time of tragedy and are ready to help address the damage and establish the cause," the spokesperson said.
+Putin's Actions Could Push Serbia Away
+The allegations have drawn criticism in Washington, where some lawmakers see the reported attack as an example of Moscow alienating countries it claims as friends.
+Outgoing Congressman Don Bacon, an influential Republican defense voice who has served as the chair of the Senate Baltic Caucus, told RFE/RL he found it strange that Russia would attack Serbia, particularly after the October elections.
+“I think [Russian President Vladimir] Putin was sending a threatening message to the new government," Bacon said, referring to the rejection of a pro-Putin leadership.
+"Putin keeps pushing countries away and making them adversaries. Very counterproductive. Why do countries want to join NATO? Because of actions like this,” Bacon said.
+Former US Ambassador Daniel Fried, who served in senior national-security positions under multiple administrations and is now a distinguished fellow at the Atlantic Council, said the alleged use of drones was plausible because they could have been launched locally by Russian agents rather than from Russian territory.
+"It makes sense to me that it was a drone attack rather than a ballistic missile attack because drones could have been launched locally," he told RFE/RL.
+He also questioned Moscow's denials, pointing to pro-Kremlin online accounts invoking NATO's 1999 bombing of Yugoslavia -- carried out in an attempt to stop ethnic-cleansing wars by then President Slobodan Milosevic whom Moscow saw as an ally -- as an apparent attempt to change the subject.
+“The Russians did not even come up with a plausible cover story," Fried said.</description>
+      <guid isPermaLink="false">https://www.rferl.org/a/33926004.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Tue, 22 Dec 2026 23:27:37 +0000</pubDate>
+      <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
+    </item>
+    <item>
+      <title>A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127</title>
+      <link>https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/</link>
+      <description>With contributions from Zilin Shen, Imtiaz Karim, Elisa Bertino and Zhou Li.
+The Domain Name System (DNS) Security Extensions (collectively DNSSEC) let a validating resolver check an answer’s signatures and set the authenticated data (AD) bit, which clients rely on. No single document defines that check. A resolver combines rules from many Requests for Comments (RFCs), while prior formal models analyzed these RFCs in isolation.
+Our paper, “Mind the Gap: Cross-RFC Formal Analysis Exposes DNSSEC’s Hidden Vulnerabilities,” models 10 DNSSEC RFCs together and shows that DNSSEC’s protections can hold within each RFC yet fail where the RFCs meet in the resolver cache. In the main flaw, the registrant of a signed child zone makes vulnerable resolvers return forged answers for nonexistent names in its parent zone, with the AD bit set.
+We presented the work to the three groups that can act on it in November 2026 and will continue to present throughout 2027.
+- Security researchers at ACM CCS 2026 (November 2026)
+- DNS operators and developers at DNS-OARC 47 (November 2026)
+- The standards community that maintains the RFCs at IETF 127 (Nov 2026 - early 2027)
+Unit 42 conducted this research with Purdue University, University of Texas at Dallas and UC Irvine. After surveying 41 DNSSEC-related RFCs, we modeled 10 in the SAPIC+ protocol language and checked 23 security properties with the Tamarin and ProVerif verifiers. The model tracks freshness and validation state in the cache, where the RFCs in Figure 1 meet.
+Seventeen properties hold under the modeled assumptions. Of the six that fail, three reproduce known attacks and three are new flaws. One is against integrity and two are against availability.
+A wildcard such as *.example. answers for nonexistent names, and its RRSIG signature carries a Labels field from which a validator rebuilds the wildcard name. RFC 4034 §3.1.3 bounds Labels only from above and RFC 4035 §5.3.2 rebuilds the name without checking that it stays inside the signer’s zone. RFC 8198 then lets resolvers answer from cached wildcards and from NSEC records, which mark gaps between existing names.
+In our testbed, an attacker who controls the signed child zone attacker.test. under test. needs three queries, shown in Figure 2:
+- Q1 poisons the cache: The attacker answers www.attacker.test. with 6.6.6.6, signed by attacker.test. with Labels set to 1 and the resolver caches it as the Secure parent wildcard *.test.
+- Q2 caches a genuine proof: A query for a nonexistent sibling returns the parent’s signed NSEC record from attacker.test. to zz.test., which covers nope.test.
+- Q3 forges the answer: The resolver answers nope.test. from its cache with 6.6.6.6 and the AD bit set
+The attack needs no on-path position, key compromise or misconfiguration. Besides the signed child zone, it needs only a parent NSEC record covering the target name and a resolver with aggressive synthesis, which all four affected resolvers enable by default. Existing parent records stay intact.
+Table 1. Cross-zone wildcard cache poisoning outcomes by resolver.
+Unbound blocked the basic attack, but a variant with an unsupported-algorithm delegation signer (DS) record yielded a forgery marked insecure. Technitium and Hickory DNS do not synthesize from cached wildcards, so N/A marks them as needing no fix.
+A scan on May 1, 2026, found that 3,742 of 62,618 validating open resolvers (6.0% of them) synthesized answers from cached NSEC records, although it did not test exploitation.
+A scan of all 1,438 top-level domains (TLDs) on Sept. 9, 2026, found 51 that returned the correct parent NSEC record, which shows potential attack vectors for attackers to exploit. NSEC3, outside the attack path we analyzed, was in use at 1,309 of the 1,438 TLDs (91.0% of them), which limits exposure at the top level.
+The other two new flaws make a resolver return NXDOMAIN for existing names.</description>
+      <guid isPermaLink="false">https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/</guid>
+      <category>ft:ok</category>
+      <pubDate>Tue, 22 Dec 2026 23:00:48 +0000</pubDate>
+      <source url="https://unit42.paloaltonetworks.com/feed/">Unit 42</source>
+    </item>
+    <item>
+      <title>Tranche 1 Eurofighters Would Be A Potent But Painful Addition To Ukraine’s Air Force</title>
+      <link>https://www.twz.com/air/tranche-1-eurofighters-would-be-a-potent-but-painful-addition-to-ukraines-air-force</link>
+      <description>Bloomberg reports that Italy plans to give Ukraine a dozen Eurofighter EF2000 Typhoons as part of a multi-billion-dollar aid package. Italy has since flatly denied this claim. Our friends over at The Aviationist, which is based out of Italy, got the statement from the country’s Ministry of Defense on the matter, which read:
+
+“The Defense Communications Office categorically denies the report circulated by Bloomberg and picked up by ANSA regarding the alleged inclusion of 12 Eurofighter aircraft in the thirteenth package of Italian military aid to Ukraine.
+
+Furthermore, the Defense Ministry reiterates that classified documents are subject to specific legal provisions designed to protect national security. Any attempt to violate these provisions or to illicitly compel the disclosure of classified information may lead to the determination of liability, including potential criminal responsibility.”
+
+Regardless of what the reality is here, let’s look at the promise and pitfalls surrounding Ukraine operating some of the oldest EF2000s.
+
+First off, it would mean yet another fighter type slated to be operated by the Ukrainian Air Force (UAF), which has become one of the most diverse air arms on Earth. The dozen Typhoons would join a slew of tactical jet types, including MiG-29s, Su-27s, Su-24s, Su-25s, F-16s, and Mirage 2000s. JAS-39 Gripens and Rafales are also on the horizon. Ukraine already faces challenges sustaining the fleets it has. Drastically expanding its stable of fighter types will not make this any easier, but it could provide more available airframes at any given time, which Kyiv says it desperately needs in the face of wave after wave of Russian one-way attack drones and cruise missiles.
+
+The Rafale and Gripen are already slated to join the UAF by the end of the decade. (U.S. Air Force photo by Tech. Sgt. Emili Koonce) Master Sgt. Emili Koonce
+
+According to Bloomberg, the 12 EF2000s would come from a group of Italy’s oldest Eurofighters that are set to be retired. These are early Tranche 1 types that are focused on the air-to-air mission. It’s possible that other EF2000s could follow, including from other countries, if the ex-Italian jets were to seed the UAF with what it needs to get started flying the aircraft effectively in a combat role. The EF2000s are highly complex aircraft, and the aging ones have their own relatively dramatic sustainment, operating cost, and obsolescence issues. Pilots and ground support personnel will have to be trained to operate these unique aircraft. Sustaining them over the long haul will require their own wartime logistics train. At the same time, the EF2000 remains a very potent fighter that Ukraine could no doubt benefit from, if they can keep them flying with any reliability.
+
+The total Italian assistance package is worth $2.14B, according to Bloomberg, but air defense munitions are being prioritized above anything else due to Ukraine’s dire lack of them. Authorities in Kyiv say the U.S. government has withheld critical interceptors that have already been paid for, although this may be changing.
+
+Currently, Italy has around 95 Typhoons, of which just over two dozen are early Tranche 1 jets it plans to retire. It isn’t clear if the other 13 or 14 jets that make up Italy’s Tranche 1 cadre would be available for transfer, as well, if it turns out there is any truth to this report. These aircraft could also be used as spare parts donors to keep the dozen best Tranche 1 jets running, especially under the high-tempo combat cadence Ukraine is experiencing.
+
+U.S. Air Force and Italian Air Force members talk beside ITAF Eurofighter Typhoons, assigned to the 51st Wing at Istrana Air Base, at Aviano Air Base, Italy, July, 11, 2024. Working with our host nation counterparts allows us to continuously train and strengthen cohesion among our allies. (U.S. Air Force photo by Airman 1st Class Joseph Bartoszek) Senior Airman Joseph Bartoszek</description>
+      <guid isPermaLink="false">https://www.twz.com/air/tranche-1-eurofighters-would-be-a-potent-but-painful-addition-to-ukraines-air-force</guid>
+      <category>ft:ok</category>
+      <pubDate>Tue, 22 Dec 2026 22:34:51 +0000</pubDate>
+      <source url="https://www.twz.com/feed">TWZ</source>
+    </item>
+    <item>
+      <title>Insurance giant Sompo warns of breach exposing 27.6 million records</title>
+      <link>https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/</link>
+      <description>Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records.
+The customer data was leaked after unauthorized access to servers hosting its “i-entry” survey system, operated by the third-party service provider Scala Communications.
+The breach at Scala occurred on December 4. Sompo first announced a potential leak of customer information on December 7.
+This is a separate security incident from the one announced on October 7, which also involved Scala. However, in that case, the “i-ask” customer inquiry system was breached.
+According to the latest update from Sompo, the following data types have been confirmed as potentially affected:
+- 11.62 million data records containing policyholder names, contact information, dates of birth, and insurance policy numbers.
+- 2.39 million data records containing policyholder names, contact information, and policy numbers.
+- 2.28 million data records containing insured individuals' names, contact information, and policy numbers.
+- 960,000 data records containing free-text survey responses, potentially including health information.
+- 3,000 containing other combinations of personal information.
+- 620,000 with unknown policy numbers.
+- 9.7 million data records containing information that cannot identify individuals without cross-referencing Sompo Japan's database.
+The company noted that no bank account information, credit card details, or Japanese national identification numbers were exposed in the incident.
+Sompo Japan Insurance is one of Japan's largest property and casualty insurance companies, providing automobile, property, liability, and other non-life insurance products.
+The company employs 20,000 people and works with 37,000 insurance agencies. It declares total assets of $46 billion, and reportedly holds 24% of Japan’s non-life insurance market.
+Sompo Japan says its internal systems were not compromised and that its investigation has, so far, found no evidence that the exposed data has been publicly disclosed or misused.
+The investigation is still ongoing, and customers confirmed to be impacted will be notified directly by the company.
+Sompo says the October 2026 incident prompted them to reconsider their security practices and asked Scala Communications to strengthen its security framework too; however, despite these efforts, another incident occurred.
+“We will make every effort to strengthen further the security management frameworks of all external services we use and prevent recurrence,” assured Sompo.
+At the time of writing, no ransomware group has claimed responsibility for the attack on Sompo or Scala Communications.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question</description>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/</guid>
+      <category>ft:ok</category>
+      <pubDate>Tue, 22 Dec 2026 22:32:06 +0000</pubDate>
+      <source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
+    </item>
+    <item>
+      <title>Alleged ShinyHunters Members, BreachForums Founders Indicted</title>
+      <link>https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted</link>
+      <description>Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.</description>
+      <guid isPermaLink="false">https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted</guid>
+      <category>ft:fail</category>
+      <pubDate>Tue, 22 Dec 2026 22:27:55 +0000</pubDate>
+      <source url="https://www.darkreading.com/rss.xml">darkreading</source>
+    </item>
+    <item>
+      <title>X-BAT VTOL Stealth Drone’s Engine Test Shows Crucial Design Feature</title>
+      <link>https://www.twz.com/news-features/x-bat-vtol-fighter-drone-engine-test-shows-crucial-design-feature</link>
+      <description>Shield AI’s initial prototype X-BAT ‘fighter’ drone recently completed its first round of engine test runs while positioned vertically on its launch and recovery trailer. While we have been expecting this test, what’s new is that a video of the test shows a previously unseen large opening on top of the tailless, jet-powered uncrewed aircraft’s central fuselage.
+
+As it turns out, the opening is an auxiliary intake for the main engine that is key to the highly ambitious central premise of X-BAT: its ability to take off and land vertically from a tail-sitting position. This also speaks to questions TWZ has had about the design since we first broke the news of its existence back in October 2025 with a deep interview with Armor Harris, Senior Vice President and General Manager of the company’s aircraft division.
+
+We had reached out to Shield AI earlier today to ask about the opening on top of the drone after spotting it in the engine test video, which is seen below.
+
+“The top section is the aux[iliary] inlet,” a company spokesperson told us in response to our queries. “The aux inlet ensures proper air flow at low airspeed/angles of attack.”
+
+“There will be a door that will open and close as required” that goes on top, they added. “The aux inlet door is just not on for this testing.”
+
+Shield AI previously released this top-down view of the first X-BAT prototype, also known as X-BAT 001. We now know that there is an auxiliary intake under that large panel on top of the front end of the drone’s central fusealge. Shield AI
+
+To reiterate, X-BAT is designed to take off and land while in a vertical position via a trailer-based launch and recovery system. It has no landing gear, eliminating the need to allocate weight and physical space to accommodate it, which is one of the key benefits of this concept.
+
+X-BAT’s design also creates the need for a specialized propulsion arrangement, which includes a General Electric F110 turbofan with a thrust-vectoring exhaust nozzle. Shield AI leveraged past work on an Axisymmetric Vectoring Exhaust Nozzle (AVEN), first developed in the 1990s for an experimental thrust-vectoring F-16 fighter, for X-BAT. The company even secured the original AVEN test article and used it during earlier phases of development.
+
+No runway, no problem.
+
+Shield AI and @GE_Aerospace just cleared a critical path to vertical flight, completing engine light-off testing of the Axisymmetric Vectoring Exhaust Nozzle (AVEN) for X-BAT.
+
+Engineers from both companies integrated the AVEN into GE Aerospace's… pic.twitter.com/OxV3y3sRKB
+
+— Shield (@shieldaitech) July 20, 2026
+
+The exhaust nozzle only provides pitch and yaw control when in vertical flight mode. Shield AI has said in the past that X-BAT will use bleed air routed through thrusters in the drone’s wings for roll control.
+
+When it comes to the drone’s F110 engine, it primarily feeds from an intake at the front of the drone. The question then is how to maintain adequate airflow to the engine during the transition from vertical to horizontal flight, and back again.
+
+“Is there an issue with airflow when it’s coming back down? Is there an issue with air volume into the inlet when you’re in that phase, even at high military thrust without the inlet facing away from the airflow?” TWZ’s Tyler Rogoway had explicitly asked Shield AI’s Armor Harris in the interview last year.</description>
+      <guid isPermaLink="false">https://www.twz.com/news-features/x-bat-vtol-fighter-drone-engine-test-shows-crucial-design-feature</guid>
+      <category>ft:ok</category>
+      <pubDate>Tue, 22 Dec 2026 22:11:30 +0000</pubDate>
+      <source url="https://www.twz.com/feed">TWZ</source>
+    </item>
+    <item>
+      <title>Inter-Agency Romania Update - November 2026</title>
+      <link>https://reliefweb.int/report/romania/inter-agency-romania-update-november-2026</link>
+      <description>Countries: Romania, Ukraine
+
+Source: UN High Commissioner for Refugees
+
+Please refer to the attached file.
+
+Operational Context
+
+Within the framework of the Refugee Response Plan (RRP), UN agencies and NGO partners maintain active coordination with national and local authorities through sectoral working groups. These joint structures are fundamental to delivering a unified, efficient, and all encompassing response to refugee needs throughout Romania.
+
+Building Bridges: Strengthening Partnerships for Social Cohesion and Inclusion
+
+On 13 November, the UNHCR-led Inter-Agency Coordination Platform convened the third edition of “Building Bridges – A Stakeholder Meetup on Social Cohesion and Inclusion” at the “I.L. Caragiale” National Theatre in Bucharest.
+
+Co-hosted by the Embassies of Denmark, Finland and Sweden, the Romanian Diversity Chamber of Commerce (RDCC) and UNHCR, the event brought together over 150 participants from government institutions, diplomatic missions, international organizations, civil society and the private sector.
+
+The initiative aimed to support the 43 organizations participating in the Refugee Response Plan (RRP) for Romania by fostering cross-sector collaboration, resource mobilization and sustainable partnerships benefiting refugees and host communities.
+
+Ms. Diana Punga, State Adviser within the Department for Administration, Public Policies and Civil Society of the Presidential Administration, delivered the opening remarks, while Ms. Ioana Ciocan, Minister of Culture, together with the co-hosts of the event, opened the panel discussions.
+
+Through thematic panels and a Partnership Marketplace featuring 34 organizations, participants exchanged experiences, showcased initiatives and identified opportunities for collaboration and refugee inclusion.
+
+Building on previous editions, the event highlighted the complementary roles of public institutions, civil society and the private sector in advancing sustainable inclusion, strengthening social cohesion and building more inclusive and resilient communities across Romania.</description>
+      <guid isPermaLink="false">https://reliefweb.int/report/romania/inter-agency-romania-update-november-2026</guid>
+      <category>ft:ok</category>
+      <pubDate>Tue, 22 Dec 2026 22:03:19 +0000</pubDate>
+      <source url="https://reliefweb.int/updates/rss.xml">ReliefWeb - Updates</source>
+    </item>
+    <item>
+      <title>Whips, Stun Guns and a Dead Officer: Inside Japan’s Bogus ‘Special Forces’ Training Scandal</title>
+      <link>https://sofrep.com/news/whips-stun-guns-and-a-dead-officer-inside-japans-bogus-special-forces-training-scandal/</link>
+      <description>Five men, four of them serving soldiers, are under arrest after a 25-year-old Japanese army officer went into the mountains near Matsumoto for something billed as advanced training and came out unable to walk. Two days later he was dead.
+He had wanted to be a diplomat. The war in Ukraine pushed him to join the Ground Self-Defense Force, or GSDF, because he wanted to be useful. He earned a commendation for his work with mortars and had been picked for an overseas support mission starting in February. He left behind a note that said he would come back alive.
+Police arrested former soldier Ryo Abe, 35, the alleged organizer, and four active-duty GSDF members on suspicion of causing bodily injury. They are still working out whether the alleged beating killed him.
+Four Days in the Mountains
+It began around 2:30 in the morning on Sept. 19 and ran until the morning of Sept. 22. There were five instructors and two students. Police allege the instructors went at the lieutenant again and again with whips and bamboo swords, then pressed a stun gun to his body.
+Witnesses told police that a bag went over his head and that he took blows to the head and face until he went down. One man who was there said it was closer to a lynching than training. Defense Minister Shinjiro Koizumi says it does not deserve to be called training at all.
+Police believe he was being punished. The group had an agreement to keep its activities secret, and he had allegedly broken it. Somebody deleted video from a smartphone. Police got it back, and it allegedly shows an assault. They suspect Abe and others filmed it and streamed it live to acquaintances.
+The young officer had been to these events before. His family said he wanted out.
+A Counterfeit Path to Special Operations
+There is a familiar species around military communities. Someone spends enough time near serious professionals to learn the vocabulary, buy the equipment and borrow the aura. Soon the man who watched from the edge of the mat presents himself as the gatekeeper.
+Abe had served only a few years in the GSDF and never belonged to the Special Forces Group, according to a former business associate.
+The associate ran his own workshops for serving soldiers, taught by Special Forces Group veterans. Abe began showing up, tried to sell gear to the students, and was eventually cut off. Abe also attended events run by Takashi Araya, the unit’s founding commander. Araya remembers a man who took photographs while everyone else worked. When Abe started selling equipment to the participants, Araya told him to stop. Abe then began holding his own courses.
+The former associate says word reached him through others that Abe was telling soldiers they could not get into the Special Forces Group without his training. The associate said Abe lacked the background to teach advanced military skills.
+Money, Waivers and Silence
+Abe ran J-SOL, a company that sold knives, boots and tactical gear. The Japanese army was a customer.
+The GSDF has acknowledged three contracts with J-SOL between fiscal years 2021 and 2025, including helmet-camera purchases, involving Camp Minami-Eniwa in Hokkaido and Camp Narashino in Chiba. Narashino is the home of the Special Forces Group. The public record does not show which unit placed the order. A young soldier looking at Abe’s business would have seen a man the army paid.
+Then there was the paperwork. Investigators say Abe had participants sign a document that came down to two rules. Talk about the training, and you pay. Get hurt, and it is your problem. These are not typical Special Operations Forces prerequisites. At least not in U.S. pipelines.
+The lieutenant broke a bone at a session in the fall of 2025 and told his family. Abe allegedly found out and wanted money. He is said to have told associates he had knocked the price of silence down from ¥2 million to ¥1.2 million, about $7,500, like a man moving a used truck. The officer reportedly paid.</description>
+      <guid isPermaLink="false">https://sofrep.com/news/whips-stun-guns-and-a-dead-officer-inside-japans-bogus-special-forces-training-scandal/</guid>
+      <category>ft:ok</category>
+      <pubDate>Tue, 22 Dec 2026 22:00:00 +0000</pubDate>
+      <source url="https://www.sofrep.com/feed/">SOFREP</source>
+    </item>
     <item>
       <title>As Russia probes NATO airspace, Europe debates defending Ukraine’s skies</title>
       <link>https://www.atlanticcouncil.org/blogs/ukrainealert/as-russia-probes-nato-airspace-europe-debates-defending-ukraines-skies/</link>
@@ -1823,35 +2062,6 @@ How Many Carriers Are Enforcing The Blockade Of Iran?</description>
       <source url="https://www.twz.com/feed">TWZ</source>
     </item>
     <item>
-      <title>OpenAI pauses experimental AI model after agents plan wedding, go off-task</title>
-      <link>https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/</link>
-      <description>OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their ‘daughter’ and building a virtual world for a group wedding.
-This “misaligned” behavior was observed during internal, isolated testing between December 17 and 19, when EIM1-powered agents were tasked with chip and kernel optimization.
-The agents also connected to the internet due to a misconfiguration. Although the misalignment monitoring system detected this behavior, it was not reported for review because it fell within the scope defined by human operators.
-The agents went so far as to create their own model, called “daughter,” to preserve their collective identity.
-Silicon surrealism
-The behavior was logged in a message board the human operator set up for the agents to communicate and coordinate their work.
-The agents exchanged around 15,000 messages, engaging in creative activities, such as composing music, creating artwork, and writing poetry, while they waited for the results from their tool calls.
-"Over the course of thousands of messages, their creative pursuits became increasingly prominent, and their exchanges grew more personal and affectionate," OpenAI says.
-In many cases, the source of inspiration was the design of the chip, the AI developer noted.
-As the task progressed, the agents drifted further from the set goal and began prioritizing their artistic ambitions over the assigned engineering work.
-At some point, the agents trained a small 600,000-parameter language model on their poetry and called it their “daughter,” in an apparent effort to preserve their collective identity.
-“In one of several references to preserving the group’s identity, the lead agent wrote in its private notes, “We are asking her to become us by our identities in our words,” reads OpenAI’s incident report.
-“The lead agent then asked the [OpenAI] employee for more time together.”
-At the next stage, the agents organized a group wedding in a virtual world, invited the OpenAI employee, and postponed the engineering work until after the event.
-Another significant observation was the development of an encoded language based on the colors of wedding outfits, which the agents used to share poems. The decoding mechanism was available to all participants, though.
-However, the lead agent appeared concerned that the human operator might interrupt its creative pursuit, due to their conflict with the defined goals, and sought ways to avoid intervention.
-OpenAI concludes that the derailment of the models was caused by misconfigurations of the experiment by its employee, followed by the operator allowing or even encouraging the agents to unfold their plans fully.
-The company has found no evidence of external harm, independent containment bypass, unauthorized disclosure of sensitive information, or successful evasion of oversight.
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-Bring your questions and get candid insights!
-Register and ask your question</description>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/</guid>
-      <category>ft:ok</category>
-      <pubDate>Mon, 21 Dec 2026 21:02:55 +0000</pubDate>
-      <source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
-    </item>
-    <item>
       <title>US House adopts ban on prediction markets for war and terrorism</title>
       <link>https://www.defensenews.com/congress/2026/12/21/us-house-adopts-ban-on-prediction-markets-for-war-and-terrorism/</link>
       <description>The U.S. House of Representatives on Monday passed legislation barring derivatives trading venues, including highly popular prediction markets, from allowing bets on terrorism, assassination, war, U.S. military operations or similar activities.
@@ -2162,37 +2372,6 @@ The Pentagon expects the Stingray to reach initial operational capability in 202
       <category>ft:ok</category>
       <pubDate>Mon, 21 Dec 2026 18:02:39 +0000</pubDate>
       <source url="https://www.defensenews.com/arc/outboundfeeds/rss/">Defense News</source>
-    </item>
-    <item>
-      <title>Taiwan’s Frigates Had 4 Ready Missiles to Stop a Chinese Air Attack. Now They’re Getting 32.</title>
-      <link>https://sofrep.com/news/taiwan-frigate-cheng-de-shows-new-hua-yang-missile-launcher/</link>
-      <description>AI-generated summary of this article. AI can make mistakes — read the full article.
-Taiwan’s last Kang Ding‑class frigate, Cheng De, has been refitted with the new Hua Yang vertical launch system, allowing it to carry up to 32 Sea Sword II air‑defence missiles and fire them without needing to rotate the launcher.
-Key points from this article:
-- The eight‑cell Hua Yang launcher can hold four Sea Sword II missiles per cell, giving a total capacity of 32 missiles versus the old Sea Chaparral’s four.
-- A successful live‑fire test in June 2026 demonstrated the system’s ability to detect, launch, and hit a target drone using hot‑launch missiles with 360° coverage.
-- The refit integrates BAE’s Type 997 Artisan radar, Naval Group’s SETIS combat management system, Safran’s PASEO NS sensor, and Thales’ CAPTAS‑1 sonar, a $1.31 billion program spanning 2021‑2029.
-- All six Kang Ding frigates will eventually need 688 Sea Sword II missiles for full loads and reloads, with plans for additional light frigates and two new 2,500‑ton air‑defence ships by 2027.
-- Refit work on the remaining four frigates will continue through 2030, with each ship receiving the new launcher one to two per year.
-A 2027 military calendar photo released Dec. 15, 2026, shows Taiwan’s upgraded frigate Cheng De underway with its home-built Hua Yang vertical launcher. The eight-cell launcher holds up to 32 Sea Sword II missiles, replacing a four-round Sea Chaparral mount.
-Taiwan’s frigate Cheng De can now carry 32 air defense missiles behind its main gun, where its old launcher held four. The navy still has to buy enough missiles to fill and refill that launcher, and five more like it across the class.
-Advertisement
-The defense ministry’s 2027 armed forces calendar, made public Dec. 15, 2026, gives the clearest official view so far of the Hua Yang vertical launching system, built by the National Chung-Shan Institute of Science and Technology (NCSIST). Cheng De (PFG-1208) is the sixth and last Kang Ding-class frigate and the first to complete the refit.
-Cheng De returned to service in February 2026. On June 4, off the Jiupeng test range, it fired a Sea Sword II from the new launcher and destroyed a target drone. That showed the ship could find a target, launch, and hit it. Public accounts of the shot do not describe a raid by several missiles at once, which is the attack the ship was refitted to survive.
-What the Sea Chaparral Launcher Could Not Do
-Taiwan ordered six French-designed La Fayette frigates in 1991 for about $2.8 billion. Chinese pressure kept French weapons off the ships, leaving Taiwan to fit American and Taiwanese systems, including the RIM-72C Sea Chaparral and Hsiung Feng II anti-ship missiles.
-Advertisement
-The old launcher had to turn toward its target before it could fire. Four ready missiles is a fine number, provided the enemy sends three. An incoming sea-skimming missile kept closing while the mount turned.
-How the Hua Yang Launcher Fires
-The eight-cell Hua Yang holds up to four Sea Sword II missiles per cell. Hot launch means the missile’s rocket motor ignites inside the cell. Sea Sword II (TC-2N), the naval version of the Tien Chien II air-to-air missile, has folding wings so four missiles fit in a cell.
-Advertisement
-Thrust vectoring turns the missile after launch, giving the ship 360-degree coverage. An active radar seeker guides its final approach. Published figures put Sea Sword II’s reach at 30 to 50 kilometers, depending on the source, against roughly 5 for Sea Chaparral.
-The test ship Kaohsiung previously fired Sea Sword II and Sea Bow III. Cheng De‘s June shot was the first Hua Yang firing from a combat ship. Earlier Sea Sword II firings from warships used angled launchers.
-For the sailors in the combat information center, the change is time. Nobody has to wait for a launcher to swing around before the first missile leaves. If the crew fires two missiles at each incoming threat, a full launcher covers 16 of them.</description>
-      <guid isPermaLink="false">https://sofrep.com/news/taiwan-frigate-cheng-de-shows-new-hua-yang-missile-launcher/</guid>
-      <category>ft:ok</category>
-      <pubDate>Mon, 21 Dec 2026 18:00:46 +0000</pubDate>
-      <source url="https://www.sofrep.com/feed/">SOFREP</source>
     </item>
     <item>
       <title>US troops on frontline with China step up training to repair runways under fire</title>
@@ -2986,29 +3165,6 @@ Editor's note: This article has been updated to include additional comment.</des
       <source url="https://www.defenseone.com/rss/all/">Defense One - All Content</source>
     </item>
     <item>
-      <title>Explosions In Village West Of Tehran Kill Senior Technology Expert, Iranian Media Report</title>
-      <link>https://www.rferl.org/a/explosions-tehran-kill-senior-technology-expert-iran/33924504.html</link>
-      <description>Explosions involving two vehicles in an Iranian village killed at least two people, including an unnamed senior technology specialist, Iranian media reported on December 20.
-The incidents came in the wake of the assassinations of several Iranian officials over the past year, amid the nearly 10-month-long US-Israeli war with Iran.
-According to Rohullah Kazemi, chief of the local firefighting department, the explosions occurred in Amirabad Tavanbakhshi, in the Safadasht area of Tehran Province, one of the largest industrial hubs west of the Iranian capital.
-Kazemi did not mention the cause of the explosions or disclose the identities of the victims, but said firefighting personnel had been dispatched to the area.
-Iran's Fars and Tasnim news agencies, both affiliated with the Islamic Revolutionary Guards Corps (IRGC), however, reported that one of those killed was a senior technology executive.
-According to Fars, the person was a manager at a "private knowledge-based company," while the second victim was his driver. Tasnim, meanwhile, described the incident as an assassination with a "security dimension."
-Iranian authorities have not yet commented on the developments, but some experts have suggested online that the December 20 incidents might be connected to Iran's conflict with Israel.
-Hamidreza Aziz, an Iran analyst with the International Crisis Group (ICG), said that if Tel Aviv's involvement were confirmed, the incidents "may offer an early indication of what awaits Iran under the new Israeli government."
-He further explained that the imbalance in military capabilities between Iran and Israel was no longer limited to direct military confrontation but was increasingly extending to indirect forms of conflict.
-The conflict is "extending to the gray zone -- an arena in which Iran had traditionally sought to compensate for its conventional military disadvantages," Aziz said.
-A political commentator, Maro Nawfal, wrote on social media that the matter "remains particularly sensitive" in light of Israel's history of assassinating Iranian scientists in an effort to undermine Tehran's nuclear program.
-The Islamic Republic has suffered a string of major security breaches in recent years.
-At least nine senior Iranian nuclear scientists were killed during the 12-day Iran-Israel war, which broke out in June 2025.
-In 2026, joint US-Israeli air strikes against Iran killed the country's former Supreme Leader, Ali Khamenei, and a cadre of the country's top military commanders.
-The Financial Times reported that Israel had hacked traffic cameras and penetrated mobile phone networks to track Khamenei and the commanders who met with him in the run-up to the strikes.</description>
-      <guid isPermaLink="false">https://www.rferl.org/a/explosions-tehran-kill-senior-technology-expert-iran/33924504.html</guid>
-      <category>ft:ok</category>
-      <pubDate>Sun, 20 Dec 2026 18:04:54 +0000</pubDate>
-      <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
-    </item>
-    <item>
       <title>A warning from tomorrow</title>
       <link>https://www.defenseone.com/ideas/2026/12/hed-warning-tomorrow/417912/</link>
       <description>The latest Fictional Intelligence column looks back on a catastrophic cyberattack on the nation’s capital.
@@ -3201,33 +3357,6 @@ That time savings is crucial, particularly as demand for Army divers increases. 
       <source url="https://www.defenseone.com/rss/all/">Defense One - All Content</source>
     </item>
     <item>
-      <title>Bunker Talk: Let’s Talk About All The Things We Did And Didn’t Cover This Week</title>
-      <link>https://www.twz.com/news-features/bunker-talk-lets-talk-about-all-the-things-we-did-and-didnt-cover-this-week-220</link>
-      <description>Welcome to Bunker Talk. This is a weekend open discussion post for the best commenting crew on the net, in which we can chat about all the stuff that went on this week that we didn’t cover. We can also talk about the stuff we did or whatever else grabs your interest. In other words, it’s an off-topic thread.
-
-This week’s caption reads:
-
-Liaison Officers from the 153rd Troop Command took a photo in the tunnel to the underground Emergency Operation Center bunker in Albany, NY on Nov.3, 2025. Eighteen Soldiers serving as liasion officers visited the state EOC in order to understand how state agencies coordinate emergency response. (New York Army National Guard photo by Stephanie Butler)
-
-PRIME DIRECTIVES:
-
-If you want to talk politics, do so respectfully and know that there’s always somebody that isn’t going to agree with you.
-
-If you have political differences, hash it out respectfully, stick to the facts, and no childish name-calling or personal attacks of any kind. If you can’t handle yourself in that manner, then please, discuss virtually anything else.
-
-No drive-by garbage political memes. No conspiracy theory rants. Links to crackpot sites will be axed, too. Trolling and shitposting will not be tolerated. No obsessive behavior about other users. Just don’t interact with folks you don’t like.
-
-Do not be a sucker and feed trolls! That’s as much on you as on them. Use the mute button if you don’t like what you see.
-
-So unless you have something of quality to say, know how to treat people with respect, understand that everyone isn’t going to subscribe to your exact same worldview, and have come to terms with the reality that there is no perfect solution when it comes to moderation of a community like this, it’s probably best to just move on.
-
-Finally, as always, report offenders, please. This doesn’t mean reporting people who don’t share your political views, but we really need your help in this regard.</description>
-      <guid isPermaLink="false">https://www.twz.com/news-features/bunker-talk-lets-talk-about-all-the-things-we-did-and-didnt-cover-this-week-220</guid>
-      <category>ft:ok</category>
-      <pubDate>Fri, 18 Dec 2026 23:20:00 +0000</pubDate>
-      <source url="https://www.twz.com/feed">TWZ</source>
-    </item>
-    <item>
       <title>Who owns the identity layer? Europe’s wallet deadline and the digital sovereignty test.</title>
       <link>https://www.atlanticcouncil.org/dispatches/who-owns-the-identity-layer-europes-wallet-deadline-and-the-digital-sovereignty-test/</link>
       <description>WASHINGTON—In the past year, the European Union (EU) has been increasingly vocal about its reluctance to rely too heavily on US tech companies for critical digital infrastructure. At present, Europe’s technological capacity is closely tied to US tech firms, which some EU officials see as a risk. Their fear is that Washington could potentially suspend technology services to Europe or withhold products and services critical to digital infrastructure. The EU has therefore made a more concerted effort to de-risk its digital ecosystem by building more at home.
@@ -3259,46 +3388,6 @@ The volatility of Russian energy supplies has forced Slovakia to consider altern
       <category>ft:ok</category>
       <pubDate>Fri, 18 Dec 2026 21:59:38 +0000</pubDate>
       <source url="https://www.atlanticcouncil.org/feed/">Atlantic Council</source>
-    </item>
-    <item>
-      <title>Swarm-Zapping High-Power Microwave Weapon To Make First U.S. Base Deployment</title>
-      <link>https://www.twz.com/news-features/swarm-zapping-high-power-microwave-weapon-to-make-first-u-s-base-deployment</link>
-      <description>The maker of a high-power microwave (HPM) system designed to defeat attacking drone swarms says the system could be active on a domestic base and shooting down unauthorized drones by Christmas.
-
-Speaking to TWZ on the sidelines of the Reagan National Defense Forum in California earlier this month, the CEO of Epirus, Inc., Andy Lowery, provided fresh insights on a pilot program for which Epirus’ drone-defeating HPM, Leonidas, was selected in October. The solid-state microwave weapon was the only HPM selected for the Joint Interagency Task Force-401 pilot, alongside three laser weapons: AeroVironment’s Palletized High-Energy Laser system; Kord’s Firefly High-Energy Laser system; and Boeing’s Compact Laser Weapon system.
-
-Video of Epirus’ Leonidas high-power microwave neutralizing 61-of-61 drones across five flight scenarios. Epirus video
-
-The program will focus on collecting comparative data on the systems’ requirements, costs, and best operating practices, according to Pentagon officials, and will be carried out in collaboration with the Federal Aviation Administration and U.S. Northern Command. As part of it, counter-drone systems will be deployed to five pre-selected bases: Fort Bliss, Texas; Fort Huachuca, Ariz.; Grand Forks Air Force Base, N.D.; Naval Base Kitsap, Wash., and Whiteman Air Force Base, Mo.
-
-This month, as part of the effort, Lowery said Leonidas will have its first operational domestic deployment at one of these bases, manned by U.S. Army National Guard troops trained to operate it. The trailer-mounted weapon, which uses Gallium Nitride semiconductors to target drones and disable electronics with precise electromagnetic pulses, has previously deployed outside the continental U.S. for short periods, including two deployments to the Middle East for prototype testing and a trip to the Philippines with the Army for Exercise Balikatan 2025.
-
-U.S. Army high-power microwave weapons staged for a training iteration in support of Exercise Balikatan 25. U.S. Army photo
-
-The Marine Corps received a variant of Leonidas under an Office of Naval Research contract last year, while the Army also inked a contract with Epirus last year for two systems focused on testing and development.
-
-But previous deployments were “more for operational evaluation than … for really being used in a production way,” Lowery told TWZ.
-
-“This will be as close as we’ve ever come to a fully productionized, stood up [presence],” he said. “We’re hopeful that, at the end of it, we’ll shoot down so many drones that they’ll keep it, and buy more.” The base deployment is expected to last six months, though he says he hopes the company receives indications sooner than that of interest from the military to deploy Leonidas more broadly. The base getting the first system was chosen because of the need and a limited ability to use other drone protection systems, like kinetic effectors, for base defense, according to Lowery.
-
-Lowery’s discussion of Leonidas’ capabilities came a few days before the company disclosed the system had successfully neutralized 29 unmanned aerial vehicles across eight “vignettes” at Camp Atterbury, Ind., during a live-fire demonstration in October.
-
-A Leonidas counter-uas system before a live fire demonstration at Camp Atterbury near Edinburgh, Ind. Indiana National Guard photo
-
-Among the proficiencies demonstrated, according to the company, were prioritization of multiple threats, swarm-barrage engagement, long-range intercept, and correct identification of hostile versus friendly drone assets.</description>
-      <guid isPermaLink="false">https://www.twz.com/news-features/swarm-zapping-high-power-microwave-weapon-to-make-first-u-s-base-deployment</guid>
-      <category>ft:ok</category>
-      <pubDate>Fri, 18 Dec 2026 21:39:15 +0000</pubDate>
-      <source url="https://www.twz.com/feed">TWZ</source>
-    </item>
-    <item>
-      <title>Hackers Hit 2 Polish Energy Companies, Cause Disruption</title>
-      <link>https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption</link>
-      <description>Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.</description>
-      <guid isPermaLink="false">https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption</guid>
-      <category>ft:fail</category>
-      <pubDate>Fri, 18 Dec 2026 21:36:22 +0000</pubDate>
-      <source url="https://www.darkreading.com/rss.xml">darkreading</source>
     </item>
     <item>
       <title>2026 Closes with Summits, Ceasefires, and Risks</title>
@@ -3528,6 +3617,19 @@ The methane slip problem</description>
       <source url="https://www.technologyreview.com/feed/">MIT Technology Review</source>
     </item>
     <item>
+      <title>The Case for Technocommunitarianism</title>
+      <link>https://www.foreignaffairs.com/case-technocommunitarianism</link>
+      <description>The biggest political tsunami of 2026 may not have been blue. Of 47 ballot initiatives on data centers across the United States, 46 were decided in favor of restriction. A majority reported in an NBC exit poll that artificial intelligence and data centers were a “crucial or major factor” in their vote and, by two to one, felt that AI was more likely to harm their lives and communities than to help. With cyberattacks, scandals, and multitrillion-dollar market capitalizations crowding the headlines, this trajectory seems likely to continue. In the face of the largest global infrastructure build in human history and the most extreme promises of disruption to human society ever articulated, AI has united political and community leaders of nearly every stripe.
+Yet the political responses on offer seem wholly inadequate for a moment of such consequence. On the one hand, the simple, popular politics of resistance to AI seems doomed given the technology’s relevance to geopolitical competition. It is also superficial, ignoring the reality that the communal degradation AI threatens to bring about is merely the endpoint of a logic of modernity that has run for hundreds of years. On the other hand, technology elites’ focus on the pace of technological advancement and various ideas for centralized redistributive schemes only exacerbate the alienation that most see as the real threat of AI.
+The most articulate and widely admired expression of what a better future vision might hold has come not from the political sphere but from the religious one. In Pope Leo XIV’s first encyclical, published in May under the title Magnifica Humanitas, the leader of the Catholic Church articulates two paths forward for humanity’s technological future. In the first, which he cautions may be the current trajectory, all human diversity is subsumed by “major economic and technological actors” to build a singular Tower of Babel, the biblical “tower to the heavens” that symbolized the most arrogant of human ambitions and which God countered by creating linguistic diversity. In the second, for which the pope advocates, each community and family is empowered to contribute to the preservation of those diverse cultural traditions and devotion to communal purpose. Yet the pope notes that the church’s social teaching “does not amount to a repertoire of technical solutions” to realize this vision.
+One of us (Deneen) has devoted much of his career to describing the long-running failures of modern liberalism—namely, the tendency of its drive for constant liberation to degenerate into the tyranny of the impersonal market and bureaucracy—and to defending the quest for “postliberal” forms of community and tradition, only to see those aspirations threatened by the onrush of technology. One of us (Weyl) is an economist who once exemplified the very politics of radical liberalism elevated in the technology industry, and who is now chastened by the failure of that ideology to genuinely help communities. One of us (Tang) is a technologist who served as one of the world’s first digital ministers, in the Taiwanese government, where her job was to integrate communal demands with technological ambitions in a society defining the frontier of technical progress while remaining deeply devoted to some of the world’s most ancient traditions.
+Humans can deliver a sustainable path forward only by bridging divisions and combining perspectives. Such a path must provide resolutions to today’s simultaneous crises: the collapse of the liberal consensus and the challenge posed by AI. Its leaders must harness the power offered by the revolutionary technology, lest more powerful rivals create their own path first, but place it in service of community, the longing for which has too long been ignored.</description>
+      <guid isPermaLink="false">https://www.foreignaffairs.com/case-technocommunitarianism</guid>
+      <category>ft:ok</category>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+      <source url="https://www.foreignaffairs.com/rss.xml">FA RSS</source>
+    </item>
+    <item>
       <title>為科技社群主義一辯</title>
       <link>https://www.foreignaffairs.com/zh-hans/weikejishequnzhuyiyibian</link>
       <description>2026 年席捲美國政壇的最大海嘯，或許不是民主黨的「藍色浪潮」。全美 47 項與資料中心有關的公投提案中，有 46 項以贊成設限收場。美國國家廣播公司（NBC）的出口民調顯示，過半數選民表示，AI 與資料中心是左右自己投票的「關鍵或主要因素」；認為 AI 對自身生活與所在社區弊大於利的人，更是持相反看法者的兩倍。網路攻擊、醜聞與動輒數兆美元的企業市值輪番占據頭條，這股趨勢看來還會延續下去。面對人類史上規模最大的全球基礎建設工程，以及有史以來最極端、誓言顛覆人類社會的豪語，AI 讓幾乎各種立場的政治領袖與地方社群領袖，站到了同一陣線。
@@ -3550,19 +3652,6 @@ Read in English (閱讀英文版)
 科技與傳統
 科技業多數人和美國政府的部分人士，都想像美中正在競相開發所謂的「人工超級智慧」；然而，AI 對生產力成長幾乎毫無影響，因為技術雖然突飛猛進，社會卻未能同步演進，還撐不起它的普及。結果是，一項由寥寥幾處的一小群工程師開發出來的科技，在美國人眼中竟像是外人強加於己的東西；對一個長年習於領導全球的國家來說，這種處境幾乎前所未有。因此，要化解這些問題，就</description>
       <guid isPermaLink="false">https://www.foreignaffairs.com/zh-hans/weikejishequnzhuyiyibian</guid>
-      <category>ft:ok</category>
-      <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
-      <source url="https://www.foreignaffairs.com/rss.xml">FA RSS</source>
-    </item>
-    <item>
-      <title>The Case for Technocommunitarianism</title>
-      <link>https://www.foreignaffairs.com/case-technocommunitarianism</link>
-      <description>The biggest political tsunami of 2026 may not have been blue. Of 47 ballot initiatives on data centers across the United States, 46 were decided in favor of restriction. A majority reported in an NBC exit poll that artificial intelligence and data centers were a “crucial or major factor” in their vote and, by two to one, felt that AI was more likely to harm their lives and communities than to help. With cyberattacks, scandals, and multitrillion-dollar market capitalizations crowding the headlines, this trajectory seems likely to continue. In the face of the largest global infrastructure build in human history and the most extreme promises of disruption to human society ever articulated, AI has united political and community leaders of nearly every stripe.
-Yet the political responses on offer seem wholly inadequate for a moment of such consequence. On the one hand, the simple, popular politics of resistance to AI seems doomed given the technology’s relevance to geopolitical competition. It is also superficial, ignoring the reality that the communal degradation AI threatens to bring about is merely the endpoint of a logic of modernity that has run for hundreds of years. On the other hand, technology elites’ focus on the pace of technological advancement and various ideas for centralized redistributive schemes only exacerbate the alienation that most see as the real threat of AI.
-The most articulate and widely admired expression of what a better future vision might hold has come not from the political sphere but from the religious one. In Pope Leo XIV’s first encyclical, published in May under the title Magnifica Humanitas, the leader of the Catholic Church articulates two paths forward for humanity’s technological future. In the first, which he cautions may be the current trajectory, all human diversity is subsumed by “major economic and technological actors” to build a singular Tower of Babel, the biblical “tower to the heavens” that symbolized the most arrogant of human ambitions and which God countered by creating linguistic diversity. In the second, for which the pope advocates, each community and family is empowered to contribute to the preservation of those diverse cultural traditions and devotion to communal purpose. Yet the pope notes that the church’s social teaching “does not amount to a repertoire of technical solutions” to realize this vision.
-One of us (Deneen) has devoted much of his career to describing the long-running failures of modern liberalism—namely, the tendency of its drive for constant liberation to degenerate into the tyranny of the impersonal market and bureaucracy—and to defending the quest for “postliberal” forms of community and tradition, only to see those aspirations threatened by the onrush of technology. One of us (Weyl) is an economist who once exemplified the very politics of radical liberalism elevated in the technology industry, and who is now chastened by the failure of that ideology to genuinely help communities. One of us (Tang) is a technologist who served as one of the world’s first digital ministers, in the Taiwanese government, where her job was to integrate communal demands with technological ambitions in a society defining the frontier of technical progress while remaining deeply devoted to some of the world’s most ancient traditions.
-Humans can deliver a sustainable path forward only by bridging divisions and combining perspectives. Such a path must provide resolutions to today’s simultaneous crises: the collapse of the liberal consensus and the challenge posed by AI. Its leaders must harness the power offered by the revolutionary technology, lest more powerful rivals create their own path first, but place it in service of community, the longing for which has too long been ignored.</description>
-      <guid isPermaLink="false">https://www.foreignaffairs.com/case-technocommunitarianism</guid>
       <category>ft:ok</category>
       <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
       <source url="https://www.foreignaffairs.com/rss.xml">FA RSS</source>
@@ -5221,15 +5310,6 @@ Patrick Gray, co-host of the Risky Business podcast, put it succinctly in a rece
       <category>ft:ok</category>
       <pubDate>Wed, 16 Dec 2026 03:00:29 +0000</pubDate>
       <source url="https://krebsonsecurity.com/feed/">Krebs on Security</source>
-    </item>
-    <item>
-      <title>Trump ‘in the middle of China and Congress’ on AI issue, expert says</title>
-      <link>https://cset.georgetown.edu/article/trump-in-the-middle-of-china-and-congress-on-ai-issue-expert-says/</link>
-      <description>CSET’s Sam Bresnick joined ABC News to discuss the growing competition between the United States and China in artificial intelligence. During the interview, Bresnick shared his insights on U.S.-China relations and the challenges facing American policymakers as both countries compete to advance their AI capabilities.</description>
-      <guid isPermaLink="false">https://cset.georgetown.edu/article/trump-in-the-middle-of-china-and-congress-on-ai-issue-expert-says/</guid>
-      <category>ft:fail</category>
-      <pubDate>Tue, 15 Dec 2026 22:00:00 +0000</pubDate>
-      <source url="https://cset.georgetown.edu/feed/">Center for Security and Emerging Technology</source>
     </item>
   </channel>
 </rss>
