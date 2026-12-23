@@ -7,28 +7,200 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 01:57:30 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 08:26:53 +0000</lastBuildDate>
     <item>
-      <title>REACH Joint Market Monitoring Initiative (JMMI) - November 2026 round (R4) Presentation of preliminary findings: CMWG Meeting Yemen - December 2026</title>
-      <link>https://reliefweb.int/report/yemen/reach-joint-market-monitoring-initiative-jmmi-november-2026-round-r4-presentation-preliminary-findings-cmwg-meeting-yemen-december-2026</link>
-      <description>Country: Yemen
+      <title>Wireshark's Process Metadata Capture, (Wed, Dec 23rd)</title>
+      <link>https://isc.sans.edu/diary/rss/33650</link>
+      <description>Wireshark has a new feature: process metadata capture.</description>
+      <guid isPermaLink="false">https://isc.sans.edu/diary/rss/33650</guid>
+      <category>ft:fail</category>
+      <pubDate>Wed, 23 Dec 2026 08:24:03 +0000</pubDate>
+      <source url="https://isc.sans.edu/rssfeed.xml">SANS Internet Storm Center, InfoCON: green</source>
+    </item>
+    <item>
+      <title>WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats</title>
+      <link>https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html</link>
+      <description>WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday.
+The upgrade pairs the existing encryption with newer methods designed to withstand future quantum computers. The risk it addresses is that chats recorded today could be decrypted years from now.
+Those chats are encrypted end-to-end by default, so only the people in a conversation can read them. The connection between the app and WhatsApp's servers already provides quantum-resistant protection, and the new work extends that protection to the message encryption itself.
+"We've also begun rolling out hybrid post-quantum protection in WhatsApp's end-to-end encryption," the company said. One-to-one messages on mobile and web come first, with more of the service and more platforms to follow in the first half of 2027.
+The announcement does not say how many chats have the upgrade so far. It also gives no way to tell whether a particular conversation is covered.
+Messaging services are moving years before any capable quantum computer exists because recorded traffic can wait for one. The company tied its own faster schedule to advances in AI.
+Recent AI-assisted cryptanalysis has reduced the estimated security margins of today's encryption standards, it said in its migration update, adding that this does not mean such attacks can break encryption today.
+In a government warning on December 2, the White House's Office of the National Cyber Director, the NSA and CISA said recent frontier AI models had solved previously unsolved math problems with implications for cryptography. The advances "do not present an immediate and widespread threat" to that cryptography, the agencies said, while urging quick upgrades.
+OpenAI and Anthropic said on December 6 that their researchers had found the cryptography weaknesses behind the warning, and that the quantum-resistant standards meant to replace today's algorithms are unaffected.
+What Users Can and Cannot Check
+WhatsApp's announcement asks nothing of users. There is no setting to turn on and no reset to run.
+The announcement lists no app version that includes the change on Android, iOS, or the web, so an up-to-date app does not indicate whether a chat is covered.
+An atom-shaped icon indicating post-quantum protection for a message has appeared in beta reporting from WABetaInfo, a site that tracks WhatsApp's test builds. The site found the icon in Android beta 2.26.49.2 on December 9 and said the feature was not yet available for beta testing.
+The WhatsApp work sits inside a company-wide deadline. Meta says its planned protections will be complete by the end of 2027, with critical systems and products handled first.
+A hybrid design layers a newer, quantum-resistant algorithm on top of a proven older one, so an attacker has to break both. The company has picked ML-KEM for establishing encryption keys and ML-DSA for digital signatures, though the update does not say which design the WhatsApp rollout itself uses.
+The plan covers both authentication and encryption. Certificate authorities, hardware-backed signing, and software delivery and recovery share dependencies that need early work, and a key built into hardware for years is much harder to change than a library in a service.
+Microsoft set the same end-of-2027 deadline for itself last week, moving up its target for shifting critical products and services to hybrid cryptography from 2029. It tied the revised timeline to AI progress against the math behind cryptography.
+WhatsApp is not the first messenger to make this move. Signal began rolling out its quantum-resistant PQXDH upgrade in September 2023, and Apple added the PQ3 protocol to iMessage in February 2024.
+More than 3 billion people use WhatsApp every month, a user milestone Mark Zuckerberg reported on Meta's first-quarter 2025 earnings call.</description>
+      <guid isPermaLink="false">https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Wed, 23 Dec 2026 08:21:46 +0000</pubDate>
+      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+    </item>
+    <item>
+      <title>Displacement Tracking Matrix | Afghanistan | Flow Monitoring Update | 6–19 Dec. 2026, (Data updated as of 9:00 pm on 19 Dec)</title>
+      <link>https://reliefweb.int/report/afghanistan/displacement-tracking-matrix-afghanistan-flow-monitoring-update-6-19-dec-2026-data-updated-900-pm-19-dec</link>
+      <description>Countries: Afghanistan, Iran (Islamic Republic of), Pakistan
 
-Source: REACH Initiative
+Source: International Organization for Migration
 
 Please refer to the attached file.
 
-Methodology
+The International Organization for Migration’s (IOM) Displacement Tracking Matrix (DTM) in Afghanistan implements Flow Monitoring (FM) to provide regular insights into cross-border mobility between Afghanistan and the Islamic Republic of Iran and between Afghanistan and Pakistan. FM involves two interlinked exercises: Flow Monitoring Counting (FMC), which records movements observed at monitored border crossing points, and Flow Monitoring Surveys (FMS), which collect data on the profiles, reasons for travel and intentions of Afghan nationals crossing the border. The FMS leverages FMC data to determine statistically valid, sex-disaggregated daily target samples, enabling statistically representative FMS data. Importantly, DTM records total movements at a given crossing point, not unique individuals entering or leaving the country. Movements can therefore include returnees, deportees, and circular travellers, including those visiting family or students, for example. DTM FM operates at four key crossing points, connected to Afghanistan’s national highway network, including Islam Qala, Pul-e-Abrisham (Milak), Torkham and Spin Boldak, in addition to two other crossing points with the Islamic Republic of Iran and Pakistan. This FM update combines information from FMC and FMS with other IOM sources related to cross-border movements to Afghanistan. For detailed inflow data methodology, the report directs readers to the section titled “IOM INFLOW DATA” on page 8, while outflow data is collected exclusively through DTM’s FM.</description>
+      <guid isPermaLink="false">https://reliefweb.int/report/afghanistan/displacement-tracking-matrix-afghanistan-flow-monitoring-update-6-19-dec-2026-data-updated-900-pm-19-dec</guid>
+      <category>ft:ok</category>
+      <pubDate>Wed, 23 Dec 2026 08:11:33 +0000</pubDate>
+      <source url="https://reliefweb.int/updates/rss.xml">ReliefWeb - Updates</source>
+    </item>
+    <item>
+      <title>Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created</title>
+      <link>https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html</link>
+      <description>Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said.
+That means replacing the stolen credentials alone can leave the attackers a way back in.
+The company matched key IDs recorded in later successful sign-ins to client secrets that the attackers had added, some of which were set to expire in December 2028. It has not reported any use of an added credential after a customer rotated or disabled its original Ivanti integration.
+In some affected environments, where the compromised applications also had Azure access, the group tracked as Storm-3429 retrieved storage account keys and administrator credentials for Azure Kubernetes Service clusters. Nothing in the report says those keys or cluster credentials were then used.
+Monday's service shutdown came after Ivanti found that a database storing credentials customers had supplied for integrations had been accessed.
+Hundreds of customers have reported attempted use of the stolen credentials, and the vendor says the credentials were used on a limited number of customers' environments, without giving a number.
+Its incident status page still showed the ITSM and IT Asset Management cloud environments suspended as of 05:00 UTC today. A separate FedRAMP environment remains online, with no impact observed so far.
+Microsoft said in the investigation report published yesterday that the attackers used the stolen credentials to obtain application tokens. With those tokens, they added client secrets and certificates to other applications and service principals in the same tenants between December 18 and 21.
+Most attempts failed, and additions succeeded in multiple tenants. The added certificates were set to run until January 2027.
+Its earlier warning had told customers to look for credentials added to applications without authorization. The report ties the later sign-ins to those additions through the credentials' key IDs:
+"The ServicePrincipalCredentialKeyId values in those sign-in records matched the key IDs of the newly added client secrets, which confirms that the actor set up, and used, access that doesn't depend on the original credentials," the report said.
+In the cases it examined, the attackers also searched mailboxes via Microsoft Graph for terms such as password, secret, VPN, and API key, and then retrieved the full bodies of selected messages. Rotating application credentials does not protect secrets that have already been read from a mailbox.
+The security company Nomios said in its technical analysis that it observed a shared mailbox search for credential terms and individual messages, followed by requests, all through read operations. It found no credentials, owners, or permissions added to applications in the environments it examined.
+Obsidian Security recorded 4 successful sign-ins across 3 organizations in a burst that lasted about a minute last Sunday, and failed attempts at a fourth, according to its sign-in analysis. When sign-ins resumed about 17 hours later, all 3 organizations had disabled the compromised application, and every attempt to sign in failed.
+What Affected Customers Should Do Now
+The investigation window starts on December 17, the day the vendor first recorded activity.
+- Preserve Entra ID sign-in and audit logs, Microsoft Graph activity records and mailbox audit events from December 17 now. Free-tier logs are kept for 7 days, so the first days' records can start dropping off as soon as tomorrow, and paid tiers keep 30 days (retention periods).
+- Review every application and service principal for secrets, certificates, owners or permissions added since December 17, and check sign-in logs for use of any credential you did not add.
+- Replace the credentials that were supplied to the service at each connected system, email and identity first, and remove the old ones.</description>
+      <guid isPermaLink="false">https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Wed, 23 Dec 2026 08:06:55 +0000</pubDate>
+      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+    </item>
+    <item>
+      <title>The First U.S. Army Christmas: Washington and the Hessians</title>
+      <link>https://warontherocks.com/the-first-u-s-army-christmas-washington-and-the-hessians-4/</link>
+      <description>Join War on the Rocks and gain access to content trusted by policymakers, military leaders, and strategic thinkers worldwide.
+Editor’s Note: This article was originally published in 2023.
+It is a story so well known it has become a meme. “Americans: Willing to cross a frozen river to kill you in your sleep on Christmas.” George Washington’s Continental Army, having suffered a series of major setbacks in the fighting around New York City in the summer and fall of 1776, launched a surprising counterattack on Dec. 26, 1776. Crossing the icy Delaware River on Christmas night, Washington’s army surprised and captured almost 1,000 brutal Hessian mercenaries, drunk from Christmas celebrations. These troops were fighting on the British side, sent to America by their greedy monarchs. The victory over these drunken mercenaries raised the morale of the Continental Army, convincing many of the patriots to stay on and reenlist for an additional six weeks. As a result, future battles hinged on the success of Trenton, making this a turning point in the war. In this telling, a free army of American citizen-soldiers triumphed over the hireling corruption of European despotism. Ergo, a sort of American Christmas miracle.
+The trouble is, many elements of this familiar story aren’t quite right. They rely on an overly simplistic understanding of the Revolutionary War. The story above is part of America’s heritage, but not quite part of American history. In the Christmas season, it can be easy to reach for the comforting. Stories that go beyond fact into myth can tell us important truths about who we are, but they can also distract us and lead to false or hazy understandings of military history and military affairs. This Christmas, let’s cut through a bit of myth in order to gain a better understanding of the reality of America’s founding. By trying to move past the heritage to the history, we can find out more about our enemies and ourselves. Only by giving the Hessians their due can we appreciate the true nature of Washington’s wisdom.
+Carefully understanding our enemies is an important first step. Who were the Hessians? George Washington’s German opponents have long been obscure, but the research of scholars like Friederike Baer and Daniel Krebs is making them tangible.
+Of the many myths regarding the Revolutionary War, none seem as widespread as the idea that the “Hessians” were “mercenaries.” First off, they weren’t all Hessian. Although most came from the mid-sized state of Hessen-Kassel, there were also troops from the principalities of Braunschweig-Wolfenbüttel, Hessen-Hanau, Ansbach-Bayreuth, Waldeck, and Anhalt-Zerbst. And if you look at the larger global war, of which the revolution was a part, troops from the state of Hanover (Braunschweig-Lüneburg) also fought for the British in such far-flung locales as Gibraltar and India. So, while over 60 percent of the “Hessians” came from Hessen, the other 40 percent hailed from all over the western and central Holy Roman Empire — roughly where Germany is today.
+Also, these troops, Hessians and others, weren’t quite mercenaries. This is a tough one to swallow, and this misconception is even included in the Declaration of Independence. Don’t believe me? Imagine you are a soldier in the 1980s U.S. Army, serving in West Germany during the Cold War. You are stationed there because of longstanding agreements and alliances. The United States and the West German government have a financial understanding that helps provide for your stationing there. Are you a mercenary?
+The situation was very similar for the German-speaking soldiers who fought in the American War of Independence, They had a longstanding relationship with Great Britain, stretching back decades. As a result of the Hanoverian succession in 1714 (the British royal family was drawn from Hanover), their leaders had marriage ties with Great Britain.</description>
+      <guid isPermaLink="false">https://warontherocks.com/the-first-u-s-army-christmas-washington-and-the-hessians-4/</guid>
+      <category>ft:ok</category>
+      <pubDate>Wed, 23 Dec 2026 08:00:06 +0000</pubDate>
+      <source url="https://warontherocks.com/feed/">War on the Rocks</source>
+    </item>
+    <item>
+      <title>Ahead Of Christmas Cease-Fire, Russian Attacks Kill Nine In Ukraine</title>
+      <link>https://www.rferl.org/a/russia-ballistic-missile-attack-ukraine-christmas-ceasefire/33926273.html</link>
+      <description>Russian ballistic missile and drone attacks on Ukraine killed at least nine people and injured more than 20 others, just hours before a Christmas cease-fire is set to take hold.
+Two of those killed and 18 of the injured were in Kyiv, Ukraine's State Emergency Service reported on December 23.
+"Explosions in the city. The capital is under a ballistic missile attack. Stay in shelters!" Kyiv Mayor Vitali Klitschko wrote on social media.
+"Preliminary reports indicate that the enemy targeted the Northern Bridge," he said. "Missiles are still heading towards the city."
+Earlier, he reported fires and damage across Kyiv following an overnight attack hitting residential buildings, infrastructure facilities, and a school. Disruptions to electricity, heating, and water supplies were also reported in parts of the capital.
+In Zaporizhzhya, at least seven people were killed and more than ten others were injured, including a child, in Russian strikes, the regional authorities reported.
+Russian forces attacked the city for several hours, striking an apartment building, a private house, and hospital grounds, the authorities said.
+Nearly 60,000 households in Zaporizhzhya and the surrounding region lost power due to the attacks, regional governor Mykhailo Semikin stated.
+Electricity had been restored to more than 13,500 households, while around 46,000 remained without power, the governor added.
+Zaporizhzhya, a city in southeastern Ukraine that was home to around 710,000 people before Russia launched its full-scale invasion in 2022, has faced intensified Russian attacks in recent weeks.
+Ukrainian President Volodymyr Zelenskyy said Russia aims to divide Zaporizhzhya, located about 20 kilometers from the front line, into two separate parts by destroying bridges across the Dnieper River.
+Semikin said on December 21 that local authorities were considering a scenario in which the city would function as two separate areas, with no direct connection between the two banks of the river.
+The latest attacks came ahead of agreed cease-fires for Christmas and New Year between Moscow and Kyiv, following telephone conversations earlier this month between US President Donald Trump and his Russian and Ukrainian counterparts.
+The Russian Defense Ministry announced cease-fires for Christmas from December 24 to 26, New Year from December 31 to January 2, and Orthodox Christmas from January 6 to 8.
+Ukraine officially moved Christmas celebrations to December 25 in 2023, seeking to distance itself from Russian traditions and align with most of Europe, although some Orthodox Christians in the country continue to celebrate on January 7, as in Russia.
+All cease-fires are scheduled to begin at 00:01 Moscow time (21:01 GMT) on the respective start dates.</description>
+      <guid isPermaLink="false">https://www.rferl.org/a/russia-ballistic-missile-attack-ukraine-christmas-ceasefire/33926273.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Wed, 23 Dec 2026 07:44:57 +0000</pubDate>
+      <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
+    </item>
+    <item>
+      <title>World: Before the Next Humanitarian Reform, Test the Last Ones</title>
+      <link>https://reliefweb.int/report/world/next-humanitarian-reform-test-last-ones</link>
+      <description>Countries: World, Iraq, South Sudan, Syrian Arab Republic, Türkiye
 
-1 Collect Enumerators interview vendors (KIs) with a structured survey: NFI and WASH vendors, water truckers, currency exchange offices, fuel stations and pharmacies.
+Source: International Peace Institute
 
-2 Check REACH checks the data for outliers and errors.
+December 22, 2026
 
-3 Calculate At least 3 price observations per item, per district (ideal case); prices are calculated as medians.
+by Dher Hayo
 
-4 Interpret All findings are indicative districts assessed.</description>
-      <guid isPermaLink="false">https://reliefweb.int/report/yemen/reach-joint-market-monitoring-initiative-jmmi-november-2026-round-r4-presentation-preliminary-findings-cmwg-meeting-yemen-december-2026</guid>
-      <category>ft:fail</category>
-      <pubDate>Tue, 22 Dec 2026 23:33:21 +0000</pubDate>
+On December 4, 2026, Iraq’s Ministry of Migration and Displacement began sending field teams into displacement sites to establish whether families displaced during the fight against ISIS intended to return home. The following day, the prime minister announced a nationwide initiative to end displacement, starting in one governorate, backed by 25 billion Iraqi dinars to rehabilitate infrastructure and services and facilitate returns.
+
+The announcement came four years after Iraq deactivated its humanitarian cluster system, marking a transition toward government-led services and longer-term solutions. It raises questions about what that transition achieved, which needs remained unresolved, and whether the arrangements that replaced the humanitarian clusters were equipped to address them.
+
+These questions extend well beyond Iraq to a humanitarian system in flux. Efforts to streamline and improve the humanitarian system began even before the recent contraction in humanitarian funding, with the 2022 Action Agenda on Internal Displacement and the 2024 independent review of the humanitarian response to internal displacement, and they have continued with the Humanitarian Reset and the UN80 proposals. Collectively, these initiatives have led to the prioritization of durable solutions, redefinition of leadership roles, deactivation of coordination clusters, transfer of responsibilities, and closure of camps.
+
+With the current UN secretary-general’s term drawing to a close, the global multilateral system is approaching a moment of transition. For any new leader, the temptation is to reform and reshape. But when it comes to the global humanitarian system, the new secretary-general must resist this temptation—at least until they have taken stock of which, if any, of the many recent shifts and reforms have improved not only the humanitarian system but also the outcomes for people affected by crisis.
+
+Such a stocktaking could start with three areas where these shifts are already visible: camp closures, operational handovers, and funding reductions.
+
+Camp Closures: A Pathway to a Dignified Future or to Greater Vulnerability?
+
+Iraq is not alone in moving to end encampment. The government of Syria plans to close all camps for internally displaced people by 2027. Kenya’s Shirika Plan, launched by the government with support from the UN Refugee Agency (UNHCR) in 2025, moves away from UN-administered refugee camps toward local economic inclusion, in line with the broader shift toward durable solutions and self-reliance.
+
+Many lessons have been drawn from the history of camps, and there are legitimate reasons to move away from them. Prolonged encampment can restrict freedom of movement, undermine livelihoods, increase aid dependency, and institutionalize displacement.
+
+However, reducing the number of camps without expanding viable alternatives can make displaced people less visible to humanitarian organizations without solving the problems they face daily. In many cases where formal camps close without a suitable alternative, informal camps spring up. In these camps, protection risks are even greater, and female-headed households, children, and marginalized groups are especially vulnerable.
+
+When I visited the protection of civilians site in Malakal, South Sudan, with the Global Cluster Coordination Group in June 2022, residents understood that aid was shrinking and that services were moving outside the site. But they told us they did not yet feel safe returning to town. Indeed, following camp closures in Iraq in 2020, the International Organization for Migration’s (IOM) displacement tracking recorded more than 1,300 households that had become secondarily displaced rather than returning to their areas of origin.</description>
+      <guid isPermaLink="false">https://reliefweb.int/report/world/next-humanitarian-reform-test-last-ones</guid>
+      <category>ft:ok</category>
+      <pubDate>Wed, 23 Dec 2026 05:58:26 +0000</pubDate>
+      <source url="https://reliefweb.int/updates/rss.xml">ReliefWeb - Updates</source>
+    </item>
+    <item>
+      <title>Afghanistan: UNHCR Regional Bureau for Asia and the Pacific Fact Sheet - December 2026</title>
+      <link>https://reliefweb.int/report/afghanistan/unhcr-regional-bureau-asia-and-pacific-fact-sheet-december-2026</link>
+      <description>Countries: Afghanistan, Bangladesh, Myanmar
+
+Source: UN High Commissioner for Refugees
+
+Please refer to the attached file.
+
+ASIA AND THE PACIFIC: AT A GLANCE
+
+The humanitarian landscape across Asia and the Pacific remains fragile. Protracted conflicts, large-scale returns and deportations, climate shocks and natural hazards continue to drive displacement and compound humanitarian needs. Forcibly displaced and stateless people face uneven access to protection, legal identity and basic rights, while shrinking humanitarian funding and mounting pressure on host communities add to the strain. Despite these challenges, examples of regional solidarity and responsibility-sharing, alongside progress towards more inclusive policies, offer important foundations for strengthening protection and advancing solutions.
+
+UNHCR is focusing its presence and resources on the most acute protection risks, prioritizing life-saving assistance while advancing self-reliance and solutions. This includes strengthening refugees' access to national systems, working with governments, civil society and development actors, and advocating for stronger regional cooperation, responsibility-sharing and pathways to durable solutions. These priorities are guided by UNHCR’s 50 by 35 vision, which aims to support more than half of the world's aid-reliant refugees in long-term displacement in low- and middle-income countries to move beyond aid through greater self-reliance and pathways to solutions by 2035.</description>
+      <guid isPermaLink="false">https://reliefweb.int/report/afghanistan/unhcr-regional-bureau-asia-and-pacific-fact-sheet-december-2026</guid>
+      <category>ft:ok</category>
+      <pubDate>Wed, 23 Dec 2026 05:03:13 +0000</pubDate>
+      <source url="https://reliefweb.int/updates/rss.xml">ReliefWeb - Updates</source>
+    </item>
+    <item>
+      <title>World: Food &amp; Nutrition Security Update (December 2026)</title>
+      <link>https://reliefweb.int/report/world/food-nutrition-security-update-december-2026</link>
+      <description>Countries: World, Algeria, Bangladesh, Bhutan, Bolivia (Plurinational State of), Burkina Faso, Central African Republic, Chad, Democratic Republic of the Congo, Ecuador, Ethiopia, Guatemala, Haiti, India, Indonesia, Jordan, Kazakhstan, Kenya, Lebanon, Libya, Malawi, Mali, Mozambique, Myanmar, Nepal, Niger, Nigeria, occupied Palestinian territory, Papua New Guinea, Philippines, Rwanda, Solomon Islands, Somalia, South Sudan, Sudan, Syrian Arab Republic, Timor-Leste, Tunisia, Türkiye, Uganda, Ukraine, Uzbekistan, Vanuatu, Viet Nam, Yemen, Zambia, Zimbabwe
+
+Source: World Bank
+
+Please refer to the attached file.
+
+The findings, interpretations, and conclusions expressed in this update do not necessarily reflect the views of the World Bank, its Board of Executive Directors, or the governments they represent.
+
+KEY MESSAGES
+
+Food prices are easing, but food affordability keeps decreasing: Although the Food and Agriculture (FAO) price index fell 1.3 percent in November, it remains 5.4 percent above last year. Fertilizer prices have also eased, with the World Bank index down 5.6 percent in November. Food inflation remains high in low- and lower-middle-income countries, and food inflation outpaces headline inflation in 34 percent of analyzed countries compared to 23 percent in the previous update.
+
+Food insecurity remains a widespread problem in regions facing conflict and weather-related shocks. Conflict-driven food insecurity is most severe, with risks of famine in South Sudan, Sudan, and Yemen.
+
+A strong El Niño, expected to persist through early 2027, is affecting harvests and delaying planting in East Africa, southern Africa, and Southeast Asia and compounding conflict-driven acute food insecurity in some areas. Variations in rainfall do not translate immediately into food insecurity, because the worst outcomes typically emerge in the following lean season, so early warning enables timely response.</description>
+      <guid isPermaLink="false">https://reliefweb.int/report/world/food-nutrition-security-update-december-2026</guid>
+      <category>ft:ok</category>
+      <pubDate>Wed, 23 Dec 2026 04:53:14 +0000</pubDate>
       <source url="https://reliefweb.int/updates/rss.xml">ReliefWeb - Updates</source>
     </item>
     <item>
@@ -191,37 +363,6 @@ When it comes to the drone’s F110 engine, it primarily feeds from an intake at
       <source url="https://www.twz.com/feed">TWZ</source>
     </item>
     <item>
-      <title>Inter-Agency Romania Update - November 2026</title>
-      <link>https://reliefweb.int/report/romania/inter-agency-romania-update-november-2026</link>
-      <description>Countries: Romania, Ukraine
-
-Source: UN High Commissioner for Refugees
-
-Please refer to the attached file.
-
-Operational Context
-
-Within the framework of the Refugee Response Plan (RRP), UN agencies and NGO partners maintain active coordination with national and local authorities through sectoral working groups. These joint structures are fundamental to delivering a unified, efficient, and all encompassing response to refugee needs throughout Romania.
-
-Building Bridges: Strengthening Partnerships for Social Cohesion and Inclusion
-
-On 13 November, the UNHCR-led Inter-Agency Coordination Platform convened the third edition of “Building Bridges – A Stakeholder Meetup on Social Cohesion and Inclusion” at the “I.L. Caragiale” National Theatre in Bucharest.
-
-Co-hosted by the Embassies of Denmark, Finland and Sweden, the Romanian Diversity Chamber of Commerce (RDCC) and UNHCR, the event brought together over 150 participants from government institutions, diplomatic missions, international organizations, civil society and the private sector.
-
-The initiative aimed to support the 43 organizations participating in the Refugee Response Plan (RRP) for Romania by fostering cross-sector collaboration, resource mobilization and sustainable partnerships benefiting refugees and host communities.
-
-Ms. Diana Punga, State Adviser within the Department for Administration, Public Policies and Civil Society of the Presidential Administration, delivered the opening remarks, while Ms. Ioana Ciocan, Minister of Culture, together with the co-hosts of the event, opened the panel discussions.
-
-Through thematic panels and a Partnership Marketplace featuring 34 organizations, participants exchanged experiences, showcased initiatives and identified opportunities for collaboration and refugee inclusion.
-
-Building on previous editions, the event highlighted the complementary roles of public institutions, civil society and the private sector in advancing sustainable inclusion, strengthening social cohesion and building more inclusive and resilient communities across Romania.</description>
-      <guid isPermaLink="false">https://reliefweb.int/report/romania/inter-agency-romania-update-november-2026</guid>
-      <category>ft:ok</category>
-      <pubDate>Tue, 22 Dec 2026 22:03:19 +0000</pubDate>
-      <source url="https://reliefweb.int/updates/rss.xml">ReliefWeb - Updates</source>
-    </item>
-    <item>
       <title>Whips, Stun Guns and a Dead Officer: Inside Japan’s Bogus ‘Special Forces’ Training Scandal</title>
       <link>https://sofrep.com/news/whips-stun-guns-and-a-dead-officer-inside-japans-bogus-special-forces-training-scandal/</link>
       <description>Five men, four of them serving soldiers, are under arrest after a 25-year-old Japanese army officer went into the mountains near Matsumoto for something billed as advanced training and came out unable to walk. Two days later he was dead.
@@ -329,6 +470,24 @@ Iran-backed militias operating from Iraq have attacked Saudi Arabia, Jordan, and
       <category>ft:ok</category>
       <pubDate>Tue, 22 Dec 2026 20:33:24 +0000</pubDate>
       <source url="https://www.longwarjournal.org/feed">FDD's Long War Journal</source>
+    </item>
+    <item>
+      <title>White House tells agencies to enforce existing laws on AI</title>
+      <link>https://www.defenseone.com/threats/2026/12/white-house-tells-agencies-enforce-existing-laws-ai/417971/</link>
+      <description>A Trump administration memo highlights four broad AI risks, including cyberattacks and threats to national security.
+Amid calls for new regulations on artificial intelligence, the White House is instructing agencies to apply current laws to protect Americans from threats such as cyber hacks.
+“As SI models and SI-enabled applications are developed, federal agencies should be vigilant and continue to enforce the existing consumer protection laws and federal laws for the benefit of all Americans,” the White House’s Super Intelligence task force wrote in a Tuesday memo to all agency heads.
+President Donald Trump signed an executive order in September instructing agencies to refer to artificial intelligence as super intelligence, or SI.
+The memo states that, while the government should not place unburdensome rules on AI, agencies should also “consider the modernization of existing regulations or the adoption of additional regulations” to further protect Americans.
+The open door for new AI rules comes shortly after Congress sent Trump an export controls bill and as the new Democratic Congress eyes additional laws.
+Agencies should ensure their staff are tracking AI developments that occur in the industries they regulate, according to the directive.
+It outlines four broad AI risks where existing laws apply: harms to children and families; fraud and financial crimes; cyberattacks and threats to critical infrastructure; and threats to national security and American AI leadership.
+For example, the Federal Trade Commission Act allows the FTC to crack down on unfair or deceptive acts, including ones committed by AI companies or third parties deploying AI, the memo explains.
+Agencies also have AI-relevant authority outside of the four broad risks that they should continue to exercise, it adds. The Food and Drug Administration regulates some AI-powered medical software, while the Centers for Medicare and Medicaid Services can pay for them and other AI-enabled products, it notes.</description>
+      <guid isPermaLink="false">https://www.defenseone.com/threats/2026/12/white-house-tells-agencies-enforce-existing-laws-ai/417971/</guid>
+      <category>ft:ok</category>
+      <pubDate>Tue, 22 Dec 2026 20:29:00 +0000</pubDate>
+      <source url="https://www.defenseone.com/rss/all/">Defense One - All Content</source>
     </item>
     <item>
       <title>SOCOM Drops $28 Million on Veteran-Built Drone Boats With 2,000-Mile Range</title>
@@ -701,6 +860,18 @@ In response, every credential its systems use is being replaced, from database p
       <category>ft:ok</category>
       <pubDate>Tue, 22 Dec 2026 17:42:41 +0000</pubDate>
       <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+    </item>
+    <item>
+      <title>Fear and Loathing in New Bangladesh</title>
+      <link>https://thediplomat.com/2026/12/fear-and-loathing-in-new-bangladesh/</link>
+      <description>In this episode of Beyond the Indus, Dr. Smruti S. Pattanaik, executive director of the Centre for Peace Studies in New Delhi, and Dr. Mubashar Hasan, adjunct fellow at Western Sydney University’s Humanitarian and Development Research Initiative, join host Tushar Shetty to examine Bangladesh’s democratic transition ten months after the election that brought the BNP to power.
+We discuss the BNP government’s record on political reform, law and order, and human rights, the political symbolism of the directive to display the Kalima in government offices, the politicization of Bangladesh’s bureaucracy, judiciary, and election commission, the ban on the Awami League and the party’s remaining support base, Sheikh Hasina’s pledge to return and the violence surrounding it, and the impact of her extradition case on India-Bangladesh relations.
+For more in-depth analysis on South Asia, subscribe to the Beyond the Indus podcast on Spotify or Apple Podcasts, or follow us on YouTube for video episodes.
+Click here for a transcript.</description>
+      <guid isPermaLink="false">https://thediplomat.com/2026/12/fear-and-loathing-in-new-bangladesh/</guid>
+      <category>ft:ok</category>
+      <pubDate>Tue, 22 Dec 2026 17:33:00 +0000</pubDate>
+      <source url="https://thediplomat.com/feed/">The Diplomat</source>
     </item>
     <item>
       <title>New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA</title>
@@ -1720,85 +1891,6 @@ CVE-2011-0228, also described as a certificate chain validation issue, stemmed f
       <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
     </item>
     <item>
-      <title>Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign</title>
-      <link>https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html</link>
-      <description>Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026.
-The campaign is being tracked by the tech giant under the moniker Storm-3429.
-"The activity involved unauthorized access and use of application credentials used to access Microsoft Graph, conduct reconnaissance, search mailboxes, and establish persistent access," Microsoft said in an X post.
-The development comes as Ivanti has taken its cloud-hosted IT Service Management (ITSM) service offline in response to a security incident involving suspicious login activity from Hong Kong, China, and Singapore. As part of its containment process, Ivanti has stopped VPN, BIDS, and Anonymous User service as a proactive measure.
-"We are only aware of a handful of customers whose data may have been impacted, and we have been in contact with these customers," Ivanti said.
-The company has also corroborated Microsoft's assessment that the attack is automated using artificial intelligence (AI)-driven tooling, including ARTEX, adding there is no evidence of a zero-day vulnerability.
-"What makes ARTEX significant is how quickly it can connect security gaps, such as exposed passwords, API keys, or misconfigured applications, to reach sensitive data or systems," ReliaQuest noted last month, pointing out that "most users are opportunistic data-extortion groups, not ransomware groups."
-"While a human operator still steers the tool, AI automates the heavy lifting. This gives threat actors the speed and scale to target more organizations at once, allowing them to focus on building new exploits or negotiating with the organizations they are extorting."
-Ivanti is also recommending that customers immediately rotate credentials to reduce risk to their environment following reports that "credentials harvested during the attack have been used on a limited number of customers' environments."
-These include the following -
-- Microsoft Exchange (OAuth client secrets, mailbox passwords)
-- Gmail (Service-account private keys), IMAP / POP3 (incoming mailbox passwords)
-- Microsoft Graph (Application client secrets used for email and calendar)
-- Microsoft Teams / Workbot (Bot secrets, ITSM API keys, recipe credentials)
-- SMTP (Outgoing mail-server passwords)
-- ADFS / SAML (Certificate private keys, PFX passwords)
-- Authentication principals (Account passwords, temporary authentication passwords)
-- LDAP / Active Directory (Directory bind-account passwords)
-- Microsoft Entra ID (Application client secrets, OAuth client secrets)
-- OIDC / SSO (Identity-provider OAuth client secrets)
-- Azure DevOps / Jira (Authentication tokens)
-- GitHub (ITSM integration API keys)
-- SAP (Integration passwords, service-account passwords, API keys)
-- Salesforce (Account passwords, security tokens, ITSM API keys)
-- DSM (ITSM API keys, client authentication keys, integration passwords)
-- Ivanti Automation / EPM (Service-account passwords, API keys, client secrets)
-- Ivanti Neurons / Bots / Patch (Application registration client secrets)
-- Rapid7 InsightVM (API keys / credentials)
-- CMDB / Database imports (Database passwords, connection-string credentials, connectors)
-- FTP / SFTP (File-transfer account passwords)
-- Agentic AI (Bot secrets, REST API keys)
-- Custom AI / Translation (Third-party AI provider API keys)
-- Custom integrations / Global constants (Stored passwords, API keys, tokens, and secrets)
-- REST / SOAP / Webhooks (API keys, bearer tokens, service-account passwords)
-- Workflow / Quick Actions (Embedded API keys, bearer tokens, authentication passwords)
-- Remote Host / WinRM (Remote Windows account passwords)
-- Voice / IPCM / VoIP (SIP passwords, trunk passwords, web-service passwords)
-- Wi-Fi / MDI (Stored Wi-Fi passwords)
-- Trusted Agent (Activation keys, SignalR API keys, LDAP passwords, signing private keys)
-"If you need to sequence the work, start with Ema</description>
-      <guid isPermaLink="false">https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html</guid>
-      <category>ft:ok</category>
-      <pubDate>Tue, 22 Dec 2026 02:28:11 +0000</pubDate>
-      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-    </item>
-    <item>
-      <title>ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants</title>
-      <link>https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html</link>
-      <description>Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of "unauthorized abuse" of customer application secrets.
-"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual activity," Click said in an alert.
-"We are treating this matter as a high priority and are working to restore services as soon as it is safe and appropriate to do so."
-Out of an abundance of caution, the company is asking customers to perform the following actions -
-- Online customers: Remove the client secret (password) associated with the Click application registration in Microsoft Entra ID. Do not create or enter a replacement secret into Click until further notice.
-- On-premises customers: Change the service account password associated with the Click application.
-The development comes as Huntress said it observed a threat actor engaging in a "pattern of unauthorized abuse of ClickDimensions customer application secrets" across multiple organizations.
-The managed security provider said it detected this unauthorized abuse across 18 Microsoft 365 or Google Workspace tenants monitored by it.
-"Apps use these secrets to prove their identity to Microsoft Entra ID; therefore, if attackers obtain a secret they can authenticate as the Service Principal and get tokens with whatever permissions the app has been granted," Huntress added.
-Across the impacted tenants, it observed the secret being used to obtain tokens for Dataverse, Azure Resource Manager, and Microsoft Graph. In one of the tenants, the attacker has also been found to take over the app owner's password-only identity and add six new secrets across three apps.
-Huntress has since revoked the secrets on behalf of those affected customers where the activity has been detected. The following indicators have been identified as associated with the secret abuse -
--
-IP addresses
-
-- 38.179.74[.]0/24
-- 149.126.93[.]0/24
-- 154.64.155[.]0/24
--
-User-Agent strings
-
-- Python-urllib/3.12
-- python-requests/2.34.2
-"If you're impacted, review the affected app's sign-in activity for unrecognized accounts, permissions, or secrets; and make sure to secure the app owner account and review its access (including MFA)," Huntress said.</description>
-      <guid isPermaLink="false">https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html</guid>
-      <category>ft:ok</category>
-      <pubDate>Tue, 22 Dec 2026 02:26:28 +0000</pubDate>
-      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-    </item>
-    <item>
       <title>Georgia Holdout Threatens OSCE Leadership Deal As Tbilisi Defends Right To Object</title>
       <link>https://www.rferl.org/a/georgia-obstacle-osce-leadership-deal-azerbaijan-armenia/33925513.html</link>
       <description>WASHINGTON -- Georgia is holding up a major compromise on the future leadership of the Organization for Security and Co-operation in Europe (OSCE), two US and European sources familiar with the talks told RFE/RL.
@@ -2800,26 +2892,6 @@ Quote of the day</description>
       <source url="https://www.technologyreview.com/feed/">MIT Technology Review</source>
     </item>
     <item>
-      <title>Trump Ties US Troops in Korea to Trade Gap as Lee Visits Mar-a-Lago</title>
-      <link>https://thediplomat.com/2026/12/trump-ties-us-troops-in-korea-to-trade-gap-as-lee-visits-mar-a-lago/</link>
-      <description>On December 18, U.S. President Donald Trump threatened to pull U.S. troops out of South Korea unless Seoul pays more for their presence and narrows its trade surplus with the United States. During his bilateral summit with South Korean President Lee Jae-myung at his Mar-a-Lago club in Palm Beach, which was the fourth summit between the two leaders since Lee took office in June 2025, he issued the warning directly to Lee.
-The two leaders talked for nearly two hours and Lee became the first Asian leader to hold a bilateral summit at Mar-a-Lago since Trump returned to the White House in January 2025.
-Before the closed-door meeting began, Trump told reporters that the U.S. runs a $90 billion trade deficit with South Korea. He added that Washington also pays for the South’s military protection.
-“Hopefully we can work something out. And if we can’t, we’ll have to leave,” Trump said when he accused South Korea of being a free-rider under the U.S. security umbrella.
-He also claimed that Washington keeps 45,000 soldiers in South Korea and gets nothing in return. Trump then called for reviving what he described as a $3 billion-a-year cost-sharing deal from his first term.
-No such agreement was ever reached and the figure is more than two and a half times what Seoul paid this year.
-Lee did not dispute the numbers in front of the cameras. He told reporters that every country should take responsibility for its own defense and reaffirmed Seoul’s plan to raise military spending toward 3.5 percent of gross domestic product. In the closed talks, Lee asked Trump to speed up negotiations on South Korea’s plan to build nuclear-powered submarines and on greater autonomy over its civilian nuclear fuel cycle. Trump endorsed the submarine project when the two men met on the sidelines of the Asia-Pacific Economic Cooperation summit (APEC) Summit in Gyeongju, South Korea, in October 2025. However, follow-up talks have made little progress since an initial round in June as Trump repeatedly used those as leverage to pressure South Korea to pay more.
-Another long-delayed security issue fared little better. U.S. Secretary of State Marco Rubio described the timetable for returning wartime operational control to Seoul as one part of a broader negotiation still underway. Under current arrangements, an American general would command South Korean and U.S. forces together if war broke out on the peninsula. In the meantime, the two leaders also agreed to accelerate shipbuilding cooperation.
-After Lee held his summit with Trump, there is a question that arose in Seoul: Why has Trump kept exaggerating the figures of U.S. troops in South Korea and pressured South Korea to pay more for the U.S. presence?
-Trump’s repeated aggressive remarks toward South Korea demonstrate his “hard-ball” business-like approach on one of the United States’ most important allies. U.S. defense law sets a floor of 28,500 troops in South Korea, and Defense Department data counted about 23,400 active-duty personnel on the peninsula in March. Trump has overstated the number since his first term and still puts it at more than 40,000 with no evidence to support that figure. Trump’s repeated, and arguably intentional, errors appear to be a strategy to make the U.S. commitment look heavier, strengthening his demand that Seoul pay more.
-History does not support the $3 billion claim either. South Korea has shared the cost of hosting U.S. troops since 1991 under a series of deals known as Special Measures Agreements. In 2019, the Trump administration demanded about $5 billion a year. The sum was nearly five times what Seoul was then paying. In this context, former South Korean President Moon Jae-in refused, and in April 2020, Trump rejected Seoul’s counteroffer of an increase of at least 13 percent.
-The standoff ended only after U.S. President Joe Biden took office. The Biden administration settled the matter twice. In March 2021, the two governments agreed to a 13.9 percent increase for that year.</description>
-      <guid isPermaLink="false">https://thediplomat.com/2026/12/trump-ties-us-troops-in-korea-to-trade-gap-as-lee-visits-mar-a-lago/</guid>
-      <category>ft:ok</category>
-      <pubDate>Mon, 21 Dec 2026 12:40:00 +0000</pubDate>
-      <source url="https://thediplomat.com/feed/">The Diplomat</source>
-    </item>
-    <item>
       <title>Azerbaijani Journalist Natiq Cavadli Dies In Jail</title>
       <link>https://www.rferl.org/a/azerbaijani-journalist-dies-in-prison/33924995.html</link>
       <description>The defense team of jailed Azerbaijani journalist Natiq Cavadli says he died on December 21 at the Baku Pretrial Detention Center.
@@ -3068,15 +3140,6 @@ Greg Otto contributed to this article.</description>
       <category>ft:ok</category>
       <pubDate>Sun, 20 Dec 2026 20:52:37 +0000</pubDate>
       <source url="https://cyberscoop.com/feed/">CyberScoop</source>
-    </item>
-    <item>
-      <title>Iranian Girl Goes Viral For Dash Onto Soccer Field Lauded As Act Of Protest</title>
-      <link>https://www.rferl.org/a/iran-soccer-women-girls-fans-protest/33924570.html</link>
-      <description>Video has gone viral in Iran showing a 13-year-old girl disrupting a men's soccer game in Tehran and hugging her favorite player before security officials escorted her off the field. In a country where women were barred from attending men's games for decades, some observers have welcomed her actions as a bold protest in defense of women's rights.</description>
-      <guid isPermaLink="false">https://www.rferl.org/a/iran-soccer-women-girls-fans-protest/33924570.html</guid>
-      <category>ft:fail</category>
-      <pubDate>Sun, 20 Dec 2026 20:36:02 +0000</pubDate>
-      <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
     </item>
     <item>
       <title>Senate sends Trump bill to extend contentious foreign surveillance program through June</title>
@@ -3617,19 +3680,6 @@ The methane slip problem</description>
       <source url="https://www.technologyreview.com/feed/">MIT Technology Review</source>
     </item>
     <item>
-      <title>The Case for Technocommunitarianism</title>
-      <link>https://www.foreignaffairs.com/case-technocommunitarianism</link>
-      <description>The biggest political tsunami of 2026 may not have been blue. Of 47 ballot initiatives on data centers across the United States, 46 were decided in favor of restriction. A majority reported in an NBC exit poll that artificial intelligence and data centers were a “crucial or major factor” in their vote and, by two to one, felt that AI was more likely to harm their lives and communities than to help. With cyberattacks, scandals, and multitrillion-dollar market capitalizations crowding the headlines, this trajectory seems likely to continue. In the face of the largest global infrastructure build in human history and the most extreme promises of disruption to human society ever articulated, AI has united political and community leaders of nearly every stripe.
-Yet the political responses on offer seem wholly inadequate for a moment of such consequence. On the one hand, the simple, popular politics of resistance to AI seems doomed given the technology’s relevance to geopolitical competition. It is also superficial, ignoring the reality that the communal degradation AI threatens to bring about is merely the endpoint of a logic of modernity that has run for hundreds of years. On the other hand, technology elites’ focus on the pace of technological advancement and various ideas for centralized redistributive schemes only exacerbate the alienation that most see as the real threat of AI.
-The most articulate and widely admired expression of what a better future vision might hold has come not from the political sphere but from the religious one. In Pope Leo XIV’s first encyclical, published in May under the title Magnifica Humanitas, the leader of the Catholic Church articulates two paths forward for humanity’s technological future. In the first, which he cautions may be the current trajectory, all human diversity is subsumed by “major economic and technological actors” to build a singular Tower of Babel, the biblical “tower to the heavens” that symbolized the most arrogant of human ambitions and which God countered by creating linguistic diversity. In the second, for which the pope advocates, each community and family is empowered to contribute to the preservation of those diverse cultural traditions and devotion to communal purpose. Yet the pope notes that the church’s social teaching “does not amount to a repertoire of technical solutions” to realize this vision.
-One of us (Deneen) has devoted much of his career to describing the long-running failures of modern liberalism—namely, the tendency of its drive for constant liberation to degenerate into the tyranny of the impersonal market and bureaucracy—and to defending the quest for “postliberal” forms of community and tradition, only to see those aspirations threatened by the onrush of technology. One of us (Weyl) is an economist who once exemplified the very politics of radical liberalism elevated in the technology industry, and who is now chastened by the failure of that ideology to genuinely help communities. One of us (Tang) is a technologist who served as one of the world’s first digital ministers, in the Taiwanese government, where her job was to integrate communal demands with technological ambitions in a society defining the frontier of technical progress while remaining deeply devoted to some of the world’s most ancient traditions.
-Humans can deliver a sustainable path forward only by bridging divisions and combining perspectives. Such a path must provide resolutions to today’s simultaneous crises: the collapse of the liberal consensus and the challenge posed by AI. Its leaders must harness the power offered by the revolutionary technology, lest more powerful rivals create their own path first, but place it in service of community, the longing for which has too long been ignored.</description>
-      <guid isPermaLink="false">https://www.foreignaffairs.com/case-technocommunitarianism</guid>
-      <category>ft:ok</category>
-      <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
-      <source url="https://www.foreignaffairs.com/rss.xml">FA RSS</source>
-    </item>
-    <item>
       <title>為科技社群主義一辯</title>
       <link>https://www.foreignaffairs.com/zh-hans/weikejishequnzhuyiyibian</link>
       <description>2026 年席捲美國政壇的最大海嘯，或許不是民主黨的「藍色浪潮」。全美 47 項與資料中心有關的公投提案中，有 46 項以贊成設限收場。美國國家廣播公司（NBC）的出口民調顯示，過半數選民表示，AI 與資料中心是左右自己投票的「關鍵或主要因素」；認為 AI 對自身生活與所在社區弊大於利的人，更是持相反看法者的兩倍。網路攻擊、醜聞與動輒數兆美元的企業市值輪番占據頭條，這股趨勢看來還會延續下去。面對人類史上規模最大的全球基礎建設工程，以及有史以來最極端、誓言顛覆人類社會的豪語，AI 讓幾乎各種立場的政治領袖與地方社群領袖，站到了同一陣線。
@@ -3652,6 +3702,19 @@ Read in English (閱讀英文版)
 科技與傳統
 科技業多數人和美國政府的部分人士，都想像美中正在競相開發所謂的「人工超級智慧」；然而，AI 對生產力成長幾乎毫無影響，因為技術雖然突飛猛進，社會卻未能同步演進，還撐不起它的普及。結果是，一項由寥寥幾處的一小群工程師開發出來的科技，在美國人眼中竟像是外人強加於己的東西；對一個長年習於領導全球的國家來說，這種處境幾乎前所未有。因此，要化解這些問題，就</description>
       <guid isPermaLink="false">https://www.foreignaffairs.com/zh-hans/weikejishequnzhuyiyibian</guid>
+      <category>ft:ok</category>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+      <source url="https://www.foreignaffairs.com/rss.xml">FA RSS</source>
+    </item>
+    <item>
+      <title>The Case for Technocommunitarianism</title>
+      <link>https://www.foreignaffairs.com/case-technocommunitarianism</link>
+      <description>The biggest political tsunami of 2026 may not have been blue. Of 47 ballot initiatives on data centers across the United States, 46 were decided in favor of restriction. A majority reported in an NBC exit poll that artificial intelligence and data centers were a “crucial or major factor” in their vote and, by two to one, felt that AI was more likely to harm their lives and communities than to help. With cyberattacks, scandals, and multitrillion-dollar market capitalizations crowding the headlines, this trajectory seems likely to continue. In the face of the largest global infrastructure build in human history and the most extreme promises of disruption to human society ever articulated, AI has united political and community leaders of nearly every stripe.
+Yet the political responses on offer seem wholly inadequate for a moment of such consequence. On the one hand, the simple, popular politics of resistance to AI seems doomed given the technology’s relevance to geopolitical competition. It is also superficial, ignoring the reality that the communal degradation AI threatens to bring about is merely the endpoint of a logic of modernity that has run for hundreds of years. On the other hand, technology elites’ focus on the pace of technological advancement and various ideas for centralized redistributive schemes only exacerbate the alienation that most see as the real threat of AI.
+The most articulate and widely admired expression of what a better future vision might hold has come not from the political sphere but from the religious one. In Pope Leo XIV’s first encyclical, published in May under the title Magnifica Humanitas, the leader of the Catholic Church articulates two paths forward for humanity’s technological future. In the first, which he cautions may be the current trajectory, all human diversity is subsumed by “major economic and technological actors” to build a singular Tower of Babel, the biblical “tower to the heavens” that symbolized the most arrogant of human ambitions and which God countered by creating linguistic diversity. In the second, for which the pope advocates, each community and family is empowered to contribute to the preservation of those diverse cultural traditions and devotion to communal purpose. Yet the pope notes that the church’s social teaching “does not amount to a repertoire of technical solutions” to realize this vision.
+One of us (Deneen) has devoted much of his career to describing the long-running failures of modern liberalism—namely, the tendency of its drive for constant liberation to degenerate into the tyranny of the impersonal market and bureaucracy—and to defending the quest for “postliberal” forms of community and tradition, only to see those aspirations threatened by the onrush of technology. One of us (Weyl) is an economist who once exemplified the very politics of radical liberalism elevated in the technology industry, and who is now chastened by the failure of that ideology to genuinely help communities. One of us (Tang) is a technologist who served as one of the world’s first digital ministers, in the Taiwanese government, where her job was to integrate communal demands with technological ambitions in a society defining the frontier of technical progress while remaining deeply devoted to some of the world’s most ancient traditions.
+Humans can deliver a sustainable path forward only by bridging divisions and combining perspectives. Such a path must provide resolutions to today’s simultaneous crises: the collapse of the liberal consensus and the challenge posed by AI. Its leaders must harness the power offered by the revolutionary technology, lest more powerful rivals create their own path first, but place it in service of community, the longing for which has too long been ignored.</description>
+      <guid isPermaLink="false">https://www.foreignaffairs.com/case-technocommunitarianism</guid>
       <category>ft:ok</category>
       <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
       <source url="https://www.foreignaffairs.com/rss.xml">FA RSS</source>
@@ -5062,45 +5125,6 @@ Although it is already late in the game, it is not too late to prevent this loom
       <source url="https://www.foreignaffairs.com/rss.xml">FA RSS</source>
     </item>
     <item>
-      <title>Europe’s Glue: NATO 3.0 and the Risk of Fragmentation</title>
-      <link>https://warontherocks.com/europes-glue-nato-3-0-and-the-risk-of-fragmentation/</link>
-      <description>Join War on the Rocks and gain access to content trusted by policymakers, military leaders, and strategic thinkers worldwide.
-Uncertainty about the second Trump administration’s commitment to European security has triggered an intense debate about how a Europeanized NATO should fight with limited or no American support. If Europeans can retain access to or adequately replace critical U.S. enablers — command and control, intelligence, surveillance, and reconnaissance, targeting, etc. — then NATO’s current military paradigm, which revolves around maneuver warfare and precision strike, remains viable. But those skeptical about the availability of American enablers or Europe’s ability to replace them advocate for a radical shift in European “ways of war.” Taking a page out of Ukraine’s playbook, they favor a paradigm built for protraction, anchored in positional defense, attrition, and industrial mobilization. Reality will probably settle somewhere in between.
-The key question is not if or how Europe can fight without America, but whether it can fight together. Scholarly research shows that asymmetric alliances are more cohesive and durable than symmetrical ones, because in the latter allies are constantly looking over each other’s shoulder and worrying about their relative position. The recent Franco-German spat over Europe’s Future Combat Air System is a case in point. But asymmetry is in NATO’s DNA. Europeans may be wary of excessive dependence but generally accept U.S. leadership, which rests on solid material foundations. The alliance already possesses a multinational command structure and regional plans, but they developed in that context.
-NATO’s cohesion is thus premised on American presence and leadership. Washington also provides the military-technical architecture that allows otherwise fragmented allied forces to operate as a coherent force. Without such an enabling architecture, Europe risks developing several ways of war. This need not amount to the collapse of the European security order altogether — it has taken much time, blood, and treasure for Russia to take around a fifth of Ukraine’s territory. However, America’s absence would most likely lead to a more fragmented and suboptimal security architecture, increasingly shaped by competing national agendas. Europeans should recognize that risk and channel their energies into mitigating it.
-Interestingly, some of the strongest advocates of preparing for war without America are among Washington’s closest European allies. Proximity to Russia compels the Baltic and Nordic countries — as well as Poland — to search for self-help options and plan for contingencies where U.S. forces arrive late or stay out of the fight altogether. Their aim is to make themselves indigestible to persuade Moscow that it would pay a disproportionate cost for seizing and holding territory.
-France enters this debate from a unique perspective. Paris has consistently advocated for greater European autonomy over when and how to use military force, and denounced Europe’s addiction to U.S. critical enablers. The assumption of limited American support strengthens the case for European enablers and creates opportunities for France to shape their development. This creates a paradox: Concerned front-line allies — who are otherwise strong Atlanticists — and France — the poster child of European strategic autonomy — can both support operational concepts that include few or no U.S. assets even if the rationale behind their positions differs. Front-line allies are preparing for an American absence they want to prevent. France sees an opportunity to advance an autonomy it has long sought.
-For policymakers in Germany, the Netherlands, Italy, and elsewhere in western and southern Europe, there are powerful reasons to stick to the American way of war. Those farther away from the eastern flank feel less pressure to plan for a war in which the United States either arrives late or does not join at all.</description>
-      <guid isPermaLink="false">https://warontherocks.com/europes-glue-nato-3-0-and-the-risk-of-fragmentation/</guid>
-      <category>ft:ok</category>
-      <pubDate>Thu, 17 Dec 2026 08:30:43 +0000</pubDate>
-      <source url="https://warontherocks.com/feed/">War on the Rocks</source>
-    </item>
-    <item>
-      <title>Defense Business Brief: 1:1 with the Army’s chief weapons buyer</title>
-      <link>https://www.defenseone.com/business/2026/12/defense-business-brief-11-armys-chief-weapons-buyer/417855/</link>
-      <description>I recently sat down with Brent Ingraham, the Army’s acquisition executive, to talk about ongoing reform efforts, including foreign military sales. But I was most curious about the status of the Army’s organic industrial base—a collection of arsenals, depots, and factories relied on to build munitions—and check in on how the Army’s production of the 155mm howitzer shells, the demand of which spiked amid Russia’s war on Ukraine.
-“Specifically on 155, there [have been] a lot of investments made over the last couple of years since in the 155 lines,” Ingraham said.
-Background: The Army has struggled with production of 155mm artillery shells, falling short of its 100,000 rounds per month goal last year.
-But some vendors have ramped up production, which is now “healthy” based on current funding levels, Ingraham said. And that previous benchmark of producing 100,000 155mm shells a month is now “irrelevant.”
-“People continue to ask, are we going to produce 100,000 shells?…What I'll just say is, we need to produce enough so that the Army can go fight the way the Army needs to fight,” he said.
-The idea is to avoid increasing production “and then not have the the funding to sustain it, or the necessarily the need, to sustain it based [on] how many shells we need to have on hand.”
-And while Ingraham said the 155mm stockpile is healthy, the artillery is still in demand by allies and partners: “155 is one of those things that not only did the U.S. ramp up, but other parts of the world ramped up as well.”
-Hard pivot: Demand and increased budgets (or at least requests) often go in hand. But the current continuing resolution has prevented the Army from awarding, and producing, for its common tactical truck program. That program was down-selected to a handful of solutions earlier this year.
-“Last year we announced a [commercial solutions opening] for a common tactical truck,” Ingraham said. “Went through the acquisition process and down selected some solutions. That was a new start program that we would have awarded, I'll call it October 1, if we'd had a budget and an NDAA…We don't have that. That project is not awarded.”
-The program is an effort to replace the service’s aging fleet of Heavy Tactical Vehicles, and it’s “a capability the Army will need going forward,” Ingraham said. “So as soon as we get a budget that allows us a new start authority, that project will get awarded, and we'll start building them.”
-Welcome
-You’ve reached the Defense Business Brief, where we dig into what the Pentagon buys, who they’re buying from, and why. Send along your tips, feedback, and song recommendations to lwilliams@defenseone.com. Check out the Defense Business Brief archive here, and tell your friends to subscribe!
-NDAA anxiety builds after Tuesday’s House vote to advance the bill failed. The National Defense Authorization Act has passed for 65 years straight, but that record is in jeopardy. Congress will try again to pass the annual defense policy bill—and spy powers authorization of Foreign Intelligence Surveillance Act Sec. 702—on Wednesday.
-- A defense trade group weighed in: “Ending a 65-year streak of passing this bill would be a serious loss,” Eric Fanning, who leads the Aerospace Industries Association, said in a statement. “We hope Congress can come together, get this done, and pass an NDAA before the end of the year.”
-- Related: White House confirmations for top Pentagon jobs are also getting snagged in Congress, including that of Acting Navy Secretary Hung Cao. Cao’s nomination advanced out of committee, but is struggling to pass the finish line in the lame duck Congress, alongside the nomination of Army secretary pick Gen. Christopher LaNeve and Lt. Gen. Patrick Frank, who was picked to lead U.S. Northern Command. Cao needs a waiver to serve in the Navy’s top civilian job, as he retired from military service less than seven years ago.
-The Army dabbles with medium-sized drone boats, starting with a 90-day cargo mission.</description>
-      <guid isPermaLink="false">https://www.defenseone.com/business/2026/12/defense-business-brief-11-armys-chief-weapons-buyer/417855/</guid>
-      <category>ft:ok</category>
-      <pubDate>Thu, 17 Dec 2026 07:05:32 +0000</pubDate>
-      <source url="https://www.defenseone.com/rss/all/">Defense One - All Content</source>
-    </item>
-    <item>
       <title>The Future of OAuth Threats</title>
       <link>https://unit42.paloaltonetworks.com/future-of-oauth-threats/</link>
       <description>AI agents that act on Open Authorization (OAuth) tokens create a new attack vector where one compromised agent token can cascade across every service in a connected identity graph.
@@ -5172,15 +5196,6 @@ The UN report documented civilian casualties resulting from Pakistani military o
       <source url="https://www.longwarjournal.org/feed">FDD's Long War Journal</source>
     </item>
     <item>
-      <title>Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)</title>
-      <link>https://isc.sans.edu/diary/rss/33632</link>
-      <description>I'm back on handler duty today for a reason. Dr. Johannes Ullrich, Dean of Research at SANS.edu, retires on December 31. Ed Skoudis invited us former handlers back for a day this month to say thank you, and I said yes before I finished reading the email.</description>
-      <guid isPermaLink="false">https://isc.sans.edu/diary/rss/33632</guid>
-      <category>ft:fail</category>
-      <pubDate>Wed, 16 Dec 2026 15:38:20 +0000</pubDate>
-      <source url="https://isc.sans.edu/rssfeed.xml">SANS Internet Storm Center, InfoCON: green</source>
-    </item>
-    <item>
       <title>Iraq moves to dissolve powerful Iran-backed Kataib Hezbollah militia</title>
       <link>https://www.longwarjournal.org/archives/2026/12/iraq-moves-to-dissolve-powerful-iran-backed-kataib-hezbollah-militia.php</link>
       <description>On December 15, Iraqi Prime Minister Ali al Zaidi ordered that three brigades of the Kataib Hezbollah militia be dissolved and integrated into other units of the state-backed paramilitary Popular Mobilization Forces (PMF). The decision comes three weeks after Iraq ordered federal forces to enter the area of Jurf al Sakhar, southwest of Baghdad, where Kataib Hezbollah has been based. The Iran-backed militia was designated a Foreign Terrorist Organization (FTO) and a Specially Designated Global Terrorist (SDGT) group by the US Department of State in 2009.
@@ -5246,70 +5261,6 @@ The challenges AI systems present to the legal system are more fundamental than 
       <category>ft:ok</category>
       <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
       <source url="https://www.foreignaffairs.com/rss.xml">FA RSS</source>
-    </item>
-    <item>
-      <title>Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution</title>
-      <link>https://securelist.com/python-pickle-exploitation/122317/</link>
-      <description>The pickle serialization format is popular with Python developers for good reason. First, pickle is part of Python’s standard library, so developers don’t need to add third-party dependencies, and integrating it into any project is straightforward. It can also serialize virtually any object in a Python application: from simple numbers and strings to complex custom classes, abstract syntax trees, and graphs. That versatility makes pickle useful for quickly saving intermediate results, caching data, and sharing state across processes and machines.
-
-Under the hood, pickle uses a stack machine. It writes a sequence of instructions, or operations, to a file. During deserialization, those instructions are executed to reconstruct the original objects in memory. Each instruction specifies an action, such as creating an object, setting a reference, or calling a method. This lets pickle rebuild even Python’s most exotic dynamic constructs without an explicit data schema.
-
-But that flexibility and power come with a serious security risk. The instructions in a pickle file can include calls to arbitrary code, which makes loading the file a potential attack vector. An attacker who can plant a malicious pickle file can make the program run an arbitrary Python script and gain access to the file system, the network, or other sensitive resources. That’s why the official Python documentation strongly advises using pickle only in fully trusted environments.
-
-In this article, we look at several malicious pickle files we found in the wild.
-
-Reverse shells in AI models
-
-On Hugging Face, which hosts both large enterprise solutions and models built by individual users, you can find models that look legitimate, but when one is loaded into memory, the pickle module runs a malicious script. The script connects to the attacker’s remote server and turns the victim’s computer into part of a botnet or a tool for harvesting sensitive data and spying.
-
-One example is an infected model we found (MD5: 24299F5060A6236FF88AB2057F37CCAE, archive name: star23-baller13.tar.gz). A brief investigation led us to the model’s author, star23, on Hugging Face.
-
-The model is tiny: it has fewer than 10,000 parameters, most likely filled with random data to mimic a legitimate structure. Like most PyTorch models, it comes as an archive – in this case, a gzip-compressed TAR file. When we unpacked it, one file stood out: data.pkl.
-
-Model structure
-
-Python’s built-in pickletools module shows what happens when data.pkl is deserialized: the malicious string is pushed onto the stack first and immediately executed by builtins.exec.
-
-Instructions containing the malicious script in data.pkl
-
-After extracting and decoding the malicious string, we found that the script connects to 136.243.156.120[:]53252 and passes any commands it receives from that address to a shell, which runs them on the victim’s device.
-
-Malicious script found in data.pkl
-
-In Unix-like systems, the script opens a socket connection and then uses os.dup2 to redirect all commands from the server directly to the sh shell it starts by calling pty.spawn. In Windows, the script does much the same using the subprocess library and two helper functions, s2p and p2s, which pipe data into the powershell.exe process it launches.
-
-A review of the author’s other uploads showed they were similarly infected. Our products detect all of these samples, including the one analyzed above, as Trojan.Python.Agent.gen.
-
-Shellcode in PyInstaller files
-
-PyInstaller is a practical, widely used tool that turns a standard Python script into a standalone executable. It lets the developer bundle everything the application needs into a single package: not just the source code but also the Python interpreter, all dependencies, and third-party libraries. Companies typically use this tool to package their Python applications for distribution in a more familiar format.</description>
-      <guid isPermaLink="false">https://securelist.com/python-pickle-exploitation/122317/</guid>
-      <category>ft:ok</category>
-      <pubDate>Wed, 16 Dec 2026 08:00:30 +0000</pubDate>
-      <source url="https://securelist.com/feed/">Securelist</source>
-    </item>
-    <item>
-      <title>AI Attack Tools are Making Margin Calls on Tech Debt</title>
-      <link>https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/</link>
-      <description>The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel “zero-day” vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons.
-
-The FBI recently joined many security firms in warning about a spike in automated attacks from ARTEX, an AI-based autonomous penetration testing tool first released on GitHub in July 2026. ARTEX’s developer pulled the code offline in October after media reports identified its use in a growing number of cyber intrusions, but by that time the code had already been incorporated or “forked” into several dozen open-source copycat variants, with names like CyberStrikeAI and Cairn.
-
-Experts say ARTEX and its ilk work by rapidly finding and chaining together multiple low-level misconfigurations, vulnerabilities, and exposed credentials to gain administrative control over a target. Using these platforms requires little to no technical sophistication, apart from connecting them to accounts at large language model (LLM) providers — particularly China-based LLMs that have fewer (or at least more pliable) guardrails restricting what users can do on their platforms.
-
-Using natural language instructions, attackers can simply tell ARTEX what to attack or what they’re after, and the platform will spin up multiple AI “agents” that try to achieve that goal by aggressively probing the target and any of its suppliers and partners for known security weaknesses and exposed secrets. This rather “noisy” activity can include exploiting unpatched systems, brute-force “password spraying” attacks to break into online accounts, and poring over all public code commits made by employees at the targeted app, website or network in the hunt for leaked API keys.
-
-According to the FBI, ARTEX excels at “identifying and exploiting peripheral systems receiving less security attention than flagship applications, including partner and supplier portals, mobile backends, employee applications, sales-support systems, legacy services, third party integrations, and applications created across different business units.”
-
-There is a phrase in the lexicon of information security called “tech debt” that aptly describes why these autonomous attack platforms are having so much success right now. Put simply, tech debt is the accumulation and continued use of outdated IT infrastructure that is unpalatably expensive and/or inconvenient to replace. It describes a pattern of “security by obscurity” that involves hiding and limiting access to all of the IT stuff that’s woefully insecure, often while repeatedly kicking the can down the road on a variety of important security initiatives.
-
-Tech debt often flows from a failure to revisit critical security assumptions made eons ago in Internet time, such as the amount of resources an attacker would likely need to exploit security gaps, or the likelihood of certain types of cyberattacks. But as the FBI explained in its warning, tools like ARTEX provide robust automation for the time-consuming phases of attacks — vulnerability enumeration and exploitation — meaning that even small shoestring-budget threat groups can now run concurrent intrusion campaigns at a scale previously unavailable to them.
-
-Patrick Gray, co-host of the Risky Business podcast, put it succinctly in a recent show that examined a spate of ARTEX-fueled breaches, noting that tons of organizations are still laboring under the delusion that it would take an entire army of attackers, nation-state level resources, and incredible persistence to break their security.</description>
-      <guid isPermaLink="false">https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/</guid>
-      <category>ft:ok</category>
-      <pubDate>Wed, 16 Dec 2026 03:00:29 +0000</pubDate>
-      <source url="https://krebsonsecurity.com/feed/">Krebs on Security</source>
     </item>
   </channel>
 </rss>
