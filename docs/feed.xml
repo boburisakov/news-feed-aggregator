@@ -7,14 +7,55 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 01:26:20 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 07:42:28 +0000</lastBuildDate>
     <item>
       <title>[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats</title>
       <link>https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats</link>
       <guid isPermaLink="false">https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats</guid>
       <category>ft:fail</category>
-      <pubDate>Thu, 24 Dec 2026 01:26:16 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 07:42:25 +0000</pubDate>
       <source url="https://www.darkreading.com/rss.xml">darkreading</source>
+    </item>
+    <item>
+      <title>Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server</title>
+      <link>https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html</link>
+      <description>Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday.
+An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any files the signed-in user can access, without having an account on the server.
+"Microsoft is developing a security update," the company said in its advisory, which lists three temporary options for administrators. Systems that run SMB over RDMA should use only one of them: requiring SMB encryption.
+The reason is a second, older bug. Using any signing algorithm other than AES-GMAC on an RDMA system can crash Windows with a stop error (Bug Check 0x27), the company said, and a separate fix for that is planned.
+Disabling SMB Multichannel is not an option for those systems either, because SMB Direct, the feature that carries SMB over RDMA, needs Multichannel to work.
+The security advisory lists five Windows 11 releases, versions 23H2 through 26H2, and Windows Server 2022 and 2025, including Server Core installations, as affected. The flaw, tracked as CVE-2026-126983, is rated 7.4 on the CVSS scale and classed as spoofing.
+When it published the advisory, the company said the flaw had been publicly disclosed but had not been exploited, and it rated exploitation as less likely. No reports of attacks have surfaced elsewhere either.
+The weakness sits in how AES-GMAC builds the one-time value, called a nonce, that each signature depends on. The nonce is derived from the SMB message ID, and message IDs reset when a session is bound to an additional connection via SMB Multichannel, while the binding retains the session's existing signing key. The same nonce is then used twice with the same key.
+Two signatures that share a key and a nonce let an interceptor recover enough key material to forge valid signatures for the rest of the session, so mandatory signing no longer protects it.
+Several current editions require signing by default: Windows 11 24H2 Enterprise, Pro, and Education enforce it for both inbound and outbound connections, and Windows Server 2025 requires it for outbound connections, per the company's signing requirements documentation. Traffic under enforced SMB encryption stays protected against forgery, the company says.
+The flaw has been public since December 10, when the Samba project shipped fixes for it in security releases 4.25.3, 4.24.10 and 4.23.14, 13 days before the Windows advisory. The project maintains the open-source SMB software that runs on Linux servers and storage appliances, and the flaw is present in every release from 4.15.0 up to those fixes.
+The session-binding nonce reuse is a problem of the SMB 3.1.1 protocol itself, the project said in its technical advisory: "other implementations, including Windows, are affected as well. It was reported to Microsoft." It scores the flaw 8.1, above the company's 7.4, because its calculation counts an availability impact too.
+The project's fix removes AES-GMAC entirely, since the flaw cannot be repaired without a protocol change, and falls back to AES-CMAC by default. Unpatched installations can remove AES-128-GMAC from their configured signing algorithms as a workaround.</description>
+      <guid isPermaLink="false">https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Thu, 24 Dec 2026 06:32:03 +0000</pubDate>
+      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+    </item>
+    <item>
+      <title>Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files</title>
+      <link>https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html</link>
+      <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.
+The vulnerabilities are listed below -
+- CVE-2026-156441 (CVSS v3 score: 9.1) - A missing authentication for critical function vulnerability in Quantum CatDV Server that could allow a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.
+- CVE-2026-156442 (CVSS v3 score: 7.7) - An SQL injection vulnerability impacting Quantum CatDV Server that could allow a highly privileged authenticated user to impact application confidentiality and integrity over the network.
+- CVE-2026-125615 (CVSS v4 score: 9.3) - An operating system command injection vulnerability in Six Apart Movable Type's installation wizard ("mt-wizard.cgi") that could allow an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.
+- CVE-2026-144980 (CVSS v4 score: 8.7) - An observable discrepancy vulnerability in Six Apart Movable Type's Data API that could allow a remote unauthenticated attacker to obtain sensitive information through list endpoints.
+The addition of CVE-2026-156441 and CVE-2026-156442 follows an advisory from Quantum that the vulnerabilities have been exploited as a zero-day during a "confirmed security incident involving a customer running CatDV Server 10.8.0."
+In the observed attack, unknown threat actors are said to have weaponized the flaws to create unauthorized administrator user accounts and then abuse them to obtain authenticated access to the application.
+"Once authenticated, the attackers exploited CatDV's reporting functionality enabling them to write files to the underlying server," Quantum said. "There is currently no confirmed evidence of data deletion or corruption."
+Successful exploitation of the flaws could allow an attacker to execute unauthorized commands on the server, access sensitive system information, obtain credentials and authentication information available to the compromised server, and modify server configuration or data.
+Quantum said it detected active exploitation of the vulnerabilities against a single customer environment. It has been addressed in version CatDV Server 10.8.1. The company is urging customers to take the server offline until the patches can be applied.
+As for CVE-2026-125615 and CVE-2026-144980, Japan Vulnerability Notes (JVN) has revealed in a pair of advisories that attacks exploiting the flaws have been detected in the wild.</description>
+      <guid isPermaLink="false">https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Thu, 24 Dec 2026 05:48:28 +0000</pubDate>
+      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
     </item>
     <item>
       <title>2026 Wrapped: Unit 42 Insights Edition</title>
@@ -24,7 +65,7 @@ Throughout the year, Unit 42 has observed these shifts. As we reflect on 2026 an
 Today we revisit some of the most impactful Insights blogs published by Unit 42 over the past year. The following five publications resonated with our audiences, and we’ll explore why. Each post offers different ways security teams can prepare for the new year ahead.
 The theme of the year was machine-speed intrusions. Our most popular discussions focused on AI, supply chain, identity and ransomware. Let’s now look at the top five posts that were most popular with our readers.
 Our readers jumped at the chance to read about a Unit 42 ransom investigation where an attacker, using frontier AI, breached an enterprise network in just 10 hours.
-The attacker did not rely on novel zero-day exploits or elite tradecraft. Instead, they used multiple agents to execute more than 50 MITRE ATT&amp;CK techniques to drastically speed up the attack chain. The intrusion ultimately resulted in an 80-page technical report documenting dozens of security findings and evidence of exploitation across the victim’s environment.
+The attacker did not rely on novel zero-day exploits or elite tradecraft. Instead, they used multiple agents to execute more than 50 MITRE ATT&amp;amp;CK techniques to drastically speed up the attack chain. The intrusion ultimately resulted in an 80-page technical report documenting dozens of security findings and evidence of exploitation across the victim’s environment.
 The investigation clearly outlines how attackers are using AI and, most crucially, how defenders can defend against these attacks’ speed. This defense includes employing automation, AI governance, behavioral loop detection and more.
 ARTEX attacks have been discussed at length in the security community, and it makes sense that an overview for defenders about this red-teaming tool would take the number 2 spot. ARTEX is an open-source, multi-agent AI penetration testing framework first released in mid-2026, and our Insights blog maps out the broader ecosystem it is a part of and how adversaries are co-opting them.
 These free, LLM-driven platforms significantly lower the technical barrier to entry. Attackers can use ARTEX to evaluate responses, adapt when something fails and keep pursuing their objective. They can target the identity workflows and APIs that organizations expose to the internet, and then use the associated credentials and trust relationships to reach the cloud.
@@ -280,45 +321,6 @@ The SpaceX statement says the company has fully briefed members of Congress in t
       <category>ft:ok</category>
       <pubDate>Wed, 23 Dec 2026 20:42:43 +0000</pubDate>
       <source url="https://breakingdefense.com/feed/">Breaking Defense</source>
-    </item>
-    <item>
-      <title>Update 381 – IAEA Director General Statement on Situation in Ukraine</title>
-      <link>https://reliefweb.int/report/ukraine/update-381-iaea-director-general-statement-situation-ukraine</link>
-      <description>Country: Ukraine
-
-Source: International Atomic Energy Agency
-
-Diesel supplies for the Zaporizhzhya Nuclear Power Plant (ZNPP) were a key topic at a meeting on 21 December in Kaliningrad, Russia, between IAEA Director General Rafael Mariano Grossi and Rosatom Director General Alexey Likhachev.
-
-The IAEA was informed that, following recent deliveries, the ZNPP has enough diesel for about 20 days if it lost off-site power again. The talks also covered other aspects of nuclear safety and security at the plant, including repeated disconnections from the electrical grid and working conditions for plant staff amid ongoing military activity.
-
-Winter heating adds to the demand on the site’s diesel reserves. If off-site power fails again, the ZNPP would need diesel both to run emergency generators for essential safety and security functions and to provide heat now supplied by two electric boilers that started operating this week.
-
-The plant also plans to use diesel-powered steam generators in the coming days to treat about 500 cubic metres of wastewater and free up storage capacity.
-
-The ZNPP has lost off-site power 29 times during the military conflict, including 17 times this year.
-
-“The recent diesel deliveries are welcome. But winter heating needs and the planned wastewater treatment would still put extra strain on those reserves in the event of another outage. Reliable diesel deliveries remain essential to keep emergency generators available and help ensure nuclear safety and security,” Director General Grossi said.
-
-This week, the IAEA team at the site assessed diesel reserves by observing emergency generator tests, checking tank levels and discussing fuel use with plant engineers. The team also saw a plant tanker refill an underground tank serving the emergency generators.
-
-The ZNPP publicly reported on 15 December that a diesel tanker had been attacked about two kilometres from the plant. The IAEA team visited the site four days later and observed a destroyed and burned diesel fuel tanker.
-
-The IAEA considers restoring a second off-site power line to the ZNPP a priority, in addition to the 330 kilovolt (kV) Ferosplavna-1 line, and it is working with both sides to find a workable solution to strengthen the site’s connection to the grid.
-
-At Monday’s meeting in Kaliningrad, the deteriorating security situation in the city of Enerhodar was also discussed. As most ZNPP staff live in Enerhodar, the difficulties they are facing can impact nuclear safety and security. In recent weeks and months, there have been numerous reports of casualties in the area because of military attacks.
-
-“Plant staff are under immense pressure as a result of military activity affecting their lives both at the site and in their homes. The challenging situation also undermines the Seven Indispensable Pillars for ensuring nuclear safety and security during an armed conflict, which state that operating staff must be able to fulfil their duties and have the capacity to make decisions free of undue pressure,” Director General Grossi said.
-
-Separately this week, IAEA teams completed their tenth mission to assess electrical substations essential to nuclear safety and security in Ukraine. They visited eight substations to assess damage, ongoing repairs and the resilience of off-site power supplies to nuclear plants.
-
-“Military activity affecting Ukraine’s electricity grid is intensifying as winter takes hold, posing increasingly serious risks to nuclear safety and security. A reliable electricity supply is essential for every nuclear facility, and the infrastructure supporting it must be protected,” Director General Grossi said.
-
-The operating Khmelnytskyy, Rivne, South Ukraine Nuclear Power Plants (NPPs) and the Chornobyl site reported 111 air raid alerts in total this week. IAEA teams at Khmelnytskyy and Rivne sheltered several times.</description>
-      <guid isPermaLink="false">https://reliefweb.int/report/ukraine/update-381-iaea-director-general-statement-situation-ukraine</guid>
-      <category>ft:ok</category>
-      <pubDate>Wed, 23 Dec 2026 20:33:25 +0000</pubDate>
-      <source url="https://reliefweb.int/updates/rss.xml">ReliefWeb - Updates</source>
     </item>
     <item>
       <title>Australian agencies pause online services over holidays to thwart hackers</title>
@@ -1614,56 +1616,6 @@ Aware of an exploited vulnerability not currently listed in the KEV Catalog? Sub
       <category>ft:ok</category>
       <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
       <source url="https://www.cisa.gov/cybersecurity-advisories/all.xml">All CISA Advisories</source>
-    </item>
-    <item>
-      <title>Why Helpdesk Verification Has to Work Both Ways</title>
-      <link>https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html</link>
-      <description>A Teams message arrives from "IT Service Desk." Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it. Could they open Quick Assist and enter the code IT is about to send?
-Add the time pressure most social engineering relies on, and it's the kind of request that can catch even a careful employee off guard. Attackers are increasingly exploiting the trust employees place in IT, betting that staff trained to cooperate with support won't stop to check.
-Most organizations have spent years applying Zero Trust to accounts, but many sensitive workflows between people still largely run on implied trust. That gap runs in both directions at the helpdesk; callers aren't always verified properly, and IT is rarely verified at all.
-The Trust Problem That Runs in Two Directions
-Social engineering at the helpdesk has become a key tactic for attackers in recent years. Calling the service desk posing as employees and talking agents into resetting passwords or re-enrolling MFA means attackers can bypass many of the account controls designed to keep them out. MGM Resorts and Marks &amp; Spencer were both breached this way, causing huge disruption and financial losses.
-Helpdesk impersonation reverses those tactics. Here the attacker plays the helpdesk and tricks an employee into taking actions like handing over control of their device or downloading a malicious payload. While organizations are increasingly strengthening verification at the service desk, there is a gap for helping employees confirm that IT is really IT. Most organizations rely on awareness training alone, which asks employees to spot a convincing impersonator in real time.
-Only fixing one side of this issue simply means attackers will shift to the other.
-How Attackers Impersonate the Helpdesk
-Microsoft Threat Intelligence described a campaign in September 2026 in which attackers, posing as IT support, reached employees through Teams external collaboration. Victims were persuaded to ignore security warnings and grant 'IT' remote access to their devices. Once in control, the attackers deployed a JavaScript-based backdoor that gave them persistent access. They then moved toward domain controllers and certificate authorities.
-Google has tracked similar attacks, including ShinyHunters-linked groups using voice calls and fake sign-in pages to capture SSO credentials and MFA codes. The use of SSO was particularly worrying, extending the impact across multiple SaaS platforms and the level of access largely being determined by the permissions of the compromised account.
-Much of this activity looks like routine IT work, which makes it hard to catch after the fact.
-The Risk Extends to AI Assistants
-Organizations are giving chatbots and AI agents the ability to reset passwords, unlock accounts and change MFA settings. Those systems inherit the helpdesk's verification problem, at a scale no human team can match.
-In June 2026, Meta disclosed that attackers had exploited a verification flaw in its AI assistant for Instagram. Reportedly, attackers shared the exploit on Telegram, detailing how using a VPN connection with an IP address near to the target's hometown could trick the chatbot into linking a new email address for the account. They could then get sent a password reset code. It's a consumer case, but the failure would look the same in an internal IT bot: the system acted on a request without adequately establishing who made it.
-Names, employee IDs and plausible context don't prove identity, and an attacker can supply them to a bot as easily as to a person. Robust verification must be available for any channel to call, whether a request comes by phone, Teams, ticket or chatbot.
-What Mutual Verification Requires
-- Bind verification to enrolled authenticators: Attackers can research knowledge-based questions and spoof caller ID.</description>
-      <guid isPermaLink="false">https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html</guid>
-      <category>ft:ok</category>
-      <pubDate>Wed, 23 Dec 2026 11:43:04 +0000</pubDate>
-      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-    </item>
-    <item>
-      <title>Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets</title>
-      <link>https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html</link>
-      <description>A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains.
-This includes the website of Khaleej Times ("khaleejtimes[.]com"), one of the Gulf's largest English-language newspapers and digital news outlets.
-"Add the ten media brands reached by November's Optimizely supply-chain attack, including CNN and the BBC, some of the most visited news sites in the world, and that's at least 19 news outlets across nine countries," Austin Larsen, head of threat intelligence at iVerify, said.
-The most persistent case involved khaleejtimes[.]com, wherein all 37 JavaScript files loaded from its content delivery network (CDN) carried a hidden iframe element to an iOS exploit kit router from November 28 until December 10, 2026. The other eight news sites were first observed delivering the kit between December 2 and 7, 2026.
-As of December 11, 2026, the injected code is said to have been removed from every affected site barring one, which was still serving the kit to its readers at the time of publication.
-The activity follows the same modus operandi as that of the Optimizely attack, with the threat actor relying on the same framework through a different provider's CDN to serve a tampered copy of the JavaScript. The final payload delivered by the attack chain is designed to steal messages, keychain passwords, and cryptocurrency wallets.
-Every infection sequence observed to date targets iOS 18.7.2 or earlier, while those on iOS 26 and later are served nothing. Some aspects of the campaign were first flagged by security researcher Scott Helme of Report URI earlier this month.
-According to the mobile security vendor, the activity has also targeted the homepage of sabis[.]net, an international school network, suggesting growing use of the iOS exploit kit among criminal groups to target iPhone users who are still on an older version of iOS.
-"A router used in the Optimizely attack served a build of the same obfuscated loader seen on the channel behind Khaleej Times and SABIS," iVerify said. "That loader is widespread across Chinese-language scam sites, so we assess with moderate confidence that both campaigns draw on the same toolset."
-The injections on both Khaleej Times and SABIS have been found to serve a nine-language "open in Safari" full-page dialog when the websites are visited from Google Chrome on iPhone, along with the message "This page works best in Safari."
-Once the target opens the site on Safari, a hidden one-pixel iframe that's positioned off-screen with zero opacity and no referrer pointing to the kit's router, which then decides the exploit kit to be served based on the browser's iOS version -
-- iOS 13.0 to 17.2.1 - Coruna (Only decoy page observed, no exploit retrieved)
-- iOS 18.4.0 to 18.6.2, 18.7.0 to 18.7.2, and 18.1.1 - DarkSword
-- iOS 26 and later - Do nothing
-- Other iOS versions - Do nothing
-"A helper script, beacon-shim.js, hooks the browser's network functions so that the reporting hosts built into the original chains are redirected to the operator's own server," iVerify said. "In other words, the operators did not rebuild DarkSword and Coruna."
-Evidence points to the attackers also using malicious ads as a vector to direct victims to pages.</description>
-      <guid isPermaLink="false">https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html</guid>
-      <category>ft:ok</category>
-      <pubDate>Wed, 23 Dec 2026 11:41:17 +0000</pubDate>
-      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
     </item>
     <item>
       <title>Financial services giant Voya discloses data breach affecting advisors</title>
@@ -4024,19 +3976,6 @@ Aware of an exploited vulnerability not currently listed in the KEV Catalog? Sub
       <source url="https://www.cisa.gov/cybersecurity-advisories/all.xml">All CISA Advisories</source>
     </item>
     <item>
-      <title>The Case for Technocommunitarianism</title>
-      <link>https://www.foreignaffairs.com/case-technocommunitarianism</link>
-      <description>The biggest political tsunami of 2026 may not have been blue. Of 47 ballot initiatives on data centers across the United States, 46 were decided in favor of restriction. A majority reported in an NBC exit poll that artificial intelligence and data centers were a “crucial or major factor” in their vote and, by two to one, felt that AI was more likely to harm their lives and communities than to help. With cyberattacks, scandals, and multitrillion-dollar market capitalizations crowding the headlines, this trajectory seems likely to continue. In the face of the largest global infrastructure build in human history and the most extreme promises of disruption to human society ever articulated, AI has united political and community leaders of nearly every stripe.
-Yet the political responses on offer seem wholly inadequate for a moment of such consequence. On the one hand, the simple, popular politics of resistance to AI seems doomed given the technology’s relevance to geopolitical competition. It is also superficial, ignoring the reality that the communal degradation AI threatens to bring about is merely the endpoint of a logic of modernity that has run for hundreds of years. On the other hand, technology elites’ focus on the pace of technological advancement and various ideas for centralized redistributive schemes only exacerbate the alienation that most see as the real threat of AI.
-The most articulate and widely admired expression of what a better future vision might hold has come not from the political sphere but from the religious one. In Pope Leo XIV’s first encyclical, published in May under the title Magnifica Humanitas, the leader of the Catholic Church articulates two paths forward for humanity’s technological future. In the first, which he cautions may be the current trajectory, all human diversity is subsumed by “major economic and technological actors” to build a singular Tower of Babel, the biblical “tower to the heavens” that symbolized the most arrogant of human ambitions and which God countered by creating linguistic diversity. In the second, for which the pope advocates, each community and family is empowered to contribute to the preservation of those diverse cultural traditions and devotion to communal purpose. Yet the pope notes that the church’s social teaching “does not amount to a repertoire of technical solutions” to realize this vision.
-One of us (Deneen) has devoted much of his career to describing the long-running failures of modern liberalism—namely, the tendency of its drive for constant liberation to degenerate into the tyranny of the impersonal market and bureaucracy—and to defending the quest for “postliberal” forms of community and tradition, only to see those aspirations threatened by the onrush of technology. One of us (Weyl) is an economist who once exemplified the very politics of radical liberalism elevated in the technology industry, and who is now chastened by the failure of that ideology to genuinely help communities. One of us (Tang) is a technologist who served as one of the world’s first digital ministers, in the Taiwanese government, where her job was to integrate communal demands with technological ambitions in a society defining the frontier of technical progress while remaining deeply devoted to some of the world’s most ancient traditions.
-Humans can deliver a sustainable path forward only by bridging divisions and combining perspectives. Such a path must provide resolutions to today’s simultaneous crises: the collapse of the liberal consensus and the challenge posed by AI. Its leaders must harness the power offered by the revolutionary technology, lest more powerful rivals create their own path first, but place it in service of community, the longing for which has too long been ignored.</description>
-      <guid isPermaLink="false">https://www.foreignaffairs.com/case-technocommunitarianism</guid>
-      <category>ft:ok</category>
-      <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
-      <source url="https://www.foreignaffairs.com/rss.xml">FA RSS</source>
-    </item>
-    <item>
       <title>為科技社群主義一辯</title>
       <link>https://www.foreignaffairs.com/zh-hans/weikejishequnzhuyiyibian</link>
       <description>2026 年席捲美國政壇的最大海嘯，或許不是民主黨的「藍色浪潮」。全美 47 項與資料中心有關的公投提案中，有 46 項以贊成設限收場。美國國家廣播公司（NBC）的出口民調顯示，過半數選民表示，AI 與資料中心是左右自己投票的「關鍵或主要因素」；認為 AI 對自身生活與所在社區弊大於利的人，更是持相反看法者的兩倍。網路攻擊、醜聞與動輒數兆美元的企業市值輪番占據頭條，這股趨勢看來還會延續下去。面對人類史上規模最大的全球基礎建設工程，以及有史以來最極端、誓言顛覆人類社會的豪語，AI 讓幾乎各種立場的政治領袖與地方社群領袖，站到了同一陣線。
@@ -4059,6 +3998,19 @@ Read in English (閱讀英文版)
 科技與傳統
 科技業多數人和美國政府的部分人士，都想像美中正在競相開發所謂的「人工超級智慧」；然而，AI 對生產力成長幾乎毫無影響，因為技術雖然突飛猛進，社會卻未能同步演進，還撐不起它的普及。結果是，一項由寥寥幾處的一小群工程師開發出來的科技，在美國人眼中竟像是外人強加於己的東西；對一個長年習於領導全球的國家來說，這種處境幾乎前所未有。因此，要化解這些問題，就</description>
       <guid isPermaLink="false">https://www.foreignaffairs.com/zh-hans/weikejishequnzhuyiyibian</guid>
+      <category>ft:ok</category>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+      <source url="https://www.foreignaffairs.com/rss.xml">FA RSS</source>
+    </item>
+    <item>
+      <title>The Case for Technocommunitarianism</title>
+      <link>https://www.foreignaffairs.com/case-technocommunitarianism</link>
+      <description>The biggest political tsunami of 2026 may not have been blue. Of 47 ballot initiatives on data centers across the United States, 46 were decided in favor of restriction. A majority reported in an NBC exit poll that artificial intelligence and data centers were a “crucial or major factor” in their vote and, by two to one, felt that AI was more likely to harm their lives and communities than to help. With cyberattacks, scandals, and multitrillion-dollar market capitalizations crowding the headlines, this trajectory seems likely to continue. In the face of the largest global infrastructure build in human history and the most extreme promises of disruption to human society ever articulated, AI has united political and community leaders of nearly every stripe.
+Yet the political responses on offer seem wholly inadequate for a moment of such consequence. On the one hand, the simple, popular politics of resistance to AI seems doomed given the technology’s relevance to geopolitical competition. It is also superficial, ignoring the reality that the communal degradation AI threatens to bring about is merely the endpoint of a logic of modernity that has run for hundreds of years. On the other hand, technology elites’ focus on the pace of technological advancement and various ideas for centralized redistributive schemes only exacerbate the alienation that most see as the real threat of AI.
+The most articulate and widely admired expression of what a better future vision might hold has come not from the political sphere but from the religious one. In Pope Leo XIV’s first encyclical, published in May under the title Magnifica Humanitas, the leader of the Catholic Church articulates two paths forward for humanity’s technological future. In the first, which he cautions may be the current trajectory, all human diversity is subsumed by “major economic and technological actors” to build a singular Tower of Babel, the biblical “tower to the heavens” that symbolized the most arrogant of human ambitions and which God countered by creating linguistic diversity. In the second, for which the pope advocates, each community and family is empowered to contribute to the preservation of those diverse cultural traditions and devotion to communal purpose. Yet the pope notes that the church’s social teaching “does not amount to a repertoire of technical solutions” to realize this vision.
+One of us (Deneen) has devoted much of his career to describing the long-running failures of modern liberalism—namely, the tendency of its drive for constant liberation to degenerate into the tyranny of the impersonal market and bureaucracy—and to defending the quest for “postliberal” forms of community and tradition, only to see those aspirations threatened by the onrush of technology. One of us (Weyl) is an economist who once exemplified the very politics of radical liberalism elevated in the technology industry, and who is now chastened by the failure of that ideology to genuinely help communities. One of us (Tang) is a technologist who served as one of the world’s first digital ministers, in the Taiwanese government, where her job was to integrate communal demands with technological ambitions in a society defining the frontier of technical progress while remaining deeply devoted to some of the world’s most ancient traditions.
+Humans can deliver a sustainable path forward only by bridging divisions and combining perspectives. Such a path must provide resolutions to today’s simultaneous crises: the collapse of the liberal consensus and the challenge posed by AI. Its leaders must harness the power offered by the revolutionary technology, lest more powerful rivals create their own path first, but place it in service of community, the longing for which has too long been ignored.</description>
+      <guid isPermaLink="false">https://www.foreignaffairs.com/case-technocommunitarianism</guid>
       <category>ft:ok</category>
       <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
       <source url="https://www.foreignaffairs.com/rss.xml">FA RSS</source>
