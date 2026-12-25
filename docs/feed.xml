@@ -7,14 +7,120 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 00:46:07 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 07:20:59 +0000</lastBuildDate>
     <item>
       <title>[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats</title>
       <link>https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats</link>
       <guid isPermaLink="false">https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats</guid>
       <category>ft:fail</category>
-      <pubDate>Fri, 25 Dec 2026 00:46:03 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 07:20:56 +0000</pubDate>
       <source url="https://www.darkreading.com/rss.xml">darkreading</source>
+    </item>
+    <item>
+      <title>iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap</title>
+      <link>https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html</link>
+      <description>A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday.
+Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception.
+Research by the firm's Stefan Esser found the flaw also broke the identity check in AirDrop's TLS handshake, removing the prompt that normally lets a recipient decline a file.
+Impersonating an owner required proximity, an iPhone with AirDrop enabled, and two records tied to the owner's Apple Account: the account certificate and a signed validation record. The owner's private key was not needed, he said.
+AirDrop treats the two cases differently. A transfer from a saved contact shows a prompt the recipient must tap to accept, while a file sent between devices signed in to the same Apple Account is accepted automatically, according to the company's own AirDrop documentation. A sender accepted as the owner gets that automatic path, and a contact's request still shows the normal prompt, the research found.
+The needed records are not hard to get. A saved contact can collect a phone's certificate and validation record during AirDrop's discovery step, with nothing shown on screen, and material from any other device on the same account works too.
+The bug itself lies in Apple's build of BoringSSL, an open-source TLS library. A certificate that failed to parse was silently dropped, and the next certificate in line was treated as the real one, so a broken leaf certificate followed by the owner's genuine records passed the check, according to the firm's technical analysis. The fix listed in Monday's security advisory makes that parse failure fatal.
+The upstream library is not affected. Its maintainers said in a BoringSSL advisory that the defect sits only in this build and that other software using the library needs no action.
+In the GitHub advisory database, the flaw carries a CVSS score of 8.1. That rating covers the certificate issue itself, not any AirDrop attack built on it.
+Calif demonstrated the attack on an iPhone 18 Pro running iOS 27.3 with AirDrop set to Contacts Only: a laptop posing as the owner sent a PDF, and the phone accepted and opened it. An iPhone 15 Pro on iOS 27.2.1 also accepted and opened the same-account file automatically.
+Published unified log entries back the consent bypass: on iOS 27.3 the error Failed to extract certificate #0 is followed by Found same account match, an accepted transfer and an app opening the file. On a patched phone, the same error results in a fatal TLS alert, and the forged identity is rejected.
+The firm says the opened PDF was only the first step, and that three further exploits, one in the PDF viewer, a sandbox escape and a kernel exploit, then took control of the test phone. It has withheld all three, the logs stop at the file opening, and the takeover has not been independently verified.
+A video the firm posted on November 3 had already shown an iPhone 18 Pro with Lockdown Mode on being compromised through a PDF sent over AirDrop, with no details released at the time. The certificate flaw itself drew little attention on this front: it shipped in the same round of December patches that made news for an exploited MobileBackup flaw, and its advisory said nothing about AirDrop.
+Installing the update closes the impersonation route, but not every route. An iPhone's AirDrop private key is an RSA key readable by the sharingd process and not stored in the Secure Enclave, so an attacker who has already compromised one device on an Apple Account can copy it, according to the research.
+That path does not rely on the certificate flaw, and the update does not close it, the report says. In the firm's test, stolen credentials got a PDF accepted and opened on a phone running iOS 27.3.1.</description>
+      <guid isPermaLink="false">https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Fri, 25 Dec 2026 06:53:34 +0000</pubDate>
+      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+    </item>
+    <item>
+      <title>Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL</title>
+      <link>https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html</link>
+      <description>A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.
+The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI secrets had been printed into public GitHub logs.
+Whether the marketplace ever served the altered listing is not established, and the researchers found no Temurin release file changed. The listing kept the official archive name and SHA-256 checksum, so a client that checks the checksum would reject whatever the outside host returned.
+Adoptium, the Eclipse Foundation project behind Temurin, confirmed the security incident yesterday evening, said it has rotated all affected secrets, and took its download API offline while it verifies its build systems and Temurin releases. Downloads and CI workflows that rely on the API may fail in the meantime, and there is no restoration timeline.
+Eclipse Temurin ran on 35% of the production Java services in Datadog's June sample, the largest share of any Java distribution it measured.
+One commit message described the day's activity as an authorized penetration test, and no public confirmation has appeared.
+The change went through the open marketplace-data repository, the official source of the listing data behind the project's marketplace API. The account, adoptium-bot, opened it as a pull request and merged it itself at 15:26:50 UTC, with no review and one of two checks passing.
+The commit diff swaps the download link for Temurin JDK 17.0.21.1+2 on Linux x64 from the official GitHub release address to an HTTP address on 93ymtz.dnslog[.]cn, and leaves the archive name and checksum unchanged. Both of the listing's signature files were replaced, and the same account reverted everything at 15:31:00 UTC.
+"The forged marketplace signatures prove the signing key was obtained," StepSecurity, a CI security company, wrote in its technical analysis, after checking them with OpenSSL against the public key in the project's own validator workflow.
+That key signs marketplace listings, not Temurin releases, which carry a separate GPG signature. The researchers saw no release asset changes after December 8 in the latest builds they checked across six JDK versions.
+The key had leaked hours earlier. Workflows pushed under the two bot accounts, eclipse-temurin-bot and adoptium-bot, turned CI secrets into lists of decimal numbers and printed them into public GitHub Actions logs, a form the platform's log masking does not recognize, SafeDep, the software supply chain security firm that reported the incident to the project, said in its incident report.
+The targeted secrets included the marketplace signing key, Artifactory, Docker Hub and Jenkins credentials, Slack and Codecov tokens, and three bot account tokens. The firm says both accounts appear compromised and it does not know how they were taken over.
+An attack on HashiCorp used two of its bot accounts to push secret-stealing workflows to 12 of its repositories on December 5, and HashiCorp restricted new releases afterward. Public Actions logs carried stolen secrets in the Bex attack last week as well.
+And the project itself opened a community discussion on December 10 on whether its repositories should require signed commits.
+StepSecurity counted 61 commits, reverts included, across 11 of the project's repositories between 12:49 and 16:03 UTC. Dozens of early Azure logins failed, until a workflow pushed straight to the production deploy branch of api.adoptium.net was accepted at 14:47 UTC.
+That identity held Contributor rights across the project's whole Azure subscription and printed live access tokens into public logs, the researchers said.</description>
+      <guid isPermaLink="false">https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Fri, 25 Dec 2026 06:09:38 +0000</pubDate>
+      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+    </item>
+    <item>
+      <title>Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian</title>
+      <link>https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html</link>
+      <description>Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges.
+The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job scheduler that ensures recurring tasks are executed even if the system is powered off during the scheduled time.
+"During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53," Schaezlein said.
+"This backdoor allows an attacker to run a 4 KB payload matching a specific sha256 hash as root. The specific payload is unknown, but presumably is a stager that runs additional code."
+The implant was added in a commit on December 16, 2025, to address an issue reported by the author of the commit nearly a month before. Specifically, the bug fix ostensibly adds support for checking the hashes of anacron files, but conceals a backdoor in the new code within "readtab.c."
+"The backdoor adds code to read_tab that checks if a specific /tmp/anacron-XXXXXXX file exists and is exactly 4 KB," Schaezlein explained. "If this check passes, the backdoor loads a hidden hash from the error message in env_hash_line and calls the new parse_line function to Base64-decode the error into a SHA-256 hash."
+The env_hash_line function then stores a backdoor job in sen_job_rec, which is later copied to first_job_rec in check_hash_env. A separate change in "main.c" hides this job when printing log messages.
+"In launch_job, the backdoor adds a new setup_mail function that calls a new message_id_header function that performs the actual hash checking," Schaezlein noted. "If the tmp file matches the hash embedded in the error message, a 'mailer command' is created using the contents of this tmp file as the command."
+In the next stage, the attacker's payload is executed as root. The payload, whose exact functionality remains unknown, has the following SHA-256 hash -
+d7f2db3b224f3a5fe4365534d3c64bbf893f5329beabd698d3c65fb93964d01d
+It's suspected to be a stager that allows the attacker to run arbitrary code as root, Google's security team said.
+The incident has been assigned the CVE identifier CVE-2026-159651 (CVSS score: 7.0), and the code change has been reverted with version 2.3-53.1. "While still not known what the specific payload would be, we have reverted the introduced code," Debian maintainer Salvatore Bonaccorso said.
+"anacron 2.3-46 through 2.3-53, including 2.3-50ubuntu1 in Ubuntu 26.10 (Stonking), has a local code-execution backdoor, exploitable by a user able to create /tmp content that matches a specific SHA-256 hash," reads the description of the flaw on CVE.org.
+"This backdoored software executes by default, as root, in a current production non-LTS Linux desktop distribution. A mitigating factor is that exploitation generally requires local access, and the content that matches the specific hash may realistically only be known by the backdoor's author."
+The discovery has its echoes in the XZ Utils backdoor incident in late March 2024, indicating how surreptitious changes introduced through trusted channels can become a vector for supply chain attacks.
+"Nobody knows who's behind and whether/how was it used," security researcher Lukasz Olejnik said in an X post. "To be fair, the backdoor is very well secured. Merry Christmas!"</description>
+      <guid isPermaLink="false">https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Fri, 25 Dec 2026 05:46:28 +0000</pubDate>
+      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+    </item>
+    <item>
+      <title>Russia-Ukraine Cease-Fire Mostly Holding As Kremlin Rebuffs Calls For Extension</title>
+      <link>https://www.rferl.org/a/ukraine-russia--putin-zelenskyy-ceasefire-christmas-kyiv/33927380.html</link>
+      <description>KYIV -- A Christmas truce between Ukraine and Russia was mostly holding early on December 25 despite claims of scattered violations along the front line over the first day of the US-brokered cease-fire.
+"The situation remains calm in most sectors of the front line," Ukrainian President Volodymyr Zelenskyy said, while Russia's Vladimir Putin asserted that "as of this moment, it is being observed by both sides."
+"As of now, no Russian missile strikes, use of aerial bombs, or massive drone attacks have been recorded since the start of the day," Zelenskyy said. "Unfortunately, however, violations by the Russian side are also being recorded."
+Putin made similar remarks.
+"There are some minor violations, but they are of no significant consequence. We shall see what happens next," Putin said late on December 24.
+US President Donald Trump said that the cease-fire is "a great thing. They haven't been there in a long time."
+"Both countries have been suffering...tremendous losses.... Everybody's happy with the cease-fire," he added.
+The US-brokered truce -- one of three scheduled to the holiday period -- followed one of Russia's heaviest recent barrages, in which ballistic missiles struck Kyiv, while attacks also hit Zaporizhzhya and Dnipro, killing at least 20 people, according to Ukrainian officials.
+The cease-fire will last for two days, until the late evening of December 25. The second 48-hour truce is scheduled for December 31-January 1 and the third for January 6–7.
+Ukraine officially moved Christmas celebrations to December 25 in 2023, seeking to distance itself from Russian traditions and align with most of Europe, although some Orthodox Christians in the country continue to celebrate on January 7, as in Russia.
+US Monitors Truce
+Under the agreements reached during negotiations, a cease-fire monitoring mechanism is already operational under the US European Command (EUCOM), with representatives from Ukraine and Russia participating, David Arakhamia, head of Ukraine's ruling Servant of the People parliamentary faction, said in a Telegram post.
+"The US side will monitor the situation and prepare reports several times a day. The group also includes representatives of Ukraine's military intelligence agency (HUR) and Russia's military intelligence service [GRU]," he said.
+Zelenskyy also confirmed that the United States had established a cease-fire monitoring channel and urged Washington to ensure that Moscow respects the truce across Ukraine.
+However, Moscow denied any knowledge of or involvement in the US-launched cease-fire monitoring mechanism.
+Zelenskyy also called for the cease-fires to be extended for the entirety of the holiday period, but Putin said that Moscow had not received "other requests" regarding an truce.
+Putin told Russian state media that he discussed the cease-fire matter with Trump and that they agreed there would be three distinct truces -- on New Year's Day and Christmas Days on the Gregorian and Julian calendars.
+"We have not received any other requests," Putin said.
+European leaders also called for the cease-fire to continue beyond Christmas Day.
+"This represents a unique opportunity to move toward a more permanent peace," the leaders of Britain, France, Germany, Italy, Poland, and European Union said in a statement.
+NATO Secretary-General Mark Rutte said the cease-fire offered welcome relief for the Ukrainian people.
+"NATO Allies remain unified in their unwavering commitment to achieving a just, durable, and lasting peace in Ukraine," he wrote on X.
+Residents Skeptical
+Despite the announcement of the temporary truce, many residents of the war-torn area remained skeptical.
+"I don't believe in anything anymore...only in God," Ukrainian pensioner Serhiy Alchynskiy told the AFP news agency.
+Viktor Klietchetov, 35, a construction worker, told AFP: "I haven't felt very good about this past week, with all the constant shelling and missiles."
+"Thank God we at least got some sleep last night, but I still have very litt</description>
+      <guid isPermaLink="false">https://www.rferl.org/a/ukraine-russia--putin-zelenskyy-ceasefire-christmas-kyiv/33927380.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Fri, 25 Dec 2026 02:47:05 +0000</pubDate>
+      <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
     </item>
     <item>
       <title>Navy SEAL Trainee Spent 17 More Christmases in Prison After Court Overturned His Murder Conviction</title>
@@ -1729,32 +1835,6 @@ U.S. Marines with India Company, Battalion Landing Team 3rd Battalion, 1st Marin
       <source url="https://www.twz.com/feed">TWZ</source>
     </item>
     <item>
-      <title>Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner</title>
-      <link>https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html</link>
-      <description>Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026.
-In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15, 2026. Across all patches, the median time to fix was 6.6 days across all findings and 4.7 for those that are high- and critical-severity.
-"Maintainers had patched 25% of all reported issues; of the 12,253 reports (14%) we rated high or critical severity, they'd patched 4,378 (36%)," Anthropic said.
-In tandem, the artificial intelligence (AI) company said it shared 1,338 manually validated vulnerabilities between April and early October 2026 as part of its efforts to find and disclose vulnerabilities in open-source software following the release of the Claude Mythos Preview model.
-Of these, maintainers have patched at least 496, accounting for about 37% of the reported vulnerabilities. As of writing, more than 1,800 open-source projects have either already enrolled or submitted a request to be added.
-Anthropic has also touted the increased thoroughness of OSS Scanner, claiming that it finds almost twice as many vulnerabilities as it did two months ago against the same collection of test codebases, jumping from 369 findings in October and 584 in November to 734 with the latest version.
-"Results can vary by about 11% between runs of the same version against the same code, and we're working on making scans more consistent," it said. "We attribute the increase in findings to newer, more capable models and better prompting informed by maintainer feedback."
-In addition, the company said the severity ratings assigned by the vulnerability scanner to each finding "usually matched" the expert reviewers' ratings, and that the fixes suggested alongside the reported issues receive "slight modifications" from the maintainers in 49% of cases.
-In the remaining 34%, the maintainers were found to overhaul the Claude-written patch or write their own. In what it described as a testament to its patch quality, Anthropic said that the fixes are "less likely to be reverted" by the maintainers and 85% of them addressed the issue without introducing a new one, compared to 62% of those written by maintainers.
-It also noted that maintainers' own patches were about four times as likely as Claude's to introduce new bugs and twice as likely to be incomplete. "We found that 82% of introduced bugs and 64% of the incomplete fixes in maintainer patches could have been avoided with the unedited Claude-written patches," it pointed out.
-Anthropic said it's also introducing several features to OSS Scanner based on maintainer feedback, including -
-- An option to receive findings as individual private security advisories
-- Notifying enrolled projects about major security issues in their dependencies
-- Giving more flexibility for project maintainers to request short reports directed to them and detailed versions for their coding agents
-- Setting a minimum severity for reports to minimize noise
-- Notifying maintainers when a scan generates no findings
-Recent advances in both frontier and open-weight AI models have significantly transformed vulnerability research and discovery, making monthly record volumes of vulnerabilities the new normal, with no signs of that trend slowing down any time soon.
-"Automating cyber defense and enlisting language models can help defenders stay ahead of attackers using increasingly sophisticated detection and exploitation tools," Anthropic said.</description>
-      <guid isPermaLink="false">https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html</guid>
-      <category>ft:ok</category>
-      <pubDate>Wed, 23 Dec 2026 19:36:16 +0000</pubDate>
-      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-    </item>
-    <item>
       <title>Finnish F/A-18 Hornet Shot Down Unidentified Craft In First Air-To-Air Engagement Since World War II</title>
       <link>https://www.twz.com/air/finnish-f-a-18-hornet-shot-down-unidentified-craft-in-first-air-to-air-engagement-since-world-war-ii</link>
       <description>A Finnish Air Force F/A-18 shot down a still-unidentified object, likely a drone or missile, inside the country’s airspace earlier today. It had crossed over the border from Russia, but its point of origin is unknown. Though much about this incident remains to be learned, it comes amid a new surge in warnings from European leaders about potential Russian aggression, including possible false flag attacks. Separately, this is, by all indications, the first air-to-air shootdown of any kind for Finland since World War II.
@@ -2226,28 +2306,6 @@ The Terra Security deal is expected to close in Palo Alto Networks’ fiscal thi
       <source url="https://cyberscoop.com/feed/">CyberScoop</source>
     </item>
     <item>
-      <title>New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords</title>
-      <link>https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html</link>
-      <description>Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia.
-"Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp accounts, sending fake invoices to customers and stealing further email, cloud and bank account information," Acronis Threat Research Unit (TRU) security researcher Oleg Ishanov said.
-In the attack campaign, victims receive a fake business document over WhatsApp that, when opened through WhatsApp Web or the WhatsApp Desktop app, installs a legitimate remote access software called ManageEngine Endpoint Central agent.
-The agent establishes communication with a remote server through which the attacker conducts hands-on operations to copy the victim's WhatsApp Web session using previously undocumented tools like WA Extractor and WA Sync. This, in turn, allows the operator to take control of the victim without having to obtain a password, one-time code, or QR code scan.
-WA Extractor, first implemented in Go and then rewritten in C last month, functions as a WhatsApp Web session stealer generated from a Chinese-language web panel. It collects the WhatsApp Web session from the victim's browsers, uploads it to the panel, and deletes itself. It does not establish persistence or attempt to download additional code.
-The second tool is WA Sync, which also started as a Go-based collector before being written in Visual C++. Internally referred to as WSBackup and WsSync, it goes beyond stealing WhatsApp session data by also capturing all browser cookies and saved passwords.
-Its newest build combines theft and takeover into a single program designed by collecting and exfiltrating the data to the attacker. On the operator's side, it runs in "restore-panel" mode to load the victim's stolen session straight into the operator's browser and allow them to log in to WhatsApp as the victim.
-"A stolen session could be in use minutes after it was collected," Acronis said. "This is the only tool we found that could automate the whole path from a stolen archive to a working account."
-The hijacked business account is then used to send the fake invoices to other contacts who trust messages from that account, effectively propagating the attack further.
-An important aspect of the attack is that it does not rely on any exploit. The fake document lure repeatedly asks the victim (up to 100 times) to grant it administrator rights via a User Account Control (UAC) prompt. Select variants employ a known UAC bypass technique.
-The oldest Endpoint Central server infrastructure dates back to May 2026, with new servers added in batches between June and October 2026. In all, about 50 rogue server addresses have been identified.
-The attack chain shares some degree of overlap with a June 2026 report from Kaspersky, which detailed how direct messages on WhatsApp are being used to send malicious payloads disguised as business and financial documents to install ManageEngine.
-The use of WhatsApp as a malware delivery vector has also been observed in Brazil-focused campaigns linked to multiple threat clusters tracked as Water Saci, STAC3150, and Boto Cor-de-Rosa over the past year.
-"The damage goes beyond WhatsApp," Acronis said. "WA Sync copies every cookie in the browser, so email, banking, and cloud accounts are exposed too.</description>
-      <guid isPermaLink="false">https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html</guid>
-      <category>ft:ok</category>
-      <pubDate>Wed, 23 Dec 2026 16:50:51 +0000</pubDate>
-      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-    </item>
-    <item>
       <title>Analysis: 2027, the year of unfinished wars?</title>
       <link>https://www.defensenews.com/global/europe/2026/12/23/analysis-2027-the-year-of-unfinished-wars/</link>
       <description>DUBAI — The world enters 2027 with wars unfinished, ceasefires fragile and adversaries still standing, exposing the inability of the United States, its ally Israel or Russia to turn military dominance into lasting political gains.
@@ -2337,30 +2395,6 @@ The following day, the Taliban denied it was holding US citizens for ransom and 
       <category>ft:ok</category>
       <pubDate>Wed, 23 Dec 2026 16:16:33 +0000</pubDate>
       <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
-    </item>
-    <item>
-      <title>Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords</title>
-      <link>https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html</link>
-      <description>A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account.
-MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations that let new users register themselves, a setting the company calls the default.
-Ops Manager is software that organizations run on their own systems to monitor and back up their MongoDB servers. Its user accounts are separate from MongoDB database users, and the flaw concerns these local console accounts, not database credentials.
-Both builds listed as stable for download, 8.0.29 and 9.0.3, fall within the affected ranges, which span those exact versions. An administrator who installed either one is running an affected release.
-As of today, no fixed version is named in the company's security alert, the CVE record, or the download page. The public record does not rule out a customer-only hotfix, so administrators should confirm with the vendor that a build is repaired rather than guessing based on version numbers.
-The company traces the flaw to a mismatch in how uppercase and lowercase Unicode characters are handled in the password reset feature.
-Its alert title reads, "A case-fold twin's reset token sets the Global Owner's password." A case-fold twin is an account name that matches another except for letter case.
-The vendor's scores are 9.3 under CVSS 4.0 and 9.8 under CVSS 3.1, both critical, reflecting an attack that works over the network with no privileges and no user interaction.
-The Global Owner role combines the privileges of every other role, with one exception: the three project roles that grant Data Explorer access, listed in the console's roles reference.
-The company warns that a takeover could grant full administrative control, allow the attacker to read and modify data across every organization and project in the console, and lock out the account's real owner.
-The disclosed capability is a password change, and a sign-in is recorded as a separate event in the application's audit log. The company's two-factor authentication documentation describes the second factor as a check at sign-in and does not say whether it limits this flaw.
-The U.S. Cybersecurity and Infrastructure Security Agency (CISA) recorded no known exploitation in an assessment yesterday, while judging that an attack could be automated. The flaw was also absent from the agency's Known Exploited Vulnerabilities catalog as of its update yesterday.
-What Administrators Can Do
-The first check is the registration policy. The mms.user.invitationOnly setting, described in the Ops Manager settings reference, controls sign-ups: set to true, new users need an invitation, and set to false, anyone with the Ops Manager URL can register.
-MongoDB's alert does not say whether invitation-only mode fully blocks the attack, so switching it on where open sign-up is unneeded reduces exposure but is not a fix.
-The second check is the audit log. Among its documented audit events, PASSWORD_RESET_EMAIL_SENT_AUDIT, PASSWORD_RESET_AUDIT and PASSWORD_UPDATED_AUDIT separate a reset request from a completed reset and an ordinary password change, so unexpected reset entries can be reviewed with the account's owner alongside the sign-in records.</description>
-      <guid isPermaLink="false">https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html</guid>
-      <category>ft:ok</category>
-      <pubDate>Wed, 23 Dec 2026 16:09:00 +0000</pubDate>
-      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
     </item>
     <item>
       <title>Japan to fortify Iwo Jima with new military base</title>
@@ -2592,31 +2626,6 @@ During the 10-month Operation Whale, which commanders disclosed this month, Kyiv
       <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
     </item>
     <item>
-      <title>New Serbian Prime Minister Faces Ongoing Fallout From Baric Blast</title>
-      <link>https://www.rferl.org/a/serbia-baric-explosion-russia-student-list/33926468.html</link>
-      <description>Serbia's Student List movement has decided that the country's new prime minister should be Dejan Soskic, an economist who served as central bank governor from 2010-2012.
-His nomination was reported by local media and confirmed by Student List lawmaker Slobodan Bubnjevic.
-The new leader will face an overflowing in-tray topped by growing controversy surrounding allegations that a Russian drone attack caused the explosion of the Baric arms factory, 25 kilometers from Belgrade, that killed 20 people and injured more than 1,700.
-Serbia has been waiting for a new government since the Student List won a landslide victory in parliamentary elections in late October, pledging above all to root out corruption highlighted by the deadly collapse of a railway station canopy in Novi Sad in 2024 that resulted in mass nationwide protests.
-Baric Fallout
-Turning a student-led movement that has filled parliament with academics from Serbia's universities into a workable government was already a formidable task. The ongoing fallout from Baric adds to the challenge.
-The December 12 blasts at the Prva Iskra plant displaced more than 6,000 residents and destroyed the state-owned facility that was one of Europe's largest TNT producers.
-On December 19, two senior US sources told RFE/RL that US intelligence believes Russia's military intelligence service, the GRU, was behind the deadly explosions, confirming earlier reporting by the New York Times.
-On December 23, the New York Times cited the same sources as saying it was suspected that Russia attacked the plant with a drone strike.
-RFE/RL has been unable to independently verify the reporting about the alleged use of drones. Officials contacted by RFE/RL on December 22 did not rule out what one described as a "drone element," emphasizing that the investigation was continuing.
-The European Union has said it is "deeply concerned" by the initial reports, which Russia denied.
-Speaking to RFE/RL's Balkan Service on December 22, a former senior Czech official who visited the Prva Iskra plant on many occasions said the explosions there fitted a pattern by the Russian military intelligence service, the GRU.
-"The GRU has been conducting these operations in Europe for at least 12 years. Twelve years ago, it happened in my country," said Tomas Kopecny, a former deputy defense minister, referring to a deadly explosion at the Vrbetice ammunition depot in 2014.
-"Since then, they have successfully carried out such operations several times in Bulgaria. Over the past year alone, there have been several attempts in Romania, Poland, and other countries, including Czechia," he added.
-This could be awkward for Soskic, who has criticized Western sanctions imposed on Russia in response to its full-scale invasion of Ukraine in 2022.
-He repeated this position in an interview earlier this month with Polish broadcaster TVP World, saying "sanctions should not be imposed on anyone" and citing "the experience of Serbian citizens from the 1990s," when, he said, sanctions against the regime of Slobodan Milosevic "hit ordinary people the hardest."
-Previously, under former President Aleksandar Vucic, Serbia cultivated close relations with the Kremlin including military and intelligence ties.</description>
-      <guid isPermaLink="false">https://www.rferl.org/a/serbia-baric-explosion-russia-student-list/33926468.html</guid>
-      <category>ft:ok</category>
-      <pubDate>Wed, 23 Dec 2026 12:27:39 +0000</pubDate>
-      <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
-    </item>
-    <item>
       <title>What Burkina Faso’s Chinese Missiles Say About Its Industrial Progress</title>
       <link>https://thediplomat.com/2026/12/what-burkina-fasos-chinese-missiles-say-about-its-industrial-progress/</link>
       <description>On December 11, 2026, Burkina Faso marked its 66th National Day with its first grand military parade in five years. Among the equipment on display, two Chinese-made surface-to-air missile (SAM) systems attracted particular attention: the short-range Sky Dragon 30 (SD-30) and the medium-range Hong Qi-16B (HQ-16B), both evidence of military modernization under President Ibrahim Traoré. The acquisition raises three questions: why is a country whose immediate security challenges are associated with terrorist organizations investing in sophisticated air defense? What exactly are these systems intended to protect? And why has it turned to China?
@@ -2715,6 +2724,20 @@ The Air Force turned to making specialized remote pilots. To make remote pilots 
       <source url="https://warontherocks.com/feed/">War on the Rocks</source>
     </item>
     <item>
+      <title>The Myth of Chinese Tech Imperialism</title>
+      <link>https://www.foreignaffairs.com/china/myth-chinese-tech-imperialism</link>
+      <description>China’s rise is flipping the script on global technology flows. Technology transfers from advanced economies helped fuel China’s emergence as an industrial superpower; now, as Chinese firms extend their lead in sectors such as clean energy and electric vehicles, the country is becoming a potential supplier of vital know-how to others. Governments in western Europe and North America have begun debating whether so-called reverse technology transfers from China might help revitalize their own manufacturing sectors, and a growing number of developing economies are pushing Chinese investors to share technology and knowledge in return for access to their markets, resources, and workforces.
+But there is also rising concern about whether and how China embraces this new role. Critics across the globe warn that Chinese investment could be a Trojan horse that undermines host countries’ economic security by displacing local producers and entrenching dependence. Behind this fear is a belief that China will be a less generous technology partner to the world than the United States and its allies were to China in decades past. Chinese companies might locate their factories in other countries and sell their products to local markets, the argument goes, but they will not share the knowledge needed for those countries to produce and sell goods independently. Recent Chinese policies to more tightly clamp down on outbound technology flows have worsened this fear. Beijing has also imposed informal restrictions on equipment and personnel flows to potential rivals such as India and warned companies against fully localizing production elsewhere, including in Europe.
+Such concerns, however understandable, are likely overstated. The expansion of Beijing’s control will not necessarily block meaningful technology transfers from China to countries that receive its investments, and China could prove to be more open to such transfers than many critics assume. This is because there are limits to China’s ability to police its companies abroad: Beijing can stop the spread of critical intellectual property in areas such as advanced battery production, but it will struggle to regulate the transfer of more fundamental and often tacit knowledge, including managerial expertise and the day-to-day operations of complex manufacturing processes. And if the history of the Cold War is any indication, periods of heightened great-power competition can lead dominant states to share more, not less, technology and know-how. Rather than “pulling up the ladder” behind it, preventing other countries from developing as it did, China has incentives to spread some of its tech abroad—especially to developing economies.
+Chinese investment in high-tech manufacturing overseas is not predestined to be a dead end. Whether China shares its technology and knowledge is in many ways less a question of Beijing’s priorities and policies than of how governments around the world work with Chinese firms. With the right combination of incentives and conditions, leaders in Washington, European capitals, and across the developing world may soon find that Chinese companies are open to trading production techniques and other know-how in exchange for market access—just as U.S. and multinational businesses did in China a quarter century ago.
+CENTRAL COMMAND
+China has long maintained some export controls on technology and relied on mechanisms that let it screen outbound investment. But since around 2018, when U.S.-Chinese trade tensions rose, Beijing’s use of these tools has become far more systematic and encompassing. This is part of a broader political and economic transformation in China. Domestically, the Chinese Communist Party has increased its influence over companies’ internal governance and investment choices.</description>
+      <guid isPermaLink="false">https://www.foreignaffairs.com/china/myth-chinese-tech-imperialism</guid>
+      <category>ft:ok</category>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0000</pubDate>
+      <source url="https://www.foreignaffairs.com/rss.xml">FA RSS</source>
+    </item>
+    <item>
       <title>How Iran Made America Pay</title>
       <link>https://www.foreignaffairs.com/iran/how-iran-made-america-pay</link>
       <description>One year ago, the expert consensus on Iran was that the Islamic Republic was in irreversible decline. Successful U.S. and Israeli military campaigns in 2025 had rendered decades of Iranian investment in the country’s nuclear program and its regional armed proxy groups essentially worthless. The lesson for the United States seemed to be that conflict with Iran could achieve results at little cost to itself. After millions of Iranians took to the streets in early 2026 demanding a new regime and the United States crept closer to an attack, Admiral Brad Cooper, the United States’ chief war planner, advised President Donald Trump’s team to “plan for an official surrender or truce ceremony at a venue of our choosing.”
@@ -2725,20 +2748,6 @@ Iran’s response to the war that began in February has made it impossible to in
 But I underestimated the scale of Iran’s geographic advantage. Tehran’s leverage is not just the Strait of Hormuz but also its proximity to Gulf Arab states and, through them, the United States’ finances. Gulf states control approximately 40 percent of global sovereign wealth; the United States remains the primary overseas destination for that capital, including significant investments in U.S. industry, artificial intelligence infrastructure, and defense spending. Iran’s ability to attack the Gulf means that it can threaten a critical contributor to American economic vitality.
 Iran knows it has this leverage. In a November interview with CNN, Mohsen Rezaei, the secretary of Iran’s Supreme National Security Council, warned, “The heart of the U.S. economy is now right under our feet.” Rezaei’s threats were partly bluster to deter further fighting, but they also revealed real sources of power.</description>
       <guid isPermaLink="false">https://www.foreignaffairs.com/iran/how-iran-made-america-pay</guid>
-      <category>ft:ok</category>
-      <pubDate>Wed, 23 Dec 2026 09:00:00 +0000</pubDate>
-      <source url="https://www.foreignaffairs.com/rss.xml">FA RSS</source>
-    </item>
-    <item>
-      <title>The Myth of Chinese Tech Imperialism</title>
-      <link>https://www.foreignaffairs.com/china/myth-chinese-tech-imperialism</link>
-      <description>China’s rise is flipping the script on global technology flows. Technology transfers from advanced economies helped fuel China’s emergence as an industrial superpower; now, as Chinese firms extend their lead in sectors such as clean energy and electric vehicles, the country is becoming a potential supplier of vital know-how to others. Governments in western Europe and North America have begun debating whether so-called reverse technology transfers from China might help revitalize their own manufacturing sectors, and a growing number of developing economies are pushing Chinese investors to share technology and knowledge in return for access to their markets, resources, and workforces.
-But there is also rising concern about whether and how China embraces this new role. Critics across the globe warn that Chinese investment could be a Trojan horse that undermines host countries’ economic security by displacing local producers and entrenching dependence. Behind this fear is a belief that China will be a less generous technology partner to the world than the United States and its allies were to China in decades past. Chinese companies might locate their factories in other countries and sell their products to local markets, the argument goes, but they will not share the knowledge needed for those countries to produce and sell goods independently. Recent Chinese policies to more tightly clamp down on outbound technology flows have worsened this fear. Beijing has also imposed informal restrictions on equipment and personnel flows to potential rivals such as India and warned companies against fully localizing production elsewhere, including in Europe.
-Such concerns, however understandable, are likely overstated. The expansion of Beijing’s control will not necessarily block meaningful technology transfers from China to countries that receive its investments, and China could prove to be more open to such transfers than many critics assume. This is because there are limits to China’s ability to police its companies abroad: Beijing can stop the spread of critical intellectual property in areas such as advanced battery production, but it will struggle to regulate the transfer of more fundamental and often tacit knowledge, including managerial expertise and the day-to-day operations of complex manufacturing processes. And if the history of the Cold War is any indication, periods of heightened great-power competition can lead dominant states to share more, not less, technology and know-how. Rather than “pulling up the ladder” behind it, preventing other countries from developing as it did, China has incentives to spread some of its tech abroad—especially to developing economies.
-Chinese investment in high-tech manufacturing overseas is not predestined to be a dead end. Whether China shares its technology and knowledge is in many ways less a question of Beijing’s priorities and policies than of how governments around the world work with Chinese firms. With the right combination of incentives and conditions, leaders in Washington, European capitals, and across the developing world may soon find that Chinese companies are open to trading production techniques and other know-how in exchange for market access—just as U.S. and multinational businesses did in China a quarter century ago.
-CENTRAL COMMAND
-China has long maintained some export controls on technology and relied on mechanisms that let it screen outbound investment. But since around 2018, when U.S.-Chinese trade tensions rose, Beijing’s use of these tools has become far more systematic and encompassing. This is part of a broader political and economic transformation in China. Domestically, the Chinese Communist Party has increased its influence over companies’ internal governance and investment choices.</description>
-      <guid isPermaLink="false">https://www.foreignaffairs.com/china/myth-chinese-tech-imperialism</guid>
       <category>ft:ok</category>
       <pubDate>Wed, 23 Dec 2026 09:00:00 +0000</pubDate>
       <source url="https://www.foreignaffairs.com/rss.xml">FA RSS</source>
@@ -4322,15 +4331,6 @@ Connect once and exit</description>
       <category>ft:ok</category>
       <pubDate>Fri, 18 Dec 2026 08:00:20 +0000</pubDate>
       <source url="https://securelist.com/feed/">Securelist</source>
-    </item>
-    <item>
-      <title>Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)</title>
-      <link>https://isc.sans.edu/diary/rss/33636</link>
-      <description>If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out. A major vulnerability hits the news, and before you can get your morning coffee, your inbox and/or chat channels (or worse yet, your manager&amp;#;x26;#;39;s) are flooded with variations of the same message from senior leadership: "Saw this in the news: are we vulnerable? What are we doing about it?"</description>
-      <guid isPermaLink="false">https://isc.sans.edu/diary/rss/33636</guid>
-      <category>ft:fail</category>
-      <pubDate>Fri, 18 Dec 2026 01:04:20 +0000</pubDate>
-      <source url="https://isc.sans.edu/rssfeed.xml">SANS Internet Storm Center, InfoCON: green</source>
     </item>
   </channel>
 </rss>
