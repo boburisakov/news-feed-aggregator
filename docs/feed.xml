@@ -7,14 +7,295 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 21:38:04 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:00:32 +0000</lastBuildDate>
     <item>
       <title>[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats</title>
       <link>https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats</link>
       <guid isPermaLink="false">https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats</guid>
       <category>ft:fail</category>
-      <pubDate>Mon, 28 Dec 2026 21:37:59 +0000</pubDate>
+      <pubDate>Tue, 29 Dec 2026 04:00:29 +0000</pubDate>
       <source url="https://www.darkreading.com/rss.xml">darkreading</source>
+    </item>
+    <item>
+      <title>mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server</title>
+      <link>https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html</link>
+      <description>Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks.
+The bug lets anyone read files inside the SOGo container without signing in, and it says the information in those files can give access to every mailbox on the server.
+The only release with the fix is mailcow 2026-12b, published yesterday. Administrators who installed this month's earlier updates, 2026-12 on December 16 and 2026-12a on December 17, need to update again, because neither contains it. Older installations running SOGo fall under the same warning, which names no oldest affected version.
+A version check will not show the gap, because both the vulnerable and the patched builds ship SOGo 5.12.14. The difference is in two container images.
+The release notes, titled "Critical security update, please update now," give the steps, with two options for servers that cannot update yet:
+- Update to 2026-12b by running ./update.sh from the mailcow-dockerized directory. The update guide covers the script's options.
+- If DOVECOT_MASTER_PASS is set by hand in mailcow.conf, change it after updating and apply the change with docker compose up -d, as the master-password guide shows. A password that was never set needs nothing: mailcow generates a new internal credential every time Dovecot restarts.
+- If updating must wait, either set SKIP_SOGO=y in mailcow.conf and run docker compose up -d, which turns off webmail, CalDAV, CardDAV and ActiveSync, or create data/conf/nginx/site.sogo-workaround.custom with the project's rules below and run docker compose restart.
+The three nginx rules, copied from the release notes:
+if ($request_uri ~* "^[^?]*(\x5c|%5c|%255c|%00)") { return 403; }
+if ($request_uri ~* "^[^?]*(/|%2f|%252f)(\.|%2e|%252e){2}(/|%2f|%252f|;|\?|$)") { return 403; }
+if ($request_uri ~* "^/*[^/?]*(%2f|%252f)") { return 403; }
+One webmail bug can reach every mailbox because of how mailcow wires SOGo to the mail store. SOGo gets an internal master credential for Dovecot, the server that keeps the mail, and Dovecot master users can sign in as any mailbox. That, the project says, is the route from stolen files to opened mail.
+The project's code changes work at both ends. Two patches from SOPE, the framework SOGo is built on, check resource names and paths and correct URL decoding. The same update accepts the generated master credential only from localhost and the SOGo container.
+A master password set by hand in mailcow.conf keeps its old, wider reach, which is why changing it is a separate step. The maintainer reports that logins, synchronization and filtering kept working on two test servers, and that the internal credential was rejected from outside.
+Both SOPE patches show December 9 dates on GitHub, 19 days before they shipped in 2026-12b. The fix sat in SOGo's public sources for more than three weeks with no SOGo release, within reach of scanners, the project says.
+Alinto, the company that maintains SOGo, has not shipped these patches in any release: its list of SOGo releases still ends at 5.12.14, from November 24. That leaves SOGo servers outside mailcow with no fixed release from the maintainer.
+The flaw does not yet carry a CVE identifier. The five SOGo CVE entries published this month all cover older bugs fixed in version 5.12.13 on November 4. Among them is CVE-2026-160955, a path traversal that needs a signed-in user, detailed in a separate advisory published yesterday.
+The release notes do not say what the attack reports contain, how many servers were hit, or whether any mail was read, and they give no indicators for administrators to check logs against. Credit for the report and the nginx rules goes to a researcher using the handle TeamAggroDEV.
+SOGo has been a target before: a zero-click flaw, CVE-2026-8496, was exploited earlier this year and fixed in version 5.12.8.</description>
+      <guid isPermaLink="false">https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Tue, 29 Dec 2026 03:01:25 +0000</pubDate>
+      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+    </item>
+    <item>
+      <title>Ukraine: Gender in Humanitarian Action Working Group Time: 14:00–15:30 Date: 09.12.2026 [Meeting Minutes] [EN/UK]</title>
+      <link>https://reliefweb.int/report/ukraine/gender-humanitarian-action-working-group-time-1400-1530-date-09122026-meeting-minutes-enuk</link>
+      <description>Country: Ukraine
+
+Sources: CARE, NGO Girls, Ukraine Gender in Humanitarian Action Working Group, UN Women
+
+Please refer to the attached files.</description>
+      <guid isPermaLink="false">https://reliefweb.int/report/ukraine/gender-humanitarian-action-working-group-time-1400-1530-date-09122026-meeting-minutes-enuk</guid>
+      <category>ft:fail</category>
+      <pubDate>Tue, 29 Dec 2026 02:35:40 +0000</pubDate>
+      <source url="https://reliefweb.int/updates/rss.xml">ReliefWeb - Updates</source>
+    </item>
+    <item>
+      <title>Haiti: Haïti - Secteur Sécurité Alimentaire : Bulletin trimestriel 3 | juillet - septembre 2026</title>
+      <link>https://reliefweb.int/report/haiti/haiti-secteur-securite-alimentaire-bulletin-trimestriel-3-juillet-septembre-2026</link>
+      <description>Country: Haiti
+
+Sources: Food and Agriculture Organization of the United Nations, Food Security Cluster, Government of Haiti, World Food Programme
+
+Please refer to the attached file.
+
+POINTS SAILLANTS
+
+Insécurité persistante et expansion de la violence :
+
+La détérioration de la situation sécuritaire et les restrictions de mouvement continuent de compromettre l’accès humanitaire dans plusieurs zones affectées particulièrement dans les départements de l’Ouest, de l’Artibonite et du Centre, perturbant les marchés, les moyens d’existence et l’accès aux services essentiels.
+
+Insécurité alimentaire à un niveau critique :
+
+5,943 millions de personnes (53% de la population analysée) sont en situation d’insécurité alimentaire aiguë (IPC Phase 3 et plus) entre septembre 2026 et février 2027 selon l’analyse IPC publiée en octobre 2026. Parmi elles, environ 1,8 million de personnes en Phase 4 (Urgence), nécessitant une assistance alimentaire et un soutien immédiat à leurs moyens d’existence.
+
+Déplacements internes records :
+
+Le nombre de personnes déplacées internes (PDI) atteint 1,5 million en août 2026, +2% d’augmentation du nombre de PDI par rapport au Round 13 (mai 2026).
+
+79% des PDI résident en province contre 21% dans la ZMPP. Dans la ZMPP, près des deux tiers des PDI (65%) vivent dans des sites spontanés.
+
+Besoins humanitaires prioritaires : Nourriture : 80% ; Moyens d’existence : 62% ; Abris : 42% ; Eau, Hygiène et Assainissement : 41% ; Santé : 28%
+
+Niveau de Financement limité :
+
+Au 30 Septembre 2026, seulement 46% (196 M $US) des besoins financiers du Plan de Réponse Humanitaire 2026 étaient couverts, limitant la capacité de réponse humanitaire.</description>
+      <guid isPermaLink="false">https://reliefweb.int/report/haiti/haiti-secteur-securite-alimentaire-bulletin-trimestriel-3-juillet-septembre-2026</guid>
+      <category>ft:ok</category>
+      <pubDate>Tue, 29 Dec 2026 02:24:19 +0000</pubDate>
+      <source url="https://reliefweb.int/updates/rss.xml">ReliefWeb - Updates</source>
+    </item>
+    <item>
+      <title>US prepared for retaliation by Cuba that never came</title>
+      <link>https://www.defensenews.com/pentagon/2026/12/28/us-prepared-for-retaliation-by-cuba-that-never-came/</link>
+      <description>The Pentagon prepared for possible Cuban retaliation and a risky evacuation of U.S. diplomats from Havana before carrying out a surprise airstrike on Monday against military sites on the communist-run island, the U.S. military said.
+
+But Cuba did not fire back.
+
+Dan Caine, chairman of the Joint Chiefs of Staff, said the operation began on Sunday afternoon, hours before President Donald Trump gave the final order to bomb Cuba at 1:25 a.m. Eastern Time on Monday.
+
+U.S. warships, aircraft, weapons and personnel began moving into position, starting with the launch of refueling and intelligence aircraft to gather “final information on the target,” Caine told reporters on Monday.
+
+“The joint force used a variety of intelligence means and methods to develop targets and maintain a clear understanding of the facility’s role in producing unmanned weapons,” Caine said.
+
+Trump, who accused Cuba of possessing a sophisticated weapons program that included drones and torpedoes, delivered the order to bomb drone facilities to the commander overseeing U.S. forces in Latin America, Marine Gen. Francis Donovan. Cuba denies having any offensive weapons intended to strike the U.S.
+
+Ahead of the operation, a Marine two-star general also set up a command team at Naval Station Guantanamo Bay on the southeastern coast of Cuba, and additional defensive forces were positioned there.
+
+Caine said the U.S. military’s objectives extended beyond destroying Cuba’s unmanned weapons capability.
+
+The military also prepared to defend the U.S. base at Guantanamo in Cuba, evacuate personnel from the U.S. embassy in Havana if necessary and respond to any further “potential military contingencies.”
+
+A pre-dawn strike
+
+Four single-seat F-35A Lightning fighter jets took off from an undisclosed location and released small-diameter bombs that struck their targets — four warehouse units — at 1:57 a.m. Eastern Time, or 2:57 a.m. in Havana.
+
+A U.S. official, speaking on condition of anonymity, confirmed the bombs took nine minutes to reach their targets.
+
+“The time on target was optimized to minimize and reduce civilian risk,” Caine said. He said the military carried out the operation during “the darkest hours of night, on a weekend, in bad weather, to minimize risk to civilians.”
+
+Cuban President Miguel Diaz-Canel said one person was injured in the blast.
+
+The attack followed months of threats by the Trump administration and an economic pressure campaign that has included cutting off energy supplies to the island. Cuba, which for decades has withstood severe U.S. economic sanctions, condemned the attack as illegal “aggression” — a position backed by Russia, China and Iran, as well as French President Emmanuel Macron and United Nations Secretary-General Antonio Guterres.
+
+At least six buildings near Havana’s port were hit with varying degrees of damage, according to satellite imagery, Reuters video and video verified by Reuters.
+
+Satellite imagery showed the most severely damaged building had been reduced to piles of rubble, and Reuters footage from the site showed only its support columns left standing.
+
+Another building was seen by satellite to have a damaged roof. Reuters footage showed large slabs of its blue-and-white facade torn away, with entire rooms exposed.
+
+Social media video verified by Reuters showed three holes torn into the roof of another building nearby. The same building was obscured by a cloud in the satellite imagery.
+
+Reuters compared Monday’s satellite images, provided by Planet Labs PBC, with those from Dec. 7 to verify the damage was recent.
+
+The aircraft involved in the strike returned to the bases in the U.S. that they launched from, a U.S. official told Reuters.
+
+But Caine said other U.S. military aircraft remain in the skies ready to act if needed.
+
+“As we talk today, A-10 Warthogs and F-15E Strike Eagles and other assets remain overhead and are prepared to respond if required,” he said.</description>
+      <guid isPermaLink="false">https://www.defensenews.com/pentagon/2026/12/28/us-prepared-for-retaliation-by-cuba-that-never-came/</guid>
+      <category>ft:ok</category>
+      <pubDate>Tue, 29 Dec 2026 01:11:29 +0000</pubDate>
+      <source url="https://www.defensenews.com/arc/outboundfeeds/rss/">Defense News</source>
+    </item>
+    <item>
+      <title>Can Trump bomb away Cuba’s drone ambitions?</title>
+      <link>https://www.defenseone.com/threats/2026/12/can-trump-bomb-away-cubas-drone-ambitions/418009/</link>
+      <description>Or were Monday’s strikes the first step toward a long, difficult occupation?
+President Donald Trump sent F-35s to bomb Cuba on Monday over a drone threat his administration has yet to substantiate publicly.
+Cuba’s drone program is real. The public record shows that its military is expanding its drone training, assembly, and weaponization experiments. But nothing indicates that it has weapons that can reach the United States.
+On Monday, Trump said Cuba had been "developing and testing a weapons program that involved aerial drones, menacing missiles, and unmanned underwater attack systems, including systems that were unbelievably sophisticated, we were surprised to learn." He offered no evidence of such sophistication—nor to support other assertions, such as that Havana had spent “A lot of money on Black Lives Matter.”
+Earlier this year, U.S. officials told Axios that Cuba had more than 300 military drones of varying capabilities. The news outlet said the officials had shared classified information that “could become a pretext for U.S. military action.”
+Public evidence does not establish that Cuba has drones with the range or readiness to strike the United States. Analysts describe the aerial systems offered as evidence as smaller, shorter-range weapons.
+For its part, the Cuban government denied Trump’s claims. “Cuba has not acquired or developed offensive weaponry to attack US territory and will not do so in the future,” President Miguel Díaz-Canel said after the attack.
+What’s known
+Cuban efforts to acquire drones have been publicly reported as far back as 2012, when a Belarusian opposition website reported that Havana had talked with Minsk about setting up a drone-assembly plant.
+“As with many defence-industrial talks involving Cuba, the announcement made brief headlines and then vanished,” sUAS News’ Gary Mortimer wrote on Sunday.
+Two years later, a Russian arms-market assessment carried by VPK projected, but did not confirm, deliveries of six Belarusian Sterkh-BM reconnaissance drones to Cuba. In 2019, Cuban state media documented the use of drones for disaster response during a civil-defense exercise.
+Mortimer dates a more overt military turn to 2023, when Cuban drone activity “became unmistakably military in character,” he wrote, “splitting into two very different tracks: what can be seen openly, and what is alleged behind closed doors.” By January 2025, official Cuban news reports described drones supporting military exercises.
+In May, independent outlet elTOQUE described Cuban efforts to arm drones, including a Cuban-military video of a drone dropping small mortar rounds. The report provides no quantity or combat radius for those modified systems.
+Other outlets have reported similar official assertions about Cuba’s drone acquisitions, without independently establishing their ability to strike the United States. In July, a State Department report asserted that Cuba has acquired attack drones from Iran, and that “Cuban military officials have consulted with Iranian advisors on asymmetrical drone warfare for a potential conflict with the United States.” But State’s report backed that up only by pointing to a Jerusalem Post report about the May 17 Axios report.
+Early on Monday, Trump posted purported imagery of Cuban aerial, maritime, and underwater drones that he said “could have potentially been used against the United States of America, our ships and shipping lanes, aircraft, etc.” He said some of the weapons were acquired from abroad.
+Analysts said the drones appeared to be crude, with limited range and capabilities.“Overall, these systems are not comparable to Shaheds but are instead smaller, shorter-range tactical systems,” weapons analyst Fabian Hinz wrote on X.
+The strikes
+The four F-35As used GBU-39 Small Diameter Bombs, USNI News reported.</description>
+      <guid isPermaLink="false">https://www.defenseone.com/threats/2026/12/can-trump-bomb-away-cubas-drone-ambitions/418009/</guid>
+      <category>ft:ok</category>
+      <pubDate>Tue, 29 Dec 2026 00:57:09 +0000</pubDate>
+      <source url="https://www.defenseone.com/rss/all/">Defense One - All Content</source>
+    </item>
+    <item>
+      <title>What Do Russia and Iran Have to Fear From US Strikes On Havana?</title>
+      <link>https://www.rferl.org/a/cuba-us-strikes-maldonado-russia-iran/33929522.html</link>
+      <description>WASHINGTON -- US air strikes on military targets in Havana have raised questions about the Trump administration’s ultimate objectives for Cuba and the future of the island’s political leadership.
+The US military operation, launched in the early hours of December 28, has also brought renewed attention to Cuba’s relationships with Russia and Iran, two adversaries of Washington, and to concerns about their alleged military and intelligence cooperation with Havana.
+Moscow and Tehran have condemned the US action, while President Donald Trump has indicated that Washington’s efforts are not over.
+RFE/RL spoke with Melissa Ford Maldonado, director of the America First Policy Institute’s Western Hemisphere Initiative and a former White House official during Trump’s first administration, about the implications of the strikes.
+The interview has been edited for length and clarity.
+RFE/RL: Why now? What has changed to make the threat to US national security so urgent at this particular moment?
+Melissa Ford Maldonado: There are a few reasons. The answer to the “why now” question is that it is absolutely intolerable and unacceptable for a dangerous and adversarial regime like Cuba, that is responsible for so much cruelty, so much death, so much terror, to possess these kinds of weapons and drone capabilities that are capable of threatening the US only 90 miles from our shore.
+I think that’s one of the reasons that we’ve acted right now in self-defense. And I think that another reason is because of the circumstances that have allowed the Cuban dictatorship to survive for nearly seven decades now.
+But those circumstances are changing dramatically. Cuba is weaker than ever. Its economy has completely collapsed. Its electrical grid is dilapidated. It isn’t able to keep the lights on. It has lost a lot of support from Venezuela, and it is diplomatically isolated.
+RFE/RL: President Trump has said the US is not finished. What should we understand about Washington’s next moves? What military and political planning might be behind the administration’s warning?
+Maldonado: I’ll speculate just a little bit, but I think that we know a lot less about the Trump administration’s strategy. But we know quite a little bit about the people who are responsible for executing it, right? We know how President Trump does things. We know how Secretary of State Marco Rubio does things.
+That being said, one thing I’d like to bring to light is what happened in Venezuela close to a year ago. And I’m actually not talking about the Caracas raid on January 3, but I’m talking about one American attack on Venezuelan soil that happened just a few days before that, actually on Christmas Eve, on December 24 [2025]. People often forget that it happened. It was during the holiday, and then we had January 3 kind of overshadow those events.
+But the US directly attacked Venezuelan territory for the first time on the 24th. They struck a dock that was reportedly used by narco-terrorists. We now know that the US was negotiating with the regime at that time, giving them different exit strategies.
+And in the final stages of those negotiations, the US needed to demonstrate that it was willing to attack Venezuela directly. Maduro, unfortunately, didn’t get the message, and he was in US custody a week later.
+This is really important and really significant because now, one year later, we’re trying to negotiate with the Cuban regime. They have been offered various exits, including to Turkey, as we’ve seen in the news. But we’re in the final stages of those negotiations, and now we are seeing the US show and demonstrate that it is also willing to attack directly in Cuba itself.
+What’s left to be decided is whether the Cuban regime will understand that message that Maduro failed to.
+RFE/RL: The administration has reportedly considered multiple scenarios and has drawn comparisons between Cuba and Venezuela rather than Iran.</description>
+      <guid isPermaLink="false">https://www.rferl.org/a/cuba-us-strikes-maldonado-russia-iran/33929522.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Mon, 28 Dec 2026 23:58:00 +0000</pubDate>
+      <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
+    </item>
+    <item>
+      <title>One Year After: How Iran's Deadly Protests Unfolded</title>
+      <link>https://www.rferl.org/a/iran-protests-islamic-republic-crackdown-anniversary/33929512.html</link>
+      <description>What began in late December 2025 with shopkeepers protesting Iran’s collapsing currency and soaring prices quickly transformed into a nationwide uprising. Tens of thousands of Iranians took to the streets, openly challenging the Islamic republic and demanding an end to clerical rule. Then came a near-total Internet blackout. With Iran largely cut off from the outside world, security forces unleashed a wave of mass violence, killing thousands. Day by day, RFE/RL's Kian Sharifi look back...</description>
+      <guid isPermaLink="false">https://www.rferl.org/a/iran-protests-islamic-republic-crackdown-anniversary/33929512.html</guid>
+      <category>ft:fail</category>
+      <pubDate>Mon, 28 Dec 2026 23:05:53 +0000</pubDate>
+      <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
+    </item>
+    <item>
+      <title>Japan suspends some online services after My Number Portal breach</title>
+      <link>https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/</link>
+      <description>Japan's Digital Agency on Friday disclosed unauthorized access to application systems linked to its My Number Portal, potentially exposing personal information of about 300,000 people, including the national ID numbers of about 9,000.
+The incident was discovered on December 19, after multiple system errors prompted administrators to launch an investigation and suspend affected services.
+"It has come to our attention that the electronic application system and one-stop service for company establishment, operated by the Digital Agency using the My Number Portal, may have been compromised due to unauthorized external access, potentially resulting in the leakage of some personal information," [machine translated] reads the announcement.
+For approximately 300,000 people, the exposed data includes names, addresses, and other personal information, while a smaller subset had national identification numbers and bank account numbers exposed.
+Email addresses and telephone numbers were also exposed for an undetermined number of people. The Digital Agency notes that the figures may change as the investigation progresses.
+The data primarily comes from applications submitted to local government and corporate establishment services facilitated through the portal, and it also includes incomplete forms.
+As a result of this incident, multiple government services have been taken offline, including online passport applications, pension procedures, driver's license services, corporate registration, tax-related applications, and various local government administrative procedures.
+Other backend systems remain operational, while citizens may still access their health insurance and medical expense information through Mynaportal, Japan's official online portal for government and administrative services.
+The country’s digital agency said it is currently investigating and promised to notify affected individuals directly as soon as the impact is established.
+Currently, the organization said it has found no evidence of “secondary damage,” such as the leak or misuse of the exposed information.
+However, it warned that the leaked data could be used in phishing and impersonation attacks, recommending increased vigilance toward unsolicited communications and advising people to avoid opening links or email attachments.
+The announcement lists affected services across multiple ministries, including Internal Affairs, Foreign Affairs, Education, Health, and Infrastructure, as well as the National Tax Agency, Disaster Management Agency, National Police Agency, and Japan Pension Service.
+The Digital Agency said it aims to restore the suspended services as soon as possible, setting a target for next month but not providing a specific date.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question</description>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/</guid>
+      <category>ft:ok</category>
+      <pubDate>Mon, 28 Dec 2026 22:51:08 +0000</pubDate>
+      <source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
+    </item>
+    <item>
+      <title>Soldier Assigned to 10th Special Forces Group Found Not Guilty by Reason of Insanity in K-9 Stabbing</title>
+      <link>https://sofrep.com/news/soldier-assigned-to-10th-special-forces-group-found-insane-in-k-9-stabbing-after-report-flagged-drug-induced-hallucinations/</link>
+      <description>Army Sgt. 1st Class Anthony Bryant, assigned to 10th Special Forces Group and accused of stabbing a Colorado Springs police dog so badly that the animal lost a leg, has been found not guilty by reason of insanity. El Paso County District Judge Erin Sokol entered the finding Dec. 9.
+Ten months earlier, the judge at Bryant’s preliminary hearing noted that his competency report pointed to drug-induced hallucinations as well as psychological issues. That detail deserves far more attention than it has received.
+The dog is Roam, 18 months old at the time and barely into his career. Veterinarians saved his life but had to take his left hind leg, and he was off the street before he turned two.
+Colorado Springs Police Chief Adrian Vasquez called the ruling “disappointing and frustrating.” I suspect a fair number of cops around the country would use considerably stronger language.
+Colorado Springs and Fort Carson are my old stomping grounds. I worked with guys from 10th Group during my time there. This story hit particularly close to home for me.
+A Cop With Four Legs
+On Oct. 15, 2025, Colorado Springs police responded to a reported violation of a domestic violence protection order. Bryant had barricaded himself inside a residence. The department brought in its Tactical Enforcement Unit, accompanied by Officer Robert Comstock and his canine partner, Roam. According to police, Bryant refused orders to leave the home, and Roam located him after entering with his handler and tactical officers.
+Police say Bryant repeatedly stabbed the dog, inflicting critical injuries to his head, neck and abdomen. Prosecutors later charged Bryant with burglary, obstruction, resisting arrest and aggravated cruelty to a law enforcement animal, among other counts. Police list Roam’s handler, other officers at the scene and the 911 caller as victims.
+Roam arrived at Animal ER Care in critical condition. The veterinary team administered multiple blood transfusions and performed emergency surgery. The injuries to his left hind leg were severe enough to require amputation.
+Roam had no protective vest. Vasquez explained that the department typically begins fitting its dogs with protective vests at 20 months because the animals are still growing. Roam was two months shy of that mark.
+He was also the first dog in the history of the department certified to detect firearms. Colorado Springs had announced his arrival just that August.
+The Drug Question
+At Bryant’s preliminary hearing in February 2026, the judge noted that his competency report indicated drug-induced hallucinations in addition to psychological issues. Colorado does not treat self-induced intoxication as insanity.
+Sokol’s December finding followed a separate psychiatric evaluation conducted in November. It makes you wonder what substances were involved and how that evaluation weighed them.
+Public reporting does not identify the substances or say whether Bryant took them knowingly. A February observation from a competency report is not a finding on sanity, but the public is entitled to know what the November evaluation made of it.
+What the Law Allows
+Bryant’s arrest documents described apparent hallucinations and delusions, the Colorado Springs Gazette reported. Bryant expressed remorse for injuring Roam, and his defense subsequently argued that he had been experiencing a psychotic episode.
+Bryant’s attorney had previously indicated that his client had been found competent to proceed with the criminal case. Someone can be sufficiently competent to participate in his own defense while having been legally insane when the alleged offenses occurred. The evaluations address different points in time.
+Under Colorado law, legal insanity requires substantially more than having a mental health disorder or experiencing emotional distress.</description>
+      <guid isPermaLink="false">https://sofrep.com/news/soldier-assigned-to-10th-special-forces-group-found-insane-in-k-9-stabbing-after-report-flagged-drug-induced-hallucinations/</guid>
+      <category>ft:ok</category>
+      <pubDate>Mon, 28 Dec 2026 22:00:00 +0000</pubDate>
+      <source url="https://www.sofrep.com/feed/">SOFREP</source>
+    </item>
+    <item>
+      <title>Were Cuba’s Drones Really A Threat?</title>
+      <link>https://www.twz.com/news-features/were-cubas-drones-really-a-threat</link>
+      <description>U.S. President Donald Trump and other senior American officials have now briefed the public on the strikes on Cuba earlier this morning. Many questions remain about the scale and scope of Cuba’s drone (and missile) arsenal, the expansion of which is said to have precipitated the operation. TWZ has now had a chance to more closely examine the pictures of Cuban uncrewed systems that U.S. authorities have released so far as well as evaluate the U.S. claims surrounding Cuba’s drone programs.
+
+Readers can get up to speed first on what is known about the strikes on Cuba more broadly with our earlier coverage.
+
+“At my direction last night, the United States military and Southern Command carried out precision strikes against the communist regime in Cuba to eliminate attack drones, of which there were many and powerful,” Trump said in his opening remarks at a press conference this morning at his Mar-a-Lago estate in Palm Beach, Florida. “Cuba has been covertly building, developing, and testing a weapons program that involved aerial drones, menacing missiles, and unmanned underwater attack systems, including systems that were unbelievably sophisticated, we were surprised to learn.”
+
+Trump on Cuba:
+
+The Cubans had unbelievably sophisticated torpedoes. pic.twitter.com/tgUQDeDGL6
+
+— Clash Report (@clashreport) December 28, 2026
+
+Trump did not say there were any indications of an imminent threat from Cuba, but asserted that the country’s capabilities had reached a concerning level of development and overall capacity.
+
+“I’ve been hearing about it for months, and then we got proof probably two months ago,” he added during a subsequent question-and-answer session when asked about when the U.S. secured firmer evidence of the aforementioned threats. “We started seeing things that we were very surprised to see.”
+
+As mentioned, Trump and other U.S. officials had already shared some pictures of Cuban uncrewed systems via social media in the immediate wake of the strikes. Several of these were shown again at the press conference. When and where those images were taken, and how American authorities obtained them, remain unclear.
+
+Uncrewed aerial systems
+
+The U.S. government has shown pictures of two distinct types of uncrewed aerial systems.
+
+sUAS News has already identified one of these drones as a Chinese Skywalker X8. The X8 is a small tailless pusher-propeller design made primarily from expanded polyolefin (EPO) foam and powered by an electric motor. The drone is well known to hobbyists, having been on the commercial market for a decade now at least. The retail price generally ranges from around $300 to $500, depending on the exact version and features.
+
+U.S. government
+
+A stock picture of an X8 drone from manufacturer Skywalker’s website. Skywalker
+
+The manufacturer’s website says the X8, with its almost 2.6-foot-long main body and nearly seven-foot wingspan, can be launched by hand or a small catapult. It can be recovered for reuse after making a belly landing or descending via a small parachute. Its maximum range and endurance are not immediately known and would be dependent on a variety of factors.
+
+The X8 has a payload capacity of between 2.2 and 4.4 pounds (one and two kilograms) and can cruise at between approximately 40 and 43 miles per hour (65 and 70 kilometers per hour), per sUAS News. In the picture of the Cuban example, “mounted on the nose is what appears to be a u-blox NEO-7M GPS module – or a close clone – with a flight controller tucked behind it,” that outlet added. This would allow for navigation to a specified set of coordinates, but would be very susceptible to jamming and other interference.
+
+It is unclear whether this configuration of the X8 also has the option for an operator to be in the control loop in any way. There is no clear evidence in the image we have now that this particular drone has been weaponized, but its payload capacity could allow it to carry a very small explosive charge.</description>
+      <guid isPermaLink="false">https://www.twz.com/news-features/were-cubas-drones-really-a-threat</guid>
+      <category>ft:ok</category>
+      <pubDate>Mon, 28 Dec 2026 21:59:29 +0000</pubDate>
+      <source url="https://www.twz.com/feed">TWZ</source>
     </item>
     <item>
       <title>Blackboard confirms security breach behind global LMS outage</title>
@@ -103,6 +384,40 @@ Meanwhile, with Russia launching 4,000 jet-powered drones against Ukraine in Oct
       <category>ft:ok</category>
       <pubDate>Mon, 28 Dec 2026 21:02:20 +0000</pubDate>
       <source url="https://www.c4isrnet.com/arc/outboundfeeds/rss/">C4ISRNet</source>
+    </item>
+    <item>
+      <title>Why the U.S. Really Struck Cuba: Protecting the Florida Straits From an Iran-Style Blockade</title>
+      <link>https://sofrep.com/news/why-the-u-s-really-struck-cuba-protecting-the-florida-straits-from-an-iran-style-blockade/</link>
+      <description>AI-generated summary of this article. AI can make mistakes — read the full article.
+On December 28 2026, the United States carried out precision airstrikes on four warehouses at Cuba’s Granma Military‑Industrial Company in Havana Harbor, destroying a cache of drones, unmanned surface and subsurface vessels, and missiles that U.S. officials said could threaten the Florida Straits and U.S. interests.
+Key points from this article:
+- The strike targeted weapons allegedly supplied or assembled with Iranian and Russian assistance, including modified hobby‑grade drones, explosive boats, and a torpedo‑like submersible.
+- U.S. officials claim the stockpile could have been used to disrupt the vital Florida Straits shipping lane, which handles thousands of vessels carrying oil, gas, cargo and cruise ships each month.
+- No U.S. casualties were reported; a single Cuban civilian injury was noted.
+- Analysts say the destroyed weapons had limited range (≈60 mi) and payload, posing more of a regional threat than a direct attack on the U.S. mainland.
+- The operation is portrayed as a pre‑emptive move to prevent Cuba from employing a strategy similar to Iran’s Strait of Hormuz attacks, thereby keeping the Florida Straits open for commerce.
+While analysts debated the range of Cuba’s modified drones after the December 28 U.S. airstrikes in Havana Harbor, the real strategic goal was closer to home: preventing Havana from using unmanned vessels to choke off commercial shipping through the vital Florida Straits.
+Inside the December 28 U.S. Strike on Havana Harbor
+For the first time since the Bay of Pigs invasion in April 1961, the U.S. has taken direct military action in Cuba. In the hours before dawn on December 28th, U.S. aircraft conducted precision strikes on four warehouses at the Granma Military-Industrial Company located at a naval shipyard in Havana Harbor.
+Advertisement
+White House information sheets claim the strike destroyed the “mother lode” of an offensive weapons stockpile comprised of aerial and amphibious drones and missiles capable of reaching U.S. territory, shipping lanes and aircraft.
+U.S. officials claim Cuba was in the process of covertly obtaining, assembling, and testing domestic and foreign-supplied weapons systems, citing intelligence that placed Iranian military advisors in Cuba as well as weapons deliveries from Iran and Russia.
+There are no reported casualties to U.S. forces and a report of a single injury to a Cuban civilian.
+Advertisement
+At a Monday press conference, President Trump stated that while the domestically produced systems were “less sophisticated,” the U.S. had intelligence that Cuba possessed more advanced foreign-supplied weapons, as evidenced by photographs that remained classified and are not subject to public release.
+What Analysts Saw in Cuba’s Modified Drones and Explosive Boats
+On the information that was released, media analysts pounced on what they claimed were warheads of limited weight and delivery systems without the range to reach targets inside the U.S., while acknowledging that they could pose a threat to coastal waters and the U.S. base at Guantanamo Bay.
+Advertisement
+The released pictures showed fixed-wing drones similar to hobbyist or surveying models like the Chinese-made Skywalker X8. They appear to have been modified with GPS units and cameras and weigh about 13lbs. By comparison, drones like the Iranian Shahed-136 weigh about 440 lbs.
+Ranges were estimated to be about 60 miles with warheads that appeared to be salvaged from Russian S-5 air-to-ground rockets fired from aircraft and helicopters.
+Warehouse photos revealed dozens of polyester hulls and small surface craft built to operate as remotely piloted vessels carrying explosive loads.
+Advertisement
+One image showed a military truck with a trailer carrying a torpedo-like submersible inside the shipyard.
+Taken together, these weapons would not pose a major threat to the U.S.</description>
+      <guid isPermaLink="false">https://sofrep.com/news/why-the-u-s-really-struck-cuba-protecting-the-florida-straits-from-an-iran-style-blockade/</guid>
+      <category>ft:ok</category>
+      <pubDate>Mon, 28 Dec 2026 21:00:44 +0000</pubDate>
+      <source url="https://www.sofrep.com/feed/">SOFREP</source>
     </item>
     <item>
       <title>Everything We Know About The U.S. Strikes On Cuba</title>
@@ -653,6 +968,25 @@ The company also said it's already using hybrid post-quantum protection between 
       <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
     </item>
     <item>
+      <title>The Year That Was: Assessing India’s ‘Neighborhood First’ Diplomacy in 2026</title>
+      <link>https://thediplomat.com/2026/12/the-year-that-was-assessing-indias-neighborhood-first-diplomacy-in-2026/</link>
+      <description>Any assessment of India’s “Neighborhood First” policy must begin by acknowledging that it is highly complex and nuanced, given the political complexities and historical baggage New Delhi carries in its immediate neighborhood.
+Marked by significant political transitions and economic uncertainty, 2026 was a significant year for India’s immediate neighbors. In both Bangladesh and Nepal, new democratically elected governments came to power after months of unrest driven by youth-led uprisings. This forced New Delhi to grapple with multiple challenges in dealing with new regimes in these countries.
+On February 17, Tarique Rahman of the Bangladesh Nationalist Party was officially sworn in as Bangladesh’s prime minister, replacing the interim government, which had been in place since August 2024 when Sheikh Hasina, long considered a “friend” by New Delhi, was ousted from power.
+Less than a month later, in Kathmandu, the Rastriya Swatantra Party, established only in 2022, defeated old leaders and established parties which have dominated Nepal’s political scene for decades to win a nearly two-thirds majority in parliament.
+Many in India saw the political transitions in Dhaka and Kathmandu as a real opportunity for New Delhi to reset ties with two key neighbors.
+However, India’s sheltering of ousted Bangladeshi Prime Minister Sheikh Hasina, spillover security concerns from domestic unrest in Bangladesh, and tensions over alleged Indian drone incursions into Bangladeshi airspace left bilateral ties in a state of limbo. Despite being invited twice, Prime Minister Rahman did not visit India in 2026. No definitive date for the visit has been announced for 2027 either, but at a recent press conference, Bangladesh’s State Minister for Foreign Affairs Shama Obaed Islam said that both countries were working towards creating a “conducive environment” for Rahman’s visit.
+On December 12, the 1996 India-Bangladesh Ganges Water Treaty – a 30-year-old pact governing the sharing of waters of their shared river Ganges – expired, as both sides failed to arrive at a mutual consensus, reflecting how management of water issues remains largely shaped by the broader trajectory of bilateral political relations.
+The growing trust deficit between India and Bangladesh was also reflected in the deteriorating Bangladeshi public perception of India. In 2024, a Pew Survey revealed that 57 percent of Bangladeshis viewed India in “largely positive” terms. In 2026, that figure dropped to 42 percent.
+Under Nepal’s new government, India-Nepal ties faced some turbulence over the disputed border, triggered by India and China routing trade and the Kailash Mansarovar pilgrimage through the contested area, without consulting Nepal.
+According to media reports, Indian Foreign Secretary Vikram Misri’s trip to Kathmandu, originally scheduled for May 11, was deferred due to Prime Minister Balendra Shah’s refusal to meet him. Yet, Shah’s decision to choose India for his first bilateral visit signaled Kathmandu’s intent to bring ties back on track. Not only was Shah able to obtain from India an economic package worth $1.62 billion, which includes funds to rebuild infrastructure damaged by the August floods, but he also secured the Bhairahawa air entry route, after more than a decade of negotiations. Domestically, however, Shah had to face much public backlash, especially from opposition parties, for not raising critical bilateral issues like the border question with India.
+In 2026, New Delhi also engaged more warmly and more publicly with regimes in Myanmar and Afghanistan. The year saw Min Aung Hlaing’s first state visit to India as president of Myanmar.</description>
+      <guid isPermaLink="false">https://thediplomat.com/2026/12/the-year-that-was-assessing-indias-neighborhood-first-diplomacy-in-2026/</guid>
+      <category>ft:ok</category>
+      <pubDate>Mon, 28 Dec 2026 15:46:00 +0000</pubDate>
+      <source url="https://thediplomat.com/feed/">The Diplomat</source>
+    </item>
+    <item>
       <title>Mistral AI discloses breach, asks users to rotate credentials</title>
       <link>https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/</link>
       <description>Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November.
@@ -884,41 +1218,13 @@ While Beijing has imposed extensive data security requirements, it increasingly 
       <source url="https://thediplomat.com/feed/">The Diplomat</source>
     </item>
     <item>
-      <title>MSF Sudan: Teams responds to Christmas Day drone strikes in Blue Nile State</title>
-      <link>https://reliefweb.int/report/sudan/msf-sudan-teams-responds-christmas-day-drone-strikes-blue-nile-state</link>
-      <description>Country: Sudan
-
-Source: Médecins Sans Frontières
-
-Drone strikes killed at least three people and injured more than 53 in a densely populated displacement camp in Damazin
-
-Damazin, Blue Nile State, Sudan, 28 December 2026 - On December 25, drone attacks launched by the Rapid Support Forces (RSF) on Damazin, Blue Nile State, Sudan, hit the Karama 10 displacement camp, killing three people and injuring 53 others. The drone struck less than 2 ½ kilometres from the site of a mobile clinic run by Médecins Sans Frontières / Doctors Without Borders (MSF) in Karama 10, raising serious concerns for the safety of patients and continuity of essential medical care.
-
-In response, MSF supported the transportation of wounded people by ambulance to the Damazin Teaching Hospital to receive medical care. Some patients remain in critical condition.
-
-Karama 10 is one of the most populated camps in the region, with more than 60,000 people currently sheltering there. An estimated 100 to 120 people arrive at the camp every day, most of whom have been forced to flee their homes amid the escalating fighting between the Sudan Armed Forces (SAF) and the RSF, and their respective allies. ​
-
-"We are witnessing the displacement of entire communities as fighting becomes increasingly entrenched across Blue Nile State," says Louis Dowse, MSF Emergency Coordinator based in Damazin. "People fleeing for their lives are arriving on the outskirts of Damazin and at displacement sites across the state in numbers that would fill entire cities." ​
-
-According to the International Organization for Migration (IOM), at least 258,657 people were displaced in Blue Nile State just between mid-October and 12 December, bringing the total of people displaced within the state to more than half a million.
-
-"The scale of needs is staggering," Dowse says. "Consider what it takes to provide a population of this magnitude with safe drinking water, adequate sanitation, shelter, and access to basic healthcare. There are simply too few humanitarian actors on the ground and far too few resources available to meet these needs. Collectively, we are barely scratching the surface of this unfolding crisis."
-
-MSF urgently calls on all parties to the conflict to respect international humanitarian law and take immediate measures to protect civilians and civilian sites, including displacement camps and medical facilities. People fleeing conflict must be able to find safety and access essential services without fear of further violence.
-
---ENDS--
-
-Zoe Bennell
-
-Press Officer (Features), MSF UK
-
-zoe.bennell@london.msf.org
-
-+44 (0) 207 067 4236</description>
-      <guid isPermaLink="false">https://reliefweb.int/report/sudan/msf-sudan-teams-responds-christmas-day-drone-strikes-blue-nile-state</guid>
-      <category>ft:ok</category>
-      <pubDate>Mon, 28 Dec 2026 14:27:53 +0000</pubDate>
-      <source url="https://reliefweb.int/updates/rss.xml">ReliefWeb - Updates</source>
+      <title>A Tour of Hacktivism in the United States</title>
+      <link>https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states</link>
+      <description>Dark Reading Confidential Episode 24: Threat landscape experts offer an overview of hacktivism in the US, including what is and isn't hacktivism, and who needs to care about it.</description>
+      <guid isPermaLink="false">https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states</guid>
+      <category>ft:fail</category>
+      <pubDate>Mon, 28 Dec 2026 14:30:00 +0000</pubDate>
+      <source url="https://www.darkreading.com/rss.xml">darkreading</source>
     </item>
     <item>
       <title>The Geopolitics of Artificial Intelligence: Memory, Power, and Sovereignty</title>
@@ -958,31 +1264,6 @@ China’s AI infrastructure projects are providing jobs for Chinese construction
       <category>ft:ok</category>
       <pubDate>Mon, 28 Dec 2026 14:17:00 +0000</pubDate>
       <source url="https://thediplomat.com/feed/">The Diplomat</source>
-    </item>
-    <item>
-      <title>South Sudan: MSF halts all activities in Pieri, Jonglei state, due to insecurity and threat of clashes</title>
-      <link>https://reliefweb.int/report/south-sudan/msf-halts-all-activities-pieri-jonglei-state-due-insecurity-and-threat-clashes</link>
-      <description>Country: South Sudan
-
-Source: Médecins Sans Frontières
-
-Doctors Without Borders/Médecins Sans Frontières (MSF) had to halt all activities at Pieri primary healthcare centre (PHCC) in Uror county, Jonglei state, since 24 December, as insecurity and the threat of armed clashes forced residents, including MSF staff, to flee to surrounding areas.
-
-MSF warns that patients recovering from surgery, who were forced to leave the facility and seek shelter in the surrounding areas, are at serious risk, alongside pregnant and breast-feeding women and children who urgently need medical care. We are also deeply worried about the status our staff who had to flee with the community.
-
-"Without an improvement in the security situation, lives are at risk. All parties must act now to de-escalate tensions and allow our health care facility to resume operations. This is not the first time that this kind of incidents happened, putting lives of people in danger,” says Dr. Sabrina Sharmin, MSF Operations Manager.
-
-MSF calls on all parties to the conflict to respect and protect the healthcare facility in Pieri, and refrain from looting, damaging or vandalism. Under international humanitarian law, medical facilities, patients, and health care workers must be respected and protected at all times. Attacks on, or pillaging of medical facilities are prohibited and could further prevent the resumption of essential healthcare services. Civilians and civilian infrastructure are not targets. Direct attacks against civilians, civilian objects and healthcare are serious violations of international humanitarian law.
-
-”As the Famine Review Committee (FRC) has projected famine in Pieri and Uror county from December to March 2027, there is an urgent need to de-escalate and restore health and humanitarian services immediately,” adds Dr. Sharmin.
-
-The latest suspension comes amid repeated violence against healthcare facilities in Jonglei state, following the bombing of Lankien hospital and looting of the Pieri facility in February, which was also hit by stray bullets in December 2025.
-
-Between January and November 2026, MSF’s team at Pieri PHCC provided 30,240 outpatient and emergency consultations, 842 inpatient admissions, and assisted 245 deliveries. The facility also referred 207 patients for specialised care, mainly for emergency surgery, serving patients travelling more than 20 kilometres to access care, underscoring the facility’s critical lifesaving role for remote communities with few alternatives.</description>
-      <guid isPermaLink="false">https://reliefweb.int/report/south-sudan/msf-halts-all-activities-pieri-jonglei-state-due-insecurity-and-threat-clashes</guid>
-      <category>ft:ok</category>
-      <pubDate>Mon, 28 Dec 2026 14:07:26 +0000</pubDate>
-      <source url="https://reliefweb.int/updates/rss.xml">ReliefWeb - Updates</source>
     </item>
     <item>
       <title>From congressional investigations to a new drone command: 2027 preview</title>
@@ -1131,7 +1412,7 @@ Register and ask your question</description>
 
 With five teammates, Lim worked from Friday night on a tool to turn verbally communicated troop positions into tactical map coordinates. By Sunday afternoon, they were pitching startup executives and Ukrainian military representatives, among some 185 builders and mentors in a Paris suburb for one of the hackathons the European Defense Tech Hub has been running across Europe since 2024.
 
-The EDTH weekends have been drawing students exploring defense jobs, engineers looking to aid European security, startup founders seeking frontline input and investors scouting early-stage teams. What the founders say started out “just for fun” is now helping the continent’s defense industry address bottlenecks such as opaque hiring, slow-moving R&amp;D and a lack of battlefield feedback.
+The EDTH weekends have been drawing students exploring defense jobs, engineers looking to aid European security, startup founders seeking frontline input and investors scouting early-stage teams. What the founders say started out “just for fun” is now helping the continent’s defense industry address bottlenecks such as opaque hiring, slow-moving R&amp;amp;D and a lack of battlefield feedback.
 
 “Defense tech hasn’t traditionally had much of a community around it,” said Henry Heinemann, a co-founder of Lysk, a French defense software startup that sponsored the challenge Lim’s team worked on. “Hackathons are a great instrument to build community around a common interest, and they let newcomers get started faster.”
 
@@ -1565,23 +1846,6 @@ According to women’s rights activist and founder of the Equidiversity Foundati
       <source url="https://thediplomat.com/feed/">The Diplomat</source>
     </item>
     <item>
-      <title>Ousted Prime Minister Sheikh Hasina Turns Back at Border, Says Bangladesh Denied Her Entry</title>
-      <link>https://thediplomat.com/2026/12/ousted-prime-minister-sheikh-hasina-turns-back-at-border-says-bangladesh-denied-her-entry/</link>
-      <description>Bangladesh’s ousted Prime Minister Sheikh Hasina turned back from the India-Bangladesh border on Monday after attempting to return home from exile in India via the Petrapole-Benapole land border crossing. Speaking to journalists after her failed attempt to cross into Bangladesh, Hasina said that Bangladeshi authorities had locked the gates at Benapole and refused her entry.
-Hasina reached Petrapole, on the Indian side of the crossing at about 11 am on the morning of December 28. After speaking to reporters and supporters, she went through Indian immigration and moved toward the zero point, the boundary between the two countries.
-After turning back, Hasina said she would try again next month but gave no date.
-Speaking on condition of anonymity a Bangladeshi official told The Diplomat that “Sheikh Hasina reached the zero point and then turned back.” He added that she did not attempt to enter the Bangladeshi immigration area.
-Hasina fled Bangladesh on August 5, 2024, after a student-led uprising ended her more than 15-year authoritarian rule. In November 2025, Bangladesh’s International Crimes Tribunal sentenced her to death in absentia for crimes against humanity over the brutal crackdown on protesters during the uprising. Hasina has denied ordering lethal force and called the verdict politically motivated.
-At Petrapole, Hasina demanded that the ban on the Awami League be lifted and political prisoners released.
-Earlier, the Bangladesh government had said that Hasina can return to Bangladesh only through the extradition treaty with India. Bangladesh requested her extradition in December 2024. The tribunal’s chief prosecutor said she would be arrested if she entered the country outside that process. By 3:00 p.m. Bangladesh time, no Bangladeshi official had publicly confirmed that authorities had formally refused her entry.
-The failed attempt comes as Dhaka and New Delhi discuss a possible visit to India by Prime Minister Tarique Rahman. Officials are reportedly considering a three-day trip in mid-January, but no dates are confirmed. An earlier plan stalled amid tensions over Hasina’s presence in India. The Ganges water-sharing treaty also expired this month. A visit could give Rahman a chance to discuss Hasina’s extradition and water sharing directly with India. Monday’s border standoff may deepen mistrust and complicate efforts to improve ties.
-Meanwhile, in Bangladesh, at least 26 people have been killed in violence since November, when Hasina first announced plans to return home. On Monday, three people were killed and at least 50 injured in clashes near Kalna Bridge, along a route from Gopalganj, Hasina’s home district, to Benapole. Two more died in a separate clash in Hathazari, Chittagong. A police sub-inspector was shot dead in Jashore on Sunday. At least 10 journalists covering Hasina’s attempted return were injured in an attack allegedly carried out by Bangladesh Nationalist Party activists at Benapole.</description>
-      <guid isPermaLink="false">https://thediplomat.com/2026/12/ousted-prime-minister-sheikh-hasina-turns-back-at-border-says-bangladesh-denied-her-entry/</guid>
-      <category>ft:ok</category>
-      <pubDate>Mon, 28 Dec 2026 07:33:00 +0000</pubDate>
-      <source url="https://thediplomat.com/feed/">The Diplomat</source>
-    </item>
-    <item>
       <title>Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups</title>
       <link>https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html</link>
       <description>A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists.
@@ -1683,31 +1947,6 @@ The last update before publication, at 02:32 UTC, kept a beta release containing
       <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
     </item>
     <item>
-      <title>Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks</title>
-      <link>https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html</link>
-      <description>Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday.
-The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608 fixes the flaw.
-The flaw, tracked as CVE-2026-160591 and rated 8.5 (High) on the CVSS scale, affects every Vim version before 9.2.1608 when the editor runs in a terminal on a Unix-like system. Vim's graphical version is not affected.
-Modelines are lines inside a text file that tell Vim how to display or edit that file, and the editor reads them by default for every user except root. The attack also needs a terminal that answers a query Vim sends automatically, and a victim who does nothing more than open the file.
-The strict setting, called 'modelinestrict' and on by default, limits modelines to a fixed list of allowed options. Terminal key codes were never checked against that list, even though Vim's own documentation says they cannot be set from a modeline at all.
-A crafted file could therefore redefine what the bytes coming back from the terminal mean. When the terminal answers the editor's startup query for the cursor position, a vulnerable Vim reads the reply as typed keys that run a command chosen by the file's author. The same trick works with the replies a terminal sends when its window gains or loses focus, which exposes an editor that is already running.
-The project closed the hole in patch 9.2.1608, which rejects any attempt to set a key code from a modeline or inside the sandbox, as described in its security advisory. It is the only High-severity item among the six security fixes in yesterday's fix announcement.
-Turning off modelines is not a complete defense either. The same gap existed in Vim's sandbox, so commands in a crafted tags file, an index used to jump through source code, could run even with modelines switched off.
-Defaults also vary between builds. Debian's packaged Vim switches modelines off through its system-wide vimrc, a decision its packaging note records, though that setting does not close the tags file route.
-What to do now:
-- Update. Patch 9.2.1608 fixes this flaw, and 9.2.1611 or later, the last of the six patches, includes the whole batch. On distributions, check the vendor advisory for these CVE identifiers, because packages can carry the fixes under older version numbers. Alpine's edge repository already ships 9.2.1611-r0 with all six.
-- Check what a session uses. The command :set modeline? modelines? modelinestrict? shows the values in effect, and putting :verbose in front also shows where a setting was last changed, unless it was typed by hand. Both commands are described in Vim's option reference. These checks describe the configuration, not whether the build is patched.
-- Until the editor is updated, avoid opening untrusted files, and untrusted projects' tags files, in terminal Vim.
-No public report of attacks using the flaw had appeared by publication time, and the advisory does not mention any.
-Vim's modeline protections have now failed twice this year: an earlier modeline bypass, disclosed on March 31 and fixed in 9.2.0276, also let a crafted file run commands, as did the 2019 flaw that affected both Vim and Neovim.
-The project credits raster0x2a for the report and notes it was submitted with AI assistance. The fix commit itself carries an Assisted-by: Claude line.
-The other five flaws fixed in the same batch have different triggers, and opening an ordinary text file does not set them off.</description>
-      <guid isPermaLink="false">https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html</guid>
-      <category>ft:ok</category>
-      <pubDate>Mon, 28 Dec 2026 03:04:29 +0000</pubDate>
-      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-    </item>
-    <item>
       <title>How Iran's Deadliest Protests In Decades Unfolded</title>
       <link>https://www.rferl.org/a/iran-january-deadly-protests-anniversary/33923427.html</link>
       <description>On December 28, 2025, merchants in Tehran's bazaar pulled down their shutters. The rial had just fallen to a record low of more than 1.4 million to the US dollar, having lost half its value in a year, and inflation was running above 40 percent.
@@ -1759,62 +1998,6 @@ The AUG’s design versatility has led to the creation of different firing modes
       <guid isPermaLink="false">https://sofrep.com/news/steyr-aug-bullpup-rifle/</guid>
       <category>ft:ok</category>
       <pubDate>Sun, 27 Dec 2026 20:00:27 +0000</pubDate>
-      <source url="https://www.sofrep.com/feed/">SOFREP</source>
-    </item>
-    <item>
-      <title>The Army Bought $60 Million of Shoulder-Fired Tank Killers It Won’t Get Until 2029</title>
-      <link>https://sofrep.com/news/the-army-just-bought-60-million-of-shoulder-fired-tank-killers-it-wont-get-until-2029/</link>
-      <description>AI-generated summary of this article. AI can make mistakes — read the full article.
-The U.S. Army has placed a $60.3 million order for Saab’s XM919 disposable, confined‑space shoulder‑launched weapon, with deliveries slated for 2029‑2030 as part of a larger $494 million contract.
-Key points from this article:
-- The XM919 (AT4CS TW) is a 20‑lb, 40‑inch disposable launcher designed to fire from indoors, at vehicles, or through fortified walls using a tandem warhead.
-- The order represents about 12% of a five‑year contract Saab won in 2024 to replace older launchers such as the M72, M136 AT4 variants, and M141 Bunker Defeat Munition.
-- The weapon aims to defeat light armor, earth, timber bunkers, reinforced concrete, adobe, and triple‑brick walls at ranges up to 500 m.
-- Although lighter than some legacy systems, the XM919 still weighs around 20 lb, prompting the Army to explore even lighter (≤15 lb) city‑fighting weapons.
-- Deliveries will not begin until 2029, and details such as unit count, price per launcher, and initial fielding timeline remain undisclosed.
-The Army has placed a $60.3 million order with Saab for the XM919, a throwaway shoulder-fired weapon that can fire from inside a room. The launchers in this order are not due until 2029 and 2030, and the Army is already asking about a lighter one.
-The Army has ordered $60.3 million worth of a throwaway launcher that a soldier can fire from inside a room, at a truck in the street or a fighter behind a brick wall. Saab announced the order Nov. 16 for the XM919, which the company sells as the AT4CS TW, short for Confined Space Tandem Warhead. These launchers are due in 2029 and 2030.
-Advertisement
-The money falls under a five-year contract worth up to $494 million that Saab won in 2024 over two other bidders. This order is about 12 percent of that ceiling.
-What the Army Is Buying
-The XM919 is a disposable, shoulder-fired weapon. A soldier fires it once and drops the tube. It works from open ground or from a confined space, and the second part is the hard one, because plenty of shoulder-fired weapons cannot be shot indoors without hurting the people in the room.
-The Army plans to retire a drawer full of older launchers in its favor: the M72, two versions of the M136 AT4 and the M141 Bunker Defeat Munition. The requirements capped the replacement at 20 pounds and 40 inches, asked for a reach of about 500 meters, or 1,640 feet, and told it to beat light armor, earth and timber bunkers, double reinforced concrete, adobe and triple brick walls, The War Zone reported. That is a long grocery list for one tube.
-Advertisement
-The tandem warhead does the heavy work. Its two charges fire in sequence, giving it a better chance of getting through layered armor or masonry and still hurting what is on the other side. For a squad leader, that means one less guess before stepping off about whether the day will bring a truck or a wall.
-Twenty Pounds on One Shoulder
-Saab said in 2024 that the new weapon would lighten the soldier’s burden. It weighs about 20 pounds loaded, according to Sandboxx News. An AT4 runs 15 to 20, the M141 about 16 and the old M72 about 5. Any savings show up only if one XM919 lets a soldier leave a second launcher behind. His shoulder gets no discount on the one he brings.
-Advertisement
-The Army is already looking for something lighter. In June it asked industry about a one-shot weapon for city fighting that tops out at 15 pounds and 42 inches. That is market research and no program yet, but a man does not go shopping for lighter when he is tickled with what he is lugging.
-Shoulder-fired weapons have earned their keep in Ukraine, and at least hundreds of the Army’s AT4s and bunker-defeat munitions have gone there. The XM919 was first expected in the field in 2025. As of June, there was no sign it had arrived. Saab knows the family it comes from, having delivered more than 700,000 AT4s to the United States.</description>
-      <guid isPermaLink="false">https://sofrep.com/news/the-army-just-bought-60-million-of-shoulder-fired-tank-killers-it-wont-get-until-2029/</guid>
-      <category>ft:ok</category>
-      <pubDate>Sun, 27 Dec 2026 18:00:35 +0000</pubDate>
-      <source url="https://www.sofrep.com/feed/">SOFREP</source>
-    </item>
-    <item>
-      <title>The 101st Airborne Is Turning Recon Drones Into Bomb Droppers</title>
-      <link>https://sofrep.com/news/the-101st-airborne-turned-its-spy-drones-into-bombers-but-hasnt-said-who-makes-the-bomb/</link>
-      <description>AI-generated summary of this article. AI can make mistakes — read the full article.
-The 101st Airborne’s Delta Multi-Purpose Company is testing low‑cost 3D‑printed grenade dropper kits and experimental drone‑launched munitions, aiming to give infantry platoons a mortar‑like capability from commercial quadcopter drones.
-Key points from this article:
-- Soldiers 3D‑printed a grenade‑dropping device called the "Widowmaker" for under $50, mounting it on a Performance Drone Works C100 quadcopter to release up to four grenades from about 350 ft.
-- The company conducted live‑fire drops of smoke, training, and fragmentation grenades in Germany and Poland, demonstrating rapid, platoon‑level fire support without external artillery.
-- The Army is also evaluating Anduril’s Ghost‑X drones equipped with Orbital Research’s DARK release kit and BLADE 60 mm‑equivalent munitions, which can deliver mortar‑size effects from 600 ft.
-- Picatinny Arsenal has created a Common Lethality Integration Kit and MALET fuzing kit to standardize lethal payload drops on Army drones, already tested on C100 platforms.
-- A 2025 Army memo calls for one‑way attack drones as consumables for every squad by Sept. 2026, encouraging soldier‑led modifications like the Widowmaker to expand organic firepower.
-Soldiers of the 101st Airborne Division’s Wardog Company dropped smoke and explosive munitions from drones in live-fire training at Fort Campbell, Ky., Nov. 2 to 8, using a commercial release kit and an experimental munition called BLADE. The Army has not named BLADE’s maker or its explosive weight, but Orbital Research says it dropped inert “BLADE 60mm-equivalent” rounds from a Ghost-X drone in August.
-Soldiers of the 101st Airborne Division are putting a commercial release kit and an experimental drone munition into live-fire training, a pairing that could give a platoon something close to a mortar round of its own. Delta Multi-Purpose Company, 1st Battalion, 502nd Infantry Regiment, which calls itself Wardog, dropped smoke and explosives from drones at Fort Campbell, Ky., from Nov. 2 to 8.
-Advertisement
-From Hand Grenades to a Kit
-Spc. Basil Holland and other soldiers in the company’s reconnaissance and effects platoon drew up the company’s first grenade dropper on computer-aided design software and printed it on commercial 3D printers during the unit’s 2025 rotation to Europe. “None of us had prior computer design experience,” Holland told an Army writer. The materials cost less than $50, according to Capt. Jacob Moberly, the company commander, who described the device to Stars and Stripes in October 2025.
-They named it the Widowmaker. Mounted under a Performance Drone Works C100 quadcopter, it carried up to four grenades, standard M67 fragmentation, M18 smoke or training rounds, and let them go two at a time from about 350 feet. The company flew it during Exercise Combined Resolve 26-1 at Hohenfels, Germany, in October 2025. At a live-fire range in Poland in August 2025, a C100 dropped two smoke grenades into a trench, two training grenades followed, and an assault team went into the dugout.
-Moberly told the newspaper that drone-dropped grenades were nothing new, since the Islamic State had used similar droppers in Iraq a decade earlier. What he valued was that any infantry platoon with a C100 and a 3D printer could make its own. The design went to the division’s innovation lab at Fort Campbell.
-Advertisement
-What Flew at Fort Campbell
-The Army picked Anduril’s Ghost-X in 2024 to give maneuver companies a view over the next hill. The Army paid $14.417 million in September 2024 for the first tranche of company-level drones from Anduril and Performance Drone Works, and its announcement listed reconnaissance, surveillance, and target acquisition as the missions. Anduril says the Ghost-X can carry a 20-pound payload and fly up to 75 minutes. On Nov. 6, a Ghost-X sat ready for flight at Fort Campbell with a payload release system fitted underneath. The Army’s Nov.</description>
-      <guid isPermaLink="false">https://sofrep.com/news/the-101st-airborne-turned-its-spy-drones-into-bombers-but-hasnt-said-who-makes-the-bomb/</guid>
-      <category>ft:ok</category>
-      <pubDate>Sun, 27 Dec 2026 17:00:26 +0000</pubDate>
       <source url="https://www.sofrep.com/feed/">SOFREP</source>
     </item>
     <item>
@@ -2020,34 +2203,6 @@ Nationwide, income distribution is wildly skewed. The country’s income (and we
       <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
     </item>
     <item>
-      <title>OSCE Avoids Leadership Crisis As Georgia Ends Opposition To 4-Year Deal</title>
-      <link>https://www.rferl.org/a/osce-chair-georgia-armenia-azerbaijan/33928378.html</link>
-      <description>WASHINGTON -- Georgia has dropped its opposition to a four-year OSCE chairmanship deal, averting an unprecedented crisis for the global security organization and securing its leadership through 2030, diplomatic sources told RFE/RL.
-An emergency meeting of the OSCE Permanent Council in Vienna on December 26 unanimously agreed to recommend Norway, Azerbaijan, Austria, and Armenia as the 57-member organization's next four chairs-in-office, the sources said. Norway will take the helm in 2027.
-The agreement clears the way for a US-Swiss-backed package that diplomats had spent months negotiating and preserves the OSCE's ability to function at a time when its role in monitoring a possible cease-fire in Ukraine and supporting peace efforts in the South Caucasus could become increasingly important.
-The decision must still pass a five-day silence procedure before foreign ministers of all 57 participating states formally approve it. It will be adopted unless a country submits a written objection. Failure to reach an agreement would have been unprecedented in the OSCE's 51-year history.
-Georgia Sought Recognition For Its Bid
-The breakthrough ends a standoff first reported by RFE/RL earlier this week and subsequently confirmed by Tbilisi when Foreign Minister Maka Bochorishvili publicly rejected the proposed package, arguing that Georgia has been unfairly excluded despite submitting its own candidacy for the chairmanship.
-Speaking to reporters on December 22, Bochorishvili said Georgia had been under active consideration since January and had the same right as other participating states to oppose a decision it considered unfair.
-On December 26, the Georgian delegation announced it had endorsed the four-year package, alongside an understanding to establish a working group on introducing alphabetical rotation for future chairmanships. The initiative, it said, would promote "institutional predictability, equality among participating States, and depoliticization" of future selections.
-The dispute unfolded amid deteriorating relations between Georgia and Western partners following the Georgian Dream party's disputed election victory and its pledge to reset ties with Russia.
-An OSCE expert report published in March found "marked democratic backsliding" and a worsening human rights situation in Georgia since spring 2024.
-Diplomacy Prevailed Over Paralysis
-US Congressman Joe Wilson, a Republican and co-chairman of the US Helsinki Commission, welcomed the agreement, criticizing what he described as obstruction by Georgia's ruling authorities.
-"I am grateful that participating states were able to reach an agreement despite the attempted obstruction of the anti-American Georgian Dream regime," Wilson told RFE/RL on December 26.
-He said the OSCE had an important role to play in promoting peace and prosperity in Europe and ensuring free and fair elections in the face of Russian interference.
-Maggie Osdoby Katz, a former US diplomat who served in the OSCE Secretary-General's office and was denied entry to Georgia last year, said the agreement demonstrated the value of diplomatic flexibility in an organization without a clearly defined system for selecting its chair.
-“The OSCE has never had a very clear rule book" for the selection process, Katz told RFE/RL on December 26, describing it as "more of an art rather than a science.”
-"It's great to see that the art of diplomacy prevail, and that a solution has been found for keeping the organization running in the best way possible," she said.
-Katz said securing leadership for the full four-year cycle was important for institutional continuity and for Georgia itself, which benefits from the OSCE's role as a platform for dialogue and conflict resolution.
-She pointed to the Geneva International Discussions, which have continued for years and had an important impact on the daily lives of people in the regions they cover.
-"I think it's to everyone's benefit, particularly Georgia, to have found a solution to move</description>
-      <guid isPermaLink="false">https://www.rferl.org/a/osce-chair-georgia-armenia-azerbaijan/33928378.html</guid>
-      <category>ft:ok</category>
-      <pubDate>Sat, 26 Dec 2026 21:21:57 +0000</pubDate>
-      <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
-    </item>
-    <item>
       <title>RFCORE to supply 3D AESA radar for South Korean</title>
       <link>https://www.army-technology.com/news/rfcore-3d-aesa-radar-south-korea/</link>
       <description>RFCORE has secured a contract to supply its proprietary 3D AESA drone detection radar for a national border defence programme led by Hanwha Systems.</description>
@@ -2055,74 +2210,6 @@ She pointed to the Geneva International Discussions, which have continued for ye
       <category>ft:fail</category>
       <pubDate>Sat, 26 Dec 2026 21:03:19 +0000</pubDate>
       <source url="https://www.army-technology.com/feed/">Army Technology</source>
-    </item>
-    <item>
-      <title>US Navy ship spotted off Cuba as fears of military strike mount</title>
-      <link>https://www.defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount/</link>
-      <description>The U.S. Navy expeditionary mobile base USS Hershel “Woody” Williams was spotted over the Christmas holiday off the coast of Cuba by passengers on a cruise ship as fears of a possible U.S. military strike grip the communist-run island.
-
-A video shared on social media and verified by Reuters, filmed on Dec. 24, showed the warship located 12 kilometers from Playa Covarrubias, about a 10-hour drive to Havana.
-
-Ship tracking data shows the U.S. vessel passed alongside the MS Volendam cruise ship, from which the footage was filmed. Reuters confirmed the warship’s identity by matching its stern and deck with archival images.
-
-The sighting comes amid mounting tensions between Washington and Havana, with rumors swirling of potential U.S. strikes.
-
-The U.S. military has conducted a series of maritime and amphibious drills in the Caribbean in recent days, including near its naval base at Guantanamo Bay in Cuba. The Cuban government has responded by updating its defense plans and stepping up military preparations for possible U.S. attacks.
-
-Scott Sanfilippo, a retiree aboard the cruise ship who shared the footage with Reuters, said passengers were caught by surprise when the captain interrupted his noon announcement to draw attention to the warship.
-
-“He’s like, ‘If you look over on our starboard side, we are passing a warship,'” Sanfilippo said, continuing, “we were all out there looking at this thing and going ‘Wow this is crazy.'”
-
-Passengers also saw helicopters on the warship.
-
-The U.S. military’s Southern Command did not immediately respond to a request for comment about the purpose of the warship. Cuba’s embassy in the U.S. also did not respond to questions from Reuters.
-
-Tensions have escalated for months since Washington cut off fuel supplies to Cuba, deepening an economic crisis and devastating the island’s tourism industry.
-
-President Donald Trump’s administration has repeatedly hinted at a possible invasion but has offered no public blueprint for governing Cuba if it succeeds. Havana has vowed to resist any attempt to overturn its socialist system.</description>
-      <guid isPermaLink="false">https://www.defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount/</guid>
-      <category>ft:ok</category>
-      <pubDate>Sat, 26 Dec 2026 18:58:15 +0000</pubDate>
-      <source url="https://www.defensenews.com/arc/outboundfeeds/rss/">Defense News</source>
-    </item>
-    <item>
-      <title>Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack</title>
-      <link>https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/</link>
-      <description>Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline.
-In an update published on its website, Orlando Health said it began taking IT systems offline on the evening of December 20 to protect patients and employees, and its systems.
-"Orlando Health is actively defending against a cyberattack by Artex, an AI-enabled hacking tool affecting organizations worldwide," reads the notice.
-"On the evening of Dec. 20, the organization purposefully took select technology systems offline to protect our patients, team members and the organization."
-The healthcare system is working with cybersecurity experts to contain the attack and restore affected systems, warning that recovery could take anywhere from a few days to several weeks.
-While Orlando Health says it continues to provide patient care and all of its Florida emergency rooms remain open, the outage has forced healthcare workers to switch to pen and paper.
-Patients visiting Orlando Health Imaging Centers are instructed to bring paper copies of their imaging orders or have staff contact their referring physicians to obtain verbal orders.
-The healthcare system has also received approval from government agencies to temporarily use specially watermarked paper prescription forms.
-On Thursday, Orlando Health announced that it had partially restored access to its MyChart patient portal, allowing patients to access some of their health information. However, appointment scheduling, bill payments, and prescription refill requests remain unavailable.
-In a Christmas Day update, Orlando Health said its IT teams continue to make progress in containing the ARTEX threat and are requiring password resets for employees.
-Electronic health record (EHR) software vendor Epic is also providing the healthcare system with 400 Chromebooks to assist during the disruption.
-In a Saturday update, Orlando Health said it believes the cyberattack has been contained and is working with its cybersecurity experits to verify that its systems are secure.
-Once this investigation is complete, the healthcare system will begin bringing affected systems back online, including electronic health records through Epic.
-Orlando Health has not disclosed how the threat actors gained access to its systems or whether any patient or employee data was accessed or stolen.
-A wave of AI-powered cyberattacks
-ARTEX is an AI-powered penetration testing framework originally released as an open-source project in July 2026.
-The framework uses AI agents to automate various stages of a cyberattack, including discovering and exploiting vulnerabilities, escalating privileges, and stealing data, with minimal human intervention.
-In November, the FBI warned that multiple threat actors were using ARTEX to conduct cyberattacks worldwide, targeting organizations in the government, healthcare, technology, defense, and financial sectors.
-Earlier this month, the FBI issued another warning, urging organizations to automate their incident response processes to keep up with the speed of attacks conducted using ARTEX and other AI-powered offensive frameworks.
-Danny Jenkins, CEO and co-founder of zero-trust endpoint security company ThreatLocker, told BleepingComputer that his own company has also been targeted amid the recent wave of AI-assisted cyberattacks.
-"Just in the past few days, we’ve seen more unsuccessful attempts against ThreatLocker than we’ve seen in the past several years," Jenkins told BleepingComputer.
-"We have also been contacted by multiple organizations that have been impacted by attacks, as well as seeing an approximately thirty-fold alerts of exploits being ringfenced on servers. What scares me isn’t the type of attacks themselves, they’re not particularly sophisticated.</description>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/</guid>
-      <category>ft:ok</category>
-      <pubDate>Sat, 26 Dec 2026 16:49:38 +0000</pubDate>
-      <source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
-    </item>
-    <item>
-      <title>Ukraine Hit By Deadly Russian Strikes After Christmas Cease-Fire Ends</title>
-      <link>https://www.rferl.org/a/ukraine-hit-by-strikes-after-cease-fire/33928291.html</link>
-      <description>Russia resumed its deadly attacks across Ukraine, Ukrainian authorities said on December 26, shortly after a US-brokered 48-hour Christmas cease-fire expired.</description>
-      <guid isPermaLink="false">https://www.rferl.org/a/ukraine-hit-by-strikes-after-cease-fire/33928291.html</guid>
-      <category>ft:fail</category>
-      <pubDate>Sat, 26 Dec 2026 13:01:08 +0000</pubDate>
-      <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
     </item>
     <item>
       <title>2026 in review: Tech</title>
@@ -2471,6 +2558,26 @@ Nuclear technology is bound to attract attention in Europe, and our Scandinavia 
       <source url="https://breakingdefense.com/feed/">Breaking Defense</source>
     </item>
     <item>
+      <title>DoD cyber strategy seeks ‘new normal’ for integration of digital capabilities in campaign plans</title>
+      <link>https://breakingdefense.com/2026/12/dod-cyber-strategy-seeks-new-normal-for-integration-of-digital-capabilities-in-campaign-plans/</link>
+      <description>WASHINGTON — The Pentagon’s much-anticipated cyber strategy was published today, and aims to elevate digital capabilities on par with traditional military tools.
+The strategy focuses on cyber capabilities and power primarily on defending the homeland and deterring China in the Pacific, consistent with national strategies. The document officially steps out of a “defensive-centric posture,” into one that brings all tools available to bear against adversaries, Katie Sutton, assistant secretary of Defense for Cyber Policy, said.
+“2026 marks a new pivotal phase, ensuring that cyber power is integrated, scalable, and positioned to deliver strategic outcomes. We must transition from a maturing capability to a fully integrated and decisive element of national power and warfighting,” Sutton, told reporters ahead of the cyber strategy’s release.
+Integrating cyber capabilities into military operations and planning has been a large focus of cyber officials over the last several years. Recently, outgoing chairman of the House Armed Services Subcommittee on Cyber, Information Technologies, and Innovation Rep. Don Bacon told Breaking Defense that there have been” huge strides” in the last two years regarding cyber integration with theater capabilities.
+Sutton told reporters on Tuesday that “by weaving cyber effects into the very fabric of joint force training, planning, and operations, we will enhance lethality across all domains, create strategic dilemmas for our adversaries and expand our leaders’ decision space.”
+She added that cyber capabilities acted as a “table setter, blinding Iranian command and control and degrading air defenses to clear a path for airstrikes,” at the beginning of Operation Epic Fury. She further noted that level of advanced planning was a “radical departure” from previous approaches and will be the “new normal.”
+Sutton described how the department aims to “shed historical risk aversion” and embrace “novel approaches” to contest the constant adversary activity in cyberspace.
+“Our adversaries use cyber operations every day to advance their interests against the United States below the threshold of armed conflict. We will no longer tolerate this and accept a posture that leaves that aggression uncontested,” she said. “To decisively contest threats in cyberspace, we are scaling high-impact offensive operations that enhance the overall lethality of the joint force, expand the president and secretary’s decision space, and support our strategy of denial. We will also transform adversary aggression into our own strategic advantage through creative defensive concepts that turn our networks into hostile terrain for any intruder.”
+Officials have previously alluded to a more outcomes-based approach when it comes to cyber. Sutton clarified this week that success in cyber will be measured not by the number of operations conducted, but what they did, be it denying adversary objective preserving joint force freedom of maneuver or setting the stage to quickly beat back malign activity.
+“While the statutory authorities to actively contest cyber aggression exist, too often they have not been fully leveraged in execution. This administration is changing that,” she said.
+One such change is the emergence of what officials are calling Cyber Effects as a Service (CEAS), a way to contract for specific mission sets or outcomes from cleared members of the defense industrial base.
+“If the Department needs to identify and neutralize a stealthy malware strain on a critical logistical network, we will no longer spend years writing a rigid requirements document, buying a bespoke software license, and training military personnel to maintain it.</description>
+      <guid isPermaLink="false">https://breakingdefense.com/2026/12/dod-cyber-strategy-seeks-new-normal-for-integration-of-digital-capabilities-in-campaign-plans/</guid>
+      <category>ft:ok</category>
+      <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
+      <source url="https://breakingdefense.com/feed/">Breaking Defense</source>
+    </item>
+    <item>
       <title>Pentagon will hire firms to help execute cyber operations, new strategy says</title>
       <link>https://www.defenseone.com/policy/2026/12/pentagon-firms-cyber-operations-strategy/417984/</link>
       <description>An unclassified summary of the long-awaited cybersecurity framework mentions AI, but not Russia.
@@ -2492,26 +2599,6 @@ The strategy’s release has been delayed for unknown reasons for some time.</de
       <category>ft:ok</category>
       <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
       <source url="https://www.defenseone.com/rss/all/">Defense One - All Content</source>
-    </item>
-    <item>
-      <title>DoD cyber strategy seeks ‘new normal’ for integration of digital capabilities in campaign plans</title>
-      <link>https://breakingdefense.com/2026/12/dod-cyber-strategy-seeks-new-normal-for-integration-of-digital-capabilities-in-campaign-plans/</link>
-      <description>WASHINGTON — The Pentagon’s much-anticipated cyber strategy was published today, and aims to elevate digital capabilities on par with traditional military tools.
-The strategy focuses on cyber capabilities and power primarily on defending the homeland and deterring China in the Pacific, consistent with national strategies. The document officially steps out of a “defensive-centric posture,” into one that brings all tools available to bear against adversaries, Katie Sutton, assistant secretary of Defense for Cyber Policy, said.
-“2026 marks a new pivotal phase, ensuring that cyber power is integrated, scalable, and positioned to deliver strategic outcomes. We must transition from a maturing capability to a fully integrated and decisive element of national power and warfighting,” Sutton, told reporters ahead of the cyber strategy’s release.
-Integrating cyber capabilities into military operations and planning has been a large focus of cyber officials over the last several years. Recently, outgoing chairman of the House Armed Services Subcommittee on Cyber, Information Technologies, and Innovation Rep. Don Bacon told Breaking Defense that there have been” huge strides” in the last two years regarding cyber integration with theater capabilities.
-Sutton told reporters on Tuesday that “by weaving cyber effects into the very fabric of joint force training, planning, and operations, we will enhance lethality across all domains, create strategic dilemmas for our adversaries and expand our leaders’ decision space.”
-She added that cyber capabilities acted as a “table setter, blinding Iranian command and control and degrading air defenses to clear a path for airstrikes,” at the beginning of Operation Epic Fury. She further noted that level of advanced planning was a “radical departure” from previous approaches and will be the “new normal.”
-Sutton described how the department aims to “shed historical risk aversion” and embrace “novel approaches” to contest the constant adversary activity in cyberspace.
-“Our adversaries use cyber operations every day to advance their interests against the United States below the threshold of armed conflict. We will no longer tolerate this and accept a posture that leaves that aggression uncontested,” she said. “To decisively contest threats in cyberspace, we are scaling high-impact offensive operations that enhance the overall lethality of the joint force, expand the president and secretary’s decision space, and support our strategy of denial. We will also transform adversary aggression into our own strategic advantage through creative defensive concepts that turn our networks into hostile terrain for any intruder.”
-Officials have previously alluded to a more outcomes-based approach when it comes to cyber. Sutton clarified this week that success in cyber will be measured not by the number of operations conducted, but what they did, be it denying adversary objective preserving joint force freedom of maneuver or setting the stage to quickly beat back malign activity.
-“While the statutory authorities to actively contest cyber aggression exist, too often they have not been fully leveraged in execution. This administration is changing that,” she said.
-One such change is the emergence of what officials are calling Cyber Effects as a Service (CEAS), a way to contract for specific mission sets or outcomes from cleared members of the defense industrial base.
-“If the Department needs to identify and neutralize a stealthy malware strain on a critical logistical network, we will no longer spend years writing a rigid requirements document, buying a bespoke software license, and training military personnel to maintain it.</description>
-      <guid isPermaLink="false">https://breakingdefense.com/2026/12/dod-cyber-strategy-seeks-new-normal-for-integration-of-digital-capabilities-in-campaign-plans/</guid>
-      <category>ft:ok</category>
-      <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
-      <source url="https://breakingdefense.com/feed/">Breaking Defense</source>
     </item>
     <item>
       <title>Trump’s AI task force tells agencies to address risks with existing laws</title>
@@ -3259,30 +3346,6 @@ The law creates a framework to review politically linked criminal cases and rele
       <source url="https://www.atlanticcouncil.org/feed/">Atlantic Council</source>
     </item>
     <item>
-      <title>The Pentagon has dozens of new projects on its docket. Tracking their progress has often been impossible.</title>
-      <link>https://www.defenseone.com/policy/2026/12/pentagon-has-dozens-new-projects-its-docket-tracking-their-progress-has-often-been-impossible/417970/</link>
-      <description>Hegseth has been an announcement machine, but follow-through has been spotty.
-Nearly a year ago, Pete Hegseth issued a six-page strategy to infuse the Defense Department with artificial intelligence.
-His memo called for “unleashing experimentation” and “aggressively identifying and eliminating bureaucratic barriers.” It told leaders to watch seven “pace-setting” projects” and promised that “2026 will be there[sic] year we emphatically raise the bar for Military AI Dominance.” It did not include implementation plans, timelines, or accountability requirements.
-As 2026 draws to a close, it’s not clear what has been accomplished. The department’s Super Intelligence Office — a recent rebrand of the Chief Digital and Artificial Intelligence Office — recently touted the “nearly two million users” who have typed prompts into the GenAI.mil platform, but was mum on time saved, mistakes avoided, or other measures of usefulness.
-Basic steps to facilitate the strategy’s success appear undone. DOD “hasn't defined responsibilities for AI collaboration or addressed workforce needs that affect AI adoption,” the Government Accountability Office wrote in October.
-Nor has the department announced any major AI-related initiatives beyond GenAI.mil, which predates the strategy. And when Defense One asked Hegseth’s office whether there were any other AI wins to celebrate, we received no response.
-Upon taking office nearly two years ago, Hegseth vowed to reshape the Defense Department, from “restoring the warrior ethos” to streamlining the acquisitions process, and reducing fraud, waste, and abuse.
-He has sought to do so through a barrage of directives. Dozens of initiatives have been announced, touching everything from the Pentagon’s use of artificial intelligence to the military services’ ability to grant shaving waivers. But many never got off the ground or fell into obscurity, with no public release of review results or implementation plans.
-It’s a record at odds with Hegseth’s vow to make his Pentagon the most transparent in history, though consonant with the ejection of the independent press corps who cover his department.
-Pentagon spokespeople declined to answer 11 questions about the status of several of the secretary’s initiatives.
-We asked, for example, about a review of the Equal Opportunity and Military Equal Opportunity offices that the secretary ordered up in April 2025 with a 45-day deadline to submit a reform plan. Hegseth mentioned the review in passing at his September 2025 gathering of generals at Quantico, Virginia, but his office declined to discuss its results.
-Similarly, a year-long Military Recruitment Task Force launched in June 2025 — with 30-, 60- and 90-day reporting requirements—never publicly released any of its findings, and Hegseth’s office ignored a request for information.
-In June, the department announced the Project Patriot Pipeline, a “unifying framework to manage all Service member, military spouse, and Federal civilian workforce development,” according to a memo from Hegseth. An implementation plan was due in mid-July, but none has been made public. The Pentagon ignored a request for information about its status. Today, the project seems to exist only as an online portal with links to other websites.
-What lies ahead
-Some other projects have fallen through the cracks, according to one expert who spoke with Defense One, including a reported update to the Unified Command Plan that would bring it in line with the current National Defense Strategy—including the merging of U.S. Northern and Southern commands, a move the Army made with its component commands a year ago.
-“Instead, what we've seen is an increase in the number of combatant commands with the projected creation of Autonomous Warfare Command,” said Paula Thornhill, a retired Air Force brigadier general and deputy program director in Arizona State University’s School of Civic and Economic Thought and Leadership.</description>
-      <guid isPermaLink="false">https://www.defenseone.com/policy/2026/12/pentagon-has-dozens-new-projects-its-docket-tracking-their-progress-has-often-been-impossible/417970/</guid>
-      <category>ft:ok</category>
-      <pubDate>Wed, 23 Dec 2026 17:18:24 +0000</pubDate>
-      <source url="https://www.defenseone.com/rss/all/">Defense One - All Content</source>
-    </item>
-    <item>
       <title>'SyncPress' Campaign Kicks Off WordPress Attackapalooza</title>
       <link>https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza</link>
       <description>A single campaign combines credential-stealing malware, ClickFix attacks, and payment skimming to profit off compromised WordPress admins, visitors, and shoppers.</description>
@@ -3641,52 +3704,6 @@ U.S. Air Force and Italian Air Force members talk beside ITAF Eurofighter Typhoo
       <source url="https://www.darkreading.com/rss.xml">darkreading</source>
     </item>
     <item>
-      <title>X-BAT VTOL Stealth Drone’s Engine Test Shows Crucial Design Feature</title>
-      <link>https://www.twz.com/news-features/x-bat-vtol-fighter-drone-engine-test-shows-crucial-design-feature</link>
-      <description>Shield AI’s initial prototype X-BAT ‘fighter’ drone recently completed its first round of engine test runs while positioned vertically on its launch and recovery trailer. While we have been expecting this test, what’s new is that a video of the test shows a previously unseen large opening on top of the tailless, jet-powered uncrewed aircraft’s central fuselage.
-
-As it turns out, the opening is an auxiliary intake for the main engine that is key to the highly ambitious central premise of X-BAT: its ability to take off and land vertically from a tail-sitting position. This also speaks to questions TWZ has had about the design since we first broke the news of its existence back in October 2025 with a deep interview with Armor Harris, Senior Vice President and General Manager of the company’s aircraft division.
-
-We had reached out to Shield AI earlier today to ask about the opening on top of the drone after spotting it in the engine test video, which is seen below.
-
-“The top section is the aux[iliary] inlet,” a company spokesperson told us in response to our queries. “The aux inlet ensures proper air flow at low airspeed/angles of attack.”
-
-“There will be a door that will open and close as required” that goes on top, they added. “The aux inlet door is just not on for this testing.”
-
-Shield AI previously released this top-down view of the first X-BAT prototype, also known as X-BAT 001. We now know that there is an auxiliary intake under that large panel on top of the front end of the drone’s central fusealge. Shield AI
-
-To reiterate, X-BAT is designed to take off and land while in a vertical position via a trailer-based launch and recovery system. It has no landing gear, eliminating the need to allocate weight and physical space to accommodate it, which is one of the key benefits of this concept.
-
-X-BAT’s design also creates the need for a specialized propulsion arrangement, which includes a General Electric F110 turbofan with a thrust-vectoring exhaust nozzle. Shield AI leveraged past work on an Axisymmetric Vectoring Exhaust Nozzle (AVEN), first developed in the 1990s for an experimental thrust-vectoring F-16 fighter, for X-BAT. The company even secured the original AVEN test article and used it during earlier phases of development.
-
-No runway, no problem.
-
-Shield AI and @GE_Aerospace just cleared a critical path to vertical flight, completing engine light-off testing of the Axisymmetric Vectoring Exhaust Nozzle (AVEN) for X-BAT.
-
-Engineers from both companies integrated the AVEN into GE Aerospace's… pic.twitter.com/OxV3y3sRKB
-
-— Shield (@shieldaitech) July 20, 2026
-
-The exhaust nozzle only provides pitch and yaw control when in vertical flight mode. Shield AI has said in the past that X-BAT will use bleed air routed through thrusters in the drone’s wings for roll control.
-
-When it comes to the drone’s F110 engine, it primarily feeds from an intake at the front of the drone. The question then is how to maintain adequate airflow to the engine during the transition from vertical to horizontal flight, and back again.
-
-“Is there an issue with airflow when it’s coming back down? Is there an issue with air volume into the inlet when you’re in that phase, even at high military thrust without the inlet facing away from the airflow?” TWZ’s Tyler Rogoway had explicitly asked Shield AI’s Armor Harris in the interview last year.</description>
-      <guid isPermaLink="false">https://www.twz.com/news-features/x-bat-vtol-fighter-drone-engine-test-shows-crucial-design-feature</guid>
-      <category>ft:ok</category>
-      <pubDate>Tue, 22 Dec 2026 22:11:30 +0000</pubDate>
-      <source url="https://www.twz.com/feed">TWZ</source>
-    </item>
-    <item>
-      <title>Identity Security 2027: Four Predictions and Recommendations</title>
-      <link>https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations</link>
-      <description>Agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and identity platform consolidation — my identity security predictions for the New Year.</description>
-      <guid isPermaLink="false">https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations</guid>
-      <category>ft:fail</category>
-      <pubDate>Tue, 22 Dec 2026 21:30:16 +0000</pubDate>
-      <source url="https://www.darkreading.com/rss.xml">darkreading</source>
-    </item>
-    <item>
       <title>Iraq condemns reported US drone strike as Baghdad increases pressure on Kataib Hezbollah</title>
       <link>https://www.longwarjournal.org/archives/2026/12/iraq-condemns-reported-us-drone-strike-as-baghdad-increases-pressure-on-kataib-hezbollah.php</link>
       <description>Iraq’s Prime Minister’s Office condemned a reported US drone strike that killed three Iranians and an Iraqi traveling in a vehicle along the Basra-Baghdad highway in southern Iraq’s Dhi Qar Governorate on December 21. While Baghdad did not identify who carried out the attack, a US official confirmed American responsibility to The Jerusalem Post. Two regional officials briefed by Tehran told Reuters that the three Iranians were mid-ranking commanders of the Islamic Revolutionary Guard Corps-Qods Force who had traveled to Iraq to assist Kataib Hezbollah. Iranian state media identified the Iraqi killed in the strike as a senior commander of the militia.
@@ -3993,48 +4010,6 @@ Essentially, a connectome can be viewed as a recurrent neural network (RNN), whi
       <category>ft:fail</category>
       <pubDate>Tue, 22 Dec 2026 06:48:16 +0000</pubDate>
       <source url="https://isc.sans.edu/rssfeed.xml">SANS Internet Storm Center, InfoCON: green</source>
-    </item>
-    <item>
-      <title>Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge</title>
-      <link>https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/</link>
-      <description>The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today, where he was accused of plotting to kill one of the French suspects and a security researcher at Google.
-
-First emerging in 2020, ShinyHunters has taken credit for hundreds of data breaches that followed a tried-and-true playbook: Gain access to protected databases and threaten to publish the stolen information unless an extortion payment is made. Most of the group’s core founding members are believed to hail from France, and today the DOJ unsealed an indictment (PDF) against two alleged ShinyHunters founders who were arrested by French authorities on cybercrime charges in June 2025.
-
-The U.S. government alleges that Adel Zohair El Mainy, 23, of Bolbec, France, and 28-year-old Raphael Lenoir, a.k.a. “Hollow,” “Clown Piece,” and “Trihash,” played an integral role in the group’s initial operations and recent resurgence. The indictment charges that both men were founders of the cybercrime community BreachForums, where ShinyHunters would routinely recruit affiliates and sell or publish the data from victims who refused to pay. The indictment states that the two men also operated social media accounts that would boast about big breaches to drive traffic to the forum and attract prospective buyers.
-
-Prosecutors allege both men participated in intrusions between 2020 and 2021 that stole data from more than 60 companies. The government further alleges El Mainy used the hacker handles “Yuro” and “YuroSH,” and that between 2023 and 2025 he was involved in schemes to extort at least 30 hacking victims. According to the DOJ, both El Mainy and Lenoir remain in custody in France pending trial.
-
-Experts say ShinyHunters has morphed over the years from a tight-knit group of mostly French criminal hackers into more of a decentralized network of threat actor groups operating under a common alias that operates cybercrime forums and pays freelancers to steal data from companies on its behalf. In 2025, the group absorbed refugees from two rival cybercrime gangs — Scattered Spider and Lapsus$ — launching one successful cybercrime campaign after another by compromising cloud-based services used by some of the world’s largest organizations.
-
-But ShinyHunters would eventually succumb to infighting over control of the group’s operations. On June 12, 2025, the official ShinyHunters account on Telegram published booking photos and personal details of El Mainy and Lenoir, naming them as members and linking them to cyber extortion activity attributed to ShinyHunters.
-
-Police booking photos released by the ShinyHunters Telegram account, along with a statement blaming the two for most of the group’s extortion attacks. Pictured on the left is Raphael Lenoir aka Hollow/Trihash, and Adel El Mainy, aka Yuro and YuroSH.
-
-Around that same time, French authorities arrested El Mainy and Lenoir for alleged cybercrime activities, along with two other defendants identified by the handles “Noct” and “Mizaru/Depressed.” [A review of online postings from both YuroSH and Mizaru finds the two knew each other prior to the formation of ShinyHunters, and had previously hacked together in various legal “capture-the-flag” competitions wherein contestants compete to exploit intentionally planted security vulnerabilities or find hidden targets on a controlled network].</description>
-      <guid isPermaLink="false">https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/</guid>
-      <category>ft:ok</category>
-      <pubDate>Mon, 21 Dec 2026 23:05:56 +0000</pubDate>
-      <source url="https://krebsonsecurity.com/feed/">Krebs on Security</source>
-    </item>
-    <item>
-      <title>Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks</title>
-      <link>https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/</link>
-      <description>With contributions from Jack Anderson, Corey Berman, and Rheana Gray.
-Agentic offensive frameworks (AOFs), or AI-enabled attack frameworks, have overwhelmed defenders, incident response teams and threat hunters, empowering threat actors of all skill levels to execute a broadside of breaches against firms around the world. By compounding attacker capability through speed, endurance and scale, AOFs enable a constant attack stream. Alongside unprecedented critical vulnerability disclosure density, defenders are simultaneously faced with more patches and accompanying exploits than ever. AI-enabled threat activity removes many of the friction points that once hindered human threat actors – skill barriers, the need for patience and physical limitations of the human body. With AOFs, threat actors can execute attacks and maneuver at will before a SOC alert can even be observed, let alone triaged.
-Unit 42 has evaluated AOF attack trends from September 2026 to distill observed behavioral patterns into actionable guidance for defenders. We aim here to compare the most common frameworks observed, note how their behavioral nuances may impact telemetry hunting and detection, and provide actionable recommendations to intercept agentic threats.
-We anticipate a new normal paced by AI-powered attacks and vulnerability discovery. This shift requires not only AI-enabled defenses to address the challenge of the day, but thorough review of fundamental security principles to elevate defensive baselines as we look toward the future of cybersecurity.
-An AOF, or AI-enabled attack platform, uses AI agents to plan, execute and adapt multi-stage offensive operations, such as reconnaissance, vulnerability discovery, exploitation and data theft, with limited human intervention. Attack steps are distributed and coordinated between agents for simultaneous execution.
-AOFs developed in parallel efforts from research institutions and open-source penetration testing projects. The earliest iterations we’ve identified come from an academic proof-of-concept first published in 2023; two years later, PentAGI emerged as the first public, packaged autonomous framework. In 2025, the levy broke: actors deployed HexStrike AI, CyberStrike AI, and other frameworks, weaponizing the agentic attacker against critical vulnerabilities to enable cyber crime and nation-state espionage for the first time. ARTEX, now most prominent among AOFs, became the platform of choice on GitHub within 10 weeks of its publication in July of 2026. Unit 42 currently tracks 38 unique AOF platforms. ARTEX and its variants are most prominent in both detectable instances on the internet and attributed attack volume.
-From October–December 2026 (Figure 1), Cortex Xpanse global scans indicate a 113% increase in detectable AOF platforms across the internet. Over Oct. 1–16, scans averaged 4,000 AOF detections per day, more than doubling to approximately 8,300 from Dec. 1–16 as shown in Figures 1 and 2. This means AI-enabled platforms, for now, remain detectable, but they have rapidly supplanted frameworks like Sliver, Cobalt Strike and others as the attack platform of choice.
-ARTEX and its variants, CyberStrikeAI, and PentAGI were the top three AOF platforms observed by Unit 42 from October–December 2026. These were followed distantly by HexStrikeAI and the new Pojun AI Pentest Framework as measured by attributed breaches and online prevalence.
-The degree to which attacks are automated, the decision reasoning methods employed and execution patterns may be distinct for any given AOF platform, as shown in Table 1.
-Table 1. Top AOF platforms and their characteristics.
-The unique characteristics of AOF platforms have immediate consequences for the defender. Each platform may perform similar actions with distinct detection fingerprints.</description>
-      <guid isPermaLink="false">https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/</guid>
-      <category>ft:ok</category>
-      <pubDate>Mon, 21 Dec 2026 22:15:05 +0000</pubDate>
-      <source url="https://unit42.paloaltonetworks.com/feed/">Unit 42</source>
     </item>
   </channel>
 </rss>
