@@ -7,7 +7,377 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 01:26:37 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 08:18:02 +0000</lastBuildDate>
+    <item>
+      <title>New BunkerBuster Linux kernel flaw lets attackers bypass firewalls</title>
+      <link>https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/</link>
+      <description>A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access.
+Tokyo-based cybersecurity firm Ikotas Labs found the vulnerability (tracked as CVE-2026-157642) in the kernel's Netfilter subsystem and submitted a patch last week.
+"The Linux host firewall checks fields such as the protocol and destination port to decide whether to allow a packet through. When the kernel reassembled an IPv6 packet containing certain extension headers, it could record the wrong position for the transport header, which contains the destination port," Ikotas Labs explains.
+"An attacker can exploit this discrepancy to make a packet match traffic the firewall allows. The server's TCP stack then reads the actual destination port from the same packet. This lets the attacker connect to the protected service while the rule blocking external connections is still in effect."
+The researchers reproduced the bypass on Ubuntu and Arch Linux, demonstrating that hackers can reach a service blocked by the host firewall over the internet via an IPv6 connection.
+In a video demo, where they tested a proof-of-concept exploit targeting an Ubuntu 24.04 LTS server (Linux 6.8.0-147-generic) system, the researchers used ip6tables rules that allowed ICMPv6 control traffic while explicitly dropping external connections to TCP port 2222.
+While a standard connection attempt timed out, traffic sent via BunkerBuster bypassed the block, returned the OpenSSH banner, and allowed them to log in as a regular user.
+While this security issue potentially affects virtually all Linux distributions, successful exploitation requires fragmented IPv6 packets from the internet to reach an unpatched Linux host, and it depends on what other traffic the firewall permits.
+Ikotas Labs has also reported the flaw to Linux kernel developers and submitted a patch for the upstream fix, which preserves the correct transport header offset during reassembly.
+A fix based on the security researchers' patch is already available in Linux 6.6.166, 6.12.123, 6.18.69, 7.3.10, and 7.4, with Linux distros expected to backport the patch to older supported kernels.red
+Until each Linux distribution releases a patched kernel, users can temporarily mitigate the flaw by disabling IPv6 packet handling to eliminate exposure to IPv6 fragment reassembly flaws:
+net.ipv6.conf.all.disable_ipv6 = 1
+net.ipv6.conf.default.disable_ipv6 = 1
+However, as Red Hat warns, "Disabling IPv6 disables all IPv6 networking capabilities system-wide and will break applications, services, or container networks that depend on IPv6 interfaces or IPv6 loopback connectivity."
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question</description>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/</guid>
+      <category>ft:ok</category>
+      <pubDate>Wed, 30 Dec 2026 08:14:11 +0000</pubDate>
+      <source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
+    </item>
+    <item>
+      <title>Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos</title>
+      <link>https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html</link>
+      <description>An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026.
+The stealer, dubbed P7, is equipped to steal passwords, cryptocurrency wallet data, and WeChat messages, and transmit them to those servers, iVerify said. The server list is hidden inside Nike, Facebook, and Telegram logos on 25 cloud storage buckets hosted on Amazon Web Services (AWS), Alibaba, and Tencent, thereby allowing the operator to change C2 servers by simply replacing the image.
+The infected iPhones are located across Mexico, France, Germany, Ghana, Nigeria, Egypt, Madagascar, Sri Lanka, Vietnam, and the Philippines.
+Each of these logos represents a different channel, or customer account, that leverages the same DarkSword-derived exploit kit, which has been recently observed being propagated via ads and popular news websites. Amazon has since disabled all six buckets on its platform, while the remaining buckets hosted on Alibaba or Tencent continue to remain online.
+"Earlier versions had the server address written into the code," Austin Larsen, head of threat intelligence at iVerify, said. "The new version downloads a logo from public cloud storage and reads the current list of C2 servers from data hidden in its pixels."
+The stealer is delivered via a fake video site that triggers the iOS exploit kit. As of December 22, at least 107 live sites have been found to load the kit, most of them fake short-drama and book sites. It carries 25 encrypted bucket addresses and no server address, from which it picks one at random, and downloads a 512x512 pixel PNG image.
+It's also designed such that it falls back to the other buckets if the chosen one does not respond or is not accessible. This steganographic approach does not raise any red flags as it appears as a harmless request from a phone fetching a trusted brand's image from a well-known cloud provider.
+Present within the image is a list of upload servers that can receive the stolen data, along with a list of domains for deploying the kit. Each customer of the exploit kit has their own encryption key, so that the key from one stealer build cannot be used to open another customer's image.
+"The stealer runs inside SpringBoard, the process that draws the iPhone home screen, and keeps running until the phone restarts," iVerify said. "It starts collecting without waiting for a command."
+P7 can harvest the following data -
+- iCloud Keychain
+- Data from cryptocurrency wallets, after checking against a list of 62 app identifiers
+- Apple Notes
+- Photo thumbnails, if a wallet app is installed
+- WeChat message databases
+- Images from WeChat, WhatsApp, and Telegram
+- A list of installed apps
+Two versions of the stealer have been detected, 3.1.18 and 261112, with the latter adding a keystroke logger for wallet apps that reads the text field five times a second. That said, the address of the logger's server is empty in the analyzed builds, indicating they cannot send the captured data in its present form. At least one artifact has been identified with the server address set for the keylogger.
+The same servers have been found to harvest data using a second stealer on older iPhones running Apple iOS versions from iOS 13.7 to 17.2.1. The mobile security vendor has linked the second chain with high confidence to the Coruna iOS exploit kit.
+An analysis of the infrastructure has revealed that 21 of the 25 cloud buckets are located in Asia and have been active since June 19, 2026. They are concentrated across Hong Kong, Singapore, Seoul, Beijing, Chengdu, and Shanghai. Additional buckets emerged between November 18 and 20, 2026, in the U.S., Italy, and Germany.
+It's suspected that one operator, likely based in mainland China, is renting or selling access to the kit to multiple threat actors, and that the end goals are financially motivated.</description>
+      <guid isPermaLink="false">https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Wed, 30 Dec 2026 07:57:59 +0000</pubDate>
+      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+    </item>
+    <item>
+      <title>From Ballet To The Battlefield: How Kyrgyz Men End Up In Russia's War</title>
+      <link>https://www.rferl.org/a/kyrgyzstan-migrants-russia-ukraine-war-military-recruitment-scam/33929200.html</link>
+      <description>A 23-year-old ballet dancer went to Russia hoping to become a soloist and earn money to buy an apartment back home in Kyrgyzstan. A 21-year-old answered an Instagram job advertisement offering a high salary. Another man was promised work in a coffee shop.
+All three Kyrgyz men ended up in Russia's military system after being deceived, threatened, or forced into joining the war against Ukraine, according to their relatives.
+Their families are calling on the Kyrgyz government to help bring their sons back, highlighting a growing pattern of Central Asian migrants being funneled into Russia's war through job scams and police coercion.
+Kyiv claims more than 2,200 Kyrgyz citizens have signed contracts to fight for Russia since it launched its full-scale invasion of Ukraine in 2022.
+Islam Aitiev, a ballet dancer from Bishkek, left Kyrgyzstan in August 2025 for Syktyvkar, the capital of Russia's northern Komi Republic, where he found work at a local opera and ballet theater.
+"He kept in touch with family and used to say, 'Everything is peaceful here. I'm working well,'" his sister, Baktygul Aitieva, recalled.
+Aitiev's troubles began when he went to renew his migration documents. According to his sister, police detained him and accused him of involvement in a drug-related case.
+"They beat him and threatened him and kept him hungry for three days. They didn't let him sleep at night, beat him, and eventually made him sign the contract," Aitieva told RFE/RL.
+She said Aitiev was then put on a bus with other men and sent toward the Russian-Ukrainian border.
+His sister said he had not contacted his family since November.
+The allegations about his detention and treatment could not be independently verified.
+Job Ad On Instagram
+For 21-year-old Elistan Toktogulov, the route to Russia began with an employment advertisement on Instagram.
+His brother, Bayastan Kushtarbek uulu, said Toktogulov was offered jobs as a security guard, loader, or car mechanic, with a monthly salary of up to 110,000 rubles (about $1,340).
+The prospective employer bought his plane ticket, and he flew to Moscow on October 28.
+But, according to his brother, what followed bore little resemblance to the job he had been promised.
+Toktogulov was met at Sheremetyevo Airport and taken by taxi to a hotel. A Russian man took his passport, telling him to rest. A few hours later, an unidentified vehicle arrived and took him away.
+His relatives said he was brought to an unknown location, beaten, and forced to sign documents he could not understand because he did not speak Russian.
+Toktogulov was subsequently taken to the Voronezh region, where relatives say he was undergoing military training.
+"He was lured to Russia with promises of a good job and a good salary, but he has fallen victim to a Russian scheme," Kadyrzhan Kebekov, a family friend, said in an appeal to Kyrgyz authorities.
+Job At A Coffeeshop
+Nursultan Nurmatov, a 33-year-old father of one from the southern Aravan district, left for Russia in August, hoping to find work. His family says he was promised a well-paid job at a coffeeshop.
+His mother, Rakhimakhan Ergasheva, told RFE/RL that an unidentified woman later called her and said Nurmatov had been deceived along with her own son.
+Ergasheva said the woman told her: "Your son, like my son, was deceived and ended up [in Voronezh]. They took them there saying they would work in a cafe for good money.</description>
+      <guid isPermaLink="false">https://www.rferl.org/a/kyrgyzstan-migrants-russia-ukraine-war-military-recruitment-scam/33929200.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Wed, 30 Dec 2026 07:31:57 +0000</pubDate>
+      <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
+    </item>
+    <item>
+      <title>Russian Missiles, Drones Attack Ukraine Ahead Of New Cease-Fire And POW Exchange</title>
+      <link>https://www.rferl.org/a/russia-attacks-ukraine-ahead-of-ceasefire-and-pow-exchange/33930537.html</link>
+      <description>Russia launched attacks on Ukraine overnight, including ballistic missiles targeting Kyiv, just hours before the second phase of an agreed cease-fire was due to begin and another prisoner-of-war (POW) exchange between the two countries was scheduled to take place.
+Five people, including a 14-year-old girl, were injured in the attack on the capital, which also damaged civilian infrastructure, according to preliminary reports from the Kyiv authorities on December 30.
+In Boryspil, in the Kyiv region, at least one person was killed and another injured in a Russian strike, according to Tymur Tkachenko, head of the regional military administration.
+He said that a fire at a warehouse at the site of the attack had been extinguished and that three residential buildings were damaged by the blast wave.
+Ukrainian President Volodymyr Zelenskyy warned of further Russian attacks in his nightly address on December 29.
+"Putin gets a kick out of destruction, and it's important that the world doesn't ignore this," Zelenskyy said.
+He also said Russian strikes continued to target Ukraine's energy infrastructure, causing prolonged power outages particularly in Kyiv and the surrounding region, as restoration efforts continued.
+"Russia's targets remain unchanged: life as we know it, energy facilities, bridges, and critical infrastructure in our cities," he said.
+New Year's Cease-Fire
+The latest Russian strikes came shortly before the next phase of a cease-fire between Moscow and Kyiv agreed with the help of the United States.
+A 48-hour pause in the fighting -- the second of three planned Christmas and New Year's cease-fires -- is due to begin at 9:01 p.m. GMT on December 30.
+While the December 24-25 cease-fire largely held, both Kyiv and Moscow accused each other of continuing attacks on the second day of the truce.
+US President Donald Trump said he expected both sides "to fully honor their agreed commitments," adding that "the Christmas cease-fire was another very positive step."
+The Kremlin has rejected proposals from Kyiv and calls by the European Union for a lasting cease-fire, showing no signs of abandoning its maximalist demands for territorial and political concessions from Ukraine.
+Major Prisoner Exchange Nears Completion
+Meanwhile, Russia and Ukraine are set to exchange 1,400 prisoners of war over two days beginning on December 30, with 700 prisoners from each side.
+The exchange will complete a broader deal involving approximately 3,400 prisoners, or 1,700 from each side, making it the largest such exchange in nearly five years of war.
+The two countries agreed to the major prisoner swap following trilateral talks between Russia, Ukraine, and the United States in Abu Dhabi in November.
+During the first phase of the exchange, the two sides swapped around 2,000 prisoners earlier in December.
+Trump said on December 29 that the prisoners would be released in Belarus before returning home.
+"Thousands of families who have endured so much will finally be reunited with their loved ones this Holiday Season. These beautiful and emotional reunions are a powerful reminder of what can be achieved through Diplomacy. Now, let's END THE WAR!" Trump wrote on his Truth Social platform.</description>
+      <guid isPermaLink="false">https://www.rferl.org/a/russia-attacks-ukraine-ahead-of-ceasefire-and-pow-exchange/33930537.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Wed, 30 Dec 2026 07:22:06 +0000</pubDate>
+      <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
+    </item>
+    <item>
+      <title>Afghanistan: Humanitarian Needs and Response Plan 2026, Response Overview (1 January - 31 October 2026)</title>
+      <link>https://reliefweb.int/report/afghanistan/afghanistan-humanitarian-needs-and-response-plan-2026-response-overview-1-january-31-october-2026</link>
+      <description>Country: Afghanistan
+
+Source: UN Office for the Coordination of Humanitarian Affairs
+
+Please refer to the attached Infographic.
+
+OVERVIEW
+
+From January to October, humanitarian partners reached 10.8 million
+
+people with at least one form of assistance, including 1.6 million with
+
+three or more sectoral interventions. Out of these, 5.3 million people (49
+
+per cent) received food assistance. This underscores both the scale of
+
+acute food insecurity in the country and the extent to which food
+
+assistance continues to drive overall response figures. This also
+
+highlights the multi sectoral needs of millions of people who require
+
+repeated and complementary support throughout the year to ensure
+
+their needs are adequately met.
+
+The response was supported by US$568 million in new funding reported
+
+as of October (33 per cent of requirements) supplemented by carryover
+
+funds from 2025. However, $1.15 billion (67 per cent) of the original
+
+$1.71 billion requirement remains unfunded. In line with global reporting
+
+arrangements, some agencies submit updates to the Financial Tracking
+
+Service (FTS) later in the year; as such, funding levels are expected to be
+
+more comprehensively reflected in forthcoming updates.
+
+In the current constrained funding environment, partners prioritize more
+
+integrated, cost effective approaches to delivery. This includes
+
+strengthened inter sectoral targeting, biannual gap analyses to guide
+
+resource allocation, improved methodologies for calculating
+
+intersectoral reach and greater transparency in reach data, including the
+
+disaggregation of food assistance by distribution rounds to better
+
+capture repeat support and unmet needs.
+
+Amid sustained humanitarian needs and a complex operating
+
+environment, the capacity of partners to stay and deliver life-saving
+
+assistance depends on sufficient and flexible funding, enabling financial
+
+systems, assurances for aid worker safety, and an environment that
+
+safeguards principled humanitarian action. Central to this is ensuring
+
+equitable access to assistance for women and girls and enabling Afghan
+
+women humanitarian workers to participate safely, meaningfully and
+
+fully in the response.</description>
+      <guid isPermaLink="false">https://reliefweb.int/report/afghanistan/afghanistan-humanitarian-needs-and-response-plan-2026-response-overview-1-january-31-october-2026</guid>
+      <category>ft:ok</category>
+      <pubDate>Wed, 30 Dec 2026 06:06:28 +0000</pubDate>
+      <source url="https://reliefweb.int/updates/rss.xml">ReliefWeb - Updates</source>
+    </item>
+    <item>
+      <title>Ukraine: Emergency and Early Recovery Response Plan 2026 - 2028 (2027 update)</title>
+      <link>https://reliefweb.int/report/ukraine/ukraine-emergency-and-early-recovery-response-plan-2026-2028-2027-update</link>
+      <description>Country: Ukraine
+
+Source: Food and Agriculture Organization of the United Nations
+
+Please refer to the attached file.
+
+Why act now
+
+Ukraine enters 2027 with the war continuing to disrupt rural livelihoods, destroy productive assets and weaken the capacity of farmers and rural households to produce food and earn an income. Across nine frontline oblasts, 24 percent of agricultural households reported declining incomes, 23 percent had taken on new debt in 2026, and 68 percent had no savings to absorb further shocks. Food insecurity affected 38 percent of internally displaced households, compared with 28 percent of non-displaced households.
+
+Meanwhile, disruptions to maritime exports have placed Ukraine’s grain storage capacity under increasing strain, posing an urgent challenge in 2027. The resulting pressure on farmer revenues and working capital risks turning a logistics crisis into a production crisis. Reduced Ukrainian exports could also increase uncertainty in international food markets serving vulnerable food‑import-dependent countries.
+
+Funding for the food security and livelihoods response continues to decline, falling from USD 755 million in 2022 to USD 188 million in 2025. This trend is particularly concerning as the 2027 Humanitarian Needs and Response Plan (HNRP) expands coverage to vulnerable agriculture‑dependent households beyond previously prioritized frontline areas. Timely investment in 2027 is therefore critical to protect household food production and productive assets, support displaced and host communities, safeguard the harvest and prevent deeper livelihood losses and higher humanitarian costs.</description>
+      <guid isPermaLink="false">https://reliefweb.int/report/ukraine/ukraine-emergency-and-early-recovery-response-plan-2026-2028-2027-update</guid>
+      <category>ft:ok</category>
+      <pubDate>Wed, 30 Dec 2026 05:51:28 +0000</pubDate>
+      <source url="https://reliefweb.int/updates/rss.xml">ReliefWeb - Updates</source>
+    </item>
+    <item>
+      <title>CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach</title>
+      <link>https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html</link>
+      <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.
+Details of the flaws are below -
+- CVE-2020-15175 (CVSS score: 7.4) - A files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint of Teclib GLPI that could allow an unauthenticated remote attacker to submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files, including logs and user sessions, and enabling theft of administrator session credentials. (Fixed in GLPI version 9.5.2 in October 2020)
+- CVE-2026-52728 (CVSS score: 8.9) - An improper control of generation of code vulnerability in pluginsGLPI genericobject plugin that could allow an authenticated user with permission to update genericobject object types to inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. (Fixed in genericobject version 2.14.15 in July 2026)
+- CVE-2026-149358 (CVSS score: 9.3) - A use of weak credentials vulnerability in CAREL boss supervisors that could allow a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account and obtain facilitate administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refrigeration and HVAC supervision. (Fixed in Service Pack 1.15.0 or Service Pack 1.15.0 hotfix 20260501 in December 2026)
+- CVE-2026-161211 (CVSS score: 9.8) - An improper control of generation of code vulnerability in Validator Nu.Validator that could allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service and result in arbitrary command execution in the context of the user running the checker service. (Fixed in nu.validator:validator version 26.12.22 and vnu-jar version 26.12.22)
+CVE-2026-52728 and CVE-2026-46422 Can Be Chained
+It's currently not known how CVE-2020-15175 or CVE-2026-52728 are being exploited in the wild, or who is behind them. "The vulnerability has been observed chained with a separate authorization weakness to achieve unauthenticated remote code execution," CISA said about CVE-2026-52728.
+Security researcher Carlos Eduardo Zambelli Aloi, who is credited with discovering CVE-2026-52728 alongside Calil Khalil, said GLPI is "still widely used in Brazilian companies - particularly in IT and service desk operations," describing CVE-2026-52728 as an authenticated remote code execution in the genericobject plugin.
+"Any user with 'UPDATE' permissions for 'genericobject' types can inject arbitrary code by manipulating the type name within a PHP locale file generated by the plugin," Zambelli Aloi said in a LinkedIn post.
+What's more, the vulnerability can also be chained with another high-severity stored cross-site scripting (XSS) flaw in the "formcreator" plugin (CVE-2026-46422, CVSS score: 7.3) that could allow a user who can edit form metadata to stage JavaScript that executes in the browser session of users who open the wizard, including Self-Service users.
+"Individually, each vulnerability is significant. When chained together, however, they become something else entirely: the XSS executes within the session of whoever opens the wizard," the researcher said.
+"If that user happens to be a Super-Admin, the attacker inherits their session, gaining the privileges required to exploit the RCE vulnerability in the 'genericobject' plugin.</description>
+      <guid isPermaLink="false">https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Wed, 30 Dec 2026 05:18:45 +0000</pubDate>
+      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+    </item>
+    <item>
+      <title>Yemen: El CICR lleva insumos médicos urgentes a Taiz, y pide que el acceso humanitario no se interrumpa</title>
+      <link>https://reliefweb.int/report/yemen/yemen-el-cicr-lleva-insumos-medicos-urgentes-taiz-y-pide-que-el-acceso-humanitario-no-se-interrumpa</link>
+      <description>Country: Yemen
+
+Source: International Committee of the Red Cross
+
+Taiz, Yemen (CICR) – El Comité Internacional de la Cruz Roja (CICR) entregó hoy en la ciudad de Taiz insumos médicos esenciales, como material quirúrgico, para ayudar a tres hospitales y otros nueve centros de asistencia de salud a hacer frente a la grave escasez de estos recursos. Este es el segundo cargamento médico que llega a la ciudad de Taiz desde noviembre.
+
+"Lo que se entregó hoy llevará un poco de alivio a las instalaciones de salud de Taiz, pero la magnitud y la complejidad de las necesidades médicas en todo el país exige una respuesta mucho más continua", expresó Christine Cipolla, jefa de la delegación del CICR en Yemen. "Las consecuencias de los enfrentamientos se sienten en las salas de emergencia, en las salas de maternidad, y también las padecen los pacientes con tratamientos que no pueden esperar".
+
+Además de la escasez de insumos médicos, toda interrupción adicional a las rutas de suministro dificultaría aún más el acceso de las familias a la asistencia que necesitan, así como a los artículos de primera necesidad.
+
+Como organización neutral, el CICR está en contacto directo con integrantes de todos los bandos, a fin de que nuestros equipos trabajen a ambos lados de las líneas del frente, y lleguen a las personas en función de sus necesidades. En la gobernación de Taiz y alrededores, el CICR presta apoyo a los hospitales cercanos a las líneas del frente y los lugares de detención, a la vez que ayuda a las autoridades locales a mantener en funcionamiento los servicios tanto en la ciudad de Taiz como en Al Hawban. A principios de noviembre, el CICR brindó asistencia monetaria a más de 3.200 familias desplazadas en la ciudad a de Taiz para ayudarlas con sus necesidades más apremiantes.
+
+En virtud del derecho internacional humanitario, las partes en los conflictos deben respetar y proteger a los heridos y a los enfermos, así como al personal sanitario y las instalaciones de salud.
+
+Acerca del CICR:
+
+Desde 1863, el Comité Internacional de la Cruz Roja trabaja para aliviar el sufrimiento y preservar la dignidad humana en contextos de guerra y violencia armada. Junto con nuestros socios de la Cruz Roja y de la Media Luna Roja brindamos asistencia vital a ambos lados de las líneas del frente y nos esforzamos para reunir a familiares separados y buscar a las personas desaparecidas.
+
+Entablamos diálogo, a menudo confidencial, con las autoridades y los actores armados de todos los bandos a fin de promover el trato humano de las personas detenidas e instar al cumplimiento de la obligación que impone el derecho internacional humanitario de proteger a la población civil, incluso de los peligros en el ámbito digital.
+
+Para más información:
+
+Iscander Saeed, CICR, Saná: +967 730500719, ialmamari@icrc.org
+
+Alaa Nayel, CICR, Emiratos Árabes Unidos: +965 96673614, ialmamari@icrc.org
+
+Oficina de Prensa, CICR, Ginebra: +41 22 730 34 43, press@icrc.org</description>
+      <guid isPermaLink="false">https://reliefweb.int/report/yemen/yemen-el-cicr-lleva-insumos-medicos-urgentes-taiz-y-pide-que-el-acceso-humanitario-no-se-interrumpa</guid>
+      <category>ft:ok</category>
+      <pubDate>Wed, 30 Dec 2026 02:49:57 +0000</pubDate>
+      <source url="https://reliefweb.int/updates/rss.xml">ReliefWeb - Updates</source>
+    </item>
+    <item>
+      <title>Yemen: Yémen : le CICR achemine du matériel médical d’urgence à Taïz et appelle à assurer durablement l’accès humanitaire</title>
+      <link>https://reliefweb.int/report/yemen/yemen-le-cicr-achemine-du-materiel-medical-durgence-taiz-et-appelle-assurer-durablement-lacces-humanitaire</link>
+      <description>Country: Yemen
+
+Source: International Committee of the Red Cross
+
+Taïz, Yémen (CICR) – Le Comité international de la Croix-Rouge (CICR) a acheminé aujourd’hui à Taïz des secours médicaux essentiels comprenant du matériel chirurgical, destinés à aider trois hôpitaux et neuf autres structures de santé à faire face à de graves pénuries. C’est la deuxième livraison de matériel médical que le CICR fait parvenir à Taïz depuis novembre.
+
+« La livraison effectuée aujourd’hui apportera un peu de soulagement aux structures de santé de Taïz, mais l’ampleur et la complexité des besoins médicaux dans l’ensemble du pays exigent une réponse bien plus durable », déclare Christine Cipolla, cheffe de la délégation du CICR au Yémen. « Les conséquences du conflit se font sentir dans les salles des urgences et les services de maternité, et touchent les patients dont le traitement ne peut pas attendre ».
+
+Au-delà de la pénurie de matériel médical, toute nouvelle perturbation des voies d’approvisionnement compliquerait encore plus l’accès des familles aux soins et aux produits de première nécessité dont elles ont cruellement besoin.
+
+En tant qu’organisation neutre, le CICR est en contact direct avec toutes les parties au conflit afin de permettre à ses équipes d’intervenir sur les lignes de front et d’atteindre les personnes en fonction de leurs besoins. Dans le gouvernorat de Taïz et autour, le CICR soutient les hôpitaux proches des lignes de front et les lieux de détention, tout en aidant les autorités locales chargées de l’approvisionnement en eau à assurer la continuité des services dans les villes de Taïz et d’Al Hawban. Début novembre, le CICR a fourni des aides en espèces à plus de 3 200 familles déplacées à Taïz pour les aider à subvenir à leurs besoins les plus pressants.
+
+Conformément au droit international humanitaire, les parties au conflit sont tenues de respecter et de protéger les blessés et les malades, le personnel médical et les structures de santé.
+
+À propos du CICR :
+
+Depuis 1863, le Comité international de la Croix-Rouge (CICR) s’efforce de soulager les souffrances et préserver la dignité humaine dans les situations de guerre et de violence armée. Avec nos partenaires de la Croix-Rouge et du Croissant-Rouge, nous apportons une aide vitale, œuvrons pour réunir les familles séparées et recherchons les personnes disparues.
+
+Dans le cadre du dialogue que nous menons avec les autorités et les acteurs armés de tous bords, souvent de manière confidentielle, nous plaidons pour un traitement humain des détenus et insistons sur le respect du droit international humanitaire afin de protéger les civils, y compris en ligne.
+
+Informations complémentaires :
+
+Iscander Saeed, CICR Sanaa : +967 730500719, ialmamari@icrc.org
+
+Alaa Nayel, CICR Émirats arabes unis : +965 96673614, anayel@icrc.org
+
+Service de presse, CICR Genève, tél. : +41 22 730 34 43, press@icrc.org</description>
+      <guid isPermaLink="false">https://reliefweb.int/report/yemen/yemen-le-cicr-achemine-du-materiel-medical-durgence-taiz-et-appelle-assurer-durablement-lacces-humanitaire</guid>
+      <category>ft:ok</category>
+      <pubDate>Wed, 30 Dec 2026 02:48:28 +0000</pubDate>
+      <source url="https://reliefweb.int/updates/rss.xml">ReliefWeb - Updates</source>
+    </item>
+    <item>
+      <title>Yemen: ICRC delivers urgent medical supplies to Taiz, calls for sustained humanitarian access [EN/AR/DE/RU/ZH]</title>
+      <link>https://reliefweb.int/report/yemen/yemen-icrc-delivers-urgent-medical-supplies-taiz-calls-sustained-humanitarian-access-enarderuzh</link>
+      <description>Country: Yemen
+
+Source: International Committee of the Red Cross
+
+Please refer to the attached files.
+
+Taiz, Yemen (ICRC) – The International Committee of the Red Cross (ICRC) today delivered essential medical supplies, including surgical materials, to Taiz city to help three hospitals and nine other health-care facilities address acute shortages. This is the second ICRC medical shipment to reach Taiz city since November.
+
+“Today’s delivery will bring some relief to health-care facilities in Taiz, but the scale and complexity of medical needs across the country demand a much more sustained response,” said Christine Cipolla, the ICRC’s head of delegation in Yemen. “The consequences of fighting are felt in emergency rooms, maternity wards and by patients whose treatment cannot wait.”
+
+Beyond the shortage of medical supplies, any further disruption to supply routes would make it even harder for families to access the care they need and obtain basic necessities.
+
+As a neutral organization, the ICRC is in direct contact with parties on all sides to enable its teams to work across front lines and reach people according to their needs. In and around Taiz governorate, the ICRC supports hospitals close to the front lines and places of detention, while helping local water authorities keep services running in both Taiz city and Al Hawban. In early November, the ICRC provided cash assistance to more than 3,200 displaced families in Taiz city to help them cover their most pressing needs.
+
+Under international humanitarian law, the parties to the conflict must respect and protect the wounded and sick, medical personnel and health facilities.
+
+About the ICRC
+
+Since 1863, the International Committee of the Red Cross (ICRC) has worked to relieve suffering and preserve human dignity during war and armed violence. Alongside our Red Cross and Red Crescent partners, we deliver life-saving aid across front lines and strive to reconnect families and locate missing people.
+
+Engaging with authorities and armed forces on all sides, often confidentially, we advocate for humane treatment of detainees and urge compliance with international humanitarian law to protect civilians from harm, including online.
+
+For more information, please contact:
+
+Iscander Saeed, ICRC Sana’a: +967 730500719, ialmamari@icrc.org
+
+Alaa Nayel, ICRC UAE: +965 96673614, anayel@icrc.org
+
+Press Office, ICRC Geneva, Tel.: +41 22 730 34 43, press@icrc.org</description>
+      <guid isPermaLink="false">https://reliefweb.int/report/yemen/yemen-icrc-delivers-urgent-medical-supplies-taiz-calls-sustained-humanitarian-access-enarderuzh</guid>
+      <category>ft:ok</category>
+      <pubDate>Wed, 30 Dec 2026 02:43:45 +0000</pubDate>
+      <source url="https://reliefweb.int/updates/rss.xml">ReliefWeb - Updates</source>
+    </item>
+    <item>
+      <title>Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials</title>
+      <link>https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html</link>
+      <description>An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week.
+The way in was a public demo of Apache Syncope, the foundation's own identity management software, and the intrusion was identified on December 8.
+The demo gave visitors administrator credentials for testing. A connector included by default in affected Syncope versions lets an administrator run commands on the server, a flaw now tracked as CVE-2026-149407.
+The foundation has taken the demo offline, closed the paths the intruder used, replaced credentials that may have been exposed, and contacted the projects and parties that need to take action.
+"We do not believe any ASF project's source code or releases were affected," the notice says. The security notice does not say whether any data was copied, whether any exposed credentials have been used elsewhere, or who was behind the access.
+The Syncope project rates the flaw important, and CISA-ADP scored it 7.2 on the CVSS scale in the NVD listing. That score assumes an attacker who already holds administrator access, which is what the demo handed out.
+Three release branches are affected, and the two older ones get no fixed release of their own, according to the project's security advisory.
+Installing the new version is not the last step. The project tells administrators to:
+- Upgrade to 4.1.5 or 4.2.0, released December 18 and available from the project's fixed releases page.
+- On every version, including after an upgrade, check that the ConnId CMD connector JAR is not in the configured bundles directory, and remove it if it is.
+- Restart all Syncope Core instances.
+- Review the other advisories fixed by the same releases, which close 24 flaws in all. Several need their own follow-up steps, according to the maintainers' combined announcement sent last week.</description>
+      <guid isPermaLink="false">https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Wed, 30 Dec 2026 02:38:42 +0000</pubDate>
+      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+    </item>
+    <item>
+      <title>Why One-Size-Fits-All AI Governance Fails in APAC</title>
+      <link>https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac</link>
+      <description>Global AI strategies often fall short in the Asia-Pacific region. In this video Q&amp;A, IQSIGHT's Sudhir Tiku explains why localized governance, edge AI, and data sovereignty matter, and how to find a better approach.</description>
+      <guid isPermaLink="false">https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac</guid>
+      <category>ft:fail</category>
+      <pubDate>Wed, 30 Dec 2026 02:00:00 +0000</pubDate>
+      <source url="https://www.darkreading.com/rss.xml">darkreading</source>
+    </item>
     <item>
       <title>This Is The New M1E3 Abrams Next-Gen Tank Prototype Just Delivered To The Army</title>
       <link>https://www.twz.com/land/this-is-the-new-m1e3-abrams-next-gen-tank-prototype-just-delivered-to-the-army</link>
@@ -42,109 +412,6 @@ The new M1E3 reveals the outline of the bustle and resupply doors for auto stowa
       <source url="https://www.twz.com/feed">TWZ</source>
     </item>
     <item>
-      <title>Secretary-General's remarks to the Security Council - on Cuba (29 December 2026)</title>
-      <link>https://reliefweb.int/report/cuba/secretary-generals-remarks-security-council-cuba-29-december-2026</link>
-      <description>Country: Cuba
-
-Source: UN Secretary-General
-
-New York, UN
-
-Mr. President,
-
-Thank you for convening this meeting.
-
-Excellencies,
-
-I will make some introductory remarks before asking Assistant Secretary-General Khaled Khiari to brief the Council on the latest developments.
-
-Allow me to begin by noting that this will likely be my final intervention before the Security Council.
-
-I regret that it takes place under these circumstances.
-
-But these circumstances make it all the more important to speak clearly about the principles that must guide us.
-
-The world needs a strong United Nations.
-
-And it needs a Security Council that fulfils its primary responsibility for the maintenance of international peace and security.
-
-That responsibility begins with respect for the Charter of the United Nations.
-
-Respect for international law.
-
-These are obligations to be upheld consistently, by all countries, in all circumstances.
-
-At a time of growing divisions and dangerous confrontation, we must reaffirm a fundamental truth:
-
-The force of law must prevail over the law of force.
-
-Yesterday, the United States carried out military strikes against Cuba.
-
-I condemned these strikes as a violation of international law.
-
-The Charter is clear.
-
-It prohibits the threat or use of force against the territorial integrity or political independence of any State.
-
-And the principles of the Charter are especially important at moments of heightened tension, when the risks of further confrontation are greatest.
-
-We have seen too often how quickly military action can unleash consequences that no one intended and that become increasingly difficult to contain.
-
-All concerned must step back from further military action, exercise maximum restraint, and act with the utmost care to avoid miscalculation.
-
-We must also keep at the centre of our attention the people of Cuba.
-
-They are suffering through profound economic and humanitarian difficulties.
-
-They should not now be made to bear the consequences of a widening military confrontation.
-
-Their access to food, medicine, energy and other essential services and human rights must be ensured.
-
-And every effort must be made to prevent further suffering.
-
-Mr. President,
-
-The United States and Cuba share a long and complex history, stretching back to at least the late 19th century.
-
-That history has left deep divisions and festering grievances.
-
-The differences are real.
-
-But they cannot be resolved through military action.
-
-The immediate task is to stop the situation from deteriorating.
-
-The broader task is to create the conditions in which differences can be addressed peacefully.
-
-Both require dialogue.
-
-I urge the Governments of the United States and Cuba to make full use of diplomatic channels, maintain direct contact, and take concrete steps to reduce tensions.
-
-The Security Council also has a vital responsibility.
-
-At a moment when the risk of escalation is real, this Council must help create the space for restraint, dialogue and peaceful resolution.
-
-Its authority rests not only on the decisions it takes, but on its determination to uphold respect for the Charter consistently.
-
-Excellencies,
-
-As I approach the end of my mandate, I want to leave the Council with this appeal:
-
-Let us not allow differences between States to escalate into the use of force.
-
-Let us make the peaceful means identified in the Charter be the means by which those differences are addressed.
-
-That is at the core of the responsibility entrusted to this Council.
-
-And that is what the peoples of the United Nations have every right to expect.
-
-Thank you.</description>
-      <guid isPermaLink="false">https://reliefweb.int/report/cuba/secretary-generals-remarks-security-council-cuba-29-december-2026</guid>
-      <category>ft:ok</category>
-      <pubDate>Tue, 29 Dec 2026 23:31:45 +0000</pubDate>
-      <source url="https://reliefweb.int/updates/rss.xml">ReliefWeb - Updates</source>
-    </item>
-    <item>
       <title>Happy 17th Birthday to KrebsOnSecurity.com</title>
       <link>https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/</link>
       <description>Image: Shutterstock.com.
@@ -166,19 +433,6 @@ In May, KrebsOnSecurity revealed that a contractor with the Cybersecurity and In
       <category>ft:ok</category>
       <pubDate>Tue, 29 Dec 2026 23:17:21 +0000</pubDate>
       <source url="https://krebsonsecurity.com/feed/">Krebs on Security</source>
-    </item>
-    <item>
-      <title>Poland: Protection Sector - Presentation by Right to Protection (30 October 2026) [EN/PL]</title>
-      <link>https://reliefweb.int/report/poland/poland-protection-sector-presentation-right-protection-30-october-2026-enpl</link>
-      <description>Countries: Poland, Ukraine
-
-Source: UN High Commissioner for Refugees
-
-Please refer to the attached files.</description>
-      <guid isPermaLink="false">https://reliefweb.int/report/poland/poland-protection-sector-presentation-right-protection-30-october-2026-enpl</guid>
-      <category>ft:fail</category>
-      <pubDate>Tue, 29 Dec 2026 23:14:36 +0000</pubDate>
-      <source url="https://reliefweb.int/updates/rss.xml">ReliefWeb - Updates</source>
     </item>
     <item>
       <title>Cuban Shipyard Before And After 32 Small Diameter Bombs Hit It</title>
@@ -422,19 +676,6 @@ Late in 2026, the Army awarded Lockheed Martin an Other Transaction Authority ag
       <source url="https://breakingdefense.com/feed/">Breaking Defense</source>
     </item>
     <item>
-      <title>Syrian Arab Republic: Overview of humanitarian response (January - November 2026) [EN/AR]</title>
-      <link>https://reliefweb.int/report/syrian-arab-republic/syrian-arab-republic-overview-humanitarian-response-january-november-2026-enar</link>
-      <description>Country: Syrian Arab Republic
-
-Source: UN Office for the Coordination of Humanitarian Affairs
-
-Please refer to the attached Infographic.</description>
-      <guid isPermaLink="false">https://reliefweb.int/report/syrian-arab-republic/syrian-arab-republic-overview-humanitarian-response-january-november-2026-enar</guid>
-      <category>ft:fail</category>
-      <pubDate>Tue, 29 Dec 2026 19:53:06 +0000</pubDate>
-      <source url="https://reliefweb.int/updates/rss.xml">ReliefWeb - Updates</source>
-    </item>
-    <item>
       <title>Hackers exploit critical RCE flaw in ByteDance AI agent</title>
       <link>https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/</link>
       <description>A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication.
@@ -573,6 +814,25 @@ From P1 forward, Bandit incorporates all the hardware from Archer AI, the compan
       <category>ft:ok</category>
       <pubDate>Tue, 29 Dec 2026 18:00:57 +0000</pubDate>
       <source url="https://www.sofrep.com/feed/">SOFREP</source>
+    </item>
+    <item>
+      <title>3 Central Asian Cities Hit Top 10 for Pollution Amid Winter Energy Strain</title>
+      <link>https://thediplomat.com/2026/12/3-central-asian-cities-hit-top-10-for-pollution-amid-winter-energy-strain/</link>
+      <description>At one point on December 29, 2026, according to Swiss air quality company IQAir, three of the world’s top 10 most polluted cities were in Central Asia. Bishkek had the worst air among the world’s major cities with a U.S. Air Quality Index (AQI) of 431 (hazardous); Almaty sat at sixth with an AQI of 203 (very unhealthy) and Tashkent in eighth with an AQI of 187 (unhealthy). For reference, “good” air has an AQI of below 50.
+IQAir’s global major city ranking is a curated list and only includes Bishkek, Almaty, and Tashkent from Central Asia. That all three sit among the top ten is not an accolade the region wants, but it won’t surprise Central Asians.
+Air quality is the product of many interlaced factors, some environmental – weather and geography – and others rooted in infrastructure and long-term policy choices. How countries heat their cities, power their homes and cars, and run their industries all have consequences for the air their people breathe. Every winter, Central Asia takes a deep breath and coughs.
+Headlines across the region illustrate this story: a landscape in the grip of winter and governments confronting an intractable energy crisis.
+On December 28, Bishkek City Hall announced the cancellation of the Kyrgyz capital’s annual New Year’s fireworks show due to smog. Last year’s display was also cancelled for the same reason.
+Officials from Kyrgyzstan’s Ministry of Natural Resources and Environment urged people to be mindful of the environmental dangers of fireworks. The ministry urged everyone from the “plenipotentiary representatives of the president of the Kyrgyz Republic” on down through the city administrations in Bishkek and Osh, to “the organizers of holiday events, and all citizens” to “take into account the ecological consequences of using pyrotechnic products.”
+Bishkek’s geography is part of the problem. Sitting as it does in the Chui valley, cold, heavy air drops down into the city where it is covered by a lid of warmer air (a phenomenon known as air or temperature inversion). The mountains block the wind and the city stews in its own exhaust fumes, from old cars and burning coal alike. Kazakhstan’s Almaty suffers from a similar geographic curse.
+Kyrgyz authorities have previously complained that IQAir’s sensors were unpermitted and inaccurate. But in early December, Dastan Bekeshev, an outspoken MP, raised the issue in parliament, arguing that officials might dismiss international rankings, “but people in Bishkek have their own ‘sensors’ – their lungs and throats… You can say the air is clean, but you cannot fool the lungs.”
+Meanwhile, in neighboring Kazakhstan on December 26 a residential fire in the village of Karasu, Sairam district, Turkestan region, killed a family of four. The cause of the fire has not been reported, but according to KazTAG while the house was connected to gas, the family used coal to heat one room.
+Elsewhere in Kazakhstan, the governor of East Kazakhstan region, Nurymbet Saktaganov, complained that investors might be turned off by images of children wearing gas masks in the city of Oskemen, the regional capital – also known by its Russian name Ust-Kamenogorsk. He was referencing a video that went viral last February showing two young people wearing gas masks, walking down a snowy street. Oskemen is a home to Kazzinc, a major metallurgical complex that produces zinc, lead, copper, other precious metals, and sulfuric acid. It’s also home to the Ulba Metallurgical Plant (UMP), which processes uranium, among other rare earth metals.
+“Many investors planning to invest in Ust-Kamenogorsk usually begin by thoroughly researching the situation. They see children wearing gas masks, and everyone running around as if there’s a disaster here,” Saktaganov said. “In fact, that’s not the case. We’re harming ourselves. Will this investor continue to come here? Of course not. Tourists who were planning to vacation in such a beautiful city will also change their minds and choose other regions.</description>
+      <guid isPermaLink="false">https://thediplomat.com/2026/12/3-central-asian-cities-hit-top-10-for-pollution-amid-winter-energy-strain/</guid>
+      <category>ft:ok</category>
+      <pubDate>Tue, 29 Dec 2026 17:59:00 +0000</pubDate>
+      <source url="https://thediplomat.com/feed/">The Diplomat</source>
     </item>
     <item>
       <title>Trump says Cuban drones ‘had a lot of bite.’ Experts are divided.</title>
@@ -739,6 +999,24 @@ Several people have asked about the possibility of inequities in execution techn
       <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
     </item>
     <item>
+      <title>Bangladesh Returns to the Brink</title>
+      <link>https://thediplomat.com/2026/12/bangladesh-returns-to-the-brink/</link>
+      <description>Bangladesh, the world’s most densely populated large country, is facing a renewed bout of political turmoil. The immediate cause is the attempt by Sheikh Hasina – the country’s longest-serving prime minister, who was overthrown in a violent upheaval in 2024 – to return to the country. The roots of Bangladesh’s instability, however, go much deeper.
+The country was born in blood in 1971 following the Pakistani military’s months-long genocide, in which up to 3 million civilians were slaughtered, 200,000 women were forced into rape camps, and 10 million people fled to India. More than a half-century later, Bangladesh remains trapped in a winner-takes-all politics, with successive governments weaponizing state institutions to exact retribution against opponents.
+This entrenched politics of vengeance has long undermined democracy and stability at home, and now, amid rising Islamist extremism, including attacks on religious minorities and indigenous communities, Bangladesh has become a regional flashpoint, posing risks to South Asia, particularly India, home to millions of undocumented Bangladeshi migrants.
+The cycle of political violence began less than four years after independence, when army officers murdered Bangladesh’s charismatic founder, Sheikh Mujibur Rahman (known as Mujib), along with his wife, three sons, and their wives while they slept. After coups and countercoups, Major General Ziaur Rahman (no relation to Mujib) emerged as the country’s de facto ruler, becoming chief martial law administrator in 1976 and president the following year.
+Bangladesh’s politics remains dominated by two rival dynasties: one associated with Mujib and his secular Awami League, the other with Ziaur Rahman and his Bangladesh Nationalist Party (BNP). Both have alternated between perpetrator and victim of the country’s brutal political vendettas.
+After military rule ended in 1990–91, power swung between them, amid election disputes and violence. The current prime minister, Tarique Rahman, is Ziaur Rahman’s son. His mother, Khaleda Zia, headed the government twice, backed by the radical Islamist party Jamaat-e-Islami.
+Today, amid severe economic stress, labor unrest, and mounting internal-security pressures, Bangladesh faces deepening turmoil centered on a confrontation between Rahman and Mujib’s daughter – the exiled Hasina. Rahman’s government has demanded Hasina’s extradition from India, to which Bangladesh’s own military had her summarily dispatched aboard one of its aircraft before she could formally resign in 2024. Yet when Hasina decided to return voluntarily by land on December 28, Rahman shut the border crossing and massed troops at all entry points.
+It is not difficult to see why. Whereas continued exile leaves Hasina vulnerable to becoming politically irrelevant, imprisonment upon her return could trigger prolonged protests, court battles, and clashes with security forces. It could also help consolidate a demoralized Awami League and invite international scrutiny of the dubious trial in absentia that ended with a death sentence for Hasina. According to Human Rights Watch, the same tribunal convicted 62 opposition figures, 42 in absentia, and sentenced another 15 to death, with near-identical passages recurring across the written judgments. Calling this a kangaroo court would be an insult to kangaroos.
+After taking office, Rahman called for an end to “our mindset of revenge.” Yet the continued ban on the Awami League, mass arrests of opposition activists, and shootings of demonstrators indicate that vendettas persist. Extrajudicial killings since Hasina’s overthrow further blur the distinction between legitimate accountability and political retribution.
+A pliant judiciary, bureaucracy, and media are among the principal reasons democracy has failed to take root in Bangladesh.</description>
+      <guid isPermaLink="false">https://thediplomat.com/2026/12/bangladesh-returns-to-the-brink/</guid>
+      <category>ft:ok</category>
+      <pubDate>Tue, 29 Dec 2026 16:40:00 +0000</pubDate>
+      <source url="https://thediplomat.com/feed/">The Diplomat</source>
+    </item>
+    <item>
       <title>Wyoming declares state of emergency after flood of cyberattacks</title>
       <link>https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/</link>
       <description>The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month.
@@ -835,6 +1113,27 @@ Fixes exist for some platforms, and installing one is only half the job: each vi
       <category>ft:ok</category>
       <pubDate>Tue, 29 Dec 2026 16:07:53 +0000</pubDate>
       <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+    </item>
+    <item>
+      <title>Mongolia’s Relations With Russia and China</title>
+      <link>https://thediplomat.com/2026/12/mongolias-relations-with-russia-and-china/</link>
+      <description>As a vast democratic enclave sandwiched between two superpowers, Russia and China, Mongolia occupies a geopolitical position that is as precarious as it is strategically indispensable. As a small state balancing between diverse regional dynamics, Ulaanbaatar’s foreign policy must remain flexible in an era of major transitions, where its “forever” neighbors play an increasingly important role in Northeast Asia and beyond.
+Mongolia currently has comprehensive strategic partnerships with both Russia and China. In addition to bilateral ties, however, trilateral mechanisms are just as important (if not more) to Mongolia.
+China-Mongolia Relations
+In 2014, during Chinese President Xi Jinping’s state visit to Mongolia, Mongolia and China upgraded their bilateral relations to a comprehensive strategic partnership. The new elevated partnership aimed to deepen political and economic cooperation, particularly by strategically aligning Mongolia’s developments projects with Xi’s Belt and Road Initiative (BRI). With China being the single most important buyer of Mongolian coal, trade between the two countries jumped from $6 billion in 2013 to nearly $17 billion as of 2023.
+In 2024, Mongolia and China celebrated their 75th anniversary of diplomatic relations and welcomed a new age of cooperation. Marking the increasing cooperation between the two countries, China’s ambassador to Mongolia at the time, Shen Minjuan, highlighted: “In 2025, the trade volume between China and Mongolia reached $13.8 billion, an increase of 15 percent over the same period last year, while Chinese investment in Mongolia reached $145 million.”
+In landlocked Mongolia’s strategic outlook, having strong and stable transportation and logistical links with China is a key part of the bilateral comprehensive strategic partnership. For example, the Gashuunsukhait–Gantsmod railway crossing and the successful implementation of the Shiveekhuren–Sekhee, Khangi–Madal, and Bichigt–Zuunkhatavch railways can help bolster trade between Mongolia and China and even beyond, if Mongolia uses Chinese ports for transshipment to third countries.
+In 2025, Mongolia exported 9.29 million metric tons of coal to China, a 33 percent year-over-year increase. Building on this momentum, the Mongolian government has been consistent in keeping China as a major buyer of Mongolian mining products.
+Even with the notable geopolitical shifts in Northeast Asia, Mongolia’s foreign policy will favor having China as a strong economic partner, and these strategic choices will not be easily revised. Mongolia’s bilateral links with its other neighbor, Russia, carry a similar geopolitical agenda.
+Mongolia-Russia Relations
+In 2019, Mongolia and Russia became comprehensive strategic partners during Russian President Vladimir Putin’s state visit to Mongolia. At the time, Moscow’s “Pivot to Asia” strategy included Mongolia as a strategic and economic partner. However, despite the 2019 upgrade, Mongolia and Russia’s economic activities and investment have been disrupted for several years, due to the global COVID-19 pandemic followed by Russia’s invasion of Ukraine in 2022.
+On November 13, 2026, Mongolia and Russia celebrated their 105th anniversary of diplomatic relations. Given the geographical proximity and connectivity, their economic partnership is projected to increase. In particular, Mongolia will likely remain heavily dependent on Russian energy until energy reform becomes a reality, which is extremely dependent on third neighbor investment.
+Bilateral trade between the two countries expanded in 2026 in comparison to previous years, reaching $3 billion. The trade deficit remains an issue, however, with Russia’s imports from Mongolia barely reaching $53 million, according to Mongolian customs figures.
+Mongolia-Russia railway links are just as important as logistical links with China, if not more so. Mongolia’s railroad strategy with Russia unlocks export opportunities to third-country destinations.</description>
+      <guid isPermaLink="false">https://thediplomat.com/2026/12/mongolias-relations-with-russia-and-china/</guid>
+      <category>ft:ok</category>
+      <pubDate>Tue, 29 Dec 2026 16:01:00 +0000</pubDate>
+      <source url="https://thediplomat.com/feed/">The Diplomat</source>
     </item>
     <item>
       <title>Watch: Former National Security Council Advisor Peter Feaver on the Military Recruitment Crisis and Public Confidence in the U.S. Military</title>
@@ -1752,158 +2051,6 @@ Register and ask your question</description>
       <source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
     </item>
     <item>
-      <title>Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages</title>
-      <link>https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html</link>
-      <description>A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild.
-The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server.
-According to Pluto Security, which discovered and reported the flaw in June 2026, ByteDance merged a patch for the issue on GitHub, but never ported that fix to npm. As of November 9, 2026, the open-source GitHub project has been archived. It has over 4,100 forks and 39,600 stars.
-"In HTTP mode, the MCP [Model Context Protocol] servers that ship with UI-TARS-desktop listen on every network interface and never ask for credentials," security researchers Yotam Perkal and Avishai Gonen said.
-As a result, successful exploitation of the flaw could allow an attacker to obtain a shell or access to files on the server. Given that an MCP server exposes tools like "run_command" or "run_script," an attacker could leverage this behavior, coupled with the lack of authentication, to remotely execute commands.
-To make matters worse, npm packages related to UI-TARS still ship a vulnerable version, as the GitHub fix only helps users who build directly from source -
-- mcp-http-server (version 1.2.4)
-- @agent-infra/mcp-server-commands (version 1.2.29)
-- @agent-infra/mcp-server-filesystem (version 1.2.29)
-Users are also installing these packages. Between the CVEs' publication on August 27, 2026, and December 26, 2026, npm recorded 11,481 downloads of the command server and 12,721 downloads of the filesystem server.
-Pluto said it also discovered a second Domain Name System (DNS) rebinding vulnerability (GHSA-h392-jwjc-v348, CVSS score: 9.6) that could be exploited to run commands on a server that listens only on localhost. DNS rebinding is an attack that tricks a browser into treating an external domain and an internal IP address, such as localhost, as the same origin.
-In other words, the DNS rebinding vulnerability could be abused by a malicious web page to communicate with a local MCP server listening on localhost ("127.0.0[.]1") and potentially interact with the exposed tool functionality. This, in turn, is made possible owing to the fact that the server does not properly validate the HTTP Host header.
-While both Google Chrome and Mozilla Firefox have built-in protections against DNS rebinding, they are only enforced for requests that attempt to cross the boundary from the public internet to the private network. A web page that's already hosted inside the private network can still reach the localhost service, as can malicious browser extensions.
-This is not the first time DNS rebinding bugs have been flagged across the MCP ecosystem. In December 2025, the maintainers of the official MCP TypeScript software development kit (SDK) disclosed that it does not enable DNS rebinding protection by default for HTTP-based servers (CVE-2025-66414, CVSS score: 7.6).
-"The version used here has that protection, but only if the developer turns it on," Pluto Security said.</description>
-      <guid isPermaLink="false">https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html</guid>
-      <category>ft:ok</category>
-      <pubDate>Tue, 29 Dec 2026 07:50:25 +0000</pubDate>
-      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-    </item>
-    <item>
-      <title>How Japan Could Help Solve the Hong Kong Studies Predicament</title>
-      <link>https://thediplomat.com/2026/12/how-japan-could-help-solve-the-hong-kong-studies-predicament/</link>
-      <description>The year 2027 will be the 30th anniversary of Hong Kong’s handover. Typically, when it reaches a significant milestone like this, Hong Kong will hold a major symposium that looks back on the path it has traveled. For instance, the work of the symposium held in 2017 for the 20th anniversary of the handover, which coincided with a boom in Hong Kong studies amid the rise of Hong Kong identity, was published in 2019 as a volume of more than 500 pages titled Routledge Handbook of Contemporary Hong Kong. That same year, the Society for Hong Kong Studies was formed by 250 researchers, marking the apogee of Hong Kong studies.
-For the 30th anniversary, however, apart from events held by Chinese government-affiliated think tanks, opportunities for academic discussion in Hong Kong are likely to be limited. Since the 2020 Hong Kong National Security Law (NSL) was passed, Hong Kong studies have become difficult. Politically sensitive topics, such as questions about the identity of Hong Kong people, now run the risk of falling foul of the NSL. The field hit hardest by the NSL has been political science. The issues that had been the basic premise of research on contemporary Hong Kong politics, such as democratization and autonomy, have been extinguished. Many political scientists have left Hong Kong. The Academy of Hong Kong Studies, established in 2015 at the Education University of Hong Kong, ceased its activities following the enactment of the NSL, after leading researchers began to be criticized as a “pro-independence element” by pro-Beijing newspapers. The Society for Hong Kong Studies dissolved in October 2026, citing financial difficulties. The Hong Kong Public Opinion Research Institute, which had conducted a wide range of opinion surveys as a research unit of the University of Hong Kong from before the handover and later became independent of the university, has dropped most of its surveys and is now near dormant. Research that was once routine has now become impossible.
-Yet all this does not mean that Hong Kong studies have disappeared. With many prominent researchers having moved abroad, a number of Hong Kong studies centers have emerged outside Hong Kong in recent years, in locations such as Canada, the United Kingdom and Taiwan, and host numerous researchers from Hong Kong. There is also an active effort to preserve materials that can no longer be kept or exhibited in Hong Kong, such as books removed from Hong Kong bookstores and libraries, and records of the activities of the former pro-democracy camp.
-Japan, too, has a long history of Hong Kong studies, with the distinctive feature that it is research on a foreign country and a foreign culture. At overseas Hong Kong studies centers, researchers from Hong Kong usually play the leading role; in other words, their Hong Kong studies are the study of their own culture. Japan, by contrast, has built up Hong Kong studies as the study of a foreign culture across a wide range of disciplines, a feature that makes it unique. Precisely because it is the study of a foreign culture, Hong Kong studies in Japan have identified the characteristics and value of Hong Kong from an objective standpoint.
-The question is from what angles, and on what themes, might Hong Kong studies proceed after the enactment of the NSL.
-First, Hong Kong’s distinctiveness and appeal have not been entirely lost since 2020. Although a great deal of political freedom has gone, individual freedoms in social and cultural life remain, unaffected by the NSL. For example, the U.S.-based Freedom House’s Freedom in the World 2026 report gives Hong Kong a perfect score of 4 on the item “Do individuals enjoy personal social freedoms, including choice of marriage partner and size of family, protection from domestic violence, and control over appearance?” This is higher than Japan’s score of 3, and mainland China’s 2.</description>
-      <guid isPermaLink="false">https://thediplomat.com/2026/12/how-japan-could-help-solve-the-hong-kong-studies-predicament/</guid>
-      <category>ft:ok</category>
-      <pubDate>Tue, 29 Dec 2026 06:26:00 +0000</pubDate>
-      <source url="https://thediplomat.com/feed/">The Diplomat</source>
-    </item>
-    <item>
-      <title>Trump Is Taking the ‘Indo’ Out of the Indo-Pacific</title>
-      <link>https://thediplomat.com/2026/12/trump-is-taking-the-indo-out-of-the-indo-pacific/</link>
-      <description>U.S. President Donald Trump’s second term in office was supposed to usher in renewed focus on the Indo-Pacific. Instead, Washington appears to be deprioritizing the Indian Ocean region in favor of an intensified focus on defending Taiwan and the First Island Chain, resetting U.S.-China relations, and fighting another war in the Middle East, this time against Iran. Although the Trump administration has not neglected the Indian Ocean, it appears increasingly keen for India to take on greater responsibility for countering China’s growing influence there. Whether New Delhi is willing and able to do so is another matter.
-Despite the Trump administration’s emphasis on countering China in the Indo-Pacific, the Indian Ocean receives virtually no attention in its two principal strategic documents. The December 2025 National Security Strategy mentions India primarily as a partner in broader Indo-Pacific security and economic competition, without once referring explicitly to the Indian Ocean. The January 2026 National Defense Strategy goes further, omitting India altogether and concentrating instead on deterrence along the First Island Chain, which stretches from Japan through Taiwan to the Philippines. This is a stark departure from the first Trump and Biden administrations’ approaches in which India was a featured strategic partner to help counter China.
-The Trump administration’s decision to revert Indo-Pacific Command to its original name, Pacific Command, coupled with occasional high-level references to “Asia-Pacific” rather than “Indo-Pacific,” such as during Secretary of Defense Pete Hegseth’s speech at the Shangri-La Dialogue in Singapore in May, suggests that Washington’s grand strategy is shifting.
-Indeed, in August, Under Secretary of Defense for Policy Elbridge “Bridge” Colby gave a landmark speech in Manila on the administration’s new “Flexible Realism” strategy that prioritizes First Island Chain defense, with no mention of India or the Indian Ocean as part of it.
-The longstanding U.S. concept of building India into a counterweight to China has run up against New Delhi’s unwillingness to fully align with Washington. Moreover, Trump’s decision to heavily and publicly criticize India over its continued imports of Russian oil in the summer of 2025, while claiming he negotiated an end to the four-day India-Pakistan war and resetting ties with Islamabad, has undermined roughly 25 years of progress in bilateral relations.
-To be sure, Trump has not entirely lost sight of the Indian Ocean, and Washington is still actively playing a role in the region. Trump, for example, has continued to publicly complain about the Mauritius-U.K. deal on the handover of the Chagos Islands, fearing that it could undermine the U.S. military’s power projection advantages at Diego Garcia. The administration has further been quietly working with India to implement the Indian Ocean Strategic Venture to build ports, telecommunications, and maritime security infrastructure.
-At the Quad summit in Manila in November 2026, Trump and his Australian, Indian, and Japanese counterparts announced a maritime surveillance exercise involving patrol aircraft in 2027 and welcomed upcoming undersea cable projects in the Indian Ocean. Bilateral U.S.-India defense cooperation has also continued, including through the Tiger Triumph military exercise and an agreement to strengthen India’s domestic maintenance capabilities for its P-8I maritime patrol aircraft. What is different with the current administration, however, is its apparent preference for India to assume greater responsibility for regional security. That would allow Washington to devote more of its attention and resources to the First Island Chain.
-Ironically, the Indian Ocean could become even more strategically important for the United States in the years to come, especially within the context of the Iran war. The U.S.</description>
-      <guid isPermaLink="false">https://thediplomat.com/2026/12/trump-is-taking-the-indo-out-of-the-indo-pacific/</guid>
-      <category>ft:ok</category>
-      <pubDate>Tue, 29 Dec 2026 05:52:00 +0000</pubDate>
-      <source url="https://thediplomat.com/feed/">The Diplomat</source>
-    </item>
-    <item>
-      <title>India’s Fighter Aircraft Redux</title>
-      <link>https://thediplomat.com/2026/12/indias-fighter-aircraft-redux/</link>
-      <description>There has been a flurry of reports about India’s fighter aircraft development programs and procurements — imminent deliveries of the Light Combat Aircraft (LCA) Mk1A, clarity on development of the Mk2, movement on the design and development of the Advanced Medium Combat Aircraft (AMCA), and the acquisition of 114 Rafale jets from France. Cumulatively, the reports paint a picture of unending delays in both development and procurement, and desperate attempts to catch up and avoid further erosion of operational capabilities.
-Chips now seem to be falling into place, albeit after much delay. So many fighter aircraft projects at the same time may look like a splurge or a shopping spree, but it’s a rather belated catch-up.
-The LCA-Mk1A
-The Indian Air Force (IAF) is set to take imminent delivery of the LCA-Mk1A, with some minor concessions. The first full squadron is expected to be in service by the end of March 2027, when the financial year ends. State-owned Hindustan Aeronautics Limited (HAL), which manufactures the aircraft, already has 25 airframes ready. The LCA-Mk1A is critical for numbers as the IAF currently has 29 fighter squadrons against the sanctioned 42. In total, there are 180 jets in the Mk1A configuration that were ordered in two batches — 83 signed in February 2021 and 97 signed in September 2025.
-The Mk1A flies with the General Electric F404 engine, which generates a thrust of 84 kN, the same as the Mk1, while featuring 40 improvements across radar, electronics, avionics, and armaments, including some critical ones like an active electronically scanned array (AESA) radar. The first batch of 83 jets will feature an Israeli Elta EL/M-2052 radar, as the indigenous Uttam radar has been delayed.
-The LCA-Mk2
-In parallel, the LCA-Mk2 is taking off and is a significant step up from the Mk1 series. Powered by a bigger and more powerful engine, the GE F414, generating a thrust of 98kN, the airframe too is expanded in size and capability. It is 1.35 meters longer, with a maximum take-off weight of 17,500 kg compared to 13,500 kg for the Mk1A, and a payload of 6.5 tons against 3.5 tons in the Mk1A. It will also be able to carry stand-off weapons like Scalp and Crystal Maze, for long-range standoff strikes critical in future conflicts.
-The Mk2 program received sanction from the Cabinet Committee on Security (CCS) in August 2022 at a total development cost of over $1.1 billion. The IAF had earlier conveyed in-principle interest in acquiring 120 Mk2 jets; recent reports now say the IAF has put forward a requirement for over 160 Mk2 jets. The formal procurement process is some time away as the aircraft is still under development. As per the latest reports, the first prototype of the Mk2 is ready, and the first flight is now expected in late 2027.
-The significance of Mk2 is that it exemplifies India’s ability to field a domestic replacement for the Jaguar, Mirage-2000, and MiG-29UPG, all of which will start phasing out by the end of the decade. A remark by a senior defense official to this writer several years back when the requirements were being finalized encapsulates this. “The requirement was one line. We need a replacement for the Mirage-2000,” he said.
-This broadly adds up to 220 Mk1 (including 40 earlier Mk1) variants and at least 160 Mk2, 114 Rafale, and the AMCA. As the Mk2 project got delayed, there were lingering questions and much debate on its relevance as the AMCA was meanwhile picking up pace. There have also been suggestions to convert the second contract of 97 Mk1A jets to the Mk2 as it would bring greater capability. As the programs move forward, this is a decision that policymakers would need to make to better optimize production timelines, funding, capability enhancement, and technology progression, as any jet inducted would remain in service for four decades.</description>
-      <guid isPermaLink="false">https://thediplomat.com/2026/12/indias-fighter-aircraft-redux/</guid>
-      <category>ft:ok</category>
-      <pubDate>Tue, 29 Dec 2026 05:39:00 +0000</pubDate>
-      <source url="https://thediplomat.com/feed/">The Diplomat</source>
-    </item>
-    <item>
-      <title>Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers</title>
-      <link>https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html</link>
-      <description>Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform.
-"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances," the company said in an update. "Hosted instances are all patched and show no evidence of compromise."
-At least one organization is assessed to have been impacted by the flaw as of December 28, 2026, managed security platform Huntress said. The exploitation attempts have originated from the following IP addresses -
-- 103.77.192[.]145
-- 69.8.133[.]250
-- 213.218.161[.]200
-The attack leverages a vulnerability known as Halo2Shell (no CVE) that grants administrator access on HaloPSA servers and gives the ability to run commands on the Windows server.
-Details of the flaw were made public by an independent security researcher Sean Bales, prompting the company to shut down its hosted platform on Sunday to secure customers as a precautionary measure. All hosted instances have since been patched and brought back online.
-"From an unauthenticated perspective, this gets you Admin API keys, resets the Admin Password (so you can login), and gets you a shell elevated up to SYSTEM after abusing SeImpersonate and the McpManagementService COM objref trick," Bales said in a post on X.
-According to Huntress, the published proof-of-concept (PoC) exploit can create an administrator API key, reset an administrator password, and run programs on the server. Following the attack, the threat actors are said to have requested an administrator settings page nine times. The server denied each of those requests.
-The cybersecurity company said the incident was contained before it could progress further, adding the affected organization had not yet applied the updates released by Halo.
-Halo, for its part, has released indicators of compromise (IoCs) associated with the activity starting December 27, 2026, urging customers to update to versions 2.250.115 (stable) and 2.264.9 (beta) for optimal protection -
--
-IIS logs
-
-- A request whose path contains "/Attachments/SentItems/."
-- "Halo2Shell" as the User-Agent.
-- POST /api/EmailTemplate/preview from a client that is not a browser.
-- POST /api/EmailStore from a client that is not a browser.
-- Several POST /api/Tickets within seconds from one address, answered 200 or 201.
-- bulkresponse=true in the query string.
--
-Files on the server
-
-- web.config inside a SentItems folder.
-- Text files the tool reads back over the web: t-.rxt, p-.rxt, where represents a sequence of four or more hexadecimal characters.
-- Scripts and binaries run by the tool: w-.js, h-.exe, r-.ps1
--
-Records in the database
-
-- An API application described HALOPSA operator temporary API key.
-- Assets with inventory numbers starting HALOPSA-OP-.
-- A custom field named HALOPSA_OP_SQL.
-- Stored emails, email templates and workflows with a subject or name starting RAVEN-WKHTML-.
-- Email addresses of the form raven-@halopsa-lab.invalid.
-- A ticket summary containing ===OUTER_PRIVESC_DONE===.
--
-Processes and network
-
-- cmd.exe, powershell.exe or an unknown .exe started by w3wp.exe or by wkhtmltoimage.exe.
-- A program or script run from a SentItems folder.
-- An outbound connection from the web server to TCP port 4444.
-- Local accounts, services or scheduled tasks created after the first suspect request.
--
-IP addresses (three of which match the IP address indicators shared by Huntress)</description>
-      <guid isPermaLink="false">https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html</guid>
-      <category>ft:ok</category>
-      <pubDate>Tue, 29 Dec 2026 04:18:04 +0000</pubDate>
-      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-    </item>
-    <item>
-      <title>Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One</title>
-      <link>https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html</link>
-      <description>Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach.
-A test build released on Sunday still carries that signature, a check by The Hacker News confirmed today. There is no public evidence that anyone has used the key to push a fake update.
-The developers left the key in place on purpose. An installed copy of the app accepts an update only if it is signed with the certificate it already trusts, so a new key would cut those users off from updates until a separate migration teaches installed apps to accept it. No such migration has shipped.
-The choice matters most to people who install the app from lantern.io or GitHub because Google Play is blocked where they live. The developers have moved their Google Play uploads to a new key. That change covers Play submissions only.
-Google Play rejected a test bundle signed with the old key. The developers wrote that the signing change was merged last week, and since last Wednesday, Play has accepted their uploads only under the replacement key. A beta released the next day carried the new build setup.
-That reset does not touch what Play users already run. Apps delivered through Google Play are signed by a separate key that Google itself holds, as its signing documentation explains, and the developers' records do not place that key in the breach.
-The APK files served for direct download kept their key. "The release key was exposed too," a maintainer wrote, and the merged change leaves it in place while new build checks make sure each file carries the key its channel requires.
-The published records name no exposed signing key for the Windows, macOS or iOS builds.
-The Hacker News today downloaded Sunday's beta and a production release from before December from the project's GitHub page. Both carry one signing certificate, and the updater's code on the current main branch still requires exactly that certificate.
-Privacy Affairs, a privacy research site that reported on the breach yesterday, found the same old signature on Sunday's beta in its own check.
-Whoever holds the exposed key can sign an app installed via direct download, which would be accepted as a valid update. Using it would also take away the ability to deliver that file to a phone.
-The storage behind the downloads was one such path for a time. Until December 19, the lantern.io file bucket accepted writes from anyone; a maintainer wrote in the storage record, reasoning from an access log that shows an anonymous caller replacing the bucket's access policy that day.
-Nothing in that record ties the caller to the December intruder, and no altered installer has been identified. Checking the files served while the bucket was open is on the developers' follow-up list.
-Privacy Affairs downloaded the eight current installers from the project's site yesterday and found them identical to the GitHub copies, installer checks it says cannot show what the storage served earlier.
-Attacks on software publishers' release and signing systems have run through December. HashiCorp restricted new releases after a December 5 attack pushed credential-stealing code into its repositories, and last week a leaked Adoptium key was used to sign an altered listing for its Temurin Java builds that pointed users at a changed download address.
-What Direct-Download Users Can Do
-While the old key remains in use, the safest thing a user can control is where the app comes from.
-- Get the app and its updates only from an official place: Google Play where it is reachable, lantern.io, or the project's GitHub releases.
-- Do not install an APK offered in chat, by mail or on a file-sharing site, even if the phone accepts it as an update. In June a fake Lantern site served the real installer bundled with a backdoor.
-- Treat a passing signature check as weak proof for now.</description>
-      <guid isPermaLink="false">https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html</guid>
-      <category>ft:ok</category>
-      <pubDate>Tue, 29 Dec 2026 04:07:44 +0000</pubDate>
-      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-    </item>
-    <item>
       <title>US prepared for retaliation by Cuba that never came</title>
       <link>https://www.defensenews.com/pentagon/2026/12/28/us-prepared-for-retaliation-by-cuba-that-never-came/</link>
       <description>The Pentagon prepared for possible Cuban retaliation and a risky evacuation of U.S. diplomats from Havana before carrying out a surprise airstrike on Monday against military sites on the communist-run island, the U.S. military said.
@@ -2015,30 +2162,6 @@ RFE/RL: The administration has reportedly considered multiple scenarios and has 
       <category>ft:fail</category>
       <pubDate>Mon, 28 Dec 2026 23:05:53 +0000</pubDate>
       <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
-    </item>
-    <item>
-      <title>Japan suspends some online services after My Number Portal breach</title>
-      <link>https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/</link>
-      <description>Japan's Digital Agency on Friday disclosed unauthorized access to application systems linked to its My Number Portal, potentially exposing personal information of about 300,000 people, including the national ID numbers of about 9,000.
-The incident was discovered on December 19, after multiple system errors prompted administrators to launch an investigation and suspend affected services.
-"It has come to our attention that the electronic application system and one-stop service for company establishment, operated by the Digital Agency using the My Number Portal, may have been compromised due to unauthorized external access, potentially resulting in the leakage of some personal information," [machine translated] reads the announcement.
-For approximately 300,000 people, the exposed data includes names, addresses, and other personal information, while a smaller subset had national identification numbers and bank account numbers exposed.
-Email addresses and telephone numbers were also exposed for an undetermined number of people. The Digital Agency notes that the figures may change as the investigation progresses.
-The data primarily comes from applications submitted to local government and corporate establishment services facilitated through the portal, and it also includes incomplete forms.
-As a result of this incident, multiple government services have been taken offline, including online passport applications, pension procedures, driver's license services, corporate registration, tax-related applications, and various local government administrative procedures.
-Other backend systems remain operational, while citizens may still access their health insurance and medical expense information through Mynaportal, Japan's official online portal for government and administrative services.
-The country’s digital agency said it is currently investigating and promised to notify affected individuals directly as soon as the impact is established.
-Currently, the organization said it has found no evidence of “secondary damage,” such as the leak or misuse of the exposed information.
-However, it warned that the leaked data could be used in phishing and impersonation attacks, recommending increased vigilance toward unsolicited communications and advising people to avoid opening links or email attachments.
-The announcement lists affected services across multiple ministries, including Internal Affairs, Foreign Affairs, Education, Health, and Infrastructure, as well as the National Tax Agency, Disaster Management Agency, National Police Agency, and Japan Pension Service.
-The Digital Agency said it aims to restore the suspended services as soon as possible, setting a target for next month but not providing a specific date.
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-Bring your questions and get candid insights!
-Register and ask your question</description>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/</guid>
-      <category>ft:ok</category>
-      <pubDate>Mon, 28 Dec 2026 22:51:08 +0000</pubDate>
-      <source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
     </item>
     <item>
       <title>Soldier Assigned to 10th Special Forces Group Found Not Guilty by Reason of Insanity in K-9 Stabbing</title>
@@ -2388,33 +2511,6 @@ Both Rubio and Hegseth reasserted Trump’s comments that Cuba was a threat to t
       <source url="https://breakingdefense.com/feed/">Breaking Defense</source>
     </item>
     <item>
-      <title>Russia Claims Crimea Bridge 'Fully Restored' For Vehicles. Here's The Reality</title>
-      <link>https://www.rferl.org/a/russia-crimea-road-bridge-new-photos/33929290.html</link>
-      <description>New satellite images have cast light on recent claims from the Kremlin that the Crimea Bridge has reopened to cars after Ukrainian strikes cut the road section of the bridge in mid November.
-“I can now announce that the Crimea Bridge is open again. Even if it is on a temporary scheme,” Russia’s Deputy Prime Minister Marat Khusnullin claimed in a video address posted to Telegram on December 27, adding that the road bridge is “fully operational.”
-Satellite images sourced by RFE/RL show what that looks like in practice.
-A December 25 image captured rows of traffic markers apparently emplaced to divert cars from the road section of the bridge to the rail section across 35-meter-long panels hanging over the waters of the Sea of Azov.
-The new panels connecting the two sections of the bridge were first spotted while under construction on December 19.
-A local of Kerch, on Crimea's eastern coast, spoke to RFE/RL's Crimea.Realities on condition of anonymity on December 28. He described "massive lines" of cars forming amid news the bridge has partially reopened for vehicles, despite the risks posed by recent Ukrainian drone strikes on the railway section of the bridge.
-"It seems like everyone understands how dangerous [crossing the bridge] is, whether traveling by car or passenger train. But people have to make the trip -- many for personal reasons, others for work," he said.
-A resident of Feodosia, in southeast Crimea, said the crossing involves "a path running alongside the rails," through which local authorities "let cars through in batches of 20."
-An editorial in Russia’s state-owned media outlet Argumenty Nedeli described “a new track bed" being laid that allows cars to drive on the rail section at the site of the railway arch.
-“There's nothing unusual about this design,” the article says, “combined road-rail bridges have long been in place in the US, New Zealand, and Russia.”
-Following the Ukrainian drone strikes that severed the road section of the bridge in November, crossings were initially limited to passenger trains traversing the surviving rail section. Then, in early December, Russian railway authorities also began transporting small numbers of cars by train.
-Users of that service faced waiting lists of up to a week, and train schedules faced multiple disruptions amid recent Ukrainian drone strikes on the rail section of the bridge.
-The Kremlin has vowed to rebuild the bridge but experts RFE/RL spoke to point out that the restoration of the destroyed arch would face potentially insurmountable obstacles.
-“The new span will have to be assembled on the shoreline of the Sea of Azov and then floated to site and lifted into place,” David MacKenzie, a senior technical director with the British engineering consultancy COWI, told RFE/RL shortly after the December strikes that severed the road section. “This is due to the road bridge being inside the railway bridge which blocks transport of a complete span in from the Black Sea.”
-The entire coastline of the Sea of Azov lies within 300 kilometers of Ukrainian-held territory meaning any monthslong arch fabrication project would be an obvious target for Ukrainian drones or the country’s indigenous cruise missiles.
-Russian commentators have suggested scaled-back engineering to return the bridge to full operation.
-The popular blog Russian Engineer has called for a simplified truss design to span the severed road section. “Our estimate indicates that with accelerated design work, the project could be completed in one and a half to two months,” it said.
-In Kerch, the local who spoke with RFE/RL's Crimea.Realities said the current, arduous and increasingly risky land route through Russian-held territory from Crimea to Russia, as well as unreliable ferry services across the Kerch Strait, are the reasons many are risking the bridge crossing.
-"You can understand these people, but in Kerch, they are being called "suicide travelers," he said.</description>
-      <guid isPermaLink="false">https://www.rferl.org/a/russia-crimea-road-bridge-new-photos/33929290.html</guid>
-      <category>ft:ok</category>
-      <pubDate>Mon, 28 Dec 2026 17:31:38 +0000</pubDate>
-      <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
-    </item>
-    <item>
       <title>Trump Has No Plan for Cuba</title>
       <link>https://www.foreignaffairs.com/cuba/trump-has-no-plan-cuba-ricardo-zuniga</link>
       <description>In the early hours of Monday, December 28, the United States launched airstrikes on Cuba, hitting a military facility and naval shipyard in the Port of Havana. U.S. President Donald Trump called the operation a “precision strike” meant to eliminate Cuba’s “offensive drone and missile program” and warned that a “much more powerful and severe attack” would follow if Havana retaliated. The strikes mark a dramatic escalation of the Trump administration’s pressure campaign against Havana, which until now had relied on a tightening fuel blockade, sanctions, and offers of safe exile to senior Cuban officials. U.S. officials have said no further strikes are planned, although Trump has not ruled them out.
@@ -2680,32 +2776,6 @@ Aware of an exploited vulnerability not currently listed in the KEV Catalog? Sub
       <category>ft:ok</category>
       <pubDate>Mon, 28 Dec 2026 12:00:00 +0000</pubDate>
       <source url="https://www.cisa.gov/cybersecurity-advisories/all.xml">All CISA Advisories</source>
-    </item>
-    <item>
-      <title>Trump Warns US 'Not Finished' After Attack On Cuba Amid Reports Of Military Assistance From Russia, Iran</title>
-      <link>https://www.rferl.org/a/us-attack--cuba-russia-iran-drones-havana/33929186.html</link>
-      <description>President Donald Trump said the United States is "not finished" with Cuba after the military carried out a long-threatened "precision strike" against the Caribbean island nation, raising the specter of further attacks if Havana refuses to give in to Washington's demands.
-Trump told a news conference on December 28 that US military jets launched strikes on four warehouses in the Cuban capital and that the mission was a "complete success" with no US casualties.
-Earlier, the US leader posted photos he said showed the targets attacked in the strikes, while threatening Cuba with another, "much more powerful and severe attack" if it were to make any offensive moves against the United States.
-"This was not some remote or theoretical danger thousands of miles away. It was a direct threat to our homeland," Trump said while dismissing assertions from some world leaders, including United Nations Secretary-General Antonio Guterres, that the actions were a violation of international law.
-Trump added that "we may go all the way" in Cuba, adding: "Let's see what happens... Maybe it collapses, we don't have to, but we are prepared to go. Cuba will be free."
-US Secretary of State Marco Rubio said he would hold conversations with Cuban leaders later on December 28, but Trump warned that "if they don't come up with the right answers, we're not finished."
-The Cuban Foreign Ministry condemned the attack, denouncing it as an "unjustified act of aggression and a flagrant violation" of international law.
-"Cuba poses no threat whatsoever to the United States or any other country. There is no justification for an act of aggression against a peaceful and sovereign nation," the ministry said in a statement.
-The developments came amid increased tensions between the United States and Cuba and reports that Havana had acquired limited military assistance from Iran and its long-time ally, Russia.
-Both Moscow and Tehran immediately criticized the US attack, with Kremlin foreign policy adviser Yury Ushakov calling it "unprovoked" and saying that Russia condemns the move "in the strongest possible terms."
-Washington has ratcheted up pressure on Cuba in recent months by tightening measures associated with its decades-long embargo, while also cutting off oil supplies from Venezuela after a raid that removed Venezuelan President Nicolas Maduro at the start of 2026.
-Very little is publicly known about Cuba’s current drone program, and no evidence has been made public to confirm Havana had acquired the latest generation of Iranian-made attack drones.
-However, earlier this year, Axios, citing unnamed senior US officials, reported that Havana had been obtaining attack drones of "varying capabilities" from Russia and Iran since 2023.
-Separately, The Wall Street Journal reported that same month that China and Russia had expanded intelligence operations in Cuba in recent years, investing in facilities used to spy on US military sites in Florida and nearly tripling their intelligence personnel in recent years, according to US officials.
-The Washington Post reported on December 26 that US intelligence sources said it is "assumed that Cuba has obtained unmanned aircraft from US adversaries such as Iran and Russia, but it is unclear how advanced these systems are.”
-"The regime in Iran will be watching these strikes on Cuba very closely as it has been hoping the new Congress that takes office in January will be able to constrain the president's ability to relaunch military operations against the Islamic Republic," according to Jason Brodsky, policy director at United Against Nuclear Iran, a nonprofit, non-partisan policy organization formed to combat the threats posed by Tehran.
-Rubio told reporters earlier that a "Russian and Chinese intelligence presence" was about 90 miles off America's mainland, adding that "Cuba has always posed a national security threat to the United States."
-According to the London-based IHS Jane's Information Group, "Cuba’s military equipment inventor</description>
-      <guid isPermaLink="false">https://www.rferl.org/a/us-attack--cuba-russia-iran-drones-havana/33929186.html</guid>
-      <category>ft:ok</category>
-      <pubDate>Mon, 28 Dec 2026 11:50:42 +0000</pubDate>
-      <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
     </item>
     <item>
       <title>What happens after infection? A look at common C2 communication methods</title>
@@ -3917,15 +3987,6 @@ Although all U.S. military branches have increased training for drone and counte
       <source url="https://www.c4isrnet.com/arc/outboundfeeds/rss/">C4ISRNet</source>
     </item>
     <item>
-      <title>'SyncPress' Campaign Kicks Off WordPress Attackapalooza</title>
-      <link>https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza</link>
-      <description>A single campaign combines credential-stealing malware, ClickFix attacks, and payment skimming to profit off compromised WordPress admins, visitors, and shoppers.</description>
-      <guid isPermaLink="false">https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza</guid>
-      <category>ft:fail</category>
-      <pubDate>Wed, 23 Dec 2026 17:05:31 +0000</pubDate>
-      <source url="https://www.darkreading.com/rss.xml">darkreading</source>
-    </item>
-    <item>
       <title>See the data behind our investigation of deaths at the border</title>
       <link>https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/</link>
       <description>Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information could be broadly useful to a variety of researchers, including forensic anthropologists identifying remains and people working on immigration policy.
@@ -4176,22 +4237,6 @@ China has long maintained some export controls on technology and relied on mecha
       <category>ft:fail</category>
       <pubDate>Wed, 23 Dec 2026 08:24:03 +0000</pubDate>
       <source url="https://isc.sans.edu/rssfeed.xml">SANS Internet Storm Center, InfoCON: green</source>
-    </item>
-    <item>
-      <title>The First U.S. Army Christmas: Washington and the Hessians</title>
-      <link>https://warontherocks.com/the-first-u-s-army-christmas-washington-and-the-hessians-4/</link>
-      <description>Join War on the Rocks and gain access to content trusted by policymakers, military leaders, and strategic thinkers worldwide.
-Editor’s Note: This article was originally published in 2023.
-It is a story so well known it has become a meme. “Americans: Willing to cross a frozen river to kill you in your sleep on Christmas.” George Washington’s Continental Army, having suffered a series of major setbacks in the fighting around New York City in the summer and fall of 1776, launched a surprising counterattack on Dec. 26, 1776. Crossing the icy Delaware River on Christmas night, Washington’s army surprised and captured almost 1,000 brutal Hessian mercenaries, drunk from Christmas celebrations. These troops were fighting on the British side, sent to America by their greedy monarchs. The victory over these drunken mercenaries raised the morale of the Continental Army, convincing many of the patriots to stay on and reenlist for an additional six weeks. As a result, future battles hinged on the success of Trenton, making this a turning point in the war. In this telling, a free army of American citizen-soldiers triumphed over the hireling corruption of European despotism. Ergo, a sort of American Christmas miracle.
-The trouble is, many elements of this familiar story aren’t quite right. They rely on an overly simplistic understanding of the Revolutionary War. The story above is part of America’s heritage, but not quite part of American history. In the Christmas season, it can be easy to reach for the comforting. Stories that go beyond fact into myth can tell us important truths about who we are, but they can also distract us and lead to false or hazy understandings of military history and military affairs. This Christmas, let’s cut through a bit of myth in order to gain a better understanding of the reality of America’s founding. By trying to move past the heritage to the history, we can find out more about our enemies and ourselves. Only by giving the Hessians their due can we appreciate the true nature of Washington’s wisdom.
-Carefully understanding our enemies is an important first step. Who were the Hessians? George Washington’s German opponents have long been obscure, but the research of scholars like Friederike Baer and Daniel Krebs is making them tangible.
-Of the many myths regarding the Revolutionary War, none seem as widespread as the idea that the “Hessians” were “mercenaries.” First off, they weren’t all Hessian. Although most came from the mid-sized state of Hessen-Kassel, there were also troops from the principalities of Braunschweig-Wolfenbüttel, Hessen-Hanau, Ansbach-Bayreuth, Waldeck, and Anhalt-Zerbst. And if you look at the larger global war, of which the revolution was a part, troops from the state of Hanover (Braunschweig-Lüneburg) also fought for the British in such far-flung locales as Gibraltar and India. So, while over 60 percent of the “Hessians” came from Hessen, the other 40 percent hailed from all over the western and central Holy Roman Empire — roughly where Germany is today.
-Also, these troops, Hessians and others, weren’t quite mercenaries. This is a tough one to swallow, and this misconception is even included in the Declaration of Independence. Don’t believe me? Imagine you are a soldier in the 1980s U.S. Army, serving in West Germany during the Cold War. You are stationed there because of longstanding agreements and alliances. The United States and the West German government have a financial understanding that helps provide for your stationing there. Are you a mercenary?
-The situation was very similar for the German-speaking soldiers who fought in the American War of Independence, They had a longstanding relationship with Great Britain, stretching back decades. As a result of the Hanoverian succession in 1714 (the British royal family was drawn from Hanover), their leaders had marriage ties with Great Britain.</description>
-      <guid isPermaLink="false">https://warontherocks.com/the-first-u-s-army-christmas-washington-and-the-hessians-4/</guid>
-      <category>ft:ok</category>
-      <pubDate>Wed, 23 Dec 2026 08:00:06 +0000</pubDate>
-      <source url="https://warontherocks.com/feed/">War on the Rocks</source>
     </item>
   </channel>
 </rss>
