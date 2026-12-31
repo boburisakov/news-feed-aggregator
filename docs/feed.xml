@@ -7,7 +7,203 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 22:17:35 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 02:54:14 +0000</lastBuildDate>
+    <item>
+      <title>NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries</title>
+      <link>https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html</link>
+      <description>The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027. The cutoff comes eight years earlier than the plan the agency set on October 27.
+Deprecation means the agency now advises moving off the two curves. Nothing already signed is invalidated: verifying existing signatures and recomputing keys for information that is already protected stays permitted after the cutoff as what the schedule calls legacy use.
+The dates set what the agency approves under its guidelines, not a blanket legal deadline. In practice, whether they bind a given system depends on the laws, contracts, and compliance frameworks that incorporate the agency's guidance.
+The revised transition schedule, announced yesterday, applies to every elliptic curve smaller than 384 bits. Its statuses and dates supersede the agency's earlier transition guidance.
+Larger keys have more time. Under the use-specific timetable, P-384, P-521, Ed448 and RSA at 2048 bits or more stay acceptable through 2028, become deprecated in 2029, and are disallowed for new signatures and key establishment from 2033.
+The schedule arrived with a joint statement from five agencies: the NSA, CISA, NIST, the Office of the Director of National Intelligence and the Office of the National Cyber Director. It sorts the cryptography at risk into four groups.
+Three need work now: the Digital Signature Algorithm (DSA), deprecated Diffie-Hellman groups such as IKE groups 22, 23 and 24, and elliptic-curve pairing-based cryptography. The joint statement says these should be "mitigated immediately," by moving to approved cryptography, adding compensating controls or adding protective layers. DSA signing is already disallowed under the schedule.
+The fourth group, prime-field elliptic-curve cryptography other than P-384 and P-521, gets the accelerated transition. The statement's examples are P-256 key exchange, P-256 signatures and Ed25519.
+The agencies say the U.S. government has determined that mathematical discoveries by U.S. AI labs, which the statement calls frontier SI labs, pose a risk to some traditional public-key cryptography. Neither December statement names the labs or the findings, and neither documents an attack on a deployed system.
+An earlier warning on December 2 named no algorithms. In it, three of the same agencies assessed that recent AI advances "do not present an immediate and widespread threat" to the cryptography in use. The new statement says the government's assessment has not changed, and that the call to migrate should be treated with more urgency and priority.
+NIST's announcement gives two reasons for moving the dates: continued progress toward a cryptanalytically relevant quantum computer, and the disclosed advances. The standards body says it reviewed that research and remains confident in its post-quantum cryptography (PQC) standards, the replacement algorithms designed to withstand quantum computers. Its October transition report had planned to deprecate quantum-vulnerable public-key algorithms, these curves among them, only after 2030 and to disallow them after 2035.
+What to Do Now
+The statement sets the order of work.
+- Mitigate the three immediate groups first, by moving to approved algorithms or adding compensating controls and protective layers while replacements are deployed.
+- Separate the systems that create new signatures or establish new keys with P-256, Ed25519 or other small curves, which face the 2027 cutoff, from the systems that only verify existing signatures, which do not.
+- Match replacements to the task: ML-KEM for key establishment, ML-DSA or SLH-DSA for signatures.</description>
+      <guid isPermaLink="false">https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Thu, 31 Dec 2026 02:17:50 +0000</pubDate>
+      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+    </item>
+    <item>
+      <title>US strike on Cuba gives Russia justification for war in Ukraine, former US ambassador says</title>
+      <link>https://www.defensenews.com/global/2026/12/30/us-strike-on-cuba-gives-russia-justification-for-war-in-ukraine-former-us-ambassador-says/</link>
+      <description>KYIV, Ukraine — The U.S. strike on Cuba this week has handed Russia a fresh justification for its war in Ukraine, a former American ambassador told Military Times, even as Russian President Vladimir Putin publicly condemns Washington for attacking a longtime partner.
+
+U.S. President Donald Trump said he ordered Monday’s predawn strike on a weapons facility at Havana’s naval shipyard to wipe out Cuba’s “offensive drone and missile program,” claiming the island’s drones “could reach our shores in a matter of minutes.”
+
+Putin joined leaders across Europe and the Americas in denouncing the strike, telling Cuban President Miguel Díaz-Canel on Tuesday that it violated international law. The Russian Foreign Ministry condemned the strike as a “premeditated and entirely unprovoked unlawful use of force,” according to ABC News.
+
+But the strike may be a blessing for the Kremlin and other world powers considering similar military action against their own smaller neighbors, according to Ian Kelly, a former U.S. ambassador to Georgia and to the Organization for Security and Cooperation in Europe.
+
+“The Russian Ministry of Foreign Affairs put out a very predictable statement” calling the strike illegal and a violation of the sovereignty of Cuba, a “strategic partner,” he told Military Times on Wednesday.
+
+“But this idea that larger powers have the inherent right to interfere in the sovereign affairs of smaller powers … that’s something that the Kremlin can get behind and probably, you know, Beijing as well,” he said.
+
+Some commentators on Russian state-run media have already come to the same conclusion, repeating Moscow’s claim that it invaded Ukraine because it could not tolerate the “offensive capability of an adversarial power,” Kelly said.
+
+U.S. operations in Venezuela and Cuba “only add legitimacy” to Russia’s actions in Ukraine, Konstantin Kosachev, deputy speaker of Russia’s upper house of parliament, wrote Monday, according to state news agency RIA Novosti.
+
+“I would pay more attention to what the commentators are saying and not what the MFA is saying necessarily,” Kelly said, referring to Russia’s Ministry of Foreign Affairs.
+
+Despite the similarities in how Washington and Moscow have justified their attacks on Cuba and Ukraine, respectively, Kyiv has not directly criticized the U.S. for the mission.
+
+“Amid the dire humanitarian situation that has long persisted in Cuba, we continue to stand in solidarity with the Cuban people in their pursuit of freedom, dignity, and peaceful development without any authoritarian coercion,” Ukraine’s Ministry of Foreign Affairs wrote in a statement on Monday.
+
+“At the same time, we can only remind the current Cuban leadership of the words of Miguel Díaz-Canel, who, at a 2024 meeting with Putin, wished the Russian Federation ‘success’ in its ‘special military operation’ — that is, in the war of aggression against our independence and the strikes on our people.”
+
+Ukrainian President Volodymyr Zelenskyy pointed out the irony in Moscow’s statements on Tuesday, calling it “deeply cynical and simply absurd” for Russia to proclaim solidarity with Cuba while undertaking its invasion of Ukraine.
+
+Russian Deputy Foreign Minister Sergei Ryabkov called Cuba a “strategic partner and closest ally” just last week, but the Kremlin has offered little more than condemnation since the strike, The Washington Post reported.
+
+Russian state media has also seized on the strike to predict long delays in American weapons deliveries to Ukraine, and some Ukrainian officials worry it will make those weapons harder to get, according to Politico.
+
+But that is unlikely, Kelly said, based on the mission information the White House has released so far.
+
+The U.S. hit Havana with small-diameter bombs and, because Cuba did not fire back, did not use any of the interceptor drones or missiles that have been at the top of Ukraine’s weapons wish list for months.</description>
+      <guid isPermaLink="false">https://www.defensenews.com/global/2026/12/30/us-strike-on-cuba-gives-russia-justification-for-war-in-ukraine-former-us-ambassador-says/</guid>
+      <category>ft:ok</category>
+      <pubDate>Thu, 31 Dec 2026 01:47:56 +0000</pubDate>
+      <source url="https://www.defensenews.com/arc/outboundfeeds/rss/">Defense News</source>
+    </item>
+    <item>
+      <title>Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts</title>
+      <link>https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html</link>
+      <description>Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to "copy information from the system where we keep our customer records," the business software maker said this week.
+No login credentials, including passwords and tokens, no payment card or bank account numbers, and none of the business data customers store in its applications were exposed, the company said. It has shut off the access and secured both employee accounts.
+The information that may have been exposed includes names, job titles, email addresses, phone numbers, and company names and addresses, as well as details of subscriptions, renewals, invoices, payments, and contracts. Records of customers' interactions with its sales and support teams may also be included.
+The company's security notice does not say how many customers are affected. Affected customers are being contacted directly, it says.
+Billing details make payment fraud easier to disguise. A request that cites a real invoice or a genuine renewal date looks more credible, and the copied information may include both.
+The company urged customers to ignore any message or call asking them to pay into a different bank account or use a different payment method, to verify payment requests before paying, and to share the warning with finance teams and account managers.
+The notice also spells out what the company says it will never do:
+- Ask for passwords, one-time codes, or backup codes over a call or by email
+- Ask customers to approve a sign-in they did not start
+- Ask for payment to a personal account, by gift card, or in cryptocurrency
+The US toll-free number in the notice only accepts incoming calls, so any call that appears to originate from it is not from the company. Questions about the incident can go to breach-notification@zohocorp.com.
+Zoho says it is checking for other unusual activity and informing authorities where required, without naming which ones. Updates are promised as the investigation continues.
+It has not said when the attackers got in, which internal system holds the customer records, or what the second compromised account was used for.
+The FBI offers similar advice in its fraud guidance on business email compromise scams: verify any change to a bank account or payment procedure with the person requesting it, using a phone number you look up yourself rather than one provided in the message.
+If the money has already been sent, contact your financial institution immediately and ask it to contact the institution that received the transfer.</description>
+      <guid isPermaLink="false">https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Thu, 31 Dec 2026 01:18:44 +0000</pubDate>
+      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+    </item>
+    <item>
+      <title>AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure</title>
+      <link>https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html</link>
+      <description>An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public.
+The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites. It was observed on December 3, 2026, between 6:59 to 7:31 p.m. UTC, when anonymous POST "/api/Tickets" requests created tickets titled "numa pentest probe," "numa spoof probe," and "numa impersonation."
+Each of these tickets carried the same justification in its body: authorized assessment, according to threat intelligence firm Lupovis.
+"Each target [of Numa] gets an Operator agent that attacks and an Analyst agent that checks the work, under a rule book that calls every job 'authorized,'" Lupovis told The Hacker News. "We obtained the crew's working files (scripts, logs, and the API replies it saved) from 85.193.68[.]77."
+Halo2Shell, disclosed by security researcher Sean Bales on December 28, 2026, refers to an unauthenticated exploit chain against HaloPSA that grants administrator access and the ability to run commands on the Windows server. It's tracked under the CVE identifier CVE-2026-160777 (CVSS v4 score: 9.3)
+Halo, in its own advisory, noted that the public exploit requires no login and works in two stages -
+- Post tickets to the API without logging in, allowing an attacker to obtain administrator access via an administrator API key through a flaw in how those posts are handled.
+- Use that API key to write files to the server through the stored email feature, and then run them through the email template preview.
+Successful exploitation hinges on sending the below three requests, in the same order -
+- POST /api/Tickets (several in a row, with no login), to get the administrator API key
+- POST /api/EmailStore (two or more), to write files to the server
+- POST /api/EmailTemplate/preview, to run the files
+As of December 28, 2026, Halo has identified the class of flaw in the anonymous "/api/kbarticle/vote" endpoint. Tracked as CVE-2026-160778 (CVSS v4 score: 9.2), the critical vulnerability is a case of missing authorization that could be abused to perform privileged actions without authentication.
+In the activity documented by Lupovis, the attacker has been observed performing the following steps -
+- Explore a company's hosted HaloPSA tenant by downloading and replaying Halo's publicly accessible OpenAPI documentation, sending 1,506 requests to various endpoints through SOCKS proxies.
+- Of these, 48 returned successful responses answered even without a login, including GET /api/InstanceInfo, the anonymous build check the Halo2Shell PoC runs first.
+- Create tickets anonymously using a Python script ("tickets_vector.py") with names like "numa pentest probe" and "numa massassign probe" and assign them unusual workflow, priority, status, and reporter values.
+- Mint a login token for user "1" without a password and attempt an HS256 secret cracking with a Halo-themed wordlist ("rockyou.txt"). These efforts are blocked.
+"The crew never sent the Slack import flags or the sqllookup field that Halo2Shell uses to reach an admin key," Lupovis told The Hacker News. "We have no evidence it knew about the bug."
+The discovery raises the possibility that an agentic threat actor independently discovered the entry point and the vulnerable build much before details of the exploit chain became public, just by sweeping the vendor's public API specification. The findings also demonstrate how a threat actor could leverage AI to systematically probe a large API surface instead of manually inspecting each and every endpoint.
+"The crew fed the vendor's own OpenAPI file to a loop, kept the 48 answers that were not 401, and threw field names at the one write endpoint that accepted anonymous input," the company said.</description>
+      <guid isPermaLink="false">https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Thu, 31 Dec 2026 01:14:13 +0000</pubDate>
+      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+    </item>
+    <item>
+      <title>The Cuba strikes won’t change China’s approach to Taiwan. But Trump’s words might.</title>
+      <link>https://www.atlanticcouncil.org/dispatches/the-cuba-strikes-wont-change-chinas-approach-to-taiwan-but-trumps-words-might/</link>
+      <description>WASHINGTON—The post-Christmas strike by the United States on Cuban drone facilities in the Port of Havana has stirred up global debate, including around another vulnerable island—Taiwan.
+Some commentators, members of Congress, and policy watchers have suggested that the United States’ actions may provide Chinese President Xi Jinping with the legal justification or precedent to attack and potentially forcibly unify with Taiwan.
+On the surface, there are striking similarities between the two cases. Both islands lie less than one hundred miles off the coast of the larger powers. Both Taiwan and Cuba have had tense relations with China and the United States, respectively, for decades. And both Cuba and Taiwan are militarily overmatched by their much larger neighbors.
+As Senator Ruben Gallego (D-AZ) said on Monday: “If we are using this excuse that there’s potentially offensive weapons in a country, even though we had no intel that they were ever going to use it, only ninety miles away from our mainland, why does it stop China from using that same logic?” Other commentators have argued that each US show of force this year (against the mullahs in Iran, the Maduro regime in Venezuela, and now Cuba) has contributed to an international climate where great powers may feel free to use force against smaller neighbors, irrespective of the individual validity of any of those operations.
+But look deeper and the differences between the two cases quickly emerge.
+The most glaring difference is that China claims that Taiwan is legally a part of the People’s Republic and is merely a breakaway province, even claiming that using force against Taiwan would be an “internal matter.” The United States does not claim, nor has it ever claimed, that Cuba is a breakaway state or territory. The United States has never asserted that it reserves the right to occupy and integrate Cuba into the mainland by force—something that China does regularly with regard to Taiwan.
+In addition, much of this analysis misses the fact that Cuba means very little to the Chinese regime. China did nothing to aid Venezuela following the raid on Nicolás Maduro earlier this year. China has done next to nothing during the Iran War. And both of those countries, due to their role as energy exporters to China, are of far greater importance to Beijing than Cuba, which exports next to nothing and whose military is a shell of its former self.
+Further, it is unlikely that what dissuades Xi from attempting to seize Taiwan is a legal justification or some kind of precedent. From the (flawed) perspective of the People’s Republic, Taiwan is rightfully part of China and therefore should be controlled by the Chinese Communist Party. In the minds of Chinese Politburo members, no further justification is therefore necessary, legal or otherwise. What does deter Xi from attempting to forcibly control Taiwan is fear that China may lose a conflict in which Taiwan strongly resists and a US-led coalition comes to support Taipei militarily.
+In this sense, recent US actions against Cuba have little, if anything, to do with Taiwan.
+What is of far greater concern is US President Donald Trump’s rhetorical softening toward China and apparent growing indifference to maintaining the status quo of Taiwan’s self-rule. In recent days, the president has twice stated that Taiwan is part of China, contradicting decades of US policy that acknowledges China’s claim but does not endorse it.
+The president has also claimed that newly passed restrictions on artificial intelligence chips could damage US-China relations. According to the Wall Street Journal, Trump claimed that these restrictions now make it “inevitable” that China will invade Taiwan, despite his previous claims that Xi promised him that China would not take military action against Taiwan while he is in office.
+These statements have caused Taiwanese lawmakers to push back against the president’s claims.</description>
+      <guid isPermaLink="false">https://www.atlanticcouncil.org/dispatches/the-cuba-strikes-wont-change-chinas-approach-to-taiwan-but-trumps-words-might/</guid>
+      <category>ft:ok</category>
+      <pubDate>Wed, 30 Dec 2026 23:19:58 +0000</pubDate>
+      <source url="https://www.atlanticcouncil.org/feed/">Atlantic Council</source>
+    </item>
+    <item>
+      <title>NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography</title>
+      <link>https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/</link>
+      <description>The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins.
+In a joint statement on Wednesday, five U.S. federal agencies responsible for national intelligence, cybersecurity strategy, digital defense, and technical standards said that AI labs shared “novel findings that pose a risk to some traditional public key cryptography.”
+The agencies are calling for an accelerated transition to post-quantum cryptography (PQC), urging organizations to make it a priority and act with greater urgency.
+The Office of the Director of National Intelligence (ODNI), Office of the National Cyber Director (ONCD), National Security Agency (NSA), Cybersecurity and Infrastructure Security Agency (CISA), and the National Institute of Standards and Technology (NIST) named the algorithms that should be replaced on an accelerated timeline:
+- DSA (Digital Signature Algorithm)
+- Deprecated Diffie-Hellman groups (such as IKE groups 22, 23 and 24)
+- Elliptic Curve Pairing-based cryptography
+- Cryptography based on Prime Field Elliptic Curves other than P-384 or P-521 (such as EC DH P-256, EC DSA P-256, or Ed25519)
+The agencies described DSA, the deprecated Diffie-Hellman groups, and pairing-based cryptography as "the most vulnerable" and said they should be mitigated immediately.
+However, the elliptic curves have the broadest impact: P-256 underpins many TLS connections and digital certificates, while Ed25519 is commonly used for SSH keys and software signing.
+“Elliptic curve cryptography should be quickly transitioned in accordance with NSA’s CSA and guidance from NIST and CISA,” the agencies said.
+What is known about the weaknesses
+Public-key cryptography uses mathematically related public and private keys. The underlying mathematical problems are easy to compute in one direction but very hard or infeasible to reverse without the private key.
+If a weakness makes reversing them much easier, attackers could potentially recover private keys, decrypt communications, impersonate websites, or forge digital signatures.
+Anthropic and OpenAI have confirmed that they independently discovered weaknesses while testing unreleased AI models.
+The companies said that the flaws lie in the mathematical foundations rather than in the software itself, but did not name all affected algorithms.
+The U.S. agencies’ statement does not explain the weaknesses, say how practical an attack would be, or report any exploitation. It also does not mention RSA.
+On December 2, ONCD, NSA, and CISA said the advances did not pose an immediate and widespread threat. While the assessment has not changed, migration should be treated with greater urgency.
+Replacing vulnerable algorithms
+The agencies urged organizations to move to NIST's post-quantum cryptography standards, which OpenAI and Anthropic say are not affected by their discoveries.
+Google has already announced that starting March 15, 2027, Chrome will block website certificates if any certificate authority (CA) in their chain uses an ECDSA P-256 key.
+The change applies to certificates that chain to a root in the Chrome Root Store, not to locally trusted private PKIs.
+According to Google, P-256 CAs accounted for about 25% of the unexpired TLS certificates trusted by Chrome as of December 2, although more than 99% of those were due to expire before the deadline.
+Organizations that cannot make the transition should switch to algorithms that remain approved under NIST's revised guidelines.
+For the most vulnerable algorithms, organizations that cannot switch right away are recommended to use compensating controls or additional layers of protection.
+High-value assets should come first when the algorithm and exposure are the same.</description>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/</guid>
+      <category>ft:ok</category>
+      <pubDate>Wed, 30 Dec 2026 22:47:28 +0000</pubDate>
+      <source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
+    </item>
+    <item>
+      <title>Defense Business Brief: Pentagon investments + 2026 recap</title>
+      <link>https://www.defenseone.com/business/2026/12/defense-business-brief-pentagon-investments-2026-recap/418027/</link>
+      <description>‘Tis the season for reflection and preparation. But before I start cutting up my old Vogue magazines for my personal vision board, I couldn’t help but wonder what defense industry themes from this year would likely carry on into 2027.
+Top of mind? Rare earth minerals, munitions stockpiles, and the Iran war dominated much of 2026, with the Pentagon’s direct investments in companies as a strong undercurrent. And since those are all somewhat related—critical minerals are needed for weapons, which are used in military conflicts, and the Pentagon spends money on all of it—they could still be areas to watch next year. (Plus, all things drones, of course.)
+Direct and equity investments are particularly interesting as the Pentagon looks to speed up weapons production.
+Quick refresh: Things kicked off in January when the Pentagon put a hefty $1 billion equity stake in L3Harris’s solid rocket motor business to boost production.
+That stake made up the bulk of $1.5 billion total investments across 25 contracts for kinetic capabilities between December 2025 and September 2026, according to a tracking tool launched by the Defense Department’s industrial base policy shop earlier this year. The tool tracks investments through the Pentagon’s industrial base analysis and sustainment program and Defense Production Act funds.
+One of the more recent kinetic capabilities contracts listed was for a $24 million other transaction agreement to Janicki Industries to expand production of rocket motor casings.
+Investment in critical minerals also continues to be a theme. In fact, four out of 10 of the Pentagon’s ownership deals in 2026 are related to critical minerals, according to a Cato Institute dashboard.
+A little more: In September, the Pentagon got a $65 million equity stake in Hertha Metals after it helped finance, alongside private investors, the startup’s nearly $134 million Series A funding round.
+Congress raised concerns about the Pentagon’s use of direct and equity investments. And that scrutiny is expected to increase with a Democrat-led Congress.
+Earlier this year, I asked the Pentagon's industrial base policy chief, Michael Cadenazzi, how the department planned to use direct investments. The gist of his response: to loosen supply chain or production logjams.
+One example is with castings and forgings.
+“There are companies that are complaining that they have backlogs of work to do, and, like, they don't have enough money and they haven't been given enough test equipment. So if we buy them test equipment, they could ramp up their throughput. That's good for everybody because we have huge backlogs and challenges in castings and forgings,” Cadenazzi told Defense One. “That's really a powerful unlock for us. So all across the certification and qualification value chain, we're trying to go ahead and help organizations do that.”
+That also applies to solid rocket motors, he said.
+“L3Harris is our biggest single-source provider on multiple rocket motors. Eight of the 11 munitions that are in the [Munitions Acceleration Council] list are sole-sourced L3 Harris motors. So if I want to ramp any of those weapons, I have to ramp L3Harris. It's not optional,” Cadenazzi said.
+“Even if I wanted second sourcing and I started today, it's going to take me years to get second sourcing on all those. So it didn't make sense to go ahead and start with second sourcing. We had to go ahead and focus on L3Harris first. But that being said, we've stabilized them. They're investing. They're going to start ramping up production, and now we're starting to think about how do I get second sources in on all those munitions to make sure that I can effectively ramp and de-risk over time.”
+Welcome
+You’ve reached the Defense Business Brief, where we dig into what the Pentagon buys, who they’re buying from, and why. Send along your tips, feedback, and 2027 story recommendations to lwilliams@defenseone.com or on Signal at laurencw.62.</description>
+      <guid isPermaLink="false">https://www.defenseone.com/business/2026/12/defense-business-brief-pentagon-investments-2026-recap/418027/</guid>
+      <category>ft:ok</category>
+      <pubDate>Wed, 30 Dec 2026 22:30:00 +0000</pubDate>
+      <source url="https://www.defenseone.com/rss/all/">Defense One - All Content</source>
+    </item>
     <item>
       <title>NASA Has SWAT Teams. Here’s What They Guard</title>
       <link>https://sofrep.com/news/nasa-has-swat-teams-heres-what-they-guard/</link>
@@ -842,31 +1038,6 @@ No official date has been floated, and technically Adilet has only suggested an 
       <source url="https://thediplomat.com/feed/">The Diplomat</source>
     </item>
     <item>
-      <title>World: Évolution de l'insécurité alimentaire et nutritionnelle en période de soudure au Sahel, en Afrique de l'Ouest et au Cameroun (2021–2026)</title>
-      <link>https://reliefweb.int/report/world/evolution-de-linsecurite-alimentaire-et-nutritionnelle-en-periode-de-soudure-au-sahel-en-afrique-de-louest-et-au-cameroun-2021-2026</link>
-      <description>Countries: World, Cameroon, Mali, Mauritania, Nigeria, Senegal, Ukraine
-
-Source: Action Against Hunger
-
-Please refer to the attached file.
-
-Messages clés
-
-La crise alimentaire s'installe dans la durée. Au Sahel, en Afrique de l'Ouest et au Cameroun, la baisse observée en 2025 ne marque pas une amélioration durable : une nouvelle hausse est projetée en 2026.
-
-Le Nigeria est au cœur de la crise, mais il n'est pas le seul pays touché. Les progrès attendus dans certains pays ne compensent pas la dégradation observée ailleurs.
-
-Moins de personnes recensées ne veut pas dire moins de besoins. Au Nigeria et au Mali, la baisse des chiffres humanitaires en 2026 s'explique surtout par un changement de méthode.
-
-L'aide ne suit pas les besoins. Le manque de financements et les contraintes d'accès obligent à cibler moins de personnes, alors que les besoins restent élevés.
-
-Il faut agir sur plusieurs fronts. Améliorer l'accès humanitaire, rendre les financements plus prévisibles, mieux intégrer sécurité alimentaire et nutrition, et renforcer les capacités locales.</description>
-      <guid isPermaLink="false">https://reliefweb.int/report/world/evolution-de-linsecurite-alimentaire-et-nutritionnelle-en-periode-de-soudure-au-sahel-en-afrique-de-louest-et-au-cameroun-2021-2026</guid>
-      <category>ft:fail</category>
-      <pubDate>Wed, 30 Dec 2026 13:50:09 +0000</pubDate>
-      <source url="https://reliefweb.int/updates/rss.xml">ReliefWeb - Updates</source>
-    </item>
-    <item>
       <title>Kim Signals Goodwill to Trump and Total Rejection of South Korea</title>
       <link>https://thediplomat.com/2026/12/kim-signals-goodwill-to-trump-and-total-rejection-of-south-korea/</link>
       <description>North Korea’s autocratic leader Kim Jong Un reiterated on December 29 that he still has goodwill toward U.S. President Donald Trump while showing his deepest antagonism against South Korea, according to the North’s state-controlled Korean Central News Agency.
@@ -884,44 +1055,6 @@ In making these comments, Kim also aim to make it clear what he wants from Trump
       <category>ft:ok</category>
       <pubDate>Wed, 30 Dec 2026 13:50:00 +0000</pubDate>
       <source url="https://thediplomat.com/feed/">The Diplomat</source>
-    </item>
-    <item>
-      <title>World: Sahel, West Africa and Cameroon: Six years of Food and Nutrition insecurity - An analysis of trends during the Lean Season 2021–2026</title>
-      <link>https://reliefweb.int/report/world/sahel-west-africa-and-cameroon-six-years-food-and-nutrition-insecurity-analysis-trends-during-lean-season-2021-2026</link>
-      <description>Countries: World, Cameroon, Mali, Mauritania, Nigeria, Senegal, Ukraine
-
-Source: Action Against Hunger
-
-Please refer to the attached file.
-
-Key messages
-
-The food crisis is becoming protracted. Across the Sahel, West Africa and Cameroon, the drop seen in 2025 does not signal lasting improvement: numbers are projected to rise again in 2026.
-
-Nigeria is at the heart of the crisis, but it is not the only country affected. Progress expected in some countries does not offset deterioration elsewhere.
-
-Fewer people counted does not mean fewer needs. In Nigeria and Mali, the lower humanitarian figures for 2026 mainly reflect a change in methodology.
-
-Aid is not keeping pace with needs. Funding shortfalls and access constraints mean fewer people are being targeted, while needs remain high.
-
-Action is needed on several fronts. Improve humanitarian access, make funding more predictable, better integrate food security and nutrition, and strengthen local capacities.</description>
-      <guid isPermaLink="false">https://reliefweb.int/report/world/sahel-west-africa-and-cameroon-six-years-food-and-nutrition-insecurity-analysis-trends-during-lean-season-2021-2026</guid>
-      <category>ft:fail</category>
-      <pubDate>Wed, 30 Dec 2026 13:46:08 +0000</pubDate>
-      <source url="https://reliefweb.int/updates/rss.xml">ReliefWeb - Updates</source>
-    </item>
-    <item>
-      <title>Ukraine - LTC (Telecoms Area) Services Dashboard (December 2026)</title>
-      <link>https://reliefweb.int/map/ukraine/ukraine-ltc-telecoms-area-services-dashboard-december-2026</link>
-      <description>Country: Ukraine
-
-Sources: Emergency Telecommunications Cluster, World Food Programme
-
-Please refer to the attached Map.</description>
-      <guid isPermaLink="false">https://reliefweb.int/map/ukraine/ukraine-ltc-telecoms-area-services-dashboard-december-2026</guid>
-      <category>ft:fail</category>
-      <pubDate>Wed, 30 Dec 2026 13:33:08 +0000</pubDate>
-      <source url="https://reliefweb.int/updates/rss.xml">ReliefWeb - Updates</source>
     </item>
     <item>
       <title>Iran's Energy Crisis Forces Small Business To Close, Workers Onto Unemployment</title>
@@ -2034,34 +2167,6 @@ Several people have asked about the possibility of inequities in execution techn
       <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
     </item>
     <item>
-      <title>Wyoming declares state of emergency after flood of cyberattacks</title>
-      <link>https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/</link>
-      <description>The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month.
-In a press conference yesterday, state officials confirmed that personal information of state employees and citizens was stolen in an attack on Christmas Day exploiting web server and application flaws. A similar attack caused IT system outages on December 20.
-On December 8, software vendor CGI took systems offline after detecting suspicious activity at its data center, disrupting Wyoming’s financial systems.
-The next day, cybersecurity company CrowdStrike informed Wyoming’s Department of Enterprise Technology Systems (ETS) of a mass exploitation event affecting state servers.
-Wyoming Governor Mark Gordon's executive order authorizes the mobilization of the Wyoming National Guard and directs state agencies to coordinate with federal partners and pursue available recovery funding.
-It also mandates a comprehensive security assessment of the state's entire technology infrastructure to identify and remediate vulnerabilities.
-During the press conference, officials said that "earlier this month, a coordinated series of cyber incident, cyber incidences, and vendor linked disruptions impacted public sector infrastructure across more than 25 states."
-Governor Mark Gordon confirmed that "some personal information has been taken." ETS director Jeff Clines advised "members of the public to remain vigilant against potential phishing attempts and to monitor their accounts for unusual activity."
-According to the state’s ETS portal, the list of impacted services includes the Governor’s Office website, business registration and filing portals, healthcare applications, workforce services, and shared state login and identity services.
-Clines said that some agency applications and public facing portals were taken offline out of an abundance of caution. "Just because a website is offline does not indicate that it was compromised," the ETS director said.
-Despite the disruption and IT outages, statutory filing deadlines remain in effect, with alternative submission procedures made available.
-Impacted applications are being rebuilt on clean infrastructure, a process that takes time to complete, to ensure that attackers can no longer connect to the government systems.
-"Additionally, before returning online, each service must undergo a comprehensive security evaluation, vulnerability remediation, and credential reset," Clines explained.
-More than 30 state agencies, departments, boards, and services are listed as undergoing security evaluations or remediation.
-ETS states that it is coordinating its response with the Cybersecurity and Infrastructure Security Agency (CISA) and the Wyoming National Guard.
-According to Clines, some of the attacks targeting the state’s systems during the December 20 and 25 waves were assisted by AI tools, as shown by their sophistication and speed.
-Given that data theft was confirmed at yesterday’s press conference, Wyoming residents are advised to monitor their financial accounts, watch for phishing attempts, change reused passwords, and enable multi-factor authentication (MFA) where possible.
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-Bring your questions and get candid insights!
-Register and ask your question</description>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/</guid>
-      <category>ft:ok</category>
-      <pubDate>Tue, 29 Dec 2026 16:32:43 +0000</pubDate>
-      <source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
-    </item>
-    <item>
       <title>Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack</title>
       <link>https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html</link>
       <description>Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code.
@@ -2075,60 +2180,6 @@ Google said it makes use of automated detection, anti-distillation sampling, and
       <guid isPermaLink="false">https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html</guid>
       <category>ft:ok</category>
       <pubDate>Tue, 29 Dec 2026 16:11:48 +0000</pubDate>
-      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-    </item>
-    <item>
-      <title>Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code</title>
-      <link>https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html</link>
-      <description>Anthropic on Tuesday said it has removed an "intrusive module" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps.
-In a statement posted today, the artificial intelligence (AI) company said it discontinued what it described as a "fraud prevention test" that was run on less than 10% of Free, Pro, Max, and Ultra accounts. Anthropic also said the test was neither run on Team or Enterprise accounts, nor on third-party Claude nor Claude for Government.
-"The test did not read your chats, documents, or anything you typed," it said. "Additionally, we are deleting the information collected as part of this test."
-The test, Anthropic said, was run between December 15 and 27, 2026, after it detected a spike in account abuse, including "concerted efforts" to create fraudulent accounts in bulk and then resell them to those who have already been banned on the platform or reside in places where the service is not supported.
-The intention behind the experiment was to better identify the accounts driving this activity and help keep users' accounts secure. The pieces of data collected as part of the test are listed below -
-- Device identifiers (Machine IDs, hardware serial numbers, and public keys from the computer's security chip)
-- Hardware information (Processor, memory, graphics card, and disk model)
-- System and security settings (Operating system version, disk encryption status, and antivirus status)
-- Network settings (Connection type, including flagging whether a VPN or proxy was in use)
-- Region settings (Time zone, language, and country)
-- Device setup (Whether the machine was accessed remotely or managed by an employer or school)
-- Specific tools (Whether certain programs were present, including tools used to disguise a device)
-The test code has been removed from the following versions of Claude Desktop -
-- Version 20.3155.2 on the "stable" release channel
-- Version 20.9373.0 or higher on the "latest" release channel
-- Version 19.39161.8 or higher on the "staggered" release channel
-Anthropic also said iOS and Android apps included code related to a similar test, which the company has now disabled to stop it from collecting further data. The captured data so far is also being deleted. The undocumented component will be removed from upcoming releases of the apps.
-The company's decision to halt the data collection comes after Chinese developer WildVariable01 disclosed the existence of an embedded module named Umber Finch in a post on X on December 27. "In offline testing of the Windows version, the module performed 153 system queries and generated a report containing 136 fields," WildVariable01 said.
-According to security researcher Patrick Wardle, the sophisticated device fingerprinting component also exists in the macOS version of Claude Desktop, with the payload collecting 37 pieces of data, such as macOS version, CPU model, RAM, system locale, time zone, system uptime in minutes, and whether hardware acceleration is off, among others.
-"So, would I classify Umber Finch as spyware in the traditional sense of the word? Based on what I could verify on macOS, I wouldn't," Wardle said.
-"If I were trying to ferret out account farms and the same public key kept showing up in reports from, say, a hundred different Claude accounts, I'd certainly take a closer look.</description>
-      <guid isPermaLink="false">https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html</guid>
-      <category>ft:ok</category>
-      <pubDate>Tue, 29 Dec 2026 16:11:45 +0000</pubDate>
-      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-    </item>
-    <item>
-      <title>QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough</title>
-      <link>https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html</link>
-      <description>Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them.
-The flaw can allow an attacker with admin rights inside a virtual machine to run code on the host machine itself. A reboot from inside the server does not count, and the provider says it will power-cycle any server that misses its deadline.
-The deadlines went out by email rather than in the public notice. In a notification a customer shared on a hosting forum, the cutoff was 06:00 CET this morning, and the affected servers show a "KVM Update" notice in the Server Control Panel until the restart is complete.
-The company will carry out the power cycle itself after the deadline, without further notice. The shared notification adds that it may intervene sooner if it detects signs of active exploitation.
-netcup's security notice, posted on Monday, describes the measure only as a security update and makes no mention of any attack or breach. At the time of writing, it still listed the work as in progress.
-The reason a reboot does not help is that the fix sits on the host, not inside the customer's system. Each virtual server runs as a QEMU process on the provider's hardware, and the process keeps using the old code until the server fully stops and restarts.
-"A reboot from within the operating system (e.g. using reboot) is not sufficient," says the notification shared on the customer forum.
-Proxmox, whose virtualization platform uses QEMU, told its users the same thing: running virtual machines keeps the old version until they are shut down and started again, or moved live to a host that already has the update.
-The flaw, tracked as CVE-2026-137688, is a use-after-free memory bug in vhost-net, QEMU's accelerated network path for virtual network cards. A guest with such a card can re-arm a network queue that QEMU has already freed, and the host kernel then writes data the attacker partly controls into memory the QEMU process no longer owns.
-Red Hat, which assigned the flaw a preliminary CVSS score of 8.2, said in its CVE advisory that "exploitation resulting in code execution in the QEMU host process has been demonstrated." The bug was reported privately on November 25 and made public last week.
-The attack needs admin rights inside the guest, and in hosting that is a low bar. A paying customer already has those rights inside a rented virtual server, while the provider keeps the host.
-The flaw was found by Özgün Kültekin of the security firm Wakefield, whose vulnerability report to the QEMU project describes full root on the host in lab tests: 22 of 22 runs on Proxmox VE 9.2, where QEMU runs as root without a seccomp sandbox, and repeated successes on Debian 13 and Ubuntu 26.04.
-On AlmaLinux 10.2 with SELinux enforcing, reaching host root also took a second flaw in the libvirt management layer, which the researcher says has been reported to that project separately. The exploit code is being withheld and offered privately to maintainers.
-Those results come from controlled tests, not observed attacks. Red Hat says that on its platform QEMU runs as an unprivileged user confined by SELinux, so a guest that escapes into the QEMU process gets only what that confinement allows.
-Patch Status
-Fixes exist for some platforms, and installing one is only half the job: each virtual machine must then be stopped and started on the new build. As of today, this is where the fixes stand:
-- Proxmox VE: Developers published a fixed pve-qemu-kvm package, version 11.1.3-5, across the platform's repositories the day after disclosure, according to their forum posts.</description>
-      <guid isPermaLink="false">https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html</guid>
-      <category>ft:ok</category>
-      <pubDate>Tue, 29 Dec 2026 16:07:53 +0000</pubDate>
       <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
     </item>
     <item>
@@ -2281,34 +2332,6 @@ Already a subscriber? Sign in</description>
       <category>ft:ok</category>
       <pubDate>Tue, 29 Dec 2026 13:54:34 +0000</pubDate>
       <source url="https://www.geopoliticalmonitor.com/feed/">Geopolitical Monitor</source>
-    </item>
-    <item>
-      <title>New "BunkerBuster" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules</title>
-      <link>https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html</link>
-      <description>A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday.
-The flaw, called BunkerBuster and tracked as CVE-2026-157642, needs its own fix, separate from an earlier IPv6 firewall bypass patched this month. The demonstration stopped at SSH's password prompt, and no attacks using the flaw have been reported.
-The kernel team named the fixed releases when it disclosed the issue last week. As of today, Ubuntu, Debian, Red Hat Enterprise Linux, and Amazon Linux have not shipped fixed kernels for their stable releases.
-Administrators who installed this month's kernel updates for the earlier flaw, CVE-2026-139281, are not covered against the new one. Each flaw has its own patch, and installing one does not fix the other.
-The bug entered the mainline kernel in version 3.13 in January 2014, and the vulnerable code was also carried into the older 3.10.23 and 3.12.4 releases. The kernel fix, based on a patch from Ikotas researcher Ryosuke Iwahashi, first appears in these releases:
-- 6.6 series: 6.6.166
-- 6.12 series: 6.12.123
-- 6.18 series: 6.18.69
-- 7.3 series: 7.3.10
-- 7.4 and later: included
-No fixed release is listed for the 5.10, 5.15, or 6.1 series. That does not mean those kernels are safe, and distributions can backport the fix to the versions they ship. The kernel team says the CVE record will be updated if fixes are backported.
-It also recommends updating to the latest stable kernel release rather than applying individual patches, because individual changes are never tested in isolation.
-Ubuntu rates the flaw Medium, and its status page lists the standard kernels for 24.04 LTS and newer as work in progress, with older LTS releases marked vulnerable and no fix version named. Cloud and other variant kernels are tracked separately on the same page, and many are still listed as vulnerable. Debian's security tracker shows the security kernels for Debian 12 and 13 as vulnerable.
-Red Hat marks RHEL 8, 9, and 10 kernels as affected, with no update yet. Its record rates the flaw Important with a preliminary CVSS score of 7.6 and describes possible instability or denial of service rather than a firewall bypass.
-Amazon Linux lists its fixes as pending on its advisory page. The flaw is not in CISA's Known Exploited Vulnerabilities catalog as of today.
-The earlier flaw is what makes the separate fix easy to miss. That bug had been in the kernel since 2006 and carries a 9.1 out of 10 score from Red Hat. It was disclosed on November 30, and The Hacker News covered the earlier bypass on December 3.
-The difference shows in Debian's package records. The security kernels for Debian 12 and 13, versions 6.1.195-1 and 6.12.122-1, are listed as fixed in the earlier entry and as vulnerable to BunkerBuster in the current one.
-The two bugs sit in the same reassembly code but fail differently. When a large IPv6 message arrives split into fragments, the kernel's connection tracking code puts the pieces back together before the firewall checks them. BunkerBuster makes the kernel record the wrong position for the part of the packet that names the destination port when other optional IPv6 headers come before the fragment data.
-The firewall can then check one port while the kernel delivers the traffic to another, so a packet aimed at a blocked service can match a rule that allows something else, Ikotas found in its research disclosure.
-In the company's video, a direct connection to TCP port 2222 on an Ubuntu 24.04 LTS server timed out because a firewall rule dropped traffic to that port. A second attempt, made through the flaw, returned the OpenSSH banner while the rule was still in place, and the researchers then signed in with a password as a regular user.</description>
-      <guid isPermaLink="false">https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html</guid>
-      <category>ft:ok</category>
-      <pubDate>Tue, 29 Dec 2026 12:46:39 +0000</pubDate>
-      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
     </item>
     <item>
       <title>Mexico Alone</title>
@@ -2676,35 +2699,6 @@ It is unclear whether this configuration of the X8 also has the option for an op
       <source url="https://www.twz.com/feed">TWZ</source>
     </item>
     <item>
-      <title>Polymarket bets placed before US strikes on Cuba, report says</title>
-      <link>https://www.defensenews.com/pentagon/2026/12/28/polymarket-bets-placed-before-us-strikes-on-cuba-report-says/</link>
-      <description>Scores of newly created accounts on Polymarket’s offshore prediction market platform made bets that appeared well-timed and lucrative ahead of U.S. military strikes on Cuba in the early hours of Monday, according to a report by an analytics firm.
-
-If substantiated, the report of potentially suspicious trades would add to a string of recent instances in which prediction-market users appeared to have bet on military secrets, raising concerns among critics that the industry could undermine national security.
-
-In a response to a request for comment, Polymarket did not directly address the specific trades identified by the analytics firm known as BETINT but said Polymarket complied with the law, and its markets offered accurate, timely information.
-
-“We are committed to working within the law, our geopolitical markets carry no fees, and restricting them does not stop conflicts or eliminate the economic volatility they cause,” a spokesman said.
-
-The Department of Defense said it does not comment on research conducted by outside organizations.
-
-According to BETINT, 61 newly created Polymarket accounts placed bets on a U.S. strike against Cuba, with many making their first and only wagers within an hour of creating their accounts.
-
-One account was created less than two hours before the strike and placed a single $1,127 bet just 70 minutes before U.S. President Donald Trump announced it.
-
-“In our approximation, the betting behavior analyzed in our investigation is consistent with trading on national security secrets and should be investigated to the fullest extent,” BETINT said in a blog post.
-
-The 61 accounts bet a total of about $17,000 on a U.S. attack on Cuba and stood to collect roughly $143,000 as of early Monday, according to BETINT. Many cashed out without waiting for Polymarket to settle the market, it said.
-
-A U.S. jury recently convicted special forces soldier Gannon van Dyke of wire fraud in connection with his Polymarket bets on the U.S. capture of Venezuelan leader Nicolas Maduro in January but acquitted Van Dyke of charges related to insider trading.
-
-Polymarket has cited its efforts to detect and deter insider trading and its cooperation with law enforcement and regulators, including referring suspicious accounts to the authorities. It also says it blocks Americans from accessing its unregulated, offshore platform where Monday’s bets were placed.</description>
-      <guid isPermaLink="false">https://www.defensenews.com/pentagon/2026/12/28/polymarket-bets-placed-before-us-strikes-on-cuba-report-says/</guid>
-      <category>ft:ok</category>
-      <pubDate>Mon, 28 Dec 2026 21:12:53 +0000</pubDate>
-      <source url="https://www.defensenews.com/arc/outboundfeeds/rss/">Defense News</source>
-    </item>
-    <item>
       <title>Pentagon offers $300K prize for interceptors to destroy jet-powered drones</title>
       <link>https://www.c4isrnet.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones/</link>
       <description>Jet-powered drones mate UAVs with turbojet engines, creating an air-defense horror: cheap attack drones that can be launched in masses, fast enough to evade interceptors designed to stop slower propeller-driven craft.
@@ -2855,24 +2849,6 @@ The regional reaction
       <category>ft:ok</category>
       <pubDate>Mon, 28 Dec 2026 18:31:55 +0000</pubDate>
       <source url="https://www.atlanticcouncil.org/feed/">Atlantic Council</source>
-    </item>
-    <item>
-      <title>Trump Has No Plan for Cuba</title>
-      <link>https://www.foreignaffairs.com/cuba/trump-has-no-plan-cuba-ricardo-zuniga</link>
-      <description>In the early hours of Monday, December 28, the United States launched airstrikes on Cuba, hitting a military facility and naval shipyard in the Port of Havana. U.S. President Donald Trump called the operation a “precision strike” meant to eliminate Cuba’s “offensive drone and missile program” and warned that a “much more powerful and severe attack” would follow if Havana retaliated. The strikes mark a dramatic escalation of the Trump administration’s pressure campaign against Havana, which until now had relied on a tightening fuel blockade, sanctions, and offers of safe exile to senior Cuban officials. U.S. officials have said no further strikes are planned, although Trump has not ruled them out.
-For insight into how the attack might change the trajectory of the long-running conflict between the two countries, Foreign Affairs turned to Ricardo Zuniga, a retired U.S. Foreign Service Officer who served on the National Security Council as President Barack Obama’s adviser for the Americas from 2012 to 2015. During that time, Zuniga participated in the Obama administration’s diplomatic opening to Cuba. He later served in senior Foreign Service roles in the first Trump administration and the Biden administration. Zuniga spoke with Executive Editor Justin Vogt on Monday morning.
-This morning, Trump described the weapons that U.S. forces targeted in this attack as posing “a direct threat to our homeland.” What is your assessment of that statement and similar ones that Secretary of State Marco Rubio and Secretary of Defense Pete Hegseth made?
-I think they would have to do a lot more explaining of those statements, because right now it looks like they took out some fairly aged first-generation drones and modified equipment from the 1960s and 1970s. So they would need to be able to make that case more thoroughly than they have so far.
-So if you discount that explanation, what do you think was the strategic purpose of the strike? What effect do you think the Trump administration hoped the attack would have?
-I don’t believe there was a strategic purpose. So the question you really need to ask is, “Why now?” And the answer, I think, is that this was really meant primarily to dominate the media environment and the media cycle ahead of the Democrats taking control of Congress next week, and to showcase where the White House is going to be active, which is in foreign policy and military policy, especially in Latin America.
-So whatever message was intended for the Cuban government, there was also some sort of message intended for a domestic American audience?
-I believe it was primarily so they could score a quick win for the Trump administration in the foreign policy realm with a relatively easy adversary. The Cubans really can’t shoot back, and that makes them a better target than Iran, for instance. I think what they really are hoping for is that the Cuban government will decide to surrender and simply hand over power to whomever the United States selects.
-A skeptical view of the last seven decades or so of American policy on Cuba might hold that, with the arguable exception of the Obama administration, what you just described in fact has been U.S. strategy the entire time: the means have been different—a blockade instead of military force—but the goal has been the same. So how profound a break does this attack represent?
-This is a very profound break. The standing policy of the United States really since the 1990s has been that we support change in Cuba, but it has to be the Cuban people who decide when and how that change happens. And we have consistently said the United States does not pose a military threat to Cuba as long as Cuba doesn’t threaten the United States. Plenty of administrations have believed that there was an intelligence threat from Cuba, but not a military one.</description>
-      <guid isPermaLink="false">https://www.foreignaffairs.com/cuba/trump-has-no-plan-cuba-ricardo-zuniga</guid>
-      <category>ft:ok</category>
-      <pubDate>Mon, 28 Dec 2026 17:05:00 +0000</pubDate>
-      <source url="https://www.foreignaffairs.com/rss.xml">FA RSS</source>
     </item>
     <item>
       <title>Google is putting crypto-cracking guardrails on Gemini</title>
@@ -3207,6 +3183,24 @@ As the US carried out airstrikes on Cuba, President Trump released a collection 
       <source url="https://www.twz.com/feed">TWZ</source>
     </item>
     <item>
+      <title>Trump Has No Plan for Cuba</title>
+      <link>https://www.foreignaffairs.com/cuba/trump-has-no-plan-cuba-ricardo-zuniga</link>
+      <description>In the early hours of Monday, December 28, the United States launched airstrikes on Cuba, hitting a military facility and naval shipyard in the Port of Havana. U.S. President Donald Trump called the operation a “precision strike” meant to eliminate Cuba’s “offensive drone and missile program” and warned that a “much more powerful and severe attack” would follow if Havana retaliated. The strikes mark a dramatic escalation of the Trump administration’s pressure campaign against Havana, which until now had relied on a tightening fuel blockade, sanctions, and offers of safe exile to senior Cuban officials. U.S. officials have said no further strikes are planned, although Trump has not ruled them out.
+For insight into how the attack might change the trajectory of the long-running conflict between the two countries, Foreign Affairs turned to Ricardo Zuniga, a retired U.S. Foreign Service Officer who served on the National Security Council as President Barack Obama’s adviser for the Americas from 2012 to 2015. During that time, Zuniga participated in the Obama administration’s diplomatic opening to Cuba. He later served in senior Foreign Service roles in the first Trump administration and the Biden administration. Zuniga spoke with Executive Editor Justin Vogt on Monday morning.
+This morning, Trump described the weapons that U.S. forces targeted in this attack as posing “a direct threat to our homeland.” What is your assessment of that statement and similar ones that Secretary of State Marco Rubio and Secretary of Defense Pete Hegseth made?
+I think they would have to do a lot more explaining of those statements, because right now it looks like they took out some fairly aged first-generation drones and modified equipment from the 1960s and 1970s. So they would need to be able to make that case more thoroughly than they have so far.
+So if you discount that explanation, what do you think was the strategic purpose of the strike? What effect do you think the Trump administration hoped the attack would have?
+I don’t believe there was a strategic purpose. So the question you really need to ask is, “Why now?” And the answer, I think, is that this was really meant primarily to dominate the media environment and the media cycle ahead of the Democrats taking control of Congress next week, and to showcase where the White House is going to be active, which is in foreign policy and military policy, especially in Latin America.
+So whatever message was intended for the Cuban government, there was also some sort of message intended for a domestic American audience?
+I believe it was primarily so they could score a quick win for the Trump administration in the foreign policy realm with a relatively easy adversary. The Cubans really can’t shoot back, and that makes them a better target than Iran, for instance. I think what they really are hoping for is that the Cuban government will decide to surrender and simply hand over power to whomever the United States selects.
+A skeptical view of the last seven decades or so of American policy on Cuba might hold that, with the arguable exception of the Obama administration, what you just described in fact has been U.S. strategy the entire time: the means have been different—a blockade instead of military force—but the goal has been the same. So how profound a break does this attack represent?
+This is a very profound break. The standing policy of the United States really since the 1990s has been that we support change in Cuba, but it has to be the Cuban people who decide when and how that change happens. And we have consistently said the United States does not pose a military threat to Cuba as long as Cuba doesn’t threaten the United States. Plenty of administrations have believed that there was an intelligence threat from Cuba, but not a military one.</description>
+      <guid isPermaLink="false">https://www.foreignaffairs.com/cuba/trump-has-no-plan-cuba-ricardo-zuniga</guid>
+      <category>ft:ok</category>
+      <pubDate>Mon, 28 Dec 2026 09:05:00 +0000</pubDate>
+      <source url="https://www.foreignaffairs.com/rss.xml">FA RSS</source>
+    </item>
+    <item>
       <title>America’s Untapped Advantage in Africa</title>
       <link>https://www.foreignaffairs.com/china/americas-untapped-advantage-africa</link>
       <description>To hear many tell it, China has won the race for Africa’s minerals. The logic is simple. For decades, African governments have urged the United States to see their countries as destinations for American capital instead of as charity cases. But although successive U.S. administrations professed an interest in expanding their commercial ties throughout the continent, they have made relatively pitiful investments. Beijing, meanwhile, has inked tens of billions of dollars’ worth of mining deals, building up what seems like an unassailable advantage.
@@ -3421,45 +3415,6 @@ Contact the author: Tyler@twz.com</description>
       <category>ft:ok</category>
       <pubDate>Fri, 25 Dec 2026 20:19:31 +0000</pubDate>
       <source url="https://www.twz.com/feed">TWZ</source>
-    </item>
-    <item>
-      <title>2026 in review: Business</title>
-      <link>https://www.defenseone.com/business/2026/12/2026-review-business/417989/</link>
-      <description>Here are some of the most compelling business stories of the past year. Find the rest of our “2026 in review” lists here: Policy | Tech | Army | Navy | Air Force | Marine Corps | Space Force | Defense Systems | Ideas | Threats
-The US space industry will suffer for Ukraine’s Starlink outage, experts say
-US allies aren’t happy: “We naturally insist that it works if we're paying for it."
-October 28, 2026 | Patrick Tucker
-‘We call the shots’: SpaceX can’t limit Pentagon’s service, Space Command nom says
-Lawmakers sought reassurances after Ukraine unexpectedly saw reduced satellite-communications service.
-December 10, 2026 | Drew F. Lawrence
-There’s no shortcut to replenish US munitions stockpiles
-Firms are pitching low-cost munitions and the Pentagon is making weapons deals. It won’t immediately fix the Iran-stockpile problem.
-August 21, 2026 | Thomas Novelly and Lauren C. Williams
-Trump lambastes defense CEOs over pay, stock buybacks
-The president also pushed for a $1.5-trillion defense budget.
-January 7, 2026 | Lauren C. Williams
-The Army didn’t want this striking rotorcraft, but could it be what NATO needs?
-Sikorsky showcased its dual-rotor Raider helicopter at the Farnborough airshow.
-July 28, 2026 | Lauren C. Williams
-The Army gave General Dynamics $533M to build an artillery plant that produced nothing
-Instead of making shells, the assembly robots kept failing in bizarre ways—and that's just for starters.
-August 15, 2026 | Jesse Coburn
-Tough choices, uncertainty, and scrutiny may lie ahead for defense contractors
-With a new Congress in 2027, companies could see more anti-corruption probes.
-November 8, 2026 | Lauren C. Williams
-Crowded field of robot-boat makers vies for Navy's attention
-Industry execs say service leaders are showing real interest—even if they’re not yet buying in bulk.
-February 12, 2026 | Lauren C. Williams
-Several trends are shifting defense tech toward Europe
-War, regulation, and distrust of the United States are tilting a big market homeward.
-February 25, 2026 | Patrick Tucker
-Navy shipbuilding stands to get $27 billion in funding in 2026
-Compromise spending bill reflects a $6.5 billion increase over the president’s budget request for shipbuilding—and corrects One Big Beautiful Bill accounting miscalculations.
-January 26, 2026 | Lauren C. Williams</description>
-      <guid isPermaLink="false">https://www.defenseone.com/business/2026/12/2026-review-business/417989/</guid>
-      <category>ft:ok</category>
-      <pubDate>Fri, 25 Dec 2026 11:00:00 +0000</pubDate>
-      <source url="https://www.defenseone.com/rss/all/">Defense One - All Content</source>
     </item>
     <item>
       <title>Wireshark's Distribution Feature, (Fri, Dec 25th)</title>
@@ -3843,38 +3798,6 @@ Parsing the HTML pages was also too slow to run regularly.</description>
       <category>ft:ok</category>
       <pubDate>Thu, 24 Dec 2026 08:00:08 +0000</pubDate>
       <source url="https://securelist.com/feed/">Securelist</source>
-    </item>
-    <item>
-      <title>2026 Wrapped: Unit 42 Insights Edition</title>
-      <link>https://unit42.paloaltonetworks.com/2026-insights-wrapped/</link>
-      <description>2026 was a defining year for cybersecurity. AI-driven operations accelerated, identity-based attacks intensified and threats expanded across multiple attack surfaces. Due to these trends, security teams faced an increasingly complex threat landscape and workload.
-Throughout the year, Unit 42 has observed these shifts. As we reflect on 2026 and look ahead to the coming year, we present the 2026 Insights Wrapped.
-Today we revisit some of the most impactful Insights blogs published by Unit 42 over the past year. The following five publications resonated with our audiences, and we’ll explore why. Each post offers different ways security teams can prepare for the new year ahead.
-The theme of the year was machine-speed intrusions. Our most popular discussions focused on AI, supply chain, identity and ransomware. Let’s now look at the top five posts that were most popular with our readers.
-Our readers jumped at the chance to read about a Unit 42 ransom investigation where an attacker, using frontier AI, breached an enterprise network in just 10 hours.
-The attacker did not rely on novel zero-day exploits or elite tradecraft. Instead, they used multiple agents to execute more than 50 MITRE ATT&amp;amp;CK techniques to drastically speed up the attack chain. The intrusion ultimately resulted in an 80-page technical report documenting dozens of security findings and evidence of exploitation across the victim’s environment.
-The investigation clearly outlines how attackers are using AI and, most crucially, how defenders can defend against these attacks’ speed. This defense includes employing automation, AI governance, behavioral loop detection and more.
-ARTEX attacks have been discussed at length in the security community, and it makes sense that an overview for defenders about this red-teaming tool would take the number 2 spot. ARTEX is an open-source, multi-agent AI penetration testing framework first released in mid-2026, and our Insights blog maps out the broader ecosystem it is a part of and how adversaries are co-opting them.
-These free, LLM-driven platforms significantly lower the technical barrier to entry. Attackers can use ARTEX to evaluate responses, adapt when something fails and keep pursuing their objective. They can target the identity workflows and APIs that organizations expose to the internet, and then use the associated credentials and trust relationships to reach the cloud.
-We outline this new ecosystem, and we lay out the implications for defenders to recognize and mitigate an AI-driven operator. ARTEX operators change the pace and persistence of their attacks, and our recommendations help analysts to speed up.
-Unit 42 got hands on with frontier AI models and then shared the findings. We examine how frontier AI models now have the ability to function as a full-spectrum security researcher with the model’s level of autonomous reasoning.
-This capability introduces new impacts to AI-enabled attack paths. It also compresses patching windows down to N-hours from N-days. While we understand this compression introduces a volatile period at present, we make it clear that it is just a transition period as defenders adapt to AI-enabled threats. We look to a future where AI models are used to identify and fix bugs faster than attackers can exploit them.
-Watch our consulting and threat intelligence SVP Sam Rubin and CISO Marc Benoit discuss frontier AI models and what teams can do now to avoid business disruption.
-The Gentlemen is a ransomware-as-a-service (RaaS) group that has expanded its operations throughout 2026. After transitioning to a RaaS model in September 2025, the group scaled rapidly by offering affiliates an unusually high 90% payout.
-The group’s custom tooling enables the actors to spread their encryptors across different infrastructure and operating systems.</description>
-      <guid isPermaLink="false">https://unit42.paloaltonetworks.com/2026-insights-wrapped/</guid>
-      <category>ft:ok</category>
-      <pubDate>Wed, 23 Dec 2026 23:00:36 +0000</pubDate>
-      <source url="https://unit42.paloaltonetworks.com/feed/">Unit 42</source>
-    </item>
-    <item>
-      <title>F5 Bets Agent Intent Will Become a Critical Security Control</title>
-      <link>https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control</link>
-      <description>While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.</description>
-      <guid isPermaLink="false">https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control</guid>
-      <category>ft:fail</category>
-      <pubDate>Wed, 23 Dec 2026 22:51:14 +0000</pubDate>
-      <source url="https://www.darkreading.com/rss.xml">darkreading</source>
     </item>
   </channel>
 </rss>
