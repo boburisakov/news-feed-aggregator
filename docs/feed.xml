@@ -7,7 +7,173 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 02:54:14 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 10:07:55 +0000</lastBuildDate>
+    <item>
+      <title>Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft</title>
+      <link>https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html</link>
+      <description>Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week.
+The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter.
+There is no evidence that the incident had any material impact, with no source code, customer or employee data, models, or model weights stolen or accessed in an unauthorized manner.
+In a post shared on X, Anthropic CEO Dario Amodei acknowledged the incident, adding the company is making "security its top priority in the new year."
+"We have avoided being compromised by this week's attacks, but who resists an attack and who falls prey to one can involve a lot of luck, and we know that our security needs to get much, much stronger in the near future," Amodei said.
+"I continue to believe that democracies must stay ahead of autocracies in AI development, but I agree with critics who say that having a lead is pointless if IP and models can simply be stolen. I believe the right response is to greatly ramp up our investment in security, even if it slows down model development."
+On Tuesday, Google said an unknown attacker on December 24 and 25 stole software code from two of Google's recently released AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, after breaching a testing environment using a flaw involving an employee credential. It's unclear if the same threat actor is behind the attacks on both Google and Anthropic.
+In a Form-8K filing with the U.S. Securities and Exchange Commission (SEC), the Alphabet-owned internet giant said it found "no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data."
+Google's disclosure also came two days after French AI company Mistral said it suffered a security incident that impacted a limited number of Vibe sandboxes in early November 2026, urging customers to revoke and replace any credentials or secrets that may have been stored in the affected sandboxes.</description>
+      <guid isPermaLink="false">https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Thu, 31 Dec 2026 08:51:31 +0000</pubDate>
+      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+    </item>
+    <item>
+      <title>CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut</title>
+      <link>https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html</link>
+      <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.
+The Trellix HX Console flaws added to the KEV catalog are listed below -
+- CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass by spoofing vulnerability that could allow an unauthenticated remote attacker to inject a crafted Host header to bypass authentication and gain access to protected information.
+- CVE-2026-107105 (CVSS score: 9.2) - An authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated remote attacker with network access to send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory.
+- CVE-2026-13403 (CVSS score: 10.0) - A server-side request forgery vulnerability in an unauthenticated PDF generation endpoint that could allow an unauthenticated remote attacker to supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution.
+According to CISA, CVE-2026-107101 can be chained with CVE-2026-107105 and CVE-2026-13403 to sidestep authentication and achieve execution of arbitrary code. Earlier this month, Trellix said the vulnerabilities have been exploited as zero-days in attacks targeting a "small number of HX customers."
+Also exploited in the wild is CVE-2026-149566 (CVSS score: 7.2), a case of authenticated command injection in the sendmail workflow of VMware vCenter that a malicious actor with network access and administrative privileges can exploit to run arbitrary commands on vCenter.
+Broadcom, which patched the flaws on December 17, 2026, credited Google Mandiant researchers Bryce Greathouse, Steve Rasch, Jayson Frost, and John Palmisano for discovering and reporting the flaw. There are currently no reports on how the vulnerability is being exploited, or who is behind the effort.
+Rounding off the list is a set of four vulnerabilities impacting PaperCut NG and MF -
+- CVE-2026-94182 (CVSS score: 9.3) - A weak authentication vulnerability in the Release Station XML-RPC functionality that could allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application features.
+- CVE-2026-160616 (CVSS score: 7.1) - An insufficient granularity of access control vulnerability in an external API that could allow an authenticated non-privileged attacker to modify restricted configuration and security settings.
+- CVE-2026-160618 (CVSS score: 5.9) - An external control of file name or path vulnerability that could allow a privileged attacker to write attacker-controlled content to locations writable by the Application Server account.
+- CVE-2026-160619 (CVSS score: 9.2) - A deserialization of untrusted data vulnerability that could allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code with Application Server privileges.
+It's worth noting that CVE-2026-160618 and CVE-2026-160619 affect only PaperCut MF instances. Patches for CVE-2026-94182 were released by PaperCut on December 10, 2026, and for the rest, this week, following an advance notice that it's aware of artificial intelligence (AI)-assisted attacks targeting exposed PaperCut NG/MF servers.
+"We're aware of a small number of attacks on servers accessible from the internet," PaperCut said, urging customers to apply the updates as soon as possible, or limit internet exposure where possible and reconnect only after the upgrade if public access is required.</description>
+      <guid isPermaLink="false">https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Thu, 31 Dec 2026 08:48:35 +0000</pubDate>
+      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+    </item>
+    <item>
+      <title>Ukraine, Russia Continue POW Exchange As New Cease-Fire Takes Hold</title>
+      <link>https://www.rferl.org/a/ukraine-russia-prisoner-exchange-new-years-ceasefire-pows/33931190.html</link>
+      <description>Russia and Ukraine are expected to release an additional 350 prisoners of war each in the final stage of what is described as the largest prisoner exchange of the nearly five-year war, as a New Year's cease-fire appears to be holding.
+Ukrainian President Volodymyr Zelenskyy confirmed on December 30 that 350 Ukrainian servicemen had returned from Russian captivity, while Russia's Defense Ministry said an equal number of Russian prisoners had been released.
+Another 350 prisoners from each side are expected to be released on December 31, completing the current phase of the exchange.
+The latest handover is set to take place at the Ukrainian-Belarusian border, where Belarusian state-run news agency BelTA earlier reported the arrival of buses carrying Ukrainian and Russian prisoners of war at the Novaya Huta border crossing.
+Ukraine and Russia have also agreed to conduct another prisoner exchange, involving 500 people from each side, around January 7, according to Kyrylo Budanov, the head of Zelenskyy's office, and David Arakhamia, the head of the ruling Servant of the People parliamentary faction.
+Both officials were part of the Ukrainian delegation that observed the prisoner exchange on December 30 and spoke to reporters afterward.
+Meanwhile, Iryna Vereshchuk, the deputy head of Zelenskyy's office, said Russia had confirmed that it was holding 178 Ukrainian civilian women. Kyiv has proposed prioritizing their release in future exchanges.
+New Year's Cease-Fire Holds
+The latest cease-fire between Russia and Ukraine appears to be holding, with no overnight air raid alerts or reports of frontline clashes across Ukraine.
+Ukraine's Defense Ministry said the second stage of the Christmas and New Year cease-fire had begun. It is scheduled to last from 11:01 p.m. Kyiv time on December 30 to 11:01 p.m. on January 1.
+Russia's Defense Ministry stated that its military command had ordered a complete cease-fire along the entire front line and a halt to artillery, missile, air, long-range precision-weapon, and drone strikes across Ukraine.
+US European Command also confirmed that the cease-fire had begun, saying it was continuing "to facilitate a monitoring mechanism...to ensure communication and transparency between the parties."
+Ahead of the prisoner swap, Moscow launched a fresh wave of attacks on Ukraine, leaving many parts of the country without power.
+Russian authorities blamed Kyiv for a December 30 drone attack in Russia's western Kursk region, which borders northeastern Ukraine, that killed 19 people and injured 40 others, according to regional Governor Aleksandr Khinshtein.
+The agreed 48-hour pause in fighting is the second of three planned Christmas and New Year's cease-fires.
+While the December 24-25 cease-fire largely held, both Kyiv and Moscow accused each other of continuing attacks on the second day of the truce.
+US President Donald Trump said he expected both sides "to fully honor their agreed commitments," adding that "the Christmas cease-fire was another very positive step."
+A third 48-hour cease-fire has been agreed for January 6-7 to coincide with Orthodox Christmas.
+The Kremlin has rejected proposals from Kyiv and calls by the European Union for a lasting cease-fire, showing no signs of abandoning its maximalist demands for territorial and political concessions from Ukraine.
+Meanwhile, Lieutenant General Mykhailo Drapatiy, Ukrainian commander-in-chief, said in his New Year's address that Ukraine liberated more territory in 2026 than in the previous three years combined.
+He added that Ukrainian forces struck Russian military and industrial targets deep inside Russia, disrupting nearly half of the country's oil refining capacity.
+Drapatiy warned that, having failed to defeat Ukraine's military, Russia would increasingly target civilians, infrastructure, and essential services over the winter.</description>
+      <guid isPermaLink="false">https://www.rferl.org/a/ukraine-russia-prisoner-exchange-new-years-ceasefire-pows/33931190.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Thu, 31 Dec 2026 08:46:40 +0000</pubDate>
+      <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
+    </item>
+    <item>
+      <title>Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices</title>
+      <link>https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html</link>
+      <description>Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer.
+To that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519MLKEM768, which pairs classical X25519 with NIST's ML-KEM-768, as the preferred TLS 1.3 key exchange mechanism on supported Android 12 and higher devices through January 2027.
+In scenarios where the hybrid mechanism cannot be negotiated, Android will fallback to traditional algorithms in the following order -
+- P-384
+- X25519
+- P-256
+"Enabling hybrid key exchange (X25519MLKEM768) helps protect confidentiality, while adding ML-DSA support prepares Android for quantum-resistant authentication," Bram Bonné, Sebastian Poreba, and Shuaibo Huang from the Android team said.
+"Android will also fall back to stronger classical policies, preferring P-384 and distrusting P-256 public CA roots and intermediates, as a safety net for servers that don't yet support post-quantum cryptography."
+Google also said it's phasing out trust in public P-256 Certificate Authority (CA) root and intermediate certificates using ECDSA P-256 shortly after Chrome's transition, which is scheduled to take effect on March 15, 2027.
+Furthermore, the Mountain View-based company said it intends to add support for private ML-DSA trust anchors in early 2027, and a post-quantum trust store based on Merkle Tree Certificates (MTCs) later in the year.
+The shift is in response to growing concerns that mathematical discoveries by U.S. frontier artificial intelligence (AI) labs could pose a risk to some traditional public key cryptography, prompting the U.S. and U.K. governments to advise organizations to migrate to post-quantum cryptography from the following algorithms on an accelerated timeline to secure against harvest-now, decrypt-later (HNDL) attacks -
+- DSA (Digital Signature Algorithm)
+- Deprecated Diffie-Hellman groups (such as IKE groups 22, 23 and 24)
+- Elliptic Curve Pairing-based cryptography
+- Cryptography based on Prime Field Elliptic Curves other than P-384 or P-521 (such as EC DH P-256, EC DSA P-256, or Ed25519)
+"Of the above, DSA, the deprecated Diffie-Hellman groups, and pairing-based cryptography are the most vulnerable and should be mitigated immediately by configuring or updating to approved cryptography, implementing other compensating controls which eliminate exposure to adversary attack, and/or adding layers of protection until full configuration or updates can be implemented," U.S. federal agencies said.
+"High-value assets and related systems should be prioritized over other assets, assuming algorithms and exposure are the same. Along with algorithm brittleness and system value, prioritization should account for confidentiality risks to long-term sensitive data, keys underpinning trust infrastructure and authentication, exposure to adversarial attack."
+Google is urging app developers to prepare for the transition by -
+- Verifying that their servers, CDNs, load balancers, and TLS-terminating endpoints are RFC 9846 (TLS 1.3) compliant and correctly handle multi-packet TLS ClientHello messages.
+- Checking whether the servers and firewalls correctly support changing key exchange groups and signature algorithms.</description>
+      <guid isPermaLink="false">https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Thu, 31 Dec 2026 08:34:19 +0000</pubDate>
+      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+    </item>
+    <item>
+      <title>Vim flaw lets a crafted text file run commands when opened</title>
+      <link>https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/</link>
+      <description>A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files.
+The editor’s strict modeline protection, which is enabled by default for non-root users, does not prevent exploitation.
+Tracked as CVE-2026-160591, the vulnerability received a high severity score of 8.5 and affects all Vim for terminal versions before 9.2.1608, released on December 27. The graphical version of Vim is not affected.
+According to the Vim maintainers' advisory, attacker-supplied commands execute with the privileges of the user who opens the crafted file.
+No attacks have been publicly reported, but proof-of-concept (PoC) exploits have already been published.
+Turning a file into commands
+The vulnerability stems from Vim's modeline functionality, a feature that lets users define editor settings directly within text files. The modelinestrict setting restricts them to a list of approved options.
+Insufficient validation of terminal key-code options enables attackers to bypass existing security restrictions, including those enforced by the modelinestrict setting.
+By manipulating how Vim interprets automatic terminal responses, a maliciously crafted file can trigger unintended command execution without requiring additional keystrokes or displaying a security warning.
+The flaw also impacts Vim's sandbox restrictions, potentially exposing additional attack surfaces.
+PoC exploit available
+A publicly available proof-of-concept (PoC) exploit demonstrated that the CVE-2026-160591 vulnerability could be triggered on macOS 15.8.3 running Vim 9.1.1752.
+The researcher showed that opening a specially crafted text file in the terminal-based editor allowed executing commands without any additional user input.
+The test used a pseudo-terminal to simulate automatic terminal responses. Using the same file against a patched Vim 9.2.1608 build confirmed that the vulnerability was no longer present.
+Depending on the target user's privileges, successful exploitation could allow an attacker to access sensitive information, modify files, install malicious software, or compromise development environments.
+The Vim development team addressed the vulnerability by preventing terminal key-code modifications through modelines and sandboxed contexts.
+Users and system administrators are strongly advised to upgrade to Vim 9.2.1608 or later, or install a distribution-provided version containing the security fix.
+Organizations should also be cautious when handling untrusted text files, third-party source code repositories, and associated tags files.
+On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
+Bring your questions and get candid insights!
+Register and ask your question</description>
+      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/</guid>
+      <category>ft:ok</category>
+      <pubDate>Thu, 31 Dec 2026 08:15:23 +0000</pubDate>
+      <source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
+    </item>
+    <item>
+      <title>US Strikes Could Push Cuba Closer To Russia, China, Democratic Congressman Ivey Warns</title>
+      <link>https://www.rferl.org/a/us-strikes-cuba-havana-russia-china/33931178.html</link>
+      <description>WASHINGTON -- US President Donald Trump has formally notified Congress about US strikes on Cuban facilities, describing the operation as limited and measured and saying it was designed to minimize civilian casualties.
+But Democratic Representative Glenn Ivey of Maryland says the administration has failed to provide evidence that Cuba posed a threat to the United States.
+In an interview with RFE/RL on December 30, Ivey warned that the strikes could push Havana closer to Russia and China, undermine prospects for a negotiated political transition, and weaken US interests.
+The interview has been edited for length and clarity.
+RFE/RL: Now that President Trump has notified Congress of US strikes on Cuban facilities, what are Democrats' main concerns? Has the administration made its case for military action?
+Glenn Ivey: The notification came too little, too late. The War Powers Act speaks not of notification but of consultation. We're supposed to be figuring this out together as a co-equal branch of government before these military actions take place.
+Second, there's no case that [Trump] has made to justify what they've done. These drones they've shown in photos look like something you could get out of RadioShack [Editor's note: RadioShack was an American electronics retailer.]
+I saw people yesterday talking about how you could get some of that equipment online for $30 or $40. To pretend those are going to pose a threat to the United States is ridiculous. It's not even clear they had the capability to travel the 90 miles to South Florida, carry a payload capable of causing significant damage, or navigate using anything beyond GPS, which we have countermeasures to address.
+And if this was such a major threat, why was the president hosting the G20 summit with all these world leaders? Why didn't they move it somewhere else? The facts contradict the administration's claims, and they've done nothing to refute them. It's a dismal performance. The evidence looks more like another grift by the Trump administration.
+We've heard reports (from the newspaper USA Today) that they were trying to pressure Cuban leaders, military officials, and government officials to turn over billions of dollars' worth of state-owned assets so they could manage and auction them off.
+RFE/RL: US officials have questioned why Cuba would need drones if it did not intend to use them against the United States. Does their presence indicate a threat?
+Ivey: There are millions of drones available in the United States. Just because you have a drone doesn't mean you have the ability to launch a military strike against the US mainland, which is what they've alleged. They haven't backed that up with any facts. It's a silly argument. Frankly, they ought to be embarrassed that they're even proposing it and thinking it's going to fool the public.
+RFE/RL: The administration says it wants to roll back Russia's, China's, and Iran's presence in Cuba. How much of a threat do those countries pose from the island? Could military action weaken their influence or push Havana closer to them?
+Ivey: The military strike certainly would strengthen the relationship between Cuba, Russia, and China because they don't have anywhere else to turn. But the larger point is that [Trump] is attacking Cuba while taking [Chinese President] Xi [Jinping] to dinner, like, what, five times this year, and [Russian President Vladimir] Putin and he are like best friends from high school. It's silly to act like Cuba is this major threat while being pals with the leaders of countries that really do pose a threat to the United States.
+And if Cuba were going to get drones capable of attacking the United States, those could come from Trump's buddies in China, Russia, and maybe Iran. So, they need to get their priorities straight.</description>
+      <guid isPermaLink="false">https://www.rferl.org/a/us-strikes-cuba-havana-russia-china/33931178.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Thu, 31 Dec 2026 08:00:08 +0000</pubDate>
+      <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
+    </item>
+    <item>
+      <title>Imagining Other Russias</title>
+      <link>https://www.foreignaffairs.com/russia/imagining-other-russias</link>
+      <description>In capitals across Europe and North America, the main strategy for ending the war in Ukraine has been to try to increase the costs on Russia. This has included efforts to restrict Russia’s energy exports, impose sanctions to weaken its economy, and prevent many of its citizens from traveling abroad. The theory behind this approach is that additional pressure on Russian President Vladimir Putin would force him to recalculate and stop the invasion or, alternatively, that adding to the widespread suffering of ordinary Russians would encourage them to express their discontent and force Putin to change course.
+This strategy has not worked. No amount of pressure will make Putin back down from a war he considers existential. And although many Russian citizens are unhappy about the war, the dominant feelings among Russians are disaffection and powerlessness. Large swaths of the population are frustrated by the government’s strategy but see no better alternative or any hope that collective action could lead to policy change. Even many Russians who believe that the war in Ukraine is unjust and unwise still think it’s worth continuing because they fear that losing would be worse. From their point of view, it could spell national humiliation and financial ruin for Russia.
+Because the predominant feeling in Russia is one of disaffection about the possibility of political change, not just dissatisfaction with the concrete conditions of wartime life, a theory of change built on increasing Russian suffering is likely to fail. There is no clear path for turning rising costs or war-related grievances into a meaningful challenge to the Kremlin. A disaffected society is likely to respond to growing hardship with further withdrawal rather than transformative action.
+But a disaffected population is also a problem for Putin and an opportunity to change Russia’s trajectory. Politically withdrawn citizens are prone to reengaging quickly, and they could be willing to endorse a different foreign policy if it were seen as both attractive and attainable. Many parts of Russian society, especially those that are younger, poorer, or live far from the main urban centers, are particularly disaffected; reaching out to provide them with realistic and tangible alternatives—especially ones that make it clear that Russia will not be excommunicated and sidelined if it ends the war—can motivate them to actively seek a government that would pursue a different course. New sanctions and military support for Ukraine alone will not be enough to end Russia’s war in Ukraine. What is missing are efforts to connect with the country’s disaffected population and to offer its citizens credible ideas that would allow them to envision a new future.
+NOT A MONOLITH
+Putin strives to project the image that Russia is unified in its active and overwhelming support for his leadership. In December, in the annual “Direct Line” television question-and-answer session that he hosts, Putin spoke of the “solidarity and unity” of Russians and cited as evidence the country’s September parliamentary elections, in which Putin’s party won 349 of 450 seats. These elections, as well as polls that show majority support for the Russian president and his policies, are meant to project harmony and create an image of a popular leader.
+In fact, however, the reason these numbers are so high is that Russians have long been politically passive, cynical, and resentful. Most Russians abstain or withdraw from political participation. Opposition researchers have found that response rates for many telephone surveys since 2022 are under five percent, and turnout in September’s election was approximately 20 percentage points lower than official reports claimed.
+The country’s disaffection is visible even among those who agree to participate in surveys.</description>
+      <guid isPermaLink="false">https://www.foreignaffairs.com/russia/imagining-other-russias</guid>
+      <category>ft:ok</category>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 +0000</pubDate>
+      <source url="https://www.foreignaffairs.com/rss.xml">FA RSS</source>
+    </item>
     <item>
       <title>NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries</title>
       <link>https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html</link>
@@ -545,6 +711,45 @@ The Army previously cited 2030 for the M1E3’s operational capability. Whether 
       <category>ft:ok</category>
       <pubDate>Wed, 30 Dec 2026 18:49:25 +0000</pubDate>
       <source url="https://www.defensenews.com/arc/outboundfeeds/rss/">Defense News</source>
+    </item>
+    <item>
+      <title>Nuclear Power Alone Won’t Solve Taiwan’s Energy Security Woes</title>
+      <link>https://thediplomat.com/2026/12/nuclear-power-alone-wont-solve-taiwans-energy-security-woes/</link>
+      <description>On November 28, Taiwan held its fourth national referendum in eight years on nuclear energy, together with the local elections, making nuclear energy the most-voted-on policy topic in Taiwan’s history. The question was “Do you support the government’s use of nuclear power to revitalize the economy as a means of abolishing the ‘nuclear-free homeland’ energy policy?” The referendum passed with 7.43 million votes (61.99 percent) for and 4.56 million (38.01 percent) against. Support reached its highest level among the four nuclear energy referenda. In response, the government has proposed removing “nuclear-free homeland” clauses from the Basic Environmental Act and the Climate Change Response Act.
+What does the result mean for Taiwan’s energy system?
+The Political History of Taiwan’s Nuclear Energy
+Unlike neighboring countries, none of Taiwan’s nuclear facilities was built in the democratic era. Taiwan began construction of three nuclear power plants (NPPs) and the Lanyu low-level radioactive waste storage site in the 1970s, and began construction of the fourth NPP in the early 1980s. Meanwhile, Taiwan’s martial law, which had been in place since 1949, was lifted in 1987, meaning none of these facilities was built with people’s consultation or approval. This led to the later anti-nuclear movement.
+The genesis of the current ruling Democratic Progressive Party (DPP) is closely tied to the anti-nuclear movement. During the martial law era, the Kuomintang Party (KMT) was the only legal ruling party. Toward the end of the era, a series of political movements emerged, and the DPP was formed from them. Some DPP members were deeply involved in the anti-nuclear movement. It therefore includes a clause in its party platform stating that it “opposes any new nuclear generating facilities and actively develops alternative energy sources, in order to shut down the existing nuclear power plants within a timeframe.”
+Achieving a “nuclear-free homeland” was once a cross-party consensus. Since the late 1980s, anti-nuclear movement activists and the DPP have sought to halt construction of the fourth NPP, Lungmen NPP. After the DPP first ruled Taiwan in 2000, it included the “nuclear-free homeland” in the Basic Environmental Act (2002), but the construction continued. The turning point was Japan’s Fukushima Daiichi nuclear accident in 2011. After the accident, the KMT government also committed to a “nuclear-free homeland” and to retiring Chinshan NPP, Kuosheng NPP, and Maanshan NPP under license terms. In 2015, the KMT government further decided to mothball Lungmen NPP.
+However, the consensus was short-lived, and nuclear energy became one of Taiwan’s most politically contentious policy topics. Over the past decade, as the three NPPs’ 40-year license life approached their respective ends, political debates heated up.
+Since 2018, there have been four referenda on nuclear energy in eight years (see Table 1), a record no other policy topic has matched. The opposition KMT and another newer opposition party, the Taiwan People’s Party (TPP), were heavily involved in mobilizing political capital or proposing the referenda, and positioned themselves as the parties supporting nuclear energy against the ruling DPP’s “nuclear-free homeland” policy.
+How Important Is Nuclear Energy to Taiwan’s Power System?
+The political drama served to obscure one basic fact: Nuclear energy didn’t play a significant role in Taiwan’s power mix even before the reactors’ license life ended.
+When all six reactors in the three NPPs began operating in 1985, nuclear energy accounted for more than 50 percent of electricity generation. However, the decline was rapid: the share fell to about 30 percent in 1990 and below 20 percent by the 2000s.</description>
+      <guid isPermaLink="false">https://thediplomat.com/2026/12/nuclear-power-alone-wont-solve-taiwans-energy-security-woes/</guid>
+      <category>ft:ok</category>
+      <pubDate>Wed, 30 Dec 2026 18:48:00 +0000</pubDate>
+      <source url="https://thediplomat.com/feed/">The Diplomat</source>
+    </item>
+    <item>
+      <title>A Quiet Buddhist Ceremony Signals Restraint Before Mongolia’s Presidential Election</title>
+      <link>https://thediplomat.com/2026/12/a-quiet-buddhist-ceremony-signals-restraint-before-mongolias-presidential-election/</link>
+      <description>On December 29, 2026, an 11-year-old boy was enthroned as the 10th Jebtsundamba Khutuktu – the Bogd, head of Mongolian Buddhism – at Gandantegchinling Monastery in Ulaanbaatar. On the same day, Zhang Xumin, China’s 19th ambassador to Mongolia, arrived in the capital. With an extraordinary presidential election less than two months away, both sides kept their differences inside diplomatic channels.
+The main hall of the monastery was full of believers as the boy, given the monastic name Danzanjambalchoijivanchug, took the lion throne. Many Mongolian TV channels and news sites carried the ceremony live. No cabinet ministers or lawmakers were in the hall. Zhang, for his part, arrived in Ulaanbaatar with a brief statement on respecting each other’s core interests and major concerns.
+In Beijing, Foreign Ministry spokesperson Mao Ning spent most of her regular briefing on Cuba and the China-Cambodia-Thailand meeting in Guilin. On Mongolia, she said only that China had “noted [the] relevant development,” and urged Mongolia to “stand firmly against interference by external forces, the Dalai group in particular.” Mao did not mention the ceremony by name or announce any countermeasures.
+Also left unstated was the fact that the Dalai Lama had recognized the new Jebtsundamba Khutuktu as the Bogd.
+The first Bogd, Zanabazar, was enthroned in 1639. According to Montsame, Mongolia’s state news agency, the new Bogd is only the third Mongolian to hold the title since then. For a country between China and Russia, the continuity of the lineage is closely tied to national identity.
+Beijing’s concern is about who holds the authority to approve reincarnations. After the second Bogd died in 1757, the Qing Dynasty’s Qianlong emperor ended the practice of finding reincarnations among Khalkha noble families and moved the search to Tibet. After 1793, the Golden Urn procedure was added. China’s 2007 regulations on reincarnation also require state approval.
+The boy’s Mongolian heritage, his birth in the United States, and his recognition by the Dalai Lama all fall outside Beijing’s approval system for reincarnation. That’s a precedent Beijing will not want repeated in future high-level successions. The Bogd has no formal role in selecting the next Dalai Lama, but a senior lama growing up outside Beijing’s reach still carries symbolic weight as the Dalai Lama’s reincarnation process looms large.
+Beijing has long described the Dalai Lama as a political exile engaged in separatism, while his side denies seeking independence and advocates the “Middle Way.”
+The family, meanwhile, has tried to keep the boy, one of two twin brothers, out of public view. His father, Altannar Chinchuluun, teaches mathematics at the National University of Mongolia; his mother, Munkhnasan Narmandakh, heads MonPolymet Group, a mining and construction-materials company. Neither the family nor the monastery has said which of the twin brothers is the Bogd. The two study together, and public reports refer to him only as A. Altannar.
+At the ceremony, the boy congratulated the country on 115 years of independence and pledged to study for the sake of Buddhism and all living beings. His remarks steered clear of any political content.
+Neither capital had an interest in making the ceremony a cause for confrontation. From Beijing’s perspective, retaliation – such as closing a border crossing or otherwise applying open pressure on Mongolia – would likely inflame anti-China sentiment in Ulaanbaatar ahead of a pivotal presidential election. If the campaign tipped into anti-China populism, cross-border rail projects, mineral exports, and Beijing’s own image would all suffer, jeopardizing years of bilateral groundwork. Sticking to a rhetorical response and letting the new ambassador take up his post on schedule served both sides.
+The date of the enthronement was significant for reasons that had nothing to do with China.</description>
+      <guid isPermaLink="false">https://thediplomat.com/2026/12/a-quiet-buddhist-ceremony-signals-restraint-before-mongolias-presidential-election/</guid>
+      <category>ft:ok</category>
+      <pubDate>Wed, 30 Dec 2026 18:13:00 +0000</pubDate>
+      <source url="https://thediplomat.com/feed/">The Diplomat</source>
     </item>
     <item>
       <title>China poised to ‘overtake’ Russia in arms exports, as Moscow bleeds customers abroad: Pentagon</title>
@@ -1339,6 +1544,15 @@ Unlike India, BRICS’ other founding members were unequivocal in their condemna
       <source url="https://thediplomat.com/feed/">The Diplomat</source>
     </item>
     <item>
+      <title>Finland approves $85 radar deal after Russian missile airspace breach</title>
+      <link>https://www.army-technology.com/news/finland-drones-radar-acquisition/</link>
+      <description>Finland has authorised an approximately €80m ($85m) counter-drone radar procurement days after shooting down an armed Russian cruise missile that entered its airspace.</description>
+      <guid isPermaLink="false">https://www.army-technology.com/news/finland-drones-radar-acquisition/</guid>
+      <category>ft:fail</category>
+      <pubDate>Wed, 30 Dec 2026 09:22:34 +0000</pubDate>
+      <source url="https://www.army-technology.com/feed/">Army Technology</source>
+    </item>
+    <item>
       <title>Launch and funding uncertainty loom over new White House space security strategy</title>
       <link>https://www.defenseone.com/policy/2026/12/launch-and-funding-uncertainty-loom-over-new-white-house-space-security-strategy/418020/</link>
       <description>The strategy lays an aggressive U.S. stake in space.
@@ -1533,63 +1747,6 @@ The AL, on its part, should abandon its violent mobilization and acknowledge the
       <category>ft:ok</category>
       <pubDate>Wed, 30 Dec 2026 07:17:00 +0000</pubDate>
       <source url="https://thediplomat.com/feed/">The Diplomat</source>
-    </item>
-    <item>
-      <title>India and the World: How India Bounced Back in 2026</title>
-      <link>https://thediplomat.com/2026/12/india-and-the-world-how-india-bounced-back-in-2026/</link>
-      <description>India has managed to endure the tempestuous geopolitics of 2026 rather well. In some ways, India has done more than withstand the tumult of the past year; it has charted a path to ascendence, making use of its strengths and changing course when needed.
-This would not have necessarily been foreseen at the start of 2026 as India began the year dealing with an adverse foreign climate. Until February 2026, India faced a tariff rate of 50 percent from the United States. Soon afterward, on February 28, the U.S. and Israel attacked Iran. In addition to driving up prices in India, the resilience of the Iranian polity placed Indian diplomacy in a bind, as India had initially leaned toward Israel. Soon afterward, however, India confirmed that it continued to import oil from Iran, while also continuing to maintain warm ties with Israel.
-As 2026 progressed, the world’s economic and security stresses incentivized India to revive and deepen its foreign policy tradition of balancing and keeping lines of communication open with many countries, even those hostile to each other, as evidenced by the fact that India was able to host both President Masoud Pezeshkian of Iran and Crown Prince Khaled bin Mohamed bin Zayed Al Nahyan of Abu Dhabi at the 18th BRICS Summit in New Delhi on September 12-13.
-Indeed, this policy of multi-alignment — “seeking strong bilateral relationships with as many major powers in the international system as possible” — has proven to be extremely useful for India in particular. As the international system’s largest and most powerful nonaligned state, India can seriously impact the balance of power in the world by drawing closer to China and Russia on one hand or the United States on the other.
-One of the major factors contributing to India’s improved geopolitical standing in 2026 was a thaw in relations with China, enabling it to reduce its dependence on the U.S. This was to the advantage of both China and India, as they sought to navigate the volatility brought on by U.S. tariffs, military, and economic policies. Soon after the war in Iran began, India relaxed rules on March 10 to allow investment from countries it shared land borders with — widely understood to mean China, primarily — opening the door to cooperation in manufacturing and electronics. On August 1, overland trade between India and China through the Nathu La pass in Sikkim resumed. The next month, Chinese President Xi Jinping visited India for the first time in seven years, attending the BRICS summit and meeting Indian Prime Minister Narendra Modi.
-There are still many challenges for the China-India relationship to overcome. The border dispute remains unresolved and reports indicate that China is trying to thwart India’s manufacturing rise by withholding components and recalling engineers from factories. Nonetheless, both India and China seem to have concluded that there is more to be gained from inching toward cooperation over the alternative, and, as such, have begun to draw back from the precipice of increasing hostility, border clashes, and trade disputes.
-Because of its size, scale, demographics, and military potential, India cannot be ignored for too long. Consequently, relations between the U.S. and India began to improve by the second half of 2026. It would have been counterproductive for the U.S. to have permanently alienated India, incentivizing it to draw closer and closer to Russia and China. Of course, India itself, by virtue of its tradition of multi-alignment, seeks to maintain a balanced relationship between multiple partners, including the European Union, the United Kingdom, Japan, Iran, Israel, and the Gulf countries, among others.
-By weathering U.S. President Donald Trump’s policy changes without overreacting, Modi kept the door open for better relations with the U.S. once the pendulum swung back in the direction of normalization of relations. Between October 20-21, U.S.</description>
-      <guid isPermaLink="false">https://thediplomat.com/2026/12/india-and-the-world-how-india-bounced-back-in-2026/</guid>
-      <category>ft:ok</category>
-      <pubDate>Wed, 30 Dec 2026 07:10:00 +0000</pubDate>
-      <source url="https://thediplomat.com/feed/">The Diplomat</source>
-    </item>
-    <item>
-      <title>CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach</title>
-      <link>https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html</link>
-      <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.
-Details of the flaws are below -
-- CVE-2020-15175 (CVSS score: 7.4) - A files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint of Teclib GLPI that could allow an unauthenticated remote attacker to submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files, including logs and user sessions, and enabling theft of administrator session credentials. (Fixed in GLPI version 9.5.2 in October 2020)
-- CVE-2026-52728 (CVSS score: 8.9) - An improper control of generation of code vulnerability in pluginsGLPI genericobject plugin that could allow an authenticated user with permission to update genericobject object types to inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. (Fixed in genericobject version 2.14.15 in July 2026)
-- CVE-2026-149358 (CVSS score: 9.3) - A use of weak credentials vulnerability in CAREL boss supervisors that could allow a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account and obtain facilitate administrative access, expose supervision data, and allow changes to settings such as set points, schedules, and alarms, potentially disrupting refrigeration and HVAC supervision. (Fixed in Service Pack 1.15.0 or Service Pack 1.15.0 hotfix 20260501 in December 2026)
-- CVE-2026-161211 (CVSS score: 9.8) - An improper control of generation of code vulnerability in Validator Nu.Validator that could allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service and result in arbitrary command execution in the context of the user running the checker service. (Fixed in nu.validator:validator version 26.12.22 and vnu-jar version 26.12.22)
-CVE-2026-52728 and CVE-2026-46422 Can Be Chained
-It's currently not known how CVE-2020-15175 or CVE-2026-52728 are being exploited in the wild, or who is behind them. "The vulnerability has been observed chained with a separate authorization weakness to achieve unauthenticated remote code execution," CISA said about CVE-2026-52728.
-Security researcher Carlos Eduardo Zambelli Aloi, who is credited with discovering CVE-2026-52728 alongside Calil Khalil, said GLPI is "still widely used in Brazilian companies - particularly in IT and service desk operations," describing CVE-2026-52728 as an authenticated remote code execution in the genericobject plugin.
-"Any user with 'UPDATE' permissions for 'genericobject' types can inject arbitrary code by manipulating the type name within a PHP locale file generated by the plugin," Zambelli Aloi said in a LinkedIn post.
-What's more, the vulnerability can also be chained with another high-severity stored cross-site scripting (XSS) flaw in the "formcreator" plugin (CVE-2026-46422, CVSS score: 7.3) that could allow a user who can edit form metadata to stage JavaScript that executes in the browser session of users who open the wizard, including Self-Service users.
-"Individually, each vulnerability is significant. When chained together, however, they become something else entirely: the XSS executes within the session of whoever opens the wizard," the researcher said.
-"If that user happens to be a Super-Admin, the attacker inherits their session, gaining the privileges required to exploit the RCE vulnerability in the 'genericobject' plugin.</description>
-      <guid isPermaLink="false">https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html</guid>
-      <category>ft:ok</category>
-      <pubDate>Wed, 30 Dec 2026 05:18:45 +0000</pubDate>
-      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-    </item>
-    <item>
-      <title>Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials</title>
-      <link>https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html</link>
-      <description>An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week.
-The way in was a public demo of Apache Syncope, the foundation's own identity management software, and the intrusion was identified on December 8.
-The demo gave visitors administrator credentials for testing. A connector included by default in affected Syncope versions lets an administrator run commands on the server, a flaw now tracked as CVE-2026-149407.
-The foundation has taken the demo offline, closed the paths the intruder used, replaced credentials that may have been exposed, and contacted the projects and parties that need to take action.
-"We do not believe any ASF project's source code or releases were affected," the notice says. The security notice does not say whether any data was copied, whether any exposed credentials have been used elsewhere, or who was behind the access.
-The Syncope project rates the flaw important, and CISA-ADP scored it 7.2 on the CVSS scale in the NVD listing. That score assumes an attacker who already holds administrator access, which is what the demo handed out.
-Three release branches are affected, and the two older ones get no fixed release of their own, according to the project's security advisory.
-Installing the new version is not the last step. The project tells administrators to:
-- Upgrade to 4.1.5 or 4.2.0, released December 18 and available from the project's fixed releases page.
-- On every version, including after an upgrade, check that the ConnId CMD connector JAR is not in the configured bundles directory, and remove it if it is.
-- Restart all Syncope Core instances.
-- Review the other advisories fixed by the same releases, which close 24 flaws in all. Several need their own follow-up steps, according to the maintainers' combined announcement sent last week.</description>
-      <guid isPermaLink="false">https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html</guid>
-      <category>ft:ok</category>
-      <pubDate>Wed, 30 Dec 2026 02:38:42 +0000</pubDate>
-      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
     </item>
     <item>
       <title>Why One-Size-Fits-All AI Governance Fails in APAC</title>
@@ -1898,52 +2055,6 @@ Late in 2026, the Army awarded Lockheed Martin an Other Transaction Authority ag
       <source url="https://breakingdefense.com/feed/">Breaking Defense</source>
     </item>
     <item>
-      <title>What AI Competition? China and the US Are Running Different Races.</title>
-      <link>https://thediplomat.com/2026/12/what-ai-competition-china-and-the-us-are-running-different-races/</link>
-      <description>On December 19, Chinese Foreign Minister Wang Yi delivered a speech at the first plenary session of the Council of the World Artificial Intelligence Cooperation Organization in Shanghai. A key emphasis was the need to make artificial intelligence (AI) more accessible, especially for developing countries, and integrate AI into a wider range of economic activities. In an apparent illustration of contrasting priorities, the U.S. House of Representatives, just two days later, voted 331–0 to restrict Chinese AI companies’ access to advanced semiconductors, legislation that would, among other things, tighten controls on access to global computing infrastructure.
-Much of the international discourse surrounding these developments has assumed China and the United States are in direct competition over AI, with each striving to achieve the same goals such as enhancing computing power, improving large language model (LLM) performance, or being the first to achieve artificial general intelligence (AGI) or artificial superintelligence (ASI). What has often been missed is the fact that the AI companies in either country have usually been focusing on developing technologies for rather different purposes.
-In the United States, much of the development focus has indeed been on enhancing computing power and LLM performance, with a wide range of LLM-derived tools being designed to improve information management and worker productivity. One of the most obvious applications of this has been in software development, where companies like Microsoft, for example, have reported that the use of LLMs (Copilot, in this case) can allow engineers to complete programming tasks in less than half the time.
-Financial services is another area with high levels of U.S. LLM tool adoption, with Morgan Stanley, for example, working with OpenAI to develop an AI assistant that enables financial advisers to efficiently retrieve and sort information from the firm’s vast collection of internal documents. These customized corpus analysis tools are becoming increasingly common across industries, with Bloomberg, Century, and Pfizer all now having their own variants, allowing their employees to efficiently navigate large collections of written, numerical, and, more recently, graphical information.
-In healthcare, where many early applications of AI involved using non-LLM machine learning methods to interpret medical images and other diagnostic data, recent advances in U.S. LLMs have allowed for new tools that can convert doctor-patient conversations into organized clinical notes, resulting in substantial time savings. Along similar lines, a lot of development is currently ongoing in the area of automated customer service, with a wide range of chatbots being tested and deployed across virtually every industry to record, analyze, and respond to customer conversations.
-Together, these many LLM-based applications have helped attract a staggering $285.9 billion of private investment in U.S. AI companies in 2025, compared with only $12.4 billion in Chinese companies over the same period.
-Interestingly, investments in Chinese AI companies have generally been fueled by a very different set of applications, with a much greater emphasis on improving manufacturing and production efficiency. The apparel brand Bosideng, for example, reported using AI in clothing design to reduce sample garment production from 100 days to 27 and cut costs by 60 percent.</description>
-      <guid isPermaLink="false">https://thediplomat.com/2026/12/what-ai-competition-china-and-the-us-are-running-different-races/</guid>
-      <category>ft:ok</category>
-      <pubDate>Tue, 29 Dec 2026 19:40:00 +0000</pubDate>
-      <source url="https://thediplomat.com/feed/">The Diplomat</source>
-    </item>
-    <item>
-      <title>Hackers exploit critical RCE flaw in ByteDance AI agent</title>
-      <link>https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/</link>
-      <description>A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication.
-The flaw received the maximum severity score and was reported to the vendor in June by researchers at Pluto Security, who say it was fixed in the source code but not in the npm package.
-"ByteDance fixed the code on GitHub, never published that fix to npm, and then archived the project [on November 9]," the researchers warn.
-UI-TARS is ByteDance's open-source AI agent project designed to autonomously operate computers through graphical user interfaces (GUIs). It is a popular tool with 40,000 stars and over 4,000 forks on GitHub.
-CVE-2026-81735 affects MCP servers that inadvertently listen on all network interfaces when launched in HTTP mode.
-This happens despite documentation stating that the servers bind to localhost by default, researchers at Pluto Security say.
-Because the servers lack authentication, anyone who can reach them can execute arbitrary shell commands with the privileges of the user running the server.
-The filesystem server also permits unauthorized reading and writing of files within configured directories.
-ByteDance fixed the issue on July 1, and threat intelligence platform VulnCheck added CVE-2026-81735 to its Known Exploited Vulnerabilities (KEV) catalog on December 26, after detecting exploitation attempts targeting its canary network.
-The npm packages did not receive an update, and the current latest version, 1.2.4, is vulnerable to CVE-2026-81735.
-"On December 28, 2026, installing @latest still gave us the vulnerable code," Pluto Security says.
-On GitHub, the patched source code carries the same release number, 1.2.4, bound to create confusion about the version that includes the fix.
-The researchers also reported to ByteDance a second security problem, a DNS rebinding issue identified as GHSA-h392-jwjc-v348, that allows malicious webpages to execute commands on MCP servers listening on localhost due to missing Host header validation.
-Pluto says that the latest versions of Chrome and Firefox can block such attacks originating from public websites.
-However, an attack path remains through websites hosted on the same private network or malicious browser extensions with sufficient permissions.
-Pluto Security reported the vulnerabilities to the Chinese software vendor on June 8 and June 22, but states that ByteDance never responded.
-The researchers demonstrated an exploitation chain that used both flaws to move laterally from a compromised server to a developer’s laptop.
-As of December 28, this second flaw had not been addressed in either the GitHub source code or the npm packages.
-Since one critical UI-TARS flaw is actively exploited, with its fix never released to npm, and a second remains unpatched, developers are advised to switch the affected MCP servers to stdio mode, or remove or isolate them.
-Organizations should investigate potentially exposed systems for unauthorized activity and rotate accessible SSH keys, cloud credentials, and authentication tokens.
-On December 15th, join Eoin Hinchy, our co-founder and CEO; Martin Moroney, our Head of AI Transformation; and Christina Troy, our Sr. Manager, IT for an open conversation about what worked, what didn't, and what we learned along the way.
-Bring your questions and get candid insights!
-Register and ask your question</description>
-      <guid isPermaLink="false">https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/</guid>
-      <category>ft:ok</category>
-      <pubDate>Tue, 29 Dec 2026 19:17:32 +0000</pubDate>
-      <source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
-    </item>
-    <item>
       <title>How to Lose Latin America</title>
       <link>https://www.foreignaffairs.com/cuba/how-lose-latin-america</link>
       <description>It would be easy to conclude that the United States can attack Cuba and pay almost no price for it in Latin America. The government in Havana is weak and increasingly isolated in its own neighborhood. The U.S. capture of Venezuelan President Nicolás Maduro nearly a year ago deprived Cuba of its closest ally and main supplier of oil. Under U.S. pressure, Mexico then sharply reduced its oil shipments, and countries including Guatemala and Honduras ended the medical missions that had traditionally given Cuba influence in the region. U.S. President Donald Trump’s strikes on Havana early Monday morning could thus be seen as part of a broader, successful effort to consolidate U.S. dominance in the Western Hemisphere. Not only has Washington replaced a hostile Venezuelan president with a pliant one, but also most of Latin America’s elected governments are now right-wing, and many of their leaders are openly friendly to Trump.
@@ -2167,22 +2278,6 @@ Several people have asked about the possibility of inequities in execution techn
       <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
     </item>
     <item>
-      <title>Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack</title>
-      <link>https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html</link>
-      <description>Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code.
-The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environment hosting Gemini models.
-"The attacker exploited a vulnerability involving an employee credential to obtain copies of code from versions of two widely available AI models - Gemini 4 Hydrogen and Gemini 4 Carbon," Heather Adkins, vice president of security engineering at Google, and Chris Betz, chief information security officer at Google Cloud, said.
-The company said it has since blocked the attacker's access to the testing environment, adding there are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data. It did not disclose the precise nature of the flaw.
-Google also stressed that it found no evidence that the threat actor accessed other models, including its unreleased, next-generation offerings. The company is working with law enforcement to investigate the breach further.
-The incident, it added, is part of a broader number of attempts to access, distill, or exfiltrate code of artificial intelligence (AI) models from Google and other AI companies.
-Google said it makes use of automated detection, anti-distillation sampling, and rapid account enforcement, along with the layered controls of Google's Secure AI Framework (SAIF), to tackle these threats.
-"Countering fast-moving adversaries targeting leading AI companies requires collective defense," Adkins and Betz said. "We'll keep doing our part by sharing threat intelligence, coordinating with partners, restricting misuse, strengthening our defenses, and helping to raise the bar across the industry."</description>
-      <guid isPermaLink="false">https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html</guid>
-      <category>ft:ok</category>
-      <pubDate>Tue, 29 Dec 2026 16:11:48 +0000</pubDate>
-      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-    </item>
-    <item>
       <title>Hackers breached Citrix’s cloud service for managing work devices</title>
       <link>https://cyberscoop.com/citrix-endpoint-management-cloud-breach-cve-2026-90436-apache-axis/</link>
       <description>Citrix said an attacker broke into the production environment of its Endpoint Management cloud service and copied customer data, according to a breach notice posted Monday.
@@ -2349,15 +2444,6 @@ Washington defines border security more broadly than immigration, however. For d
       <source url="https://www.foreignaffairs.com/rss.xml">FA RSS</source>
     </item>
     <item>
-      <title>'I'm Afraid For My Mom And Dad': Children Face Russian Drone Threat In Kramatorsk</title>
-      <link>https://www.rferl.org/a/children-face-russian-drone-threat-in-kramatorsk/33929968.html</link>
-      <description>Russian drones and aerial bombs are devastating Kramatorsk in eastern Ukraine. Once home to nearly 150,000 people, the city now has around 7,000 residents. Police and volunteers risk their lives to evacuate those who remain, including children.</description>
-      <guid isPermaLink="false">https://www.rferl.org/a/children-face-russian-drone-threat-in-kramatorsk/33929968.html</guid>
-      <category>ft:fail</category>
-      <pubDate>Tue, 29 Dec 2026 12:04:13 +0000</pubDate>
-      <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
-    </item>
-    <item>
       <title>CISA Adds Four Known Exploited Vulnerabilities to Catalog</title>
       <link>https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog</link>
       <description>CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation.
@@ -2381,35 +2467,6 @@ Aware of an exploited vulnerability not currently listed in the KEV Catalog? Sub
       <category>ft:ok</category>
       <pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate>
       <source url="https://www.cisa.gov/cybersecurity-advisories/all.xml">All CISA Advisories</source>
-    </item>
-    <item>
-      <title>Central Asia Countries Court Global Powers As Citizens Struggle To Keep Warm</title>
-      <link>https://www.rferl.org/a/central-asia-energy-shortages-global-investment/33926549.html</link>
-      <description>Uzbekistan’s growing international profile stands in contrast to the economic hardships many of its citizens face at home.
-Throughout 2026, state television and social media feeds were saturated with images of President Shavkat Mirziyoev and his eldest daughter, Saida Mirziyoeva, courting global power brokers.
-In August, Mirziyoev met Chinese President Xi Jinping in Bishkek. In October, father and daughter hosted US Secretary of State Marco Rubio in Samarkand. In early December, Saida was received at the Kremlin by Russian President Vladimir Putin.
-Less than two weeks later, the pair rubbed shoulders with world leaders at the Miami G20 summit, including US President Donald Trump, French President Emmanuel Macron, and Italian Prime Minister Giorgia Meloni.
-The courtship extended beyond diplomacy.
-Corporate giants including BlackRock, JPMorgan, Google, Meta, Nvidia, Amazon, Boeing and Honeywell explored opportunities with Uzbek officials in energy, critical minerals, infrastructure, and technology.
-The message was clear: Uzbekistan had arrived on the global stage as a stable, reliable partner.
-But at home, chronic gas and electricity shortages have left millions struggling through a freezing winter.
-Methane filling stations, which supply fuel for roughly 74 percent of the country's passenger cars, remain closed or operate for just a few hours each day. Drivers spend nights in freezing lines, while switching to gasoline is prohibitively expensive: 95-octane fuel costs nearly twice as much per liter as regular gasoline in the United States.
-“Hundreds of thousands of men were feeding their families by using leased cars as taxis, avoiding the need to go abroad in search of work. But the closure of most methane stations has deprived them of their only lifeline,” said a Tashkent resident who asked not to be named.
-Families in apartment blocks without gas heating are resorting to coal and wood stoves, filling homes and neighborhoods with smoke.
-Economist Otabek Bakirov summed up the mood: “What's the plan? Get through the winter.”
-As Mirziyoev attended the G20 summit, anger spilled onto Uzbek social media.
-“Meanwhile, the president is enjoying himself as a guest in the US. Does he even care whether there's gas, electricity, or petrol, or whether the people are alive or dead?” one commenter wrote.
-Uzbek physician, children's charity leader, and blogger Muazzam Ibrohimova questioned official claims of prosperity.
-“Part of the population is living from one loan payment to the next, from one payday to the next,” she said. “Mothers are selling their homes to pay for their children's operations. Fathers are spending their lives working abroad to pay for their children's treatment. We post photographs of sick children on social media and beg people to donate even a thousand soms ($0.08). But step into certain circles, and you would think Uzbekistan had overtaken even Switzerland in economic prosperity!”
-Energy Giants Running On Empty
-Uzbekistan is hardly alone.
-Russia's war in Ukraine and tensions surrounding Iran have increased Central Asia's strategic importance as an alternative trade route between Asian manufacturing centers and European markets.
-The Middle Corridor, a network of rail and shipping routes linking China and Europe, is being expanded with international financial backing and promises to turn Central Asia into a vital link in global supply chains. But that ambition depends on reliable energy, something the region struggles to provide even to its own populations.
-Turkmenistan, home to the world's fourth-largest proven natural gas reserves, attracted renewed Western interest in 2026. The long-stalled Trans-Caspian gas pipeline, which could bring Turkmen gas to Europe via Azerbaijan and Turkey, returned to the diplomatic agenda.</description>
-      <guid isPermaLink="false">https://www.rferl.org/a/central-asia-energy-shortages-global-investment/33926549.html</guid>
-      <category>ft:ok</category>
-      <pubDate>Tue, 29 Dec 2026 11:49:01 +0000</pubDate>
-      <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
     </item>
     <item>
       <title>Scan or Attack? 51 ToolShell Requests Hit My Honeypot [Guest Diary], (Tue, Dec 29th)</title>
@@ -3647,157 +3704,6 @@ A formal consultation protocol should require significant departures from agreed
       <category>ft:ok</category>
       <pubDate>Thu, 24 Dec 2026 13:40:27 +0000</pubDate>
       <source url="https://www.geopoliticalmonitor.com/feed/">Geopolitical Monitor</source>
-    </item>
-    <item>
-      <title>All I Want for Christmas Is Fungible Counter Drone Systems</title>
-      <link>https://warontherocks.com/cogs-of-war/all-i-want-for-christmas-is-fungible-counter-drone-systems/</link>
-      <description>Join War on the Rocks and gain access to content trusted by policymakers, military leaders, and strategic thinkers worldwide.
-As currently configured, the U.S. military would waste a $12 million dollar interceptor once the North American Aerospace Defense Command’s Santa Tracker configured Saint Nick was inbound with twelve reindeer showering one-way attack drones across the night sky.
-The reality of modern war is that precision mass is here and proliferated. Adversaries from Iran and its proxies to Russia, China, and North Korea can attack U.S. forces using swarms of unmanned systems, often intermixed with salvos of cruise and ballistic missiles to create multiple dilemmas.
-There is an emerging salvo regime that requires finding new ways of limiting the lower end of the cost curve: one-way attack drones. This structural trend has been unfolding over the last 10 years and is set to accelerate. From Azerbaijan’s 2020 pairing of loitering drones alongside unmanned reconnaissance strike aircraft and remotely piloted An-2 biplane decoys to rollback Armenian air defenses to Moscow’s mass production of Geran-5 one-way attack drones, the future is already here. Every day, the security zone in Ukraine sees a drone dual backed by artillery and glide bomb strikes that limit ground maneuver. Forward U.S. bases find it difficult to stop drone salvos that combine decoys, electronic attack, cyber operations, and space-based intelligence support.
-Despite accelerating efforts by groups like the Joint Interagency Task Force 401 and Project Agincourt, the U.S. military still lacks scalable, affordable counter-drone systems required to support a mobile defense in depth in modern war. Without a way to reduce the probability that mass salvos of one-way attack drones hit their target, the U.S. military will find its operational reach degraded and maneuver difficult at best.
-So, Santa, here is my wish list for the holidays: fungible counter drone systems. The central idea is that systems that can adopt multiple missions and be launched from multiple domains create optionality. When systems can be integrated into different missions, it gives commanders more ways to protect the force and hold the enemy at risk, lowering the marginal cost of reallocation by reducing switching and transaction costs. Thus, even when a system seems more expensive, it may actually produce more cost-effective results when considered against a range of missions. So, this Christmas put three things under the tree: drones that kill drones, cannons that kill drones, and cheap missiles that kill drones.
-This challenges the prevailing logic, which singularly focuses on low-cost systems often tied to tailored software stacks sold as the gateway to integrated network effects. To date, much of the interest in the counter-drone fight has been to gain an advantage in attritional exchanges through shifting the cost curve. Drones are cheap and plentiful, leading to mass salvos as the preferred pairing to disrupt enemy forces. As a result, the race is on to find low-cost interceptors and network entire drone formations together using proprietary software. For example, Perennial Autonomy, a company backed by ex-Google chief executive Eric Schmidt has a $500 million contract to adapt Merops interceptor drones it made in Ukraine for the Pentagon. The contract follows an earlier U.S. Army purchase of 13,000 Merops interceptors at $15,000 per unit in response to Iran’s use of Shahed one-way attack drones.
-Yet, factored in relation to fungibility, the real cost is higher when one factors in marginal switching and transaction costs. Switching costs are the time, money, and friction required to move a platform from one mission or vendor to another. Transaction costs are the overhead of contracting, integrating, and managing separate systems across the force.</description>
-      <guid isPermaLink="false">https://warontherocks.com/cogs-of-war/all-i-want-for-christmas-is-fungible-counter-drone-systems/</guid>
-      <category>ft:ok</category>
-      <pubDate>Thu, 24 Dec 2026 09:00:45 +0000</pubDate>
-      <source url="https://warontherocks.com/feed/">War on the Rocks</source>
-    </item>
-    <item>
-      <title>Russia’s Endless Conflict With the West</title>
-      <link>https://www.foreignaffairs.com/ukraine/russias-endless-conflict-west</link>
-      <description>Plenty of Russian elites privately want the war in Ukraine to end, and for good reason. It has siphoned off the government’s resources, leaving no money to invest in economic development. Without access to U.S. and European goods, Russia’s technological progress is stalling. The Federal Security Service, or FSB, has spent the last several years tightening its grip on society and intimidating elites. With the possible exception of North Korea, Russia has no real friends. Its relationship with China is deepening but fundamentally unequal, and even Iran, which has supplied Russia with drones, has avoided explicitly endorsing the invasion of Ukraine. The conflict with Ukraine, meanwhile, is escalating, raising the risk of a larger war with NATO.
-In theory, there is a settlement that could be acceptable for much of Russian society, many elites, and even a significant part of the Russian leadership. A cease-fire could freeze the fighting along the current contact line, as Ukraine has proposed. Russia could declare victory on the basis that Ukraine will never join NATO and that it has liberated the Donbas—most of it, at least.
-Yet there are fundamental problems with such a seemingly simple deal. Since the early 1990s, Russian decision-making has been influenced by a strong desire for geopolitical justice—that is, reversing the outcome of the Cold War, in particular the enlargement of NATO and the extension of its military infrastructure to Russia’s borders. Russian President Vladimir Putin has had the resources and political capacity to pursue these goals, and once he saw the opportunity he became particularly adamant about achieving them. But the thinking of significant parts of the Russian elite, too, is guided by a deeply rooted belief that Western countries, especially the United States, seek to eliminate Russia as a geopolitical power.
-Invading Ukraine was meant to coerce Western countries into renegotiating the post–Cold War European security architecture. But there is a widespread fear in Russia of a far worse outcome if Moscow were to end the war right now. Elites worry that after almost five years of bloody fighting and hundreds of thousands of deaths, Western countries would be eager to make Russia pay, in every sense of the word. Moscow would expect not only demands for reparations but also encroachments on its sovereignty: its right to make its own domestic and foreign policy decisions, manage its resources, and safeguard its interests. Such a result would be a humiliating defeat, not just for Putin but for the entire country.
-Making matters worse, the strategic concerns that drove Russia’s 2022 invasion have been heightened by the war. A cease-fire now would lead in time to a rearmed and hostile Ukraine dreaming of how to recover the territory Russia took. Many Russians also see NATO as having grown far more aggressive and ambitious now that the alliance includes Finland and Sweden, and European countries are remilitarizing to prepare for the possibility of a larger war. For Russia, this is a self-inflicted catastrophe. With no path to a settlement that would resolve both sides’ security concerns, Russia and Western countries are likely to be locked in a protracted conflict—whether hot, cold, or hybrid—for years to come.
-ALL IN THIS TOGETHER
-In Russia, this war is no longer Putin’s alone. Before 2022, only Putin and a very narrow circle of people around him could even imagine a full-scale attack on Ukraine, and no one foresaw how disruptive such a conflict would be to Russia’s relations with Western countries. But now, military leaders, the security establishment, bureaucrats, and state and private businesses have all become a part of this war.</description>
-      <guid isPermaLink="false">https://www.foreignaffairs.com/ukraine/russias-endless-conflict-west</guid>
-      <category>ft:ok</category>
-      <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
-      <source url="https://www.foreignaffairs.com/rss.xml">FA RSS</source>
-    </item>
-    <item>
-      <title>The Real Threat of Chinese Car Dominance</title>
-      <link>https://www.foreignaffairs.com/china/real-threat-chinese-car-dominance</link>
-      <description>Few Americans have noticed, but China now exports more cars than any other country by a wide margin. Over the last six years, Chinese companies have expanded their exports of electric and internal combustion vehicles more than tenfold, claiming market share from Latin America to Southeast Asia. China’s largest carmaker, BYD, boasts a stock market valuation worth as much as Ford and Volkswagen’s combined. China has also become the world’s second-largest source of car components, behind Germany, exporting $59 billion worth in 2025.
-This shift has been practically invisible in the United States because tariffs and regulations have kept Chinese cars off American roads. To many, this protectionist impulse is reminiscent of the 1980s, when American autoworkers smashed Japanese cars with sledgehammers to protest the toll of auto imports on domestic industry. But protecting U.S. factories and jobs is only part of the rationale for erecting barriers against Chinese cars and parts. Now, unlike 40 years ago, there are major security stakes, too.
-Cars no longer just move people around. They are semiautonomous robots with sensors, communication technology, and computing power. The newest vehicles gather and share vast quantities of data, and a small but rapidly growing share of cars are so advanced that they operate without a person in the driver’s seat. As firms across multiple sectors of the economy pursue similar autonomous capabilities, the auto industry leads the way. Because there are 290 million cars on American streets—far more than the nearly 400,000 industrial robots in American factories and the estimated 837,000 registered drones in American skies—the chips and sensors that enable autonomy on the road will be deployed in humanoid robots, autonomous mobile robots, and other emerging physical AI technologies. To a substantial degree, then, automotive policy is autonomy policy.
-This makes the debate over Chinese cars and car components much larger and more important than the standard battle lines over free trade and protectionism in the auto industry. Connected cars and concentrated supply chains present real vulnerabilities that affect the entire economy. Washington has already begun to shore up its defenses: this month, Congress passed the bipartisan Connected Vehicle Security Act, banning Chinese-origin connected cars and related hardware and software components from the U.S. market for 15 years. Blanket prohibitions may be an easy countermeasure, but they are not an efficient solution. U.S. policymakers must strike a balance between addressing novel security risks and preserving the benefits of international trade and competition. The future of physical AI hangs in the balance.
-ZERO TO SIXTY
-Until recently, Washington had little reason to worry about the security risks posed by auto supply chains. Cars were more mechanical than digital. Once a vehicle rolled off a dealer’s parking lot, the manufacturer knew hardly anything about its location, operation, or driver. Supply chains were also highly regionalized. U.S. car plants sourced parts mostly from North America, European plants sourced parts from Europe, and Japanese plants sourced parts from Japan.
-Even as cars’ information systems evolved and the parts trade went global, car production itself remained largely sequestered. As late as 2020, the auto industry was dominated by firms from the United States or allies such as Germany, Japan, and South Korea. China was still only a minor player in the auto trade, importing roughly as many cars as it exported, and most of the vehicles it produced were manufactured through joint ventures in which foreign firms pocketed much of the profit.
-China’s ascent as a car exporter was largely due to Beijing’s early bet on electric vehicles. Beginning around 2015, Beijing supported electric vehicle firms with protectionist state subsidies that locked out foreign battery providers.</description>
-      <guid isPermaLink="false">https://www.foreignaffairs.com/china/real-threat-chinese-car-dominance</guid>
-      <category>ft:ok</category>
-      <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
-      <source url="https://www.foreignaffairs.com/rss.xml">FA RSS</source>
-    </item>
-    <item>
-      <title>“NUTS!” — McAuliffe’s 1944 Christmas Letter</title>
-      <link>https://warontherocks.com/nuts-mcauliffes-1944-christmas-letter-7/</link>
-      <description>Join War on the Rocks and gain access to content trusted by policymakers, military leaders, and strategic thinkers worldwide.
-Editor’s Note: In honor of Christmas, we proudly publish the text of Brig. Gen. Anthony McAuliffe’s 1944 Christmas letter to the U.S. 101st Airborne Division at Bastogne. An image of the letter can be found here. Read the story behind this famous letter.
-MERRY CHRISTMAS
-HEADQUARTERS 101ST AIRBORNE DIVISION
-Office of the Division Commander
-24 December 1944
-What’s Merry about all this, you ask? We’re fighting — it’s cold, we aren’t home. All true but what has the proud Eagle Division accomplished with its worthy comrades the 10th Armored Division, the 705th Tank Destroyer Battalion and all the rest? Just this: We have stopped cold everything that has been thrown at us from the North, East, South and West. We have identifications from four German Panzer Divisions, two German Infantry Divisions and one German Parachute Division. These units, spearheading the last desperate German lunge, were headed straight west for key points when the Eagle Division was hurriedly ordered to stem the advance. How effectively this was done will be written in history; not alone in our Division’s glorious history but in World history. The Germans actually did surround us, their radios blared our doom. Their Commander demanded our surrender in the following imprudent arrogance:
-December 22nd 1944
-“To the U. S. A. Commander of the encircled town of Bastogne.
-The fortune of war is changing. This time the U. S. A. forces in and near Bastogne have been encircled by strong German armored units. More German armored units have crossed the river Ourthe near Ortheuville, have taken Marche and reached St. Hubert by passing through Hompres-Sibret-Tillet. Libramont is in German hands.
-There is only one possibility to save the encircled U. S. A. Troops from total annihilation: that is the honorable surrender of the encircled town. In order to think it over a term of two hours will be granted beginning with the presentation of this note.
-If this proposal should be rejected the German Artillery Corps and six heavy A. A. Battalions are ready to annihilate the U. S. A. Troops in and near Bastogne. The order for firing will be given immediately after this two hour’s term.
-All the serious civilian losses caused by this Artillery fire would not correspond with the well known American humanity.
-The German Commander”
-The German Commander received the following reply:
-22 December 1944
-“To the German Commander:
-N U T S !
-The American Commander”
-Allied Troops are counterattacking in force. We continue to hold Bastogne. By holding Bastogne we assure the success of the Allied Armies. We know that our Division Commander, General Taylor, will say: “Well Done!”
-We are giving our country and our loved ones at home a worthy Christmas present and being privileged to take part in this gallant feat of arms are truly making for ourselves a Merry Christmas.
-/s/ A. C. McAULIFFE
-/t/ McAULIFFE
-Commanding.
-Image: U.S. Army</description>
-      <guid isPermaLink="false">https://warontherocks.com/nuts-mcauliffes-1944-christmas-letter-7/</guid>
-      <category>ft:ok</category>
-      <pubDate>Thu, 24 Dec 2026 08:30:50 +0000</pubDate>
-      <source url="https://warontherocks.com/feed/">War on the Rocks</source>
-    </item>
-    <item>
-      <title>Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM</title>
-      <link>https://securelist.com/operation-system-vulnerability-management/122477/</link>
-      <description>In vulnerability management, you want the most complete software inventory you can get for the system. Different types of software, however, may call for different approaches to detection logic. In this article, we’ll focus on operating systems. The operating system is the foundation of a host’s software stack, so it’s the logical place to start.
-
-At first glance, finding vulnerabilities in an operating system and its components looks almost trivial. For each vulnerability (or group of vulnerabilities covered by a single advisory), you need to:
-
-Pull the vendor’s security advisory
-
-Identify the affected OS version
-
-Retrieve the version installed on the host
-
-Compare the two
-
-List the vulnerabilities that affect the software on the host
-
-In the case of Windows, this model nearly worked. But with minimal detection logic, we suddenly got a suspiciously huge number of identified vulnerabilities. On closer inspection, many turned out to be false positives, some came with no clear remediation guidance, and others had little to do with the host’s actual state. Clearly, just parsing advisories and comparing versions wasn’t enough.
-
-Detecting Windows vulnerabilities: a model that was almost simple
-
-To detect Windows vulnerabilities, we relied mainly on two data points:
-
-The product version
-
-The installed KB updates
-
-The base logic went like this: if a host ran an affected OS version and lacked at least one of the updates designed to fix the vulnerability, it was considered applicable. Our main data source was the Microsoft Security Response Center (MSRC).
-
-On paper, it all made sense. The advisory lists the product, the range of affected versions, and the update that fixes the issue. All that’s left is to collect data from the host and check it against the source. But even this fairly straightforward model soon revealed quirks we had to deal with separately.
-
-Where Windows keeps track of installed KB updates
-
-The first challenge was inventorying the updates installed on the system. As it turned out, Windows has no single location that holds a complete list of updates. Depending on the update type, installation method, and system state, the information could be stored in different places. We ended up pulling data on installed KB updates from just about everywhere we could:
-
-The registry
-
-The various sources WMI draws on, such as system APIs and third-party applications
-
-The local update database and connected servers, accessed through Windows Update API COM objects
-
-Event logs and ETL files
-
-Each source only gave part of the picture. Even after combining everything, we still couldn’t be sure we’d caught every update on the system. Nevertheless, the combined results were good enough for real-world detection.
-
-Tracking down update data gets to the heart of a major vulnerability management problem: even accurate vulnerability data is useless if your inventory doesn’t give you a precise enough picture of the system.
-
-A single KB isn’t enough
-
-Cumulative updates were the next hurdle. If a vendor advisory lists a specific KB as the fix, a system missing that KB isn’t necessarily vulnerable. A newer update can incorporate fixes from an earlier one. Therefore, a check like “The system must have KB1234567 installed” would be incorrect.
-
-The valid logic is closer to this:
-
-The system must have KB1234567 installed
-
-or any KB update that includes the fixes from KB1234567
-
-To make this work, you need to map each update’s chain of superseding and cumulative updates. We used the Microsoft Update Catalog to map the relationships between KB updates. But this data wasn’t perfect either:
-
-Some KB updates, such as KB5121576, had no description page.
-
-Some links to related updates were broken.
-
-Some pages lacked details needed for vulnerability checks, such as the software version that includes the update.
-
-Parsing the HTML pages was also too slow to run regularly.</description>
-      <guid isPermaLink="false">https://securelist.com/operation-system-vulnerability-management/122477/</guid>
-      <category>ft:ok</category>
-      <pubDate>Thu, 24 Dec 2026 08:00:08 +0000</pubDate>
-      <source url="https://securelist.com/feed/">Securelist</source>
     </item>
   </channel>
 </rss>
