@@ -7,7 +7,77 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 23:06:13 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 03:47:26 +0000</lastBuildDate>
+    <item>
+      <title>A Page in the History Book Kazakhstan Would Have Us Forget</title>
+      <link>https://thediplomat.com/2027/01/a-page-in-the-history-book-kazakhstan-would-have-us-forget/</link>
+      <description>When Kazakhstan’s President Kassym-Jomart Tokayev shook hands with U.S. President Donald Trump and other world leaders at the G20 summit in mid-December, the occasion marked another step toward his vision of Kazakhstan being viewed as a strong economic and diplomatic actor on the world stage.
+Kazakhstan’s reputation as a highly authoritarian state, with little tolerance for critical expression or political opposition, hardly factored in. And yet, we find ourselves marking the fifth anniversary of the time when the authorities violently quashed nationwide protests, leading to the killing of more than 230 people. The violence of that period has never been fully addressed, and government repression continues, with numerous critics behind bars.
+The government of Kazakhstan would prefer it if we forget what happened. But for the sake of the victims and their families, and because accountability is still needed, it is all the more critical for us to remember.
+In early January 2022, initially people took to the streets in western Kazakhstan to peacefully protest an increase in gas prices. Then in their wake, thousands came out across Kazakhstan to peacefully voice complaints about other socioeconomic and political issues.
+Protests escalated, and between January 4 and 6, Kazakh authorities violently quashed the protests in cities across the country, including Almaty and Shymkent. Human Rights Watch documented the government’s use of excessive force on at least four occasions during protests in Almaty, resulting in the deaths of at least 10 people. On January 7, Tokayev said he had issued an order to “shoot to kill without warning.” He asserted that “20,000 bandits” and “terrorists” had attacked Almaty, without providing evidence to substantiate that claim.
+In the end, a total of 238 people were killed and hundreds more were wounded over the course of these events – later dubbed “Bloody January,” or in Kazakh, “Qandy Qantar.”
+International human rights organizations and bodies, including Human Rights Watch, the U.N. High Commissioner for Human Rights, U.N. experts, and others condemned the violence and called on Kazakhstan to undertake an independent investigation into unlawful use of force and other human rights violations.
+Over the last last five years, rights groups have continued to urge Kazakhstan to commission an independent inquiry into the serious human rights violations that occurred.
+It was not just killings. Kazakh authorities detained thousands of people and almost immediately, detainees reported that while arbitrarily detained they were denied access to a lawyer, tortured, and ill-treated in custody. By official counts, at least six people died in custody.
+The government also interrupted or blocked internet access, violating people’s right to seek and provide information and disrupting their access to online services.
+Some police officers and others accused of torturing and ill-treating detainees were put on trial. But those trials were drawn out, continuing into 2025. Some officers were even convicted, but as rights groups noted, the final sentences were lenient.
+After its June 2025 review of Kazakhstan, the U.N. Human Rights Committee called on the government to conduct “prompt, thorough, effective, transparent and impartial investigations into all allegations of torture and ill-treatment, including those related to the January 2022 events.”
+The government has so far ignored all calls for an independent investigation. But it is not too late to act.
+Kazakhstan can mark this five-year anniversary of Qandy Qantar by commissioning an independent investigation into the serious violations that took place in 2022.</description>
+      <guid isPermaLink="false">https://thediplomat.com/2027/01/a-page-in-the-history-book-kazakhstan-would-have-us-forget/</guid>
+      <category>ft:ok</category>
+      <pubDate>Fri, 01 Jan 2027 03:47:23 +0000</pubDate>
+      <source url="https://thediplomat.com/feed/">The Diplomat</source>
+    </item>
+    <item>
+      <title>ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories</title>
+      <link>https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html</link>
+      <description>Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions.
+AI is making things messier in both directions. Researchers are finding bugs faster, criminals are handing more work to machines, and a few lines in an overlooked instruction file can become a security problem.
+Even people on hacking forums are having their private messages leaked. Nobody seems particularly good at keeping track of what they've put their trust in. That makes for some interesting reading this week.
+-
+$36 million crypto theft The Opentensor Foundation has disclosed that decentralized AI network Bittensor suffered a security incident when unknown threat actors exploited a flaw in RISC Zero (GHSA-2hwm-f3w3-mqh4), a third-party post-quantum migration library used to verify wallet ownership during migration, to take control of six Bittensor accounts and transfer approximately 229,000 TAO (worth about $36 million) out of five of them. Roughly 91,000 TAO has been recovered. "The attacker exploited a wallet migration feature introduced on December 10 that lets existing wallets transition to post-quantum keys," the foundation said. "RISC Zero disclosed the vulnerability and released a fix on December 15, but Bittensor's protocol developers had not yet applied it when the attack took place on December 30." According to Chainalysis, the Bittensor incident is linked to at least six recent DeFi hacks, including Neptune Finance, Kai Finance, and SynFutures, thanks to an operational error by the attacker, with Arisk also finding that funds from the Bittensor exploit flowed through a network of wallets linked to 19 incidents dating back to September 2026.
+-
+Malicious extensions target finances A multi-stage Windows-focused campaign has been observed using Microsoft impersonation and malicious browser extensions to target financial accounts. The attack campaign deploys a malicious browser extension to harvest sensitive data and perform unauthorized operations over WebSocket connections. Specifically, it installs an extension masquerading as a generic viewer alongside a remote access module. Throughout the attack, the threat actor makes use of spoofed Microsoft-branded components to appear legitimate and evade detection. "This campaign impersonates Microsoft software by using forged metadata, embedded comments, deceptive error messages, and common library names to reduce suspicion," Fortinet said. "It silently deploys a browser-based remote access module and a malicious extension to enable automated monitoring and remote control. The extension uses dynamic, server-supplied monitoring configurations to mirror legitimate site layouts and capture targeted data. Its dual-channel architecture supports C2 communication, monitoring, and data exfiltration over HTTP and WebSocket connections."
+-
+Unprecedented wave of bug fixes OpenSSH has released OpenSSH version 10.7 with an "unprecedented number of bug fixes," including some with security impact. "To put this in perspective, in the 2.5 months between openssh-10.6 and 10.7, more changes were committed than in the entirety of 2025," OpenSSH said. "This volume is due to reports from a large number of community members and to Anthropic's OSS scanner. This release also constitutes the OpenSSH project's initial response to the growing uncertainty about classical cryptography, especially Finite Field cryptography and Elliptic Curve cryptography in 256-bit prime fields. Our focus is to facilitate the move to post-quantum cryptography as quickly as possible, to prefer interim classical algorithms with increased security margin for cases where this is not immediately practical, and to accelerate deprecation of classical algorithms, starting with those with the least security margin.</description>
+      <guid isPermaLink="false">https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Fri, 01 Jan 2027 02:03:26 +0000</pubDate>
+      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
+    </item>
+    <item>
+      <title>Ukraine, Russia Allege Truce Violations As New Year Arrives In Region</title>
+      <link>https://www.rferl.org/a/ukraine-russia-holiday-ceasefire-violations-prisoner-exchange/33931418.html</link>
+      <description>KYIV -- As the calendar flipped into 2027 in the region and another prisoner of war exchange was completed, Ukraine and Russia both accused the other of multiple violations of the New Year's cease-fire, with Kyiv saying at least three people were killed in attacks since the 48-hour truce began.
+The General Staff of Ukraine's military said 3,940 Russian violations of the cease-fire were recorded -- most of them involving Russian drone strikes -- during the second of three planned holiday truces.
+"As a result of these violations of the cease-fire, three people were killed and 11 others were injured," it said late on December 31 without providing details.
+Meanwhile, Russia's Defense Ministry accused Ukraine of 420 violations, claiming 257 strikes by drones along with multiple artillery and mortar bombardments on its military positions.
+The reports could not immediately be verified and neither side commented on the other side's accusations.
+The US military's European Command also noted the cease-fire violations along with the lack of long-range strikes.
+"The New Year's Ceasefire between Russia and Ukraine remains in effect," it wrote on X.
+"While no long-range strikes were reported, periods of activity at the line of contact are being reported through the monitoring mechanism. We expect both parties to adhere to the Ceasefire."
+Truce To End Late On January 1
+Despite the reports, both sides appeared to refrain from long-range strikes during the first day of the 48-hour truce, set to last until 11:01 p.m. Ukraine time on January 1.
+A third 48-hour cease-fire has been agreed for January 6-7 to coincide with Orthodox Christmas.
+In the minutes following the expiration of the first Christmas pause, Moscow launched massive strikes on Kyiv and other Ukrainian cities, causing multiple casualties and prompting condemnation from many in the West.
+Both sides also accused the other of hundreds of truce violations during that two-day period, December 24-25, on the front lines, although both held off on or long-range strikes.
+During the latest truce, Ukraine and Russia also completed a two-day exchange involving 700 prisoners of war from each side, marking the final stage of what was described as the largest such swap of the nearly five-year war.
+Ukrainian President Volodymyr Zelenskyy confirmed on December 31 that another 350 Ukrainian soldiers had returned from Russian captivity, matching the number released the previous day.
+Russia's Defense Ministry likewise announced the return of 350 Russian prisoners, bringing the total exchanged on the second day to 700.
+Including the exchanges held on December 15-16, the two sides have now exchanged a total of 1,702 prisoners each during the holiday period.
+US peace negotiator Jared Kushner hailed the latest swap, saying that "one of the largest wartime prisoner exchanges in modern history is now complete."
+"We are already in discussions with all parties on additional exchanges, building on the success and goodwill these exchanges have generated," he wrote on X.
+Zelenskyy New Year's Message
+In his New Year's video address to the country, Zelenskyy hailed Ukrainians' efforts through 2026 in which he said they showed "real resistance, real strength."
+"We have changed a great deal, and for many in the world, Ukraine has truly become a phenomenon: Ukraine in wartime," Zelenskyy said in the video.
+Zelenskyy praised the technical accomplishments made by Ukraine -- including the drone technology that has surpassed that of many partner countries and which Kyiv has offered to provide to allies.</description>
+      <guid isPermaLink="false">https://www.rferl.org/a/ukraine-russia-holiday-ceasefire-violations-prisoner-exchange/33931418.html</guid>
+      <category>ft:ok</category>
+      <pubDate>Thu, 31 Dec 2026 23:24:39 +0000</pubDate>
+      <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
+    </item>
     <item>
       <title>The CIA’s Secretive Outback Spy Base Is Getting Bigger. Neither Government Will Say Why.</title>
       <link>https://sofrep.com/news/the-cias-secretive-outback-spy-base-is-getting-bigger-neither-government-will-say-why/</link>
@@ -60,7 +130,7 @@ Register and ask your question</description>
       <source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
     </item>
     <item>
-      <title>Trump Mulls New Iran Strikes While Pentagon Reworks Contingency Plans For A Retaliation From Cuba</title>
+      <title>Trump Mulls New Iran Strikes While Pentagon Reworks Contingency Plans For A Retaliation From Cuba (Updated)</title>
       <link>https://www.twz.com/news-features/trump-mulls-new-iran-strikes-while-pentagon-reworks-contingency-plans-for-a-retaliation-from-cuba</link>
       <description>As a tumultuous 2026 enters its last hours, President Donald Trump is reportedly considering a new wave of attacks on Iran, and U.S. aerial refueling tankers are headed back toward the Middle East. A senior IDF official told us Israel would almost certainly be involved. At the same time, Washington is still weighing how to respond if Cuba retaliates for Monday’s U.S. attack on Havana.
 
@@ -161,7 +231,7 @@ The Marine Corps now titles military occupational specialty 0372 Marine Raider, 
 Fitness Minimums Get You Assessed
 The SEAL Physical Screening Test gives candidates measurable entry standards. Meeting them establishes a baseline. It does not demonstrate that someone can keep contributing through a demanding training cycle.
 The Navy recruiting page publishes those scores. Candidates should verify current requirements with an authorized recruiter, especially medical eligibility and waiver questions.
-MARSOC’s A&amp;S Phase I uses a different assessment. Candidates are expected to score at least 235 on the initial Marine Corps Physical Fitness Test, and MARSOC encourages 260 or higher.</description>
+MARSOC’s A&amp;amp;S Phase I uses a different assessment. Candidates are expected to score at least 235 on the initial Marine Corps Physical Fitness Test, and MARSOC encourages 260 or higher.</description>
       <guid isPermaLink="false">https://sofrep.com/news/navy-seals-vs-marine-raiders-whats-the-difference/</guid>
       <category>ft:ok</category>
       <pubDate>Thu, 31 Dec 2026 20:00:00 +0000</pubDate>
@@ -341,6 +411,48 @@ Several European initiatives are underway to address those concerns, from a nati
       <category>ft:ok</category>
       <pubDate>Thu, 31 Dec 2026 17:45:10 +0000</pubDate>
       <source url="https://www.c4isrnet.com/arc/outboundfeeds/rss/">C4ISRNet</source>
+    </item>
+    <item>
+      <title>Don’t Be Fooled by Political Gridlock – Taiwanese Will Fight for Taiwan</title>
+      <link>https://thediplomat.com/2027/01/dont-be-fooled-by-political-gridlock-taiwanese-will-fight-for-taiwan/</link>
+      <description>2027 has been regarded as the start of a newly dangerous period for Taiwan, according to the then-commander of the U.S. Indo-Pacific Command (now back to its original name, U.S. Pacific Command), Admiral Philip Davidson. In open testimony before the U.S. Congress in 2021, Davidson said that China’s “ambitions” to seize control of Taiwan could “manifest during this decade, in fact in the next six years.”
+As threat perceptions rise, in Washington, doubts about Taiwan’s will to defend itself have become a fixture of the policy debate. In April 2026, Admiral Samuel Paparo, the current commander of the U.S. Pacific Command, told a Senate hearing that “we can’t want Taiwan’s defense more than they want it itself.”
+Events in Taipei have done little to quiet the skeptics. Since the opposition Kuomintang (KMT) and Taiwan People’s Party (TPP) gained a combined majority in the Legislative Yuan in 2024, the executive and the legislature have clashed repeatedly over defense, with opposition lawmakers cutting, freezing, or stalling budgets the government considers essential. From abroad, this legislative gridlock can look like Taiwanese society is divided over self-defense is worth the cost.
+Three years of survey data (2024-2026) from the Taiwan National Security Institute suggest a different picture.
+The nationally representative survey of roughly 1,070 adults in each year from 2024 to 2026 asked respondents how willing they would be to bear the risks of defending their homeland if Taiwan came under military attack. Across the three years, an average of 63.6 percent said they were willing, and nearly half (46.6 percent) chose “very willing.” Notably, the share edged up each year, from 60.7 percent in 2024 to 66.8 percent in 2026.
+That resolve is higher than support for a formal military alliance with the United States. Asked whether Taiwan should form a mutual-assistance military alliance with Washington, 59.4 percent agreed, a figure that barely moved over the period. Those who strongly favor an alliance (40.8 percent) are outnumbered by those who are very willing to defend Taiwan themselves (46.6 percent).
+Of course, this is not an either-or choice. Among respondents who back an Taiwan-U.S. alliance, 81.5 percent are willing to defend Taiwan. In other words, the Taiwanese who most want U.S. help are the same people most prepared to carry the burden themselves. That is the opposite of free-riding.
+That is not to say Taiwan’s politics pose no risk to its defense capabilities. President Lai Ching-te has pledged to raise defense spending from 3.32 percent of GDP in 2026 to 5 percent by 2030. But that pledge must pass through a legislature where the governing Democratic Progressive Party (DPP) lacks a majority, and the standoff between the parties makes its delivery uncertain.
+Allies are right to watch that fight closely. They should not, however, mistake debates in the Legislative Yuan for the mood of the country. The partisan divisions in the legislature are far sharper than those among voters.
+Unsurprisingly, DPP supporters are the most resolute: 88.1 percent say they are willing to defend Taiwan. But willingness extends well beyond the ruling party’s base. Among voters who identify with no party, 54.4 percent are willing to defend Taiwan. So are 47.5 percent of TPP supporters and 46.0 percent of KMT supporters, the very constituencies whose representatives have obstructed the defense budget.
+The survey responses from KMT supporters are especially telling. Only 36.2 percent of them back a military alliance with the United States, and nearly four in ten oppose one. Yet close to half say they would bear the risks of defending Taiwan themselves. Skepticism toward Washington, among these voters, is not the same as indifference to Taiwan’s fate. A party leadership that treats defense spending as a partisan bargaining chip is out of step with a substantial part of its own electorate.
+Party labels explain only part of the picture.</description>
+      <guid isPermaLink="false">https://thediplomat.com/2027/01/dont-be-fooled-by-political-gridlock-taiwanese-will-fight-for-taiwan/</guid>
+      <category>ft:ok</category>
+      <pubDate>Thu, 31 Dec 2026 17:45:00 +0000</pubDate>
+      <source url="https://thediplomat.com/feed/">The Diplomat</source>
+    </item>
+    <item>
+      <title>Deadly Avalanche Swallows an Entire Village in Indian Kashmir</title>
+      <link>https://thediplomat.com/2027/01/deadly-avalanche-swallows-an-entire-village-in-indian-kashmir/</link>
+      <description>A massive avalanche has buried Gund Gul Sheikh village in Gurez Valley in Indian-administered Jammu and Kashmir (J&amp;K), claiming dozens of lives.
+In a post on X, J&amp;K’s Chief Minister Omar Abdullah said that while the death toll caused by the avalanche in Gurez is yet to be established — rescue operations are still on — the number of fatalities in the disaster “will cross 60.”
+“It’s a major tragedy. The entire village has come under an avalanche; there is no information if anyone is alive,” Nazir Ahmad Khan, a J&amp;K legislator representing Gurez, told the NDTV channel.
+A picturesque valley along the Line of Control (LoC) between Indian- and Pakistani-administered Kashmir, Gurez is a popular tourist destination. Its remoteness and snowfall add to its allure.
+However, it is these very features of Gurez that have made the unfolding natural disaster there all the more tragic.
+At the best of times, connectivity is challenging. Gurez lies at an altitude of 2,440 meters in the Himalayas and is located about 125 km north of Srinagar, the capital of J&amp;K. Its only road link with the rest of Kashmir is through the Razdan Pass, over 3,000 meters above sea level.
+Gurez’s remoteness intensifies every winter, when heavy snowfall cuts it off for several months, forcing local residents to stock up on food and fuel ahead of winter.
+This winter has been particularly brutal; Kashmir is battling its worst winter storm in over half a century. Even before the avalanche, helicopters and personnel of the Indian Army, Air Force, and the National Disaster Response Force were already being pressed into service to rescue stranded tourists and locals in various parts of Kashmir. Gurez itself was slammed by multiple minor avalanches over the past week when news trickled in on December 30-31 about the tragedy at Gund Gul Sheikh village. A survivor trekked 3 kilometers to a place with mobile connectivity to call for help.
+The moving wall of snow that buried Gund Gul Sheikh happened two or three days earlier than was believed. The village had already been completely cut off from the rest of Kashmir a week earlier.
+Its remoteness and severe weather conditions are now hindering rescue operations. Inclement weather conditions are preventing helicopters from reaching the area. Officials fear that sending in choppers now will trigger further avalanches.
+Climate change and environmentally unfriendly development projects have left the Himalayas vulnerable to disaster, including earthquakes, avalanches, landslides, and floods, and Kashmir has suffered more than its fair share of such calamities. Avalanches are in fact rather routine in the valley.
+On February 18, 2005, a blizzard buried Waltengoo Nar, Pachgam, and Nigeenpora villages, claiming the lives of 175 people, including 73 children. On February 8, 2010, an avalanche slammed into the Indian Army’s High-Altitude Warfare School training area in Gulmarg, killing 17 army personnel and injuring another 17. Avalanches struck army installations in Sonamarg and Dawar on February 22, 2012, killing 11 soldiers. On February 3, 2016, an avalanche hit an Indian Army base in northern Siachen Glacier region, burying 10 soldiers under the snow. Multiple avalanches struck Gurez, killing 24 people, including 20 army personnel and four civilians in 2017.
+Across the LoC, Pakistan-administered Kashmir has suffered even more grievously due to earthquakes and avalanches. On October 8, 2005, a 7.6-magnitude earthquake with its epicenter in Pakistan-administered Kashmir killed an estimated 75,000 people, making it one of South Asia’s worst natural disasters. On April 7, 2012, an avalanche hit a Pakistan Army base in Gayari Sector, near the Siachen Glacier region, burying 140 soldiers and civilian contractors.
+Both sides of the LoC have thus suffered natural disasters.</description>
+      <guid isPermaLink="false">https://thediplomat.com/2027/01/deadly-avalanche-swallows-an-entire-village-in-indian-kashmir/</guid>
+      <category>ft:ok</category>
+      <pubDate>Thu, 31 Dec 2026 17:38:00 +0000</pubDate>
+      <source url="https://thediplomat.com/feed/">The Diplomat</source>
     </item>
     <item>
       <title>Watch: Green Beret Jim West vs. a Man With an 8-Inch Blade</title>
@@ -890,15 +1002,6 @@ On March 4, 2020, while the Supreme Court was hearing arguments in a case involv
       <source url="https://breakingdefense.com/feed/">Breaking Defense</source>
     </item>
     <item>
-      <title>The Good News: Cybersecurity's Bright Spots in 2026</title>
-      <link>https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026</link>
-      <description>Industry leaders highlight AI-driven patching gains, communitywide collaboration, and a heightened public security conversation as silver linings in a rocky year.</description>
-      <guid isPermaLink="false">https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026</guid>
-      <category>ft:fail</category>
-      <pubDate>Thu, 31 Dec 2026 14:00:00 +0000</pubDate>
-      <source url="https://www.darkreading.com/rss.xml">darkreading</source>
-    </item>
-    <item>
       <title>How to decide what to patch in a same-day exploitation era</title>
       <link>https://cyberscoop.com/how-to-prioritize-vulnerability-patching-same-day-exploitation-2027/</link>
       <description>The recent onslaught of attacks brought on by the NemesIIS vulnerability is a perfect example of the “Patch Tuesday, Exploit Wednesday” phenomenon that experts warned about earlier this year. The phrase is a succinct way to describe how AI has upended the way organizations guard their IT systems: exploitation now starts way before the patch cycles defenders organized their work around. Yet once reports showed attackers were using agentic offensive frameworks like ARTEX to target that particular Microsoft flaw, companies had a clear reason to move it to the front of the patch queue.
@@ -928,43 +1031,13 @@ What the industry is doing about it comes in two parts: deciding which flaws to 
       <source url="https://cyberscoop.com/feed/">CyberScoop</source>
     </item>
     <item>
-      <title>Is the China-US Trade War About to Restart?</title>
-      <link>https://thediplomat.com/2026/12/is-the-china-us-trade-war-about-to-restart/</link>
-      <description>A day after Washington announced a six-month extension of its trade truce with Beijing, U.S. President Donald Trump said he would sign a bill tightening restrictions on China’s access to advanced AI chips. Three days later, on December 27, Trump said he would let it become law without his signature.
-A senior U.S. official said that the trade truce with China did not cover export controls. The same official said Washington expected China to continue supplying the United States with critical minerals. China’s Foreign Ministry, however, described the legislation as a “serious departure” from the understandings reached by the two presidents.
-If Washington tightens controls on chip exports, why should it expect Beijing to keep rare earths flowing?
-From Washington’s perspective, the goal is to buy time. The United States needs a stable supply of Chinese rare earths while it develops alternative sources and rebuilds its domestic processing and manufacturing capabilities. In May 2025, after China imposed export controls, a shortage of rare earths forced Ford to suspend production of its Explorer SUV at its Chicago plant for a week.
-On chips, Washington wants to preserve its lead in AI. On December 21, the U.S. House of Representatives voted 331-0 to pass the Export Controls Modernization Act of 2026. The bill would press U.S. allies to tighten controls on sales of chipmaking equipment to China and on the servicing of equipment at certain Chinese chip plants.
-Washington wants to reduce its reliance on Chinese rare earth magnets while prolonging China’s reliance on foreign chip technology. Beijing, however, has little incentive to accommodate Washington’s preferred timetable.
-According to the International Energy Agency, China accounted for 94 percent of global production of sintered permanent magnets in 2024. However, Beijing must take care in using this leverage, as China has a commercial interest in preserving its reputation as a reliable supplier. Few things would do more for a new U.S. magnet producer seeking long-term orders than a Chinese export ban.
-China’s April 2025 controls required exporters to obtain licenses for selected rare earth products. An October 2025 rule called for case-by-case reviews of certain rare earth exports for use in making advanced chips and chipmaking equipment.
-Later that month, China and the U.S. reached a deal in Kuala Lumpur. Beijing agreed to suspend the October measures for a year. Washington agreed to suspend a rule extending U.S. export restrictions to certain subsidiaries of blacklisted firms. Export controls were always part of the trade truce.
-With the U.S. now tightening its restrictions on advanced AI chips, China’s Ministry of Commerce has warned of countermeasures. On December 23, it was reported that Beijing was considering tighter rare earth controls, potentially extending them to foreign-made chipmaking equipment containing Chinese rare earths. Beijing has yet to announce such a move.
-For now, China has more to gain by holding this option in reserve than by exercising it. Tracing the origin of rare earths through several tiers of suppliers would be difficult. Yet a Dutch or Japanese equipment maker could face U.S. penalties for servicing a Chinese factory without a required license and Chinese retaliation for refusing to do so. That gives suppliers an incentive to push back through their own governments.
-Suppose a shortage of Chinese magnets once again threatens U.S. car production. American manufacturers would press the White House for a deal. What could Trump offer if Beijing asked him to ease restrictions on the most advanced AI chips?
-If enacted, the bill would require the U.S. Department of Commerce to deny export licenses for certain advanced AI chips destined for China. It would also prevent the department from revising the relevant technical thresholds for at least 18 months.</description>
-      <guid isPermaLink="false">https://thediplomat.com/2026/12/is-the-china-us-trade-war-about-to-restart/</guid>
-      <category>ft:ok</category>
-      <pubDate>Thu, 31 Dec 2026 13:51:00 +0000</pubDate>
-      <source url="https://thediplomat.com/feed/">The Diplomat</source>
-    </item>
-    <item>
-      <title>Australia Wakes to Middle Power Potential</title>
-      <link>https://thediplomat.com/2026/12/australia-wakes-to-middle-power-potential/</link>
-      <description>Australia faces an increasingly difficult dilemma within its foreign policy. The central pillar of its security remains the alliance with the United States, yet the increasingly aggressive and unpredictable behavior of Washington is undermining many of the norms that Australia relies on, while also weakening domestic support for the alliance. This creates a problem that cannot be resolved by the government simply continuing to reaffirm the importance of the alliance.
-In an interview with the Australian Broadcasting Corporation (ABC) this week, Foreign Minister Penny Wong made the case that Australia needs to build a broader network of reliable partners that can advance international rules and address global challenges, even when the U.S. and China do not support those efforts.
-This reflects a growing emphasis from Canberra on middle-power diplomacy. This is the idea that middle powers – countries that may lack the military or economic weight of the superpowers to shape the international domain – can still band together to exercise considerable influence. Through greater coordination and the pooling of resources, middle powers can build coalitions which create enough weight to influence the behavior of larger powers.
-The idea is not to create a formal alliance against either the U.S. or China, but to find a way to defend middle powers’ interests in the face of the two superpowers, alongside Russia, which have become hostile to the system of institutions, rules, and restraints created following World War II.
-This concept is also built on a recognition that multilateral institutions like the United Nations cannot do what they were designed to do given the veto powers of the permanent five members of the Security Council. A concert of middle powers offers another path for making progress. Other countries can coordinate standards, develop common positions, and establish practical agreements without waiting for the approval of the superpowers. It can also lead on critical issues where the U.S. in particular is now indifferent.
-Wong pointed to artificial intelligence as an example. With little enthusiasm for regulation in Washington, she argued that countries should still work together to develop common standards and then build broader agreements around them. The objective is not necessarily to secure an international treaty, which may be unachievable in the current environment, but to establish expectations that countries and technology companies can be encouraged to observe.
-Wong also highlighted Australia’s work following the 2024 Israeli drone strike that killed Australian humanitarian worker Zomi Frankcom and other World Central Kitchen personnel. Australia helped bring together foreign ministers from every continent to develop a Declaration for the Protection of Humanitarian Personnel, which has since attracted the support of a majority of U.N. members. Wong argues that such agreements matter because they establish common expectations and create diplomatic and political pressure on countries that disregard them.
-For Australia, this creates more strategic options. Wong pointed to stronger relationships with Japan, South Korea, India, and the European Union, alongside Australia’s growing network of security agreements in the Pacific. Her argument was that Australia needs more pathways and more partners because these create more opportunities to advance its interests.
-Wong argued that Australia should work toward an Indo-Pacific in which no country becomes so dominant that it can determine the choices of others. This approach is not simply about preserving Australia’s own freedom of action, but also ensuring that Pacific and Southeast Asian countries have the space to make their own decisions, rather than being forced into the strategic preferences of larger powers.
-Wong’s position is that this is more than just an exercise in diplomatic diversification.</description>
-      <guid isPermaLink="false">https://thediplomat.com/2026/12/australia-wakes-to-middle-power-potential/</guid>
-      <category>ft:ok</category>
-      <pubDate>Thu, 31 Dec 2026 13:40:00 +0000</pubDate>
-      <source url="https://thediplomat.com/feed/">The Diplomat</source>
+      <title>The Good News: Cybersecurity's Bright Spots in 2026</title>
+      <link>https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026</link>
+      <description>Industry leaders highlight AI-driven patching gains, communitywide collaboration, and a heightened public security conversation as silver linings in a rocky year.</description>
+      <guid isPermaLink="false">https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026</guid>
+      <category>ft:fail</category>
+      <pubDate>Thu, 31 Dec 2026 14:00:00 +0000</pubDate>
+      <source url="https://www.darkreading.com/rss.xml">darkreading</source>
     </item>
     <item>
       <title>Kremlin-linked tech is Putin’s secret weapon in Russia’s shadow war</title>
@@ -984,19 +1057,6 @@ There are currently believed to be approximately 46,000 companies with some degr
       <category>ft:ok</category>
       <pubDate>Thu, 31 Dec 2026 13:28:46 +0000</pubDate>
       <source url="https://www.atlanticcouncil.org/feed/">Atlantic Council</source>
-    </item>
-    <item>
-      <title>Will 2027 Be the Year of Arms Control in Space?</title>
-      <link>https://thediplomat.com/2026/12/will-2027-be-the-year-of-arms-control-in-space/</link>
-      <description>2027 could be a busy year for arms control. While the disintegration of many of the norms and institutions associated with the liberal international order continued apace in 2026, the development of new technologies and the expansion of warfare into the space and cyber realms offered a new sense of urgency for establishing guardrails on militarized competition.
-Space offers perhaps the most important domain for regulation of arms production and deployment. The Russia-Ukraine and Iran-U.S. conflicts have both seen extensive use of space assets for purposes of communications, reconnaissance, and targeting. In both cases advantages in space have resulted in distinct, if not decisive, advantages on the battlefield. But at the same time, the prospect of military conflict in space threatens to create clouds of debris that could in turn threaten the long-term commercial use of space.
-The next session of the United Nations Institute for Disarmament Research’s (UNIDIR) Outer Space Security Conference, which has previously provided a platform for multilateral discussions of arms control in space, should happen in September 2027. But simply because something needs to happen does not mean that something will happen. Apart from the power differentials, there are significant and substantive policy differences between the major space powers. China and Russia (with some support from India) have favored hard, legally-binding bans on the deployment and use of weapons in space, while the United States and its allies (such that they remain) have favored looser, more normative approaches that take into account the fluidity of technological advancement.
-To be sure, there are some avenues of agreement. China and the United States are aligned on the importance of managing space debris, for example. And while the U.S. and China have different visions of Space Traffic Management (STM) the differences are not necessarily irreconcilable. Russia remains distracted by the war in Ukraine but its positions on space issues are generally similar to those of China, with the same problems and potentially the same solutions. For its part, India has taken account of the cynicism of the Russian and Chinese positions (developing weapons while pursuing a ban) while also acknowledging that the U.S. position stems from a massive advantage built over several decades.
-The bugbear in the room is the Trump administration. As long as the United States resists formal arms control (even if implicitly), no serious effort can succeed. The Trump administration seems far more interested in exploiting current advantages in space than in creating rules and norms that would even threaten to bind U.S. behavior. This position isn’t quite distinct from the policies undertaken by the Biden and Obama administrations, but Trump’s State and Defense Departments have pursued “self-help” with previously unseen levels of gusto and enthusiasm. It is possible that the seating of the 120th Congress will have some effect on U.S. arms control policy, but the Democrats have much on their plate. Given the increasing military salience of space, some kind of action is well past time.</description>
-      <guid isPermaLink="false">https://thediplomat.com/2026/12/will-2027-be-the-year-of-arms-control-in-space/</guid>
-      <category>ft:ok</category>
-      <pubDate>Thu, 31 Dec 2026 13:11:00 +0000</pubDate>
-      <source url="https://thediplomat.com/feed/">The Diplomat</source>
     </item>
     <item>
       <title>Update 382 – IAEA Director General Statement on Situation in Ukraine</title>
@@ -1379,24 +1439,6 @@ The country’s disaffection is visible even among those who agree to participat
       <source url="https://www.foreignaffairs.com/rss.xml">FA RSS</source>
     </item>
     <item>
-      <title>Sheikh Hasina and the Theater of the Absurd</title>
-      <link>https://thediplomat.com/2026/12/sheikh-hasina-and-the-theater-of-the-absurd/</link>
-      <description>The drama that Sheikh Hasina staged at the Bangladesh-India border has given a new definition to the theater of the absurd. The Bangladesh government has sought her extradition from India after she was sentenced to death in absentia by a court. For the past two years, no progress has been made on that front. But on December 28, an Indian Air Force plane took her to Kolkata. From there, she flew in a Border Security Force helicopter to the Petrapole land border in West Bengal to attempt to enter Bangladesh, but was stopped by the Bangladeshi authorities.
-First, the Indian government has violated its own rules, which say that no foreigner can leave the country without proper travel papers. In this case, the Indian government was seen facilitating her exit from the country without proper travel papers. Second, on many occasions, the Indian Foreign Ministry, while discussing the issue of extradition, has said that it was worried about the danger to Hasina’s life. On this occasion, it was doing the opposite. Without securing any guarantees regarding Hasina’s safety, it was trying to push her back into Bangladesh, an action that could have been pursued through her formal extradition to Bangladesh.
-On the Bangladesh side, the government has been blaming India for the lack of progress on extradition. This was a golden opportunity. A “criminal” in the eyes of Bangladeshi courts was herself trying to return to her country as a citizen. Bangladesh has not rescinded her citizenship. More importantly, extradition is generally sought when a person is unwilling to return to his or her country. Here, Hasina was willingly trying to enter the country. Dhaka could have used the occasion to demonstrate its firm commitment to bringing her to justice by whatever means necessary.
-In Samuel Beckett’s “Waiting for Godot,” Estragon and Vladimir keep saying to one another, “Well, shall we go?” and “Yes, let’s go,” without moving an inch. The same farce is being witnessed between the three parties — India, Bangladesh and Hasina — who repeatedly promise to move on, but end up without anyone taking a step. Dhaka seeks her extradition but does little to pursue it forcefully; India says it is studying Dhaka’s request but makes no decisive move; and Hasina says she will return without actually doing so. Like Estragon and Vladimir, they keep talking about moving forward, but nobody takes a step.
-This theater of the absurd has exposed fault lines in Bangladesh-India ties, the vulnerability of the Tarique Rahman government, and Hasina’s attempt to rejuvenate her Awami League.
-By allowing Hasina to go to the border, India has snuffed out any glimmer of hope of better ties between the two countries. The news of an impending visit by the Bangladesh prime minister is as good as closed.
-This is the first time India has sacrificed its foreign policy interests at the altar of an individual. Siddharth Varadarajan, founder-editor of The Wire, observed that the Modi government is “playing with fire” with no clear endgame plan. According to Atlantic Council’s South Asia analyst Michael Kugelman, “No matter how this plays out, India-Bangladesh ties have been dealt another big blow. From Dhaka’s perspective, Delhi has facilitated a fugitive and given her the freedom of movement she sought, to travel to the border.”
-Since the Hasina regime was widely seen as pro-India in Bangladesh, the administration in Dhaka seems to be tilting toward China and Pakistan. Rahman visited China shortly after taking office.
-The border episode has brought to naught whatever chance India had of weaning Bangladesh away from its main rivals in the region. It seems that New Delhi has put all its eggs in Hasina’s basket.
-The Rahman government has accused Hasina of staging a “sinister drama.” However, the reality is that the Awami League still has a following at the grassroots level, as witnessed from the street demonstrations and violence in recent weeks.</description>
-      <guid isPermaLink="false">https://thediplomat.com/2026/12/sheikh-hasina-and-the-theater-of-the-absurd/</guid>
-      <category>ft:ok</category>
-      <pubDate>Thu, 31 Dec 2026 06:37:00 +0000</pubDate>
-      <source url="https://thediplomat.com/feed/">The Diplomat</source>
-    </item>
-    <item>
       <title>Lithuania approves $212m defence industry investment plan</title>
       <link>https://www.army-technology.com/news/lithuania-defence-industry-investment-plan/</link>
       <description>Lithuania’s government has approved in principle a proposal to establish a state defence industry holding company, which would oversee around €200m ($212m) of investment in military and dual-use production between 2027 and 2029, LRT reported.</description>
@@ -1462,6 +1504,20 @@ Read more &gt;&gt;
       <category>ft:ok</category>
       <pubDate>Thu, 31 Dec 2026 05:32:00 +0000</pubDate>
       <source url="https://www.unmannedsystemstechnology.com/feed/">Unmanned Systems Technology</source>
+    </item>
+    <item>
+      <title>Imprisoned for a Book in Vietnam</title>
+      <link>https://thediplomat.com/2027/01/imprisoned-for-a-book-in-vietnam/</link>
+      <description>In April 2026, just before the birthday of Ho Chi Minh, the first president of the Democratic Republic of Vietnam (DRV), the Writers’ Union Publishing House launched a book, “Conversations with Thanh: A New Narrative of the Light.” The author of the book is Nguyen Thanh Nam, a mathematician, technology entrepreneur, and business executive who co-founded the FTP Corporation, one of the most successful technology conglomerates in Vietnam, before leaving it and switching to the education sector in 2011.
+The book, comprised of a series of conversations with a female student named Thanh, is based on a set of lectures in a course on Ho Chi Minh Ideology, a mandatory course in all Vietnamese universities, that Nam taught to students at a private business university in Hanoi. Nam acknowledges that his information is mainly based on American historian William Duiker’s monumental volume “Ho Chi Minh: A Life,” published in the United States in 2000, which he discovered on a trip to the United States, and Wikipedia sources. Duiker’s book, which is quite sympathetic to Ho Chi Minh, was favorably received in Vietnam, where a publisher even wanted to translate it into Vietnamese. The only sticking point was Duiker’s mention of Ho Chi Minh’s personal life, which he refused to remove. As a result, the translation has not materialized.
+What sets Nam’s book apart is his lively attempt to make Ho Chi Minh’s ideology and experiences, which many consider ossified and irrelevant in market-economy Vietnam, relevant to aspiring businessmen. Nam encouraged students to ask questions, making them participants in the educational process. He also discussed with them controversial, even forbidden, issues in official discourse, including a more positive evaluation of the last Vietnamese imperial dynasty and of some intellectuals vis-à-vis nationalism and collaboration with French colonial authorities and acceptance of French culture; the acknowledgment of some positive influence the French had on the country during their otherwise brutal colonization; the reassessment of the first president of the Republic of (South) Vietnam (RVN), Ngo Dinh Diem, traditionally labeled “an American puppet,” as “a patriot”; the viability, achievements, and independent agenda of the RVN during the North-South civil war and the war against the United States; the reasons for the failures of land reform in the North; the mistreatment of the Chinese at certain periods of Vietnamese history; and several other politically sensitive topics.
+None of this information is new; it is available in works published outside Vietnam and on the internet. However, discussion of these issues within internal Vietnamese discourse is forbidden. Nam drew these issues to students’ attention to spark their interest in Vietnamese history and to help them think these topics through. For young people, Nam’s teaching must have seemed like a breath of fresh air.
+And perhaps not only for the students. The Writers’ Union Publishing House, which belongs to the Writers’ Union Association, a socio-political and professional organization founded in 1957 that operates under the aegis of the Communist Party of Vietnam (CPV), evidently found the book promising. After reviewing Nam’s submission at the end of 2025, they quickly moved to publish it for release on Ho Chi Minh’s birthday, May 19. They published 9,700 copies, a very impressive number, given that most books on Ho Chi Minh or other political figures currently seldom have print runs of more than 1,000 copies.
+Dozens of laudatory articles appeared across the country in outlets belonging to the CPV, army, and security forces, among others. Nhan Dan, the mouthpiece of the CPV, even published two enthusiastic articles about the book: “‘Conversations with Thanh’: A New Approach to History for Young Readers” on April 25 and “‘Conversation with Thanh’: From History to the Courage to Set Sail,” on May 17.</description>
+      <guid isPermaLink="false">https://thediplomat.com/2027/01/imprisoned-for-a-book-in-vietnam/</guid>
+      <category>ft:ok</category>
+      <pubDate>Thu, 31 Dec 2026 05:28:00 +0000</pubDate>
+      <source url="https://thediplomat.com/feed/">The Diplomat</source>
     </item>
     <item>
       <title>Nationwide FAA Waiver Allows Single Pilots to Operate Four Autonomous Inspection Drones</title>
@@ -2213,38 +2269,6 @@ Exactly who is behind the campaign or their motives are unknown. However, the pa
       <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
     </item>
     <item>
-      <title>Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls</title>
-      <link>https://thehackernews.com/2026/12/ubiquiti-patches-critical.html</link>
-      <description>UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication.
-The list of critical- and high-severity flaws is below -
-- CVE-2026-162355 (CVSS score: 9.6) - An external control of file name or path vulnerability that could be exploited by an attacker with access to the network and low privileges to obtain sensitive information that could be used to make unauthorized changes to user accounts in an external directory.
-- CVE-2026-162356 (CVSS score: 9.6) - A missing authorization vulnerability that could be exploited by an attacker with access to the network and low privileges to obtain sensitive information that could be used to make unauthorized changes to user accounts in an external directory.
-- CVE-2026-162357 (CVSS score: 9.0) - A session isolation vulnerability that could be exploited by an attacker with access to the network to bypass authentication and gain unauthorized access to the host device under certain conditions.
-- CVE-2026-162358 (CVSS score: 7.8) - An incorrect ownership assignment vulnerability that could be exploited by an attacker with local access and low privileges to escalate privileges on the host device.
-- CVE-2026-162359 (CVSS score: 7.1) - A missing authorization vulnerability that could be exploited by an attacker with access to the network and low privileges to make unauthorized changes to user accounts.
-- CVE-2026-162360 (CVSS score: 7.1) - A missing authorization vulnerability that could be exploited by an attacker with access to the network and low privileges to make unauthorized changes to the Directory configuration and disrupt Directory services.
-- CVE-2026-162361 (CVSS score: 7.1) - A missing authorization vulnerability that could be exploited by an attacker with access to the network and low privileges to perform unauthorized restore operations and disrupt Directory services.
-UniFi has credited security researchers William Berthier and Rafael Cardoso Lino of Dague Offensive, @mrea-st, Le Nguyen Khang, and bugbunny.ai for discovering and reporting the flaws.
-The issues have been addressed in the following versions -
-- Cloud Keys Version 6.1.13 or later
-- Network Video Recorders Version 6.1.13 or later
-- Enterprise Network Video Recorders Version 6.1.13 or later
-- Network Attached Storage Version 6.1.13 or later
-- Enterprise Network Attached Storage Version 6.1.13 or later
-- Dream Machines Version 6.1.13 or later
-- Dream Routers Version 6.1.13 or later
-- Dream Wall Version 6.1.13 or later
-- Cloud Gateways Version 6.1.13 or later
-- Enterprise Firewalls Version 6.1.13 or later
-- Express 7 Version 5.2.18 or later
-- UniFi OS Server Version 6.0.27 or later
-While there is no evidence that the aforementioned flaws have been exploited in the wild, users are advised to apply the updates to secure their systems from potential threats.</description>
-      <guid isPermaLink="false">https://thehackernews.com/2026/12/ubiquiti-patches-critical.html</guid>
-      <category>ft:ok</category>
-      <pubDate>Wed, 30 Dec 2026 15:07:26 +0000</pubDate>
-      <source url="https://feeds.feedburner.com/TheHackersNews">The Hacker News</source>
-    </item>
-    <item>
       <title>Russian Missiles Hit Kyiv Ahead Of Planned Cease-Fire</title>
       <link>https://www.rferl.org/a/russian-missiles-hit-kyiv-ahead-of-planned-cease-fire/33930826.html</link>
       <description>Russia launched attacks on Ukraine, including ballistic missiles targeting Kyiv, just hours before the second phase of an agreed cease-fire. Five people, including a 14-year-old girl, were injured in the ongoing attack on the capital.</description>
@@ -2320,34 +2344,6 @@ Register and ask your question</description>
       <category>ft:ok</category>
       <pubDate>Wed, 30 Dec 2026 13:58:29 +0000</pubDate>
       <source url="https://www.bleepingcomputer.com/feed/">BleepingComputer</source>
-    </item>
-    <item>
-      <title>Iran's Energy Crisis Forces Small Business To Close, Workers Onto Unemployment</title>
-      <link>https://www.rferl.org/a/iran-energy-shortage-unemployement-industry/33930703.html</link>
-      <description>Power and gas cuts in Iran are forcing small manufacturers to close and pushing workers onto unemployment benefits, labor and industry representatives say, as a winter energy crisis deepens the strain on an economy already battered by war and inflation.
-Alireza Fathi, a board member of the Center for Labor Councils in Tehran Province, told the ILNA news agency that industrial enterprises in and around the capital have been hit especially hard and that the problem is growing.
-When production stops, workers are placed on forced leave, he said. After more than a month without clarity about their jobs, many are now filing for unemployment insurance.
-Sattar Rahmani, a Britain-based Iranian labor rights activist, told RFE/RL's Radio Farda that the damage extends beyond employees to the owners of small businesses.
-"It's not just that workers lose their jobs," he said, adding that many businesses are going bankrupt and being forced to close.
-Rahmani said that the only choice workers have "is to stand up to this system, which is a really complicated thing to do."
-The absence of independent unions has left workers "in a very fragmented state," he said. Their immediate concern is supporting their families, and they are not always willing to protest.
-A year ago, a protest by merchants in Tehran's Grand Bazaar snowballed into mass demonstrations across the country and a violent crackdown by the government authorities that saw thousands of protesters killed.
-Rahmani described the current outlook as "an equation with several unknowns" but said the public would ultimately hold the country's leadership responsible.
-"No matter how hard the regime tries to say [the problem is] America, it's Israel...the main culprit will always be the authorities themselves," he said.
-Iran has long struggled with energy shortages, but damage to gas facilities during the war with the United States and Israel has made this winter's crisis worse.
-According to government spokeswoman Fatemeh Mohajerani, some 230 million cubic meters of daily gas capacity was lost, of which around 100 million has been restored. The government has closed schools and offices on several days this month to save energy.
-Employers have also raised the alarm. Mojtaba Razavi, deputy chairman of Iran's House of Industry, Mine, and Trade, told ILNA that wages, social insurance, taxes, and bank interest still have to be paid during repeated outages, pushing companies toward bankruptcy and layoffs.
-A complaint against the Energy Ministry over unannounced power restrictions is being pursued, he said.
-Brickmaking, which relies heavily on gas, has been among the industries affected.
-In the western province of Ilam, brick factory workers rallied outside the governor's office on December 27. They said two months of recurring gas cuts had endangered more than 200 jobs, ILNA reported.
-In the central province of Yazd, the secretary of a brick industry association estimated that gas restrictions had temporarily put about 80 percent of the workforce at traditional kilns out of work, according to the US-based rights group HRANA.
-The full extent of the closures is unclear. In a small survey of 30 business figures published on December 5 by the economic newspaper Donya-e Eqtesad, most put their lost production capacity at over 20 percent, with some reporting losses above 40 percent.
-Economy Minister Ali Madanizadeh has acknowledged broader failures in how the economy is run, blaming a system in which decisions are made by councils.
-"In practice, no one is accountable anywhere," he told an economic conference on December 28.</description>
-      <guid isPermaLink="false">https://www.rferl.org/a/iran-energy-shortage-unemployement-industry/33930703.html</guid>
-      <category>ft:ok</category>
-      <pubDate>Wed, 30 Dec 2026 13:14:43 +0000</pubDate>
-      <source url="https://www.rferl.org/rss/">Radio Free Europe / Radio Liberty</source>
     </item>
     <item>
       <title>Europe’s 2026 defense winners include BAE, Saab, ICEYE; FCAS collapses</title>
